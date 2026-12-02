@@ -1,0 +1,60 @@
+{
+	"nodes": [
+		{
+			"id": "c925115448c8bc87",
+			"type": "text",
+			"text": "# 文献阅读与数学写作 对数概念的形成与发展",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "92442b249e745147",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fe873b229fb09490",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数概念的形成与发展文献阅读与写作|知识点-对数概念的形成与发展文献阅读与写作]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "357402b1814d1042",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数概念的形成与发展文献阅读与写作|重点-对数概念的形成与发展文献阅读与写作]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数概念的形成与发展文献阅读与写作.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H96c008980713d3"
+		},
+		{
+			"id": "a87b9530cb496c46",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-对数发明的数学史地位|概念-对数发明的数学史地位]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-对数发明的数学史地位.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C842bf1f56022e3"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-4-lit-log",
+		"source_id": "rja-required-1"
+	}
+}

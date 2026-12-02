@@ -1,2 +1,8 @@
 .DS_Store
 .env
+.obsidian/workspace.json
+.mathmap-runs/
+mathmap-runs/
+/Mathmap/.mathmap-linker/backups/
+/.obsidian
+/Mathmap/.mathmap-linker

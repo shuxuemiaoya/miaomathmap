@@ -1,0 +1,277 @@
+{
+	"nodes": [
+		{
+			"id": "42e9d1f24a29947d",
+			"type": "text",
+			"text": "# 一元二次不等式及其解法",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "aa5f13cae66828db",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E4%B8%8E%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "48f73de483a26cbd",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第二章 一元二次函数、方程和不等式/一元二次不等式及其解法练习|一元二次不等式及其解法练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "52ea8d05a734b7c2",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-一元二次不等式的概念与一般形式|知识点-一元二次不等式的概念与一般形式]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d91473dc897f28c2",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-从函数角度看二次函数、一元二次方程与一元二次不等式的联系|情境引入-从函数角度看二次函数、一元二次方程与一元二次不等式的联系]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ca39bde7400960e5",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-栅栏围矩形花坛面积不等式问题|问题-栅栏围矩形花坛面积不等式问题]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8ee2ceabe6f4d233",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二次函数的零点与三个二次的对应关系|知识点-二次函数的零点与三个二次的对应关系]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "76ad79e4cf46bfba",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-从二次函数的观点看一元二次不等式的求解方法|思考-从二次函数的观点看一元二次不等式的求解方法]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b317e4a0a44796ca",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000124|Q070000000124]]",
+			"x": 845,
+			"y": 295,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "34acb59ae8a9f2fd",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000125|Q070000000125]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ec8d5a79e58028d3",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000126|Q070000000126]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "62ca6cf8110c048e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-运用一元二次不等式解法回解杂志定价问题|思考-运用一元二次不等式解法回解杂志定价问题]]",
+			"x": 845,
+			"y": 625,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1851ed855da4dea3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-一元二次不等式的求解步骤与框图|知识点-一元二次不等式的求解步骤与框图]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9a37b7ad664329f6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-一元二次不等式的概念与一般形式|重点-一元二次不等式的概念与一般形式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-一元二次不等式的概念与一般形式.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hd975b8b9d167ba"
+		},
+		{
+			"id": "a908fd4ce50e99cd",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-一元二次不等式|概念-一元二次不等式]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-一元二次不等式.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C04c3c47831d40d"
+		},
+		{
+			"id": "78807802d756764b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-一元二次不等式的一般形式|公式-一元二次不等式的一般形式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-一元二次不等式的一般形式.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C1d0298b510cd50"
+		},
+		{
+			"id": "6672704b890398b1",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-二次函数的零点与三个二次的对应关系|重点-二次函数的零点与三个二次的对应关系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-二次函数的零点与三个二次的对应关系.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H0db9371faf8b16"
+		},
+		{
+			"id": "e3d5eb70c70263a3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-二次函数的零点|概念-二次函数的零点]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-二次函数的零点.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cbc53f26ed9b189"
+		},
+		{
+			"id": "545a181de94e8b37",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-二次函数与一元二次方程、不等式的解的对应关系|公式-二次函数与一元二次方程、不等式的解的对应关系]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-二次函数与一元二次方程、不等式的解的对应关系.md",
+			"x": 450,
+			"y": 986,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ccfdff99e152c5d"
+		},
+		{
+			"id": "1d0deb2b5e5d2219",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-一元二次不等式的求解步骤与框图|重点-一元二次不等式的求解步骤与框图]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-一元二次不等式的求解步骤与框图.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H1ba2f6e1ca5f04"
+		},
+		{
+			"id": "d7151f0fe671073c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-一元二次不等式的程序化求解步骤|概念-一元二次不等式的程序化求解步骤]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-一元二次不等式的程序化求解步骤.md",
+			"x": 450,
+			"y": 1172,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5b158f4eeb6b65"
+		},
+		{
+			"id": "c3c2d5deff850b8d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-一元二次不等式二次项系数化正公式|公式-一元二次不等式二次项系数化正公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-一元二次不等式二次项系数化正公式.md",
+			"x": 450,
+			"y": 1246,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd8fb1655b7b98f"
+		}
+	],
+	"edges": [
+		{
+			"id": "7dc2fb7e9ae63ab2",
+			"fromNode": "d91473dc897f28c2",
+			"fromSide": "right",
+			"toNode": "52ea8d05a734b7c2",
+			"toSide": "left"
+		},
+		{
+			"id": "b9e09db12aa3c41f",
+			"fromNode": "ca39bde7400960e5",
+			"fromSide": "right",
+			"toNode": "52ea8d05a734b7c2",
+			"toSide": "left"
+		},
+		{
+			"id": "e68b6bbfc9c19baf",
+			"fromNode": "76ad79e4cf46bfba",
+			"fromSide": "right",
+			"toNode": "8ee2ceabe6f4d233",
+			"toSide": "left"
+		},
+		{
+			"id": "08e1a13ab19f5a4b",
+			"fromNode": "8ee2ceabe6f4d233",
+			"fromSide": "right",
+			"toNode": "b317e4a0a44796ca",
+			"toSide": "left"
+		},
+		{
+			"id": "91e6147979b0d586",
+			"fromNode": "8ee2ceabe6f4d233",
+			"fromSide": "right",
+			"toNode": "34acb59ae8a9f2fd",
+			"toSide": "left"
+		},
+		{
+			"id": "e2512173389a0d97",
+			"fromNode": "8ee2ceabe6f4d233",
+			"fromSide": "right",
+			"toNode": "ec8d5a79e58028d3",
+			"toSide": "left"
+		},
+		{
+			"id": "225a86002a77fef7",
+			"fromNode": "8ee2ceabe6f4d233",
+			"fromSide": "right",
+			"toNode": "62ca6cf8110c048e",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-2.3.1",
+		"source_id": "rja-required-1"
+	}
+}

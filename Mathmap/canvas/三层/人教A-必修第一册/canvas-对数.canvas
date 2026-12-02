@@ -1,0 +1,285 @@
+{
+	"nodes": [
+		{
+			"id": "d91ffbe55a3f3567",
+			"type": "text",
+			"text": "# 4.3 对数\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c2e0a0a29a90dbf4",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b37f362d197d1d89",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/习题4.3|习题4.3]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "6345e7787885cf77",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E6%8C%87%E6%95%B0%E6%96%B9%E7%A8%8B%E6%B1%82%E6%8C%87%E6%95%B0%E5%BC%95%E5%87%BA%E5%AF%B9%E6%95%B0.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "39afb32a7e73bec9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-对数的概念与常用、自然对数.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K88904de2a9cb01"
+		},
+		{
+			"id": "d3d5a38bc1522885",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数与对数的互化及对数基本性质.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kdc5a2e23bc3bae"
+		},
+		{
+			"id": "e2dd625e56349a55",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数的运算性质|知识点-对数的运算性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-对数的运算性质.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5686249951d7bf"
+		},
+		{
+			"id": "e936a2acf947cf9b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数换底公式|知识点-对数换底公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-对数换底公式.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Ke928b8d523c4f6"
+		},
+		{
+			"id": "bbe3ff41c927ce16",
+			"type": "text",
+			"text": "[课时详图：4.3.1 对数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "0917813bba0abdb3",
+			"type": "text",
+			"text": "[课时详图：4.3.2 对数的运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "1a17c44fce8c744b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H88904de2a9cb01"
+		},
+		{
+			"id": "a8abc7d796077587",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-对数、底数与真数|概念-对数、底数与真数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-对数、底数与真数.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C11e33ac734e024"
+		},
+		{
+			"id": "d5cc638720d20070",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数与对数互化公式|公式-指数与对数互化公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数与对数互化公式.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd5b96c438bcf74"
+		},
+		{
+			"id": "74fce99545250885",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-常用对数|概念-常用对数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-常用对数.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C5dd0af354cb5f1"
+		},
+		{
+			"id": "9895454b8f9e0e5c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-自然对数|概念-自然对数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-自然对数.md",
+			"x": 260,
+			"y": 578,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C66e000ae99f80b"
+		},
+		{
+			"id": "b6980b75ed74d9b4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-常用对数与自然对数记法|公式-常用对数与自然对数记法]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-常用对数与自然对数记法.md",
+			"x": 260,
+			"y": 652,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C4dc72560e13bf1"
+		},
+		{
+			"id": "61da49ec214ce3bc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hdc5a2e23bc3bae"
+		},
+		{
+			"id": "1fab1c51f76123be",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数与对数互化公式|公式-指数与对数互化公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数与对数互化公式.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd5b96c438bcf74"
+		},
+		{
+			"id": "16c8ca04c8890682",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数的基本性质公式|公式-对数的基本性质公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数的基本性质公式.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C13eee6cdaedca7"
+		},
+		{
+			"id": "46f125e608bb500e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数的运算性质|重点-对数的运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的运算性质.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5686249951d7bf"
+		},
+		{
+			"id": "78e6ff73c5a8ee70",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数的运算性质公式|公式-对数的运算性质公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数的运算性质公式.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cf71f30a765b2c5"
+		},
+		{
+			"id": "b59aa6e633969684",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数换底公式|重点-对数换底公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数换底公式.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "He928b8d523c4f6"
+		},
+		{
+			"id": "02d4d1944b63ebac",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数换底公式|公式-对数换底公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数换底公式.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C942f444678f2bf"
+		}
+	],
+	"edges": [
+		{
+			"id": "ac918fd12f4e3b8d",
+			"fromNode": "6345e7787885cf77",
+			"fromSide": "right",
+			"toNode": "39afb32a7e73bec9",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "70a79a3f6f23f6de",
+			"fromNode": "39afb32a7e73bec9",
+			"fromSide": "right",
+			"toNode": "d3d5a38bc1522885",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "ffd878f137cc0c7f",
+			"fromNode": "d3d5a38bc1522885",
+			"fromSide": "right",
+			"toNode": "e2dd625e56349a55",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "f0853a6ac6ad3e15",
+			"fromNode": "e2dd625e56349a55",
+			"fromSide": "right",
+			"toNode": "e936a2acf947cf9b",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.3 对数",
+		"source_id": "rja-required-1"
+	}
+}

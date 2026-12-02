@@ -1,0 +1,105 @@
+{
+	"nodes": [
+		{
+			"id": "666bebcaafbf5ac2",
+			"type": "text",
+			"text": "# 建立与选择函数模型解决实际问题",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4524c7d676e93073",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "7d9e3398a6ff9e38",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/建立与选择函数模型解决实际问题练习|建立与选择函数模型解决实际问题练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c9139b86246ce074",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-应用已知模型与建立函数模型解决实际问题|情境引入-应用已知模型与建立函数模型解决实际问题]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f1551fb4e3149cef",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000345|Q070000000345]]",
+			"x": 845,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9bbf2b12b1f82705",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-按日回报还是按累计回报选择投资方案|思考-按日回报还是按累计回报选择投资方案]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cf6d334e7253e496",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000346|Q070000000346]]",
+			"x": 845,
+			"y": 310,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6d3d8a0c8edbe2b9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程|知识点-用函数建立数学模型解决实际问题的基本过程]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b6a4ad65074cd262",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用函数建立数学模型解决实际问题的基本过程|重点-用函数建立数学模型解决实际问题的基本过程]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用函数建立数学模型解决实际问题的基本过程.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H0d026cbb9985d6"
+		},
+		{
+			"id": "5811f7365bb3b96c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-用函数建立数学模型解决实际问题的基本过程|概念-用函数建立数学模型解决实际问题的基本过程]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-用函数建立数学模型解决实际问题的基本过程.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cde9b97327b748c"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.5.3b",
+		"source_id": "rja-required-1"
+	}
+}

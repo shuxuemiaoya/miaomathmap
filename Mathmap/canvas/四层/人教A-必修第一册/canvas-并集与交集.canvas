@@ -1,0 +1,257 @@
+{
+	"nodes": [
+		{
+			"id": "1efe42f22db21112",
+			"type": "text",
+			"text": "# 并集与交集",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "a3ee6f6b7438f861",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0ecf8078249f9611",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/并集与交集练习|并集与交集练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0311ba87ee7a4149",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-并集的概念与基本运算性质|知识点-并集的概念与基本运算性质]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "366f202eb4e16d3c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-类比实数运算引入集合的基本运算|情境引入-类比实数运算引入集合的基本运算]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b7613d2a7628b425",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-类比实数加法观察集合的并集关系|观察-类比实数加法观察集合的并集关系]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "476b84e64aa92929",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000021|Q070000000021]]",
+			"x": 845,
+			"y": 145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "199c99f954622c20",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000022|Q070000000022]]",
+			"x": 845,
+			"y": 255,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8bfff21f0534dcb6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-交集的概念与基本运算性质|知识点-交集的概念与基本运算性质]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "96e3670cef33b33c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-观察集合实例引出交集概念|思考-观察集合实例引出交集概念]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "31bd5c3ad32984d7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000023|Q070000000023]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "81a10d729d8aec0f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000024|Q070000000024]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6478c4bd12c1d3fe",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-并集的概念与基本运算性质|重点-并集的概念与基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-并集的概念与基本运算性质.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H121b61a6d8689b"
+		},
+		{
+			"id": "e990bf4552091434",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-并集|概念-并集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-并集.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C21bca7aebd4f9a"
+		},
+		{
+			"id": "3b30b0eb33fe7821",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-并集的符号表达式|公式-并集的符号表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-并集的符号表达式.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cedf47c2b7d4bba"
+		},
+		{
+			"id": "02e6755c1f13cae8",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-并集的基本运算性质|公式-并集的基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-并集的基本运算性质.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cb96194a0204160"
+		},
+		{
+			"id": "ad4b5def3469e65f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-交集的概念与基本运算性质|重点-交集的概念与基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-交集的概念与基本运算性质.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H48fb147bce6c81"
+		},
+		{
+			"id": "d4faadbaa07177ae",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-交集|概念-交集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-交集.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cce687e214407e4"
+		},
+		{
+			"id": "138a8f51308db322",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-交集的符号表达式|公式-交集的符号表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-交集的符号表达式.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C15bed63fc87ea2"
+		},
+		{
+			"id": "d2b423d9f637d5a3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-交集的基本运算性质|公式-交集的基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-交集的基本运算性质.md",
+			"x": 450,
+			"y": 986,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C97f52ec58efed7"
+		}
+	],
+	"edges": [
+		{
+			"id": "ee6470f94268579d",
+			"fromNode": "366f202eb4e16d3c",
+			"fromSide": "right",
+			"toNode": "0311ba87ee7a4149",
+			"toSide": "left"
+		},
+		{
+			"id": "86a091aa7e6632c7",
+			"fromNode": "b7613d2a7628b425",
+			"fromSide": "right",
+			"toNode": "0311ba87ee7a4149",
+			"toSide": "left"
+		},
+		{
+			"id": "95ef15f1d42c4695",
+			"fromNode": "0311ba87ee7a4149",
+			"fromSide": "right",
+			"toNode": "476b84e64aa92929",
+			"toSide": "left"
+		},
+		{
+			"id": "954da8d996fd7ef1",
+			"fromNode": "0311ba87ee7a4149",
+			"fromSide": "right",
+			"toNode": "199c99f954622c20",
+			"toSide": "left"
+		},
+		{
+			"id": "e8a521c6a2d985a9",
+			"fromNode": "96e3670cef33b33c",
+			"fromSide": "right",
+			"toNode": "8bfff21f0534dcb6",
+			"toSide": "left"
+		},
+		{
+			"id": "5ba499913e309ccb",
+			"fromNode": "8bfff21f0534dcb6",
+			"fromSide": "right",
+			"toNode": "31bd5c3ad32984d7",
+			"toSide": "left"
+		},
+		{
+			"id": "c2fdec9181dbda93",
+			"fromNode": "8bfff21f0534dcb6",
+			"fromSide": "right",
+			"toNode": "81a10d729d8aec0f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.3.1",
+		"source_id": "rja-required-1"
+	}
+}

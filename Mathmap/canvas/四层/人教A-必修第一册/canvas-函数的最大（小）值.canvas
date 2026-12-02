@@ -1,0 +1,145 @@
+{
+	"nodes": [
+		{
+			"id": "967e0f88ed72a6cb",
+			"type": "text",
+			"text": "# 函数的最大（小）值",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "aa7ec98a515401b3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0a56a01bd3372a37",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的最大（小）值练习|函数的最大（小）值练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "071b41992621266f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数的最大值与最小值|知识点-函数的最大值与最小值]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "508bb04620e18734",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-以开口向下的二次函数理解函数最大值的含义|思考-以开口向下的二次函数理解函数最大值的含义]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a52827f27708aa99",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-仿照最大值定义给出函数最小值的符号定义|思考-仿照最大值定义给出函数最小值的符号定义]]",
+			"x": 845,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5556176755980dde",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000194|Q070000000194]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8dffef18aded047f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000195|Q070000000195]]",
+			"x": 845,
+			"y": 310,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d71ec9c95c57a824",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数的最大值与最小值|重点-函数的最大值与最小值]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的最大值与最小值.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hd75b5121390b52"
+		},
+		{
+			"id": "0f0de4444b36827f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的最大值与最小值|概念-函数的最大值与最小值]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的最大值与最小值.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C34614fef681bba"
+		},
+		{
+			"id": "d157014a82ea1164",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-函数最大值与最小值的符号定义式|公式-函数最大值与最小值的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-函数最大值与最小值的符号定义式.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0881c5e081712e"
+		}
+	],
+	"edges": [
+		{
+			"id": "530530bc2c7e7fa7",
+			"fromNode": "508bb04620e18734",
+			"fromSide": "right",
+			"toNode": "071b41992621266f",
+			"toSide": "left"
+		},
+		{
+			"id": "fec1210d4218f9fb",
+			"fromNode": "071b41992621266f",
+			"fromSide": "right",
+			"toNode": "a52827f27708aa99",
+			"toSide": "left"
+		},
+		{
+			"id": "09bd648a80a1e076",
+			"fromNode": "071b41992621266f",
+			"fromSide": "right",
+			"toNode": "5556176755980dde",
+			"toSide": "left"
+		},
+		{
+			"id": "75c77d5d522a0ddf",
+			"fromNode": "071b41992621266f",
+			"fromSide": "right",
+			"toNode": "8dffef18aded047f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.2.2",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,120 @@
+{
+	"nodes": [
+		{
+			"id": "08d1d1d5597f96d2",
+			"type": "text",
+			"text": "# 匀速圆周运动的数学模型",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "50dab94b70ac15ca",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3a154730df6e804e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-匀速圆周运动的三角函数模型|知识点-匀速圆周运动的三角函数模型]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "edc7a75e3076ea99",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-一般匀速圆周运动的数学模型引入|情境引入-一般匀速圆周运动的数学模型引入]]",
+			"x": -36,
+			"y": 110,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "969e51e056585560",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-筒车盛水筒距离水面高度与时间的关系|问题-筒车盛水筒距离水面高度与时间的关系]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c577acc9a2c49074",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-与筒车盛水筒运动相关的量及其关系|思考-与筒车盛水筒运动相关的量及其关系]]",
+			"x": -36,
+			"y": 290,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "86da834852045610",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-匀速圆周运动的三角函数模型|重点-匀速圆周运动的三角函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-匀速圆周运动的三角函数模型.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hd070253b7032d2"
+		},
+		{
+			"id": "51aa1c5eb2307152",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-匀速圆周运动的三角函数模型|概念-匀速圆周运动的三角函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-匀速圆周运动的三角函数模型.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C15fe9a6f996563"
+		},
+		{
+			"id": "4a07f685b305c2a9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-筒车匀速圆周运动高度模型公式|公式-筒车匀速圆周运动高度模型公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-筒车匀速圆周运动高度模型公式.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ce26c04efe322ab"
+		}
+	],
+	"edges": [
+		{
+			"id": "3423d5e0b293314b",
+			"fromNode": "edc7a75e3076ea99",
+			"fromSide": "right",
+			"toNode": "3a154730df6e804e",
+			"toSide": "left"
+		},
+		{
+			"id": "47d17c133eb3e2ab",
+			"fromNode": "969e51e056585560",
+			"fromSide": "right",
+			"toNode": "3a154730df6e804e",
+			"toSide": "left"
+		},
+		{
+			"id": "463df4974f50736e",
+			"fromNode": "c577acc9a2c49074",
+			"fromSide": "right",
+			"toNode": "3a154730df6e804e",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.6.1",
+		"source_id": "rja-required-1"
+	}
+}

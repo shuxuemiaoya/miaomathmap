@@ -1,0 +1,276 @@
+{
+	"nodes": [
+		{
+			"id": "f37142b7aa9562b8",
+			"type": "text",
+			"text": "# 充分条件与必要条件",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "adf8c892af77a05f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "53964c191473e723",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/充分条件与必要条件练习|充分条件与必要条件练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3accaff84b101d1a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-命题及其条件与结论|知识点-命题及其条件与结论]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "03fa05d0fa58670d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-充分条件与必要条件的定义|知识点-充分条件与必要条件的定义]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3bf865f28ea3255e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-判断命题真假引出充分条件与必要条件|思考-判断命题真假引出充分条件与必要条件]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c4b231b1895c4a86",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000041|Q070000000041]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f4d953c7824a7845",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-充分条件的不唯一性与判定定理|知识点-充分条件的不唯一性与判定定理]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5a2d7d63cb849599",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-探究充分条件的不唯一性|思考-探究充分条件的不唯一性]]",
+			"x": -36,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f50e273bf86c3efe",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000042|Q070000000042]]",
+			"x": 845,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "20b5506c2ee3922c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-必要条件的不唯一性与性质定理|知识点-必要条件的不唯一性与性质定理]]",
+			"x": 450,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fc275b6147022554",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-探究必要条件的不唯一性|思考-探究必要条件的不唯一性]]",
+			"x": -36,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6f21f1fd2bbaf421",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-命题及其条件与结论|重点-命题及其条件与结论]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-命题及其条件与结论.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H5f2e1135905507"
+		},
+		{
+			"id": "18205f94e7baa1ee",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-命题与真假命题|概念-命题与真假命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题与真假命题.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cea673e3312e700"
+		},
+		{
+			"id": "75f0d85fd492587a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-命题的条件与结论|概念-命题的条件与结论]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题的条件与结论.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C1a733cda03cc32"
+		},
+		{
+			"id": "6fda0a50aa6587cf",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义|重点-充分条件与必要条件的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hd8c46d81870962"
+		},
+		{
+			"id": "06d27bf733bce9cd",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-充分条件|概念-充分条件]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-充分条件.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C97494200cec976"
+		},
+		{
+			"id": "26a66e351412ae56",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-必要条件|概念-必要条件]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-必要条件.md",
+			"x": 450,
+			"y": 1060,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C04b1b49bad20c5"
+		},
+		{
+			"id": "cb8475fdee1bed59",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-充分条件与必要条件的推出符号表示|公式-充分条件与必要条件的推出符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-充分条件与必要条件的推出符号表示.md",
+			"x": 450,
+			"y": 1134,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd06a9f214ffe82"
+		},
+		{
+			"id": "4b0e2b850fa1d9da",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理|重点-充分条件的不唯一性与判定定理]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理.md",
+			"x": 450,
+			"y": 1246,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H1fe7f3cf756059"
+		},
+		{
+			"id": "67ebd378e7298e38",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-判定定理与充分条件的关系|概念-判定定理与充分条件的关系]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-判定定理与充分条件的关系.md",
+			"x": 450,
+			"y": 1320,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cc2cc07c68c3348"
+		},
+		{
+			"id": "5f8c0fd520733fec",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理|重点-必要条件的不唯一性与性质定理]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理.md",
+			"x": 450,
+			"y": 1432,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hc578cdf75428cc"
+		},
+		{
+			"id": "b4efcb3265eff8ac",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-性质定理与必要条件的关系|概念-性质定理与必要条件的关系]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-性质定理与必要条件的关系.md",
+			"x": 450,
+			"y": 1506,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cfe3d7cad48e79b"
+		}
+	],
+	"edges": [
+		{
+			"id": "eb2a42c9a1983e21",
+			"fromNode": "3bf865f28ea3255e",
+			"fromSide": "right",
+			"toNode": "03fa05d0fa58670d",
+			"toSide": "left"
+		},
+		{
+			"id": "23c182655a4053b9",
+			"fromNode": "03fa05d0fa58670d",
+			"fromSide": "right",
+			"toNode": "c4b231b1895c4a86",
+			"toSide": "left"
+		},
+		{
+			"id": "75880bb2bdf8fa65",
+			"fromNode": "5a2d7d63cb849599",
+			"fromSide": "right",
+			"toNode": "f4d953c7824a7845",
+			"toSide": "left"
+		},
+		{
+			"id": "2af0759eeca6fc2d",
+			"fromNode": "f4d953c7824a7845",
+			"fromSide": "right",
+			"toNode": "f50e273bf86c3efe",
+			"toSide": "left"
+		},
+		{
+			"id": "5abfb608d767c7be",
+			"fromNode": "fc275b6147022554",
+			"fromSide": "right",
+			"toNode": "20b5506c2ee3922c",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.4.1",
+		"source_id": "rja-required-1"
+	}
+}

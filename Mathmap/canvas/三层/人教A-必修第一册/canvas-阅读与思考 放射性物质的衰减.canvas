@@ -1,0 +1,82 @@
+{
+	"nodes": [
+		{
+			"id": "dc018e05ef99ff98",
+			"type": "text",
+			"text": "# 阅读与思考 放射性物质的衰减",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8bade56fca054963",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "8d6106cec4203bed",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-放射性物质的衰减与半衰期|知识点-放射性物质的衰减与半衰期]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cc7d1b1f89ba3fae",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-放射性物质的衰减与半衰期|重点-放射性物质的衰减与半衰期]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-放射性物质的衰减与半衰期.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H83604c6e86dfc1"
+		},
+		{
+			"id": "ead7368049df9039",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-半衰期|概念-半衰期]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-半衰期.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd60f707156892e"
+		},
+		{
+			"id": "6e07bcc2a9f5e1f7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-倍增期|概念-倍增期]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-倍增期.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C9030bb2b269091"
+		},
+		{
+			"id": "c4fb02a03bc609e9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-放射性物质半衰期衰减公式|公式-放射性物质半衰期衰减公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-放射性物质半衰期衰减公式.md",
+			"x": 450,
+			"y": 504,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ce0361ef3e3e936"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-4-decay",
+		"source_id": "rja-required-1"
+	}
+}

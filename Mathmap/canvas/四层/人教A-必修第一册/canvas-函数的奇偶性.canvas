@@ -1,0 +1,235 @@
+{
+	"nodes": [
+		{
+			"id": "26131479b1aced20",
+			"type": "text",
+			"text": "# 函数的奇偶性",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "52a7bf6523f0ba5c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e8b1e3c645198b5f",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的奇偶性练习|函数的奇偶性练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ef6b56f0dbe46cf4",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-偶函数的概念|知识点-偶函数的概念]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "598470514162ebd9",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-观察图象引出函数关于y轴对称的特征|观察-观察图象引出函数关于y轴对称的特征]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e2e09fe3c1f57a4e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-类比单调性用符号语言刻画函数图象关于y轴对称|探究-类比单调性用符号语言刻画函数图象关于y轴对称]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d316e4961ac88f62",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-仿照偶函数推导过程说明绝对值型函数为偶函数|问题-仿照偶函数推导过程说明绝对值型函数为偶函数]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "96ecd091253f7647",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提|知识点-奇函数的概念与奇偶性判断前提]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b8fcf9a3384a8097",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-观察图象并用符号语言刻画函数图象关于原点对称|探究-观察图象并用符号语言刻画函数图象关于原点对称]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3069feaf1a2aba39",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000199|Q070000000199]]",
+			"x": 845,
+			"y": 350,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "24fe68d448aa1601",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-仿照奇函数推导过程说明反比例函数为奇函数|问题-仿照奇函数推导过程说明反比例函数为奇函数]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1577743690200496",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-利用函数奇偶性补全图象并简化函数研究|思考-利用函数奇偶性补全图象并简化函数研究]]",
+			"x": 845,
+			"y": 570,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5e87c8f8a9c4e14f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-偶函数的概念|重点-偶函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-偶函数的概念.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H25eef0e7c68a21"
+		},
+		{
+			"id": "232f712e2c4ddf9b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-偶函数|概念-偶函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-偶函数.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ca36bc8486c9f2e"
+		},
+		{
+			"id": "533d08721a9de128",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-偶函数的符号定义式|公式-偶函数的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-偶函数的符号定义式.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C24c5a135816bb5"
+		},
+		{
+			"id": "e8b867cfd9a3705b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提|重点-奇函数的概念与奇偶性判断前提]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H7403fbaf67bb39"
+		},
+		{
+			"id": "b8f4ae0d7bc15151",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-奇函数|概念-奇函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-奇函数.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C87851b74671b20"
+		},
+		{
+			"id": "37fca8090fc5f5ad",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-奇函数的符号定义式|公式-奇函数的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-奇函数的符号定义式.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C291acd9ae26e46"
+		}
+	],
+	"edges": [
+		{
+			"id": "d3cd228e2bbb820b",
+			"fromNode": "598470514162ebd9",
+			"fromSide": "right",
+			"toNode": "ef6b56f0dbe46cf4",
+			"toSide": "left"
+		},
+		{
+			"id": "0024653b0adf182d",
+			"fromNode": "e2e09fe3c1f57a4e",
+			"fromSide": "right",
+			"toNode": "ef6b56f0dbe46cf4",
+			"toSide": "left"
+		},
+		{
+			"id": "7872959dd9517829",
+			"fromNode": "ef6b56f0dbe46cf4",
+			"fromSide": "right",
+			"toNode": "d316e4961ac88f62",
+			"toSide": "left"
+		},
+		{
+			"id": "94610d57fe796c8a",
+			"fromNode": "b8fcf9a3384a8097",
+			"fromSide": "right",
+			"toNode": "96ecd091253f7647",
+			"toSide": "left"
+		},
+		{
+			"id": "5e98fbd53b791a1a",
+			"fromNode": "96ecd091253f7647",
+			"fromSide": "right",
+			"toNode": "3069feaf1a2aba39",
+			"toSide": "left"
+		},
+		{
+			"id": "7db819c356c3798b",
+			"fromNode": "96ecd091253f7647",
+			"fromSide": "right",
+			"toNode": "24fe68d448aa1601",
+			"toSide": "left"
+		},
+		{
+			"id": "f23a611b1a0cd31e",
+			"fromNode": "96ecd091253f7647",
+			"fromSide": "right",
+			"toNode": "1577743690200496",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.2.3",
+		"source_id": "rja-required-1"
+	}
+}

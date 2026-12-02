@@ -1,0 +1,171 @@
+{
+	"nodes": [
+		{
+			"id": "79ede5742c6f3d8e",
+			"type": "text",
+			"text": "# 简谐运动与交变电流的三角函数模型",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "7ff03a5e6fc736f3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fe9c467a25c84278",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/简谐运动与交变电流的三角函数模型练习|简谐运动与交变电流的三角函数模型练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "de15f4c2fd06db94",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量|知识点-简谐运动的三角函数模型与物理量]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b4ceaf5acc23236f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-现实生活中周期现象与三角函数模型应用引入|情境引入-现实生活中周期现象与三角函数模型应用引入]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b83ab8183edc1351",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-弹簧振子位移与时间的函数解析式探究|问题-弹簧振子位移与时间的函数解析式探究]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f997768dc98849b7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-交变电流的三角函数模型|知识点-交变电流的三角函数模型]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e2447ae3eef37070",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-交变电流随时间变化的函数解析式探究|问题-交变电流随时间变化的函数解析式探究]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6d112643b7d7a42b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-简谐运动的三角函数模型与物理量|重点-简谐运动的三角函数模型与物理量]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-简谐运动的三角函数模型与物理量.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H5c7a8b389d52f1"
+		},
+		{
+			"id": "793ad81da482bf3c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-简谐运动|概念-简谐运动]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-简谐运动.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd02e825fb72564"
+		},
+		{
+			"id": "b446f0b8ed3ed81f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-简谐运动的振幅、周期、频率、相位与初相|概念-简谐运动的振幅、周期、频率、相位与初相]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-简谐运动的振幅、周期、频率、相位与初相.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2966dac37f4969"
+		},
+		{
+			"id": "bf16766e519c3584",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式|公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cf24a9a2fbae170"
+		},
+		{
+			"id": "c18a8d31cf3c70e9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-交变电流的三角函数模型|重点-交变电流的三角函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-交变电流的三角函数模型.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hbcb54d5fe55a02"
+		},
+		{
+			"id": "16880be413488065",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-交变电流正弦函数模型表达式|公式-交变电流正弦函数模型表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-交变电流正弦函数模型表达式.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C3699737f8d177b"
+		}
+	],
+	"edges": [
+		{
+			"id": "f7a82c7b6032f745",
+			"fromNode": "b4ceaf5acc23236f",
+			"fromSide": "right",
+			"toNode": "de15f4c2fd06db94",
+			"toSide": "left"
+		},
+		{
+			"id": "d82ba46a18e0127a",
+			"fromNode": "b83ab8183edc1351",
+			"fromSide": "right",
+			"toNode": "de15f4c2fd06db94",
+			"toSide": "left"
+		},
+		{
+			"id": "a712b68caeaa6790",
+			"fromNode": "e2447ae3eef37070",
+			"fromSide": "right",
+			"toNode": "f997768dc98849b7",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.7.1",
+		"source_id": "rja-required-1"
+	}
+}

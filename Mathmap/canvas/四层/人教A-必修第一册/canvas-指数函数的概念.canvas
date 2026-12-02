@@ -1,0 +1,270 @@
+{
+	"nodes": [
+		{
+			"id": "ebf35c6827cbee44",
+			"type": "text",
+			"text": "# 4.2.1 指数函数的概念",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "52bbce8fba903467",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "8f43cd50ce1228f2",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/4.2.1 指数函数的概念练习|4.2.1 指数函数的概念练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a864dcaeac176739",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数增长现象与函数模型|知识点-指数增长现象与函数模型]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "44c60f3478bf6f00",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-类比幂函数研究指数函数|情境引入-类比幂函数研究指数函数]]",
+			"x": -36,
+			"y": 110,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "81a538e4481c5bb6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-两地景区游客人次变化规律|问题-两地景区游客人次变化规律]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "65c7edd010ac0d26",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-用除法探究B地游客人次增长规律|探究-用除法探究B地游客人次增长规律]]",
+			"x": -36,
+			"y": 290,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "598d51cf5edf9004",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数衰减现象与函数模型|知识点-指数衰减现象与函数模型]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dae46627a1cbd10e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-生物死亡后碳14含量与死亡年数的关系|问题-生物死亡后碳14含量与死亡年数的关系]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c39dad46a38a2b53",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数函数的概念|知识点-指数函数的概念]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "598f38174d860f79",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000266|Q070000000266]]",
+			"x": 845,
+			"y": 665,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b908ab2aa1e7ed98",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000267|Q070000000267]]",
+			"x": 845,
+			"y": 775,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "37dbb6a2e47bc128",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数增长模型与指数型函数|知识点-指数增长模型与指数型函数]]",
+			"x": 450,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "280a5c4bc9060b0a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数增长现象与函数模型|重点-指数增长现象与函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数增长现象与函数模型.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H5a4d9dda420da7"
+		},
+		{
+			"id": "f1f212504ee8eb80",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指数增长|概念-指数增长]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指数增长.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ca4096872c79cab"
+		},
+		{
+			"id": "c1824c877160345c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数衰减现象与函数模型|重点-指数衰减现象与函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数衰减现象与函数模型.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H2f37919a4d699a"
+		},
+		{
+			"id": "ba80d0b1cdabeab5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指数衰减|概念-指数衰减]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指数衰减.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C9ce64fc9e77b8e"
+		},
+		{
+			"id": "c5488d03ee0417df",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数函数的概念|重点-指数函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数函数的概念.md",
+			"x": 450,
+			"y": 802,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H2c5a7ba090005c"
+		},
+		{
+			"id": "fa4f8607d2669522",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指数函数|概念-指数函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指数函数.md",
+			"x": 450,
+			"y": 876,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cede53b67bd7984"
+		},
+		{
+			"id": "1172eff9cc61ef43",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数函数解析式|公式-指数函数解析式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数函数解析式.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C148d170f0223f1"
+		},
+		{
+			"id": "e7126f283300534a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数增长模型与指数型函数|重点-指数增长模型与指数型函数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数增长模型与指数型函数.md",
+			"x": 450,
+			"y": 1210,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H732c640efaa550"
+		},
+		{
+			"id": "0af1191e931fac84",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数增长模型与指数型函数公式|公式-指数增长模型与指数型函数公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数增长模型与指数型函数公式.md",
+			"x": 450,
+			"y": 1284,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ca8b3c741e55611"
+		}
+	],
+	"edges": [
+		{
+			"id": "521d491d779ffb4a",
+			"fromNode": "44c60f3478bf6f00",
+			"fromSide": "right",
+			"toNode": "a864dcaeac176739",
+			"toSide": "left"
+		},
+		{
+			"id": "db5ae6a4404974e7",
+			"fromNode": "81a538e4481c5bb6",
+			"fromSide": "right",
+			"toNode": "a864dcaeac176739",
+			"toSide": "left"
+		},
+		{
+			"id": "20f20084ad64a0e8",
+			"fromNode": "65c7edd010ac0d26",
+			"fromSide": "right",
+			"toNode": "a864dcaeac176739",
+			"toSide": "left"
+		},
+		{
+			"id": "66194a3e0524af56",
+			"fromNode": "dae46627a1cbd10e",
+			"fromSide": "right",
+			"toNode": "598d51cf5edf9004",
+			"toSide": "left"
+		},
+		{
+			"id": "6fce55bfddccc75d",
+			"fromNode": "c39dad46a38a2b53",
+			"fromSide": "right",
+			"toNode": "598f38174d860f79",
+			"toSide": "left"
+		},
+		{
+			"id": "8c79889624735210",
+			"fromNode": "c39dad46a38a2b53",
+			"fromSide": "right",
+			"toNode": "b908ab2aa1e7ed98",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.2.1",
+		"source_id": "rja-required-1"
+	}
+}

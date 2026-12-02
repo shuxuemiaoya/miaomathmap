@@ -1,0 +1,367 @@
+{
+	"nodes": [
+		{
+			"id": "785faf2e6b02faf6",
+			"type": "text",
+			"text": "# 1.4 充分条件与必要条件\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8fa68f35fd73fa2b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "53e717fd55c1f554",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.4|习题1.4]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "cd324faf2a0d493b",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%80%9D%E8%80%83-%E5%88%A4%E6%96%AD%E5%91%BD%E9%A2%98%E7%9C%9F%E5%81%87%E5%BC%95%E5%87%BA%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "67f2699c0a0bf8c1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-命题及其条件与结论|知识点-命题及其条件与结论]]",
+			"mathmap_file": "Mathmap/知识点/知识点-命题及其条件与结论.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5f2e1135905507"
+		},
+		{
+			"id": "d8fd0082c573f9ff",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-充分条件与必要条件的定义|知识点-充分条件与必要条件的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-充分条件与必要条件的定义.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kd8c46d81870962"
+		},
+		{
+			"id": "7d6b405d33626469",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-充分条件的不唯一性与判定定理|知识点-充分条件的不唯一性与判定定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-充分条件的不唯一性与判定定理.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K1fe7f3cf756059"
+		},
+		{
+			"id": "4e9bbceeabf62e83",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-必要条件的不唯一性与性质定理|知识点-必要条件的不唯一性与性质定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-必要条件的不唯一性与性质定理.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kc578cdf75428cc"
+		},
+		{
+			"id": "6d0a4089cbbc04e9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-逆命题与充要条件的定义.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kf0f8760ce6003e"
+		},
+		{
+			"id": "f0d5eba8e569029f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-充要条件与概念的等价定义.md",
+			"x": 1960,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K76c24b770015e2"
+		},
+		{
+			"id": "2ac59b683f7d37d4",
+			"type": "text",
+			"text": "[课时详图：充分条件与必要条件](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "2bc8b14af998ed6e",
+			"type": "text",
+			"text": "[课时详图：充要条件](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "6f21f1fd2bbaf421",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-命题及其条件与结论|重点-命题及其条件与结论]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-命题及其条件与结论.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5f2e1135905507"
+		},
+		{
+			"id": "18205f94e7baa1ee",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-命题与真假命题|概念-命题与真假命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题与真假命题.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cea673e3312e700"
+		},
+		{
+			"id": "75f0d85fd492587a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-命题的条件与结论|概念-命题的条件与结论]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题的条件与结论.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C1a733cda03cc32"
+		},
+		{
+			"id": "6fda0a50aa6587cf",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义|重点-充分条件与必要条件的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hd8c46d81870962"
+		},
+		{
+			"id": "06d27bf733bce9cd",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-充分条件|概念-充分条件]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-充分条件.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C97494200cec976"
+		},
+		{
+			"id": "26a66e351412ae56",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-必要条件|概念-必要条件]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-必要条件.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C04b1b49bad20c5"
+		},
+		{
+			"id": "cb8475fdee1bed59",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-充分条件与必要条件的推出符号表示|公式-充分条件与必要条件的推出符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-充分条件与必要条件的推出符号表示.md",
+			"x": 600,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd06a9f214ffe82"
+		},
+		{
+			"id": "4b0e2b850fa1d9da",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理|重点-充分条件的不唯一性与判定定理]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H1fe7f3cf756059"
+		},
+		{
+			"id": "67ebd378e7298e38",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-判定定理与充分条件的关系|概念-判定定理与充分条件的关系]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-判定定理与充分条件的关系.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cc2cc07c68c3348"
+		},
+		{
+			"id": "5f8c0fd520733fec",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理|重点-必要条件的不唯一性与性质定理]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hc578cdf75428cc"
+		},
+		{
+			"id": "b4efcb3265eff8ac",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-性质定理与必要条件的关系|概念-性质定理与必要条件的关系]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-性质定理与必要条件的关系.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cfe3d7cad48e79b"
+		},
+		{
+			"id": "b9b38ea4713ac1e2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hf0f8760ce6003e"
+		},
+		{
+			"id": "2920aacca86a36ad",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-逆命题|概念-逆命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-逆命题.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ce5c85d116bc31b"
+		},
+		{
+			"id": "957f4190bded2669",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-充要条件|概念-充要条件]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-充要条件.md",
+			"x": 1620,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ccbf034dbe6cfb1"
+		},
+		{
+			"id": "27e1346512c644df",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-充要条件的等价符号表示|公式-充要条件的等价符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-充要条件的等价符号表示.md",
+			"x": 1620,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C3bd9d7a286270a"
+		},
+		{
+			"id": "93a512e4fdc94797",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义.md",
+			"x": 1960,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H76c24b770015e2"
+		},
+		{
+			"id": "d99da05107594d48",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-充要条件与等价定义|概念-充要条件与等价定义]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-充要条件与等价定义.md",
+			"x": 1960,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C569cce79695271"
+		}
+	],
+	"edges": [
+		{
+			"id": "dd812bf71a1652b2",
+			"fromNode": "cd324faf2a0d493b",
+			"fromSide": "bottom",
+			"toNode": "d8fd0082c573f9ff",
+			"toSide": "bottom",
+			"label": "引出"
+		},
+		{
+			"id": "299f8087f8f010f4",
+			"fromNode": "67f2699c0a0bf8c1",
+			"fromSide": "right",
+			"toNode": "d8fd0082c573f9ff",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "e193bee492edabfb",
+			"fromNode": "d8fd0082c573f9ff",
+			"fromSide": "right",
+			"toNode": "7d6b405d33626469",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "6465fc2c75edd7b5",
+			"fromNode": "d8fd0082c573f9ff",
+			"fromSide": "right",
+			"toNode": "4e9bbceeabf62e83",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "5f09bbd8cc78f2ab",
+			"fromNode": "d8fd0082c573f9ff",
+			"fromSide": "right",
+			"toNode": "6d0a4089cbbc04e9",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "b291c67f1ea36967",
+			"fromNode": "6d0a4089cbbc04e9",
+			"fromSide": "right",
+			"toNode": "f0d5eba8e569029f",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.4 充分条件与必要条件",
+		"source_id": "rja-required-1"
+	}
+}

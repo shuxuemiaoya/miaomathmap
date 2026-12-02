@@ -1,0 +1,255 @@
+{
+	"nodes": [
+		{
+			"id": "623e7f618cc13465",
+			"type": "text",
+			"text": "# 两角和与差的正弦、余弦、正切公式",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9f6ac6406b8ecdec",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d7fb8bfaeccad8d7",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/两角和与差的正弦、余弦、正切公式练习|两角和与差的正弦、余弦、正切公式练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ecb3942d2e0feedd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角和的余弦公式|知识点-两角和的余弦公式]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7f2a7079c7a446d5",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-由两角差的余弦公式推导两角和与差的其他公式|思考-由两角差的余弦公式推导两角和与差的其他公式]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "626fd07ff85a46ae",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角和与差的正弦公式|知识点-两角和与差的正弦公式]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9511fb152330e730",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-由余弦和差公式及诱导公式推导正弦和差公式|探究-由余弦和差公式及诱导公式推导正弦和差公式]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "56490f1030cf297b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系|知识点-两角和与差的正切公式与和差角公式体系]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0ad811dc905ec038",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-由正弦余弦和差公式推导两角和与差的正切公式|探究-由正弦余弦和差公式推导两角和与差的正切公式]]",
+			"x": -36,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "83c1586dbf4db0d0",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-从和差角公式出发推导诱导公式及其他等式|探究-从和差角公式出发推导诱导公式及其他等式]]",
+			"x": 845,
+			"y": 555,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "547a28089997bb4b",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000516|Q070000000516]]",
+			"x": 845,
+			"y": 665,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fb9cffcab9f7f542",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-探究四分之π减α正弦等于四分之π加α余弦的普遍性与证法|思考-探究四分之π减α正弦等于四分之π加α余弦的普遍性与证法]]",
+			"x": 845,
+			"y": 775,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5afbd8dd5c3ca879",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000517|Q070000000517]]",
+			"x": 845,
+			"y": 885,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "05c58183f35f74c2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角和的余弦公式|重点-两角和的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角和的余弦公式.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H0fc4b734742ba8"
+		},
+		{
+			"id": "bcbd96b9b03fd2c9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角和的余弦公式|公式-两角和的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角和的余弦公式.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2c5200128f6765"
+		},
+		{
+			"id": "db182d0bdad69af7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角和与差的正弦公式|重点-两角和与差的正弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角和与差的正弦公式.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hb57c2917e78301"
+		},
+		{
+			"id": "97e718494adb8f16",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角和与差的正弦公式|公式-两角和与差的正弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角和与差的正弦公式.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C1a55809043dc61"
+		},
+		{
+			"id": "03cc23e93a05b9d0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角和与差的正切公式与和差角公式体系|重点-两角和与差的正切公式与和差角公式体系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角和与差的正切公式与和差角公式体系.md",
+			"x": 450,
+			"y": 802,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H5a3cd172caccae"
+		},
+		{
+			"id": "15d3201228dbda6a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角和与差的正切公式|公式-两角和与差的正切公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角和与差的正切公式.md",
+			"x": 450,
+			"y": 876,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C136923f3212721"
+		},
+		{
+			"id": "e35af4f01bf7c2b5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-和角公式与差角公式|概念-和角公式与差角公式]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-和角公式与差角公式.md",
+			"x": 450,
+			"y": 950,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C06900cc2756a6c"
+		}
+	],
+	"edges": [
+		{
+			"id": "1ccde11b6f96b13a",
+			"fromNode": "7f2a7079c7a446d5",
+			"fromSide": "right",
+			"toNode": "ecb3942d2e0feedd",
+			"toSide": "left"
+		},
+		{
+			"id": "abcb3571233f943d",
+			"fromNode": "9511fb152330e730",
+			"fromSide": "right",
+			"toNode": "626fd07ff85a46ae",
+			"toSide": "left"
+		},
+		{
+			"id": "4843eaf19fbc5966",
+			"fromNode": "0ad811dc905ec038",
+			"fromSide": "right",
+			"toNode": "56490f1030cf297b",
+			"toSide": "left"
+		},
+		{
+			"id": "aa08d88db727ce93",
+			"fromNode": "56490f1030cf297b",
+			"fromSide": "right",
+			"toNode": "83c1586dbf4db0d0",
+			"toSide": "left"
+		},
+		{
+			"id": "3b4e40bee6f39e67",
+			"fromNode": "56490f1030cf297b",
+			"fromSide": "right",
+			"toNode": "547a28089997bb4b",
+			"toSide": "left"
+		},
+		{
+			"id": "34ff76cce3808623",
+			"fromNode": "56490f1030cf297b",
+			"fromSide": "right",
+			"toNode": "fb9cffcab9f7f542",
+			"toSide": "left"
+		},
+		{
+			"id": "941cc00a2259b881",
+			"fromNode": "56490f1030cf297b",
+			"fromSide": "right",
+			"toNode": "5afbd8dd5c3ca879",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.5.1-2",
+		"source_id": "rja-required-1"
+	}
+}

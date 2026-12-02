@@ -1,0 +1,536 @@
+{
+	"nodes": [
+		{
+			"id": "d5742786ae058c90",
+			"type": "text",
+			"text": "# 5.5 三角恒等变换\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "efd05747656af05b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6a935429fc4d8059",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.5|习题5.5]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "be91024d3f522c83",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2%E4%B8%8E%E4%B8%A4%E8%A7%92%E5%92%8C%E5%B7%AE%E5%85%B3%E7%B3%BB%E7%9A%84%E6%8F%90%E5%87%BA.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "012aa464280319f9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角差的余弦公式|知识点-两角差的余弦公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-两角差的余弦公式.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K520663986f1dca"
+		},
+		{
+			"id": "b7c88e15cb4a3cf5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角和的余弦公式|知识点-两角和的余弦公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-两角和的余弦公式.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K0fc4b734742ba8"
+		},
+		{
+			"id": "7ebf561afd64d6dd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角和与差的正弦公式|知识点-两角和与差的正弦公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-两角和与差的正弦公式.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kb57c2917e78301"
+		},
+		{
+			"id": "82ed85c9cb135fec",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系|知识点-两角和与差的正切公式与和差角公式体系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5a3cd172caccae"
+		},
+		{
+			"id": "3dab8afa220f2b74",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式|知识点-二倍角的正弦、余弦和正切公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K2c827233ff324a"
+		},
+		{
+			"id": "2c497a02182bb6cc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-半角公式与三角恒等变换的角分析特点|知识点-半角公式与三角恒等变换的角分析特点]]",
+			"mathmap_file": "Mathmap/知识点/知识点-半角公式与三角恒等变换的角分析特点.md",
+			"x": 1960,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kcbd11a6c544ae3"
+		},
+		{
+			"id": "a44fa4eb5719f354",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-积化和差、和差化积中的换元与化归思想|知识点-积化和差、和差化积中的换元与化归思想]]",
+			"mathmap_file": "Mathmap/知识点/知识点-积化和差、和差化积中的换元与化归思想.md",
+			"x": 2300,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K39bc466751c8f9"
+		},
+		{
+			"id": "a9fa07965e67e5c2",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用|知识点-辅助角变换与三角恒等变换的化归应用]]",
+			"mathmap_file": "Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用.md",
+			"x": 2640,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K7e34994c93c770"
+		},
+		{
+			"id": "d47d8df696e66797",
+			"type": "text",
+			"text": "[课时详图：两角差的余弦公式](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%A4%E8%A7%92%E5%B7%AE%E7%9A%84%E4%BD%99%E5%BC%A6%E5%85%AC%E5%BC%8F.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "4ddf04d63e385003",
+			"type": "text",
+			"text": "[课时详图：两角和与差的正弦、余弦、正切公式](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%A4%E8%A7%92%E5%92%8C%E4%B8%8E%E5%B7%AE%E7%9A%84%E6%AD%A3%E5%BC%A6%E3%80%81%E4%BD%99%E5%BC%A6%E3%80%81%E6%AD%A3%E5%88%87%E5%85%AC%E5%BC%8F.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "08caee15e54a5d31",
+			"type": "text",
+			"text": "[课时详图：二倍角的正弦、余弦、正切公式](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BA%8C%E5%80%8D%E8%A7%92%E7%9A%84%E6%AD%A3%E5%BC%A6%E3%80%81%E4%BD%99%E5%BC%A6%E3%80%81%E6%AD%A3%E5%88%87%E5%85%AC%E5%BC%8F.canvas)",
+			"x": 720,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "2d7886c7cde4cfc1",
+			"type": "text",
+			"text": "[课时详图：半角公式与积化和差、和差化积变换](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8D%8A%E8%A7%92%E5%85%AC%E5%BC%8F%E4%B8%8E%E7%A7%AF%E5%8C%96%E5%92%8C%E5%B7%AE%E3%80%81%E5%92%8C%E5%B7%AE%E5%8C%96%E7%A7%AF%E5%8F%98%E6%8D%A2.canvas)",
+			"x": 1080,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "a28bf364d2c38eeb",
+			"type": "text",
+			"text": "[课时详图：辅助角变换与三角恒等变换的应用](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%BE%85%E5%8A%A9%E8%A7%92%E5%8F%98%E6%8D%A2%E4%B8%8E%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 1440,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "4444335354449ba2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角差的余弦公式|重点-两角差的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角差的余弦公式.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H520663986f1dca"
+		},
+		{
+			"id": "cb13140f04d97feb",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-圆的旋转对称性|概念-圆的旋转对称性]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-圆的旋转对称性.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C55f648871e7ca1"
+		},
+		{
+			"id": "71c5cc8c22bb2cae",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-平面上两点间的距离公式|公式-平面上两点间的距离公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-平面上两点间的距离公式.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd1c0f789cd5226"
+		},
+		{
+			"id": "293f8362f38a7567",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角差的余弦公式|公式-两角差的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角差的余弦公式.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cdbefb91af7f71c"
+		},
+		{
+			"id": "05c58183f35f74c2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角和的余弦公式|重点-两角和的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角和的余弦公式.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H0fc4b734742ba8"
+		},
+		{
+			"id": "bcbd96b9b03fd2c9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角和的余弦公式|公式-两角和的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角和的余弦公式.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C2c5200128f6765"
+		},
+		{
+			"id": "db182d0bdad69af7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角和与差的正弦公式|重点-两角和与差的正弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角和与差的正弦公式.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hb57c2917e78301"
+		},
+		{
+			"id": "97e718494adb8f16",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角和与差的正弦公式|公式-两角和与差的正弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角和与差的正弦公式.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C1a55809043dc61"
+		},
+		{
+			"id": "03cc23e93a05b9d0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角和与差的正切公式与和差角公式体系|重点-两角和与差的正切公式与和差角公式体系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角和与差的正切公式与和差角公式体系.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5a3cd172caccae"
+		},
+		{
+			"id": "15d3201228dbda6a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角和与差的正切公式|公式-两角和与差的正切公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角和与差的正切公式.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C136923f3212721"
+		},
+		{
+			"id": "e35af4f01bf7c2b5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-和角公式与差角公式|概念-和角公式与差角公式]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-和角公式与差角公式.md",
+			"x": 1280,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C06900cc2756a6c"
+		},
+		{
+			"id": "33629064be83d348",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-二倍角的正弦、余弦和正切公式|重点-二倍角的正弦、余弦和正切公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-二倍角的正弦、余弦和正切公式.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H2c827233ff324a"
+		},
+		{
+			"id": "5193f9f2e3c1ad4a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-倍角公式|概念-倍角公式]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-倍角公式.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C018fba4d2944b0"
+		},
+		{
+			"id": "14f968767c37d31c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-二倍角的正弦公式|公式-二倍角的正弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-二倍角的正弦公式.md",
+			"x": 1620,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C513edbfa0048fc"
+		},
+		{
+			"id": "e85e18aa24636678",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-二倍角的余弦公式及其等价变形|公式-二倍角的余弦公式及其等价变形]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-二倍角的余弦公式及其等价变形.md",
+			"x": 1620,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ca1bee39c6a377e"
+		},
+		{
+			"id": "5a4c1702aea86798",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-二倍角的正切公式|公式-二倍角的正切公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-二倍角的正切公式.md",
+			"x": 1620,
+			"y": 578,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ca5e368e38ef25a"
+		},
+		{
+			"id": "af30a03534d8e231",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-半角公式与三角恒等变换的角分析特点|重点-半角公式与三角恒等变换的角分析特点]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-半角公式与三角恒等变换的角分析特点.md",
+			"x": 1960,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hcbd11a6c544ae3"
+		},
+		{
+			"id": "e4a50d0bc432571e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-半角公式|公式-半角公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-半角公式.md",
+			"x": 1960,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C75286c47a1630f"
+		},
+		{
+			"id": "763a7ab0fee32d42",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-三角恒等变换的角分析思想|概念-三角恒等变换的角分析思想]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角恒等变换的角分析思想.md",
+			"x": 1960,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cca87f71f314103"
+		},
+		{
+			"id": "67bf0d7e6d8b28e0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-积化和差、和差化积中的换元与化归思想|重点-积化和差、和差化积中的换元与化归思想]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-积化和差、和差化积中的换元与化归思想.md",
+			"x": 2300,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H39bc466751c8f9"
+		},
+		{
+			"id": "12be91f73026a12c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-积化和差与和差化积公式|公式-积化和差与和差化积公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-积化和差与和差化积公式.md",
+			"x": 2300,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C1c7c92434406cc"
+		},
+		{
+			"id": "4411accfbed1d1f7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-三角恒等变换中的换元与化归思想|概念-三角恒等变换中的换元与化归思想]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角恒等变换中的换元与化归思想.md",
+			"x": 2300,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C531075ebcd9fbe"
+		},
+		{
+			"id": "7ca724801c263ebc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-辅助角变换与三角恒等变换的化归应用|重点-辅助角变换与三角恒等变换的化归应用]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-辅助角变换与三角恒等变换的化归应用.md",
+			"x": 2640,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H7e34994c93c770"
+		},
+		{
+			"id": "6d960ede15b0881f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-辅助角公式|公式-辅助角公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-辅助角公式.md",
+			"x": 2640,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C44a47fd827d1a0"
+		},
+		{
+			"id": "3511dd2d2f81b3e6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-三角恒等变换中的换元与化归思想|概念-三角恒等变换中的换元与化归思想]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角恒等变换中的换元与化归思想.md",
+			"x": 2640,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C531075ebcd9fbe"
+		}
+	],
+	"edges": [
+		{
+			"id": "02954c9683e82ec0",
+			"fromNode": "be91024d3f522c83",
+			"fromSide": "right",
+			"toNode": "012aa464280319f9",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "de3526715bd9e0f3",
+			"fromNode": "012aa464280319f9",
+			"fromSide": "right",
+			"toNode": "b7c88e15cb4a3cf5",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "9d8a2255d99735b8",
+			"fromNode": "b7c88e15cb4a3cf5",
+			"fromSide": "right",
+			"toNode": "7ebf561afd64d6dd",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "d3fd99defd827cea",
+			"fromNode": "7ebf561afd64d6dd",
+			"fromSide": "right",
+			"toNode": "82ed85c9cb135fec",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "7d3bd501c363b584",
+			"fromNode": "b7c88e15cb4a3cf5",
+			"fromSide": "right",
+			"toNode": "3dab8afa220f2b74",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "98326a5b0c0a18bc",
+			"fromNode": "7ebf561afd64d6dd",
+			"fromSide": "right",
+			"toNode": "3dab8afa220f2b74",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "e17cfcdd15abb328",
+			"fromNode": "82ed85c9cb135fec",
+			"fromSide": "right",
+			"toNode": "3dab8afa220f2b74",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "715a425cb8c819d7",
+			"fromNode": "3dab8afa220f2b74",
+			"fromSide": "right",
+			"toNode": "2c497a02182bb6cc",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "5465f533a4aefe5f",
+			"fromNode": "7ebf561afd64d6dd",
+			"fromSide": "right",
+			"toNode": "a44fa4eb5719f354",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "6ffcce51d4d57423",
+			"fromNode": "7ebf561afd64d6dd",
+			"fromSide": "right",
+			"toNode": "a9fa07965e67e5c2",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.5 三角恒等变换",
+		"source_id": "rja-required-1"
+	}
+}

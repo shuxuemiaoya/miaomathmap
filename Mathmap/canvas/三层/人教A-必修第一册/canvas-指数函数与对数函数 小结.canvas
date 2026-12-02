@@ -1,0 +1,77 @@
+{
+	"nodes": [
+		{
+			"id": "0291d9cea1cdaa14",
+			"type": "text",
+			"text": "# 小结",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "6add1ff67d8efa47",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "58c0af7d6bd3d5df",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数函数与对数函数全章小结|知识点-指数函数与对数函数全章小结]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6667ba7b785db1e4",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/回顾与思考-指数函数与对数函数全章复习问题|回顾与思考-指数函数与对数函数全章复习问题]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e9e2d259ce09cb4d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数函数与对数函数全章小结|重点-指数函数与对数函数全章小结]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数函数与对数函数全章小结.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H963a6af13b42b6"
+		},
+		{
+			"id": "f8fcc79ec6dd89d2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指对数函数与函数应用的研究路径|概念-指对数函数与函数应用的研究路径]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指对数函数与函数应用的研究路径.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ce917ac96c1a1a1"
+		}
+	],
+	"edges": [
+		{
+			"id": "a9395b6f1500ec96",
+			"fromNode": "58c0af7d6bd3d5df",
+			"fromSide": "right",
+			"toNode": "6667ba7b785db1e4",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-4-summary",
+		"source_id": "rja-required-1"
+	}
+}

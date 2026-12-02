@@ -1,0 +1,187 @@
+{
+	"nodes": [
+		{
+			"id": "2c699648acb81add",
+			"type": "text",
+			"text": "# 充要条件",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "151f506696339777",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "728aa8382b6e1cdd",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/充要条件练习|充要条件练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1e2d4941408695a1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "be952f7df3b6deec",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-比较原命题与逆命题真假引出充要条件|思考-比较原命题与逆命题真假引出充要条件]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "516bdcf1322876f3",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000046|Q070000000046]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ce3b077cf56d7a37",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6b70c8da77e93a20",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-探究平行四边形的充要条件|探究-探究平行四边形的充要条件]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9d47caaa68a0d6ec",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000047|Q070000000047]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b9b38ea4713ac1e2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hf0f8760ce6003e"
+		},
+		{
+			"id": "2920aacca86a36ad",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-逆命题|概念-逆命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-逆命题.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ce5c85d116bc31b"
+		},
+		{
+			"id": "957f4190bded2669",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-充要条件|概念-充要条件]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-充要条件.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ccbf034dbe6cfb1"
+		},
+		{
+			"id": "27e1346512c644df",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-充要条件的等价符号表示|公式-充要条件的等价符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-充要条件的等价符号表示.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C3bd9d7a286270a"
+		},
+		{
+			"id": "93a512e4fdc94797",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H76c24b770015e2"
+		},
+		{
+			"id": "d99da05107594d48",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-充要条件与等价定义|概念-充要条件与等价定义]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-充要条件与等价定义.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C569cce79695271"
+		}
+	],
+	"edges": [
+		{
+			"id": "e5247d1cc241ab2f",
+			"fromNode": "be952f7df3b6deec",
+			"fromSide": "right",
+			"toNode": "1e2d4941408695a1",
+			"toSide": "left"
+		},
+		{
+			"id": "7002344ecafc4ad2",
+			"fromNode": "1e2d4941408695a1",
+			"fromSide": "right",
+			"toNode": "516bdcf1322876f3",
+			"toSide": "left"
+		},
+		{
+			"id": "03bd973b466f8f75",
+			"fromNode": "6b70c8da77e93a20",
+			"fromSide": "right",
+			"toNode": "ce3b077cf56d7a37",
+			"toSide": "left"
+		},
+		{
+			"id": "c26426218d7a0523",
+			"fromNode": "ce3b077cf56d7a37",
+			"fromSide": "right",
+			"toNode": "9d47caaa68a0d6ec",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.4.2",
+		"source_id": "rja-required-1"
+	}
+}

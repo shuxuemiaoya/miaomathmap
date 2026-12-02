@@ -1,0 +1,156 @@
+{
+	"nodes": [
+		{
+			"id": "d2e2e6ccec377068",
+			"type": "text",
+			"text": "# 两角差的余弦公式",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "fa9afe2f66605515",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "9606e18ddcb51062",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/两角差的余弦公式练习|两角差的余弦公式练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "86b9532ffdaa7a79",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两角差的余弦公式|知识点-两角差的余弦公式]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5c85f9c20473ad37",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-三角恒等变换与两角和差关系的提出|情境引入-三角恒等变换与两角和差关系的提出]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ea8c0fb0b1dd4c8c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-由任意角的正弦余弦推出和差角的正弦余弦|探究-由任意角的正弦余弦推出和差角的正弦余弦]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5a78848e1920f335",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000509|Q070000000509]]",
+			"x": 845,
+			"y": 145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6974a44fff18cc00",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000510|Q070000000510]]",
+			"x": 845,
+			"y": 255,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4444335354449ba2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-两角差的余弦公式|重点-两角差的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角差的余弦公式.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H520663986f1dca"
+		},
+		{
+			"id": "cb13140f04d97feb",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-圆的旋转对称性|概念-圆的旋转对称性]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-圆的旋转对称性.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C55f648871e7ca1"
+		},
+		{
+			"id": "71c5cc8c22bb2cae",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-平面上两点间的距离公式|公式-平面上两点间的距离公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-平面上两点间的距离公式.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd1c0f789cd5226"
+		},
+		{
+			"id": "293f8362f38a7567",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-两角差的余弦公式|公式-两角差的余弦公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角差的余弦公式.md",
+			"x": 450,
+			"y": 504,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cdbefb91af7f71c"
+		}
+	],
+	"edges": [
+		{
+			"id": "bbb593cf9654790b",
+			"fromNode": "5c85f9c20473ad37",
+			"fromSide": "right",
+			"toNode": "86b9532ffdaa7a79",
+			"toSide": "left"
+		},
+		{
+			"id": "260652c2ed79fa57",
+			"fromNode": "ea8c0fb0b1dd4c8c",
+			"fromSide": "right",
+			"toNode": "86b9532ffdaa7a79",
+			"toSide": "left"
+		},
+		{
+			"id": "9cfe544f84a83f2a",
+			"fromNode": "86b9532ffdaa7a79",
+			"fromSide": "right",
+			"toNode": "5a78848e1920f335",
+			"toSide": "left"
+		},
+		{
+			"id": "dbf2c8aa360f7084",
+			"fromNode": "86b9532ffdaa7a79",
+			"fromSide": "right",
+			"toNode": "6974a44fff18cc00",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.5.1-1",
+		"source_id": "rja-required-1"
+	}
+}

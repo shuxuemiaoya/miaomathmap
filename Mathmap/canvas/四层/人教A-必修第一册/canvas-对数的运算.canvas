@@ -1,0 +1,197 @@
+{
+	"nodes": [
+		{
+			"id": "aebcccc26b86a493",
+			"type": "text",
+			"text": "# 4.3.2 对数的运算",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8893b8c3039a4cea",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0a2105780b4f60ca",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/4.3.2 对数的运算练习|4.3.2 对数的运算练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4ddf7e11010ce9be",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数的运算性质|知识点-对数的运算性质]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ef5c08bae249e055",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-利用指数幂运算性质探究对数运算性质|探究-利用指数幂运算性质探究对数运算性质]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "83ec206e76e1153d",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000291|Q070000000291]]",
+			"x": 845,
+			"y": 145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "48f12692c0ab669f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000292|Q070000000292]]",
+			"x": 845,
+			"y": 255,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "58c282b98490c459",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数换底公式|知识点-对数换底公式]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "01bc38d1f9d192bf",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-不同底数对数的转换与换底公式探究|探究-不同底数对数的转换与换底公式探究]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "de05b35368a3cfc1",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000293|Q070000000293]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5a1b354c70cb495b",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/想一想-震级仅差1级而能量相差悬殊的原因|想一想-震级仅差1级而能量相差悬殊的原因]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "46f125e608bb500e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数的运算性质|重点-对数的运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的运算性质.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H5686249951d7bf"
+		},
+		{
+			"id": "78e6ff73c5a8ee70",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数的运算性质公式|公式-对数的运算性质公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数的运算性质公式.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cf71f30a765b2c5"
+		},
+		{
+			"id": "b59aa6e633969684",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数换底公式|重点-对数换底公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数换底公式.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "He928b8d523c4f6"
+		},
+		{
+			"id": "02d4d1944b63ebac",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数换底公式|公式-对数换底公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数换底公式.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C942f444678f2bf"
+		}
+	],
+	"edges": [
+		{
+			"id": "e40bd4618854c165",
+			"fromNode": "ef5c08bae249e055",
+			"fromSide": "right",
+			"toNode": "4ddf7e11010ce9be",
+			"toSide": "left"
+		},
+		{
+			"id": "da23b688be5aa074",
+			"fromNode": "4ddf7e11010ce9be",
+			"fromSide": "right",
+			"toNode": "83ec206e76e1153d",
+			"toSide": "left"
+		},
+		{
+			"id": "f97c77cd5a684985",
+			"fromNode": "4ddf7e11010ce9be",
+			"fromSide": "right",
+			"toNode": "48f12692c0ab669f",
+			"toSide": "left"
+		},
+		{
+			"id": "fc1e24402e9d4b6f",
+			"fromNode": "01bc38d1f9d192bf",
+			"fromSide": "right",
+			"toNode": "58c282b98490c459",
+			"toSide": "left"
+		},
+		{
+			"id": "bc62e021d85c083b",
+			"fromNode": "58c282b98490c459",
+			"fromSide": "right",
+			"toNode": "de05b35368a3cfc1",
+			"toSide": "left"
+		},
+		{
+			"id": "5d0b85bc22b2d652",
+			"fromNode": "58c282b98490c459",
+			"fromSide": "right",
+			"toNode": "5a1b354c70cb495b",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.3.2",
+		"source_id": "rja-required-1"
+	}
+}

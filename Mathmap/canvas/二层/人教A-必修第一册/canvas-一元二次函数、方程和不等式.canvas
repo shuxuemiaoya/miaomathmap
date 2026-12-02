@@ -1,0 +1,65 @@
+{
+	"nodes": [
+		{
+			"id": "c7c676406eddee9d",
+			"type": "text",
+			"text": "# 第二章 一元二次函数、方程和不等式\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 120
+		},
+		{
+			"id": "8cfca1ef43942a71",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "a4a87b0e34ff0f53",
+			"type": "text",
+			"text": "[2.1 等式性质与不等式性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 0,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "34f1db81f7cfd9cb",
+			"type": "text",
+			"text": "[2.2 基本不等式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+			"x": 400,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "6f90672d05cd32d5",
+			"type": "text",
+			"text": "[2.3 二次函数与一元二次方程、不等式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E4%B8%8E%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+			"x": 800,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "f5a199c39d7c32f2",
+			"type": "text",
+			"text": "[一元二次函数、方程和不等式 小结](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E3%80%81%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F%20%E5%B0%8F%E7%BB%93.canvas)",
+			"x": 0,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第二章 一元二次函数、方程和不等式",
+		"source_id": "rja-required-1"
+	}
+}

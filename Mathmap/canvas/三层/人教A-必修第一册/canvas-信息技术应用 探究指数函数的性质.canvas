@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "b3b879575f13d7e2",
+			"type": "text",
+			"text": "# 信息技术应用 探究指数函数的性质",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "63bbc3c3e0663458",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "aff078580933fc6d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-信息技术动态探究指数函数性质|知识点-信息技术动态探究指数函数性质]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c6a6635fe7e19b67",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-同x下指数函数值大小与幂函数动态探究|探究-同x下指数函数值大小与幂函数动态探究]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6b7d6134541315bc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-信息技术动态探究指数函数性质|重点-信息技术动态探究指数函数性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-信息技术动态探究指数函数性质.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hf1a9015f86ddae"
+		}
+	],
+	"edges": [
+		{
+			"id": "de35abd1f8de440d",
+			"fromNode": "aff078580933fc6d",
+			"fromSide": "right",
+			"toNode": "c6a6635fe7e19b67",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-4-it-exp",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,144 @@
+{
+	"nodes": [
+		{
+			"id": "82c84b72246152c2",
+			"type": "text",
+			"text": "# 全集与补集",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "63f8140183158e61",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "24889c2fda266f13",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/全集与补集练习|全集与补集练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "77eb48f2e810daa7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0788ce1bd638fbf6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5626df35f31345bc",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000029|Q070000000029]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7dd0c2f7c7b90292",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000030|Q070000000030]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "177cb00758cfae35",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-全集的概念与研究范围|重点-全集的概念与研究范围]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-全集的概念与研究范围.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H0b57ac2cea9d3e"
+		},
+		{
+			"id": "765509a4f326fe0f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-全集|概念-全集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-全集.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd6539adc4684d6"
+		},
+		{
+			"id": "a4935f65a0d4d15f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-补集的概念与表示|重点-补集的概念与表示]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-补集的概念与表示.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H6fb60c5c28ffb5"
+		},
+		{
+			"id": "f455192328345dfa",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-补集|概念-补集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-补集.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cf8dabc93594caf"
+		},
+		{
+			"id": "c09779221ffacd6c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-补集的符号表达式|公式-补集的符号表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-补集的符号表达式.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cc0d14519204d9b"
+		}
+	],
+	"edges": [
+		{
+			"id": "4249bdd83e96981d",
+			"fromNode": "0788ce1bd638fbf6",
+			"fromSide": "right",
+			"toNode": "5626df35f31345bc",
+			"toSide": "left"
+		},
+		{
+			"id": "481d2889007187a3",
+			"fromNode": "0788ce1bd638fbf6",
+			"fromSide": "right",
+			"toNode": "7dd0c2f7c7b90292",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.3.2",
+		"source_id": "rja-required-1"
+	}
+}

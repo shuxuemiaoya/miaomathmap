@@ -1,0 +1,331 @@
+{
+	"nodes": [
+		{
+			"id": "9b0d866e191d4d02",
+			"type": "text",
+			"text": "# 5.6 函数 y=Asin(ωx+φ)\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5fcd1083bdd7f901",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "324db036c21c3610",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.6|习题5.6]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "f2cc5711e55097f3",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%80%E8%88%AC%E5%8C%80%E9%80%9F%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E7%9A%84%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B%E5%BC%95%E5%85%A5.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "80a1fe56f60c1238",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-匀速圆周运动的三角函数模型|知识点-匀速圆周运动的三角函数模型]]",
+			"mathmap_file": "Mathmap/知识点/知识点-匀速圆周运动的三角函数模型.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kd070253b7032d2"
+		},
+		{
+			"id": "81adc01d43752aea",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
+			"mathmap_file": "Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5e2e696d35ba10"
+		},
+		{
+			"id": "3469438244759240",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
+			"mathmap_file": "Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kda078bd5cb3329"
+		},
+		{
+			"id": "5097fdccd3b438da",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
+			"mathmap_file": "Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K3820a3c96c90da"
+		},
+		{
+			"id": "08ce09ec540ab17f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
+			"mathmap_file": "Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kcbc992d5d4cd24"
+		},
+		{
+			"id": "630e4cdd96786c4b",
+			"type": "text",
+			"text": "[课时详图：匀速圆周运动的数学模型](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8C%80%E9%80%9F%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E7%9A%84%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "c271ade40dfff56e",
+			"type": "text",
+			"text": "[课时详图：函数 y=Asin(ωx+φ) 的图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29%20%E7%9A%84%E5%9B%BE%E8%B1%A1.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "86da834852045610",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-匀速圆周运动的三角函数模型|重点-匀速圆周运动的三角函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-匀速圆周运动的三角函数模型.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hd070253b7032d2"
+		},
+		{
+			"id": "51aa1c5eb2307152",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-匀速圆周运动的三角函数模型|概念-匀速圆周运动的三角函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-匀速圆周运动的三角函数模型.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C15fe9a6f996563"
+		},
+		{
+			"id": "4a07f685b305c2a9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-筒车匀速圆周运动高度模型公式|公式-筒车匀速圆周运动高度模型公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-筒车匀速圆周运动高度模型公式.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ce26c04efe322ab"
+		},
+		{
+			"id": "9b036925e8099c14",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5e2e696d35ba10"
+		},
+		{
+			"id": "2aabda54c2759414",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-相位参数对正弦曲线的平移变换|概念-相位参数对正弦曲线的平移变换]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-相位参数对正弦曲线的平移变换.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C041d7b833ed8f4"
+		},
+		{
+			"id": "b30c635b01de8a8a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-相位平移变换规律公式|公式-相位平移变换规律公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-相位平移变换规律公式.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C1cb143d17682f0"
+		},
+		{
+			"id": "44504862578f593c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hda078bd5cb3329"
+		},
+		{
+			"id": "b05645549db762c3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-周期参数对正弦型曲线的横坐标伸缩变换|概念-周期参数对正弦型曲线的横坐标伸缩变换]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-周期参数对正弦型曲线的横坐标伸缩变换.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cf0c98ca4cc1a36"
+		},
+		{
+			"id": "80bfc5094352cad9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-周期伸缩变换与周期公式|公式-周期伸缩变换与周期公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-周期伸缩变换与周期公式.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C5b9aba3a449743"
+		},
+		{
+			"id": "e0159b15db341aca",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H3820a3c96c90da"
+		},
+		{
+			"id": "b81c8efcf8d04b08",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-振幅参数对正弦型曲线的纵坐标伸缩变换|概念-振幅参数对正弦型曲线的纵坐标伸缩变换]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-振幅参数对正弦型曲线的纵坐标伸缩变换.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C01c3b2428de451"
+		},
+		{
+			"id": "1f0afbedde58cb89",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-振幅伸缩变换与值域最值公式|公式-振幅伸缩变换与值域最值公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-振幅伸缩变换与值域最值公式.md",
+			"x": 1280,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cb41d9b86403721"
+		},
+		{
+			"id": "a2e5d664d1e817e9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hcbc992d5d4cd24"
+		},
+		{
+			"id": "5a0f55a092071b78",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式|公式-正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C1e0a6dfd8b5923"
+		}
+	],
+	"edges": [
+		{
+			"id": "04fdd30cb59860f9",
+			"fromNode": "f2cc5711e55097f3",
+			"fromSide": "right",
+			"toNode": "80a1fe56f60c1238",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "ac865cc65ca9e6d7",
+			"fromNode": "80a1fe56f60c1238",
+			"fromSide": "right",
+			"toNode": "81adc01d43752aea",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "ff3659a052aa1cb9",
+			"fromNode": "81adc01d43752aea",
+			"fromSide": "right",
+			"toNode": "3469438244759240",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "f84dd3efa3ba22ec",
+			"fromNode": "3469438244759240",
+			"fromSide": "right",
+			"toNode": "5097fdccd3b438da",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "eac41c572b4f055a",
+			"fromNode": "81adc01d43752aea",
+			"fromSide": "right",
+			"toNode": "08ce09ec540ab17f",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "4594685104a1529d",
+			"fromNode": "3469438244759240",
+			"fromSide": "right",
+			"toNode": "08ce09ec540ab17f",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "32d4fefe156f7acd",
+			"fromNode": "5097fdccd3b438da",
+			"fromSide": "right",
+			"toNode": "08ce09ec540ab17f",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.6 函数 y=Asin(ωx+φ)",
+		"source_id": "rja-required-1"
+	}
+}

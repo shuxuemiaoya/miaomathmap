@@ -1,0 +1,60 @@
+{
+	"nodes": [
+		{
+			"id": "268609681a24dc0a",
+			"type": "text",
+			"text": "# 信息技术应用 利用信息技术制作三角函数表",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "443dd4eeecf7240c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "68c27bcb45dc4dec",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-利用和角公式与信息技术制作三角函数表|知识点-利用和角公式与信息技术制作三角函数表]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "21aa6af527a229ac",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-利用和角公式与信息技术制作三角函数表|重点-利用和角公式与信息技术制作三角函数表]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-利用和角公式与信息技术制作三角函数表.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H33c9e5d7433ada"
+		},
+		{
+			"id": "bf48cff3d2012634",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-递推制作三角函数表的和角公式算法|公式-递推制作三角函数表的和角公式算法]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-递推制作三角函数表的和角公式算法.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C794ab721c7a7d1"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-5-it-trigtable",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,160 @@
+{
+	"nodes": [
+		{
+			"id": "9e49e8b2a3b7f510",
+			"type": "text",
+			"text": "# 5.2.1 三角函数值的符号与公式一",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "396553bd18f61912",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6e538c1150a3bca8",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/5.2.1 三角函数值的符号与公式一练习|5.2.1 三角函数值的符号与公式一练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "084dc1e9c70b98e0",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "97ea746a18dd4742",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000411|Q070000000411]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "780f6b88d0cb4240",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-诱导公式一|知识点-诱导公式一]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ae4beffdfd2f66e7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000412|Q070000000412]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4694cb53a3c5c390",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000413|Q070000000413]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3e0c2ea29422975d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hf12678a8995145"
+		},
+		{
+			"id": "71df4a38790231cd",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-三角函数的定义域表|公式-三角函数的定义域表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-三角函数的定义域表.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0319012e8c1d98"
+		},
+		{
+			"id": "5e8f9d49a4e8b832",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-各象限三角函数值符号表|公式-各象限三角函数值符号表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-各象限三角函数值符号表.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cc74de2c1d4b8b7"
+		},
+		{
+			"id": "57792fd09355958d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-诱导公式一.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H36023b4ca68112"
+		},
+		{
+			"id": "151d059e00f36841",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式一|公式-诱导公式一]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式一.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cee07d7d3584c68"
+		}
+	],
+	"edges": [
+		{
+			"id": "a51cac042344d27a",
+			"fromNode": "084dc1e9c70b98e0",
+			"fromSide": "right",
+			"toNode": "97ea746a18dd4742",
+			"toSide": "left"
+		},
+		{
+			"id": "62d7f78c492eb2bc",
+			"fromNode": "780f6b88d0cb4240",
+			"fromSide": "right",
+			"toNode": "ae4beffdfd2f66e7",
+			"toSide": "left"
+		},
+		{
+			"id": "045d95be7b1dcb40",
+			"fromNode": "780f6b88d0cb4240",
+			"fromSide": "right",
+			"toNode": "4694cb53a3c5c390",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.2.2",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,162 @@
+{
+	"nodes": [
+		{
+			"id": "208a3f6998896bdb",
+			"type": "text",
+			"text": "# 茶水冷却函数模型建立实例",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9c083380c1aec898",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e7ed8d3e204e60f1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-茶水冷却数据的收集与函数类型选择|知识点-茶水冷却数据的收集与函数类型选择]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1a9be9374950cee6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-建立函数模型解决实际问题导语|情境引入-建立函数模型解决实际问题导语]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a6b689298180dc86",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-茶水降至最佳饮用口感所需时间|问题-茶水降至最佳饮用口感所需时间]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "106be78c6f32c41b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-茶水冷却函数模型的建立、检验与求解|知识点-茶水冷却函数模型的建立、检验与求解]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a434836b61810dfb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-单组数据代入与比值均值估计衰减比例的差异|思考-单组数据代入与比值均值估计衰减比例的差异]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "137d42608bd9c72b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-茶水冷却数据的收集与函数类型选择|重点-茶水冷却数据的收集与函数类型选择]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-茶水冷却数据的收集与函数类型选择.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hc5b989857ea0ad"
+		},
+		{
+			"id": "107318c9f990b379",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-散点图数据分析与函数类型初选|概念-散点图数据分析与函数类型初选]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-散点图数据分析与函数类型初选.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2a4f58630fd05f"
+		},
+		{
+			"id": "8e9a37f888466423",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-茶水冷却指数衰减模型|公式-茶水冷却指数衰减模型]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-茶水冷却指数衰减模型.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C69baeba5b2427e"
+		},
+		{
+			"id": "b075ef47fd7b410d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-茶水冷却函数模型的建立、检验与求解|重点-茶水冷却函数模型的建立、检验与求解]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-茶水冷却函数模型的建立、检验与求解.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hd2d02aa68d2ef6"
+		},
+		{
+			"id": "9b6a05ceaf59730b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-冷却衰减比例的比值均值估计式|公式-冷却衰减比例的比值均值估计式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-冷却衰减比例的比值均值估计式.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ce99a83c988a102"
+		},
+		{
+			"id": "6bca7afca28dae28",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-用函数建立数学模型解决实际问题的基本过程|概念-用函数建立数学模型解决实际问题的基本过程]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-用函数建立数学模型解决实际问题的基本过程.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cde9b97327b748c"
+		}
+	],
+	"edges": [
+		{
+			"id": "ffb3d59735ab38db",
+			"fromNode": "1a9be9374950cee6",
+			"fromSide": "right",
+			"toNode": "e7ed8d3e204e60f1",
+			"toSide": "left"
+		},
+		{
+			"id": "670ed24c9ff12128",
+			"fromNode": "a6b689298180dc86",
+			"fromSide": "right",
+			"toNode": "e7ed8d3e204e60f1",
+			"toSide": "left"
+		},
+		{
+			"id": "f692f87df4a9419d",
+			"fromNode": "106be78c6f32c41b",
+			"fromSide": "right",
+			"toNode": "a434836b61810dfb",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-modeling-1",
+		"source_id": "rja-required-1"
+	}
+}

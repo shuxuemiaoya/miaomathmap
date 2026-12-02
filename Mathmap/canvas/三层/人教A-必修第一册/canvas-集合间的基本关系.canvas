@@ -1,0 +1,306 @@
+{
+	"nodes": [
+		{
+			"id": "f2616f1763f2e42a",
+			"type": "text",
+			"text": "# 1.2 集合间的基本关系\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "1b3c3e1958a14cbb",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e9263dcecc331b67",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.2|习题1.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "f60030463dcdfa1b",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E5%AE%9E%E6%95%B0%E5%85%B3%E7%B3%BB%E5%BC%95%E5%85%A5%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "3e77a093eb4bda4c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-子集与Venn图|知识点-子集与Venn图]]",
+			"mathmap_file": "Mathmap/知识点/知识点-子集与Venn图.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K1af61ded4ee0f9"
+		},
+		{
+			"id": "65de072aff0a6a0c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-集合相等及其双向包含判定|知识点-集合相等及其双向包含判定]]",
+			"mathmap_file": "Mathmap/知识点/知识点-集合相等及其双向包含判定.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Ke9a7dc13985d05"
+		},
+		{
+			"id": "cd6af63661809945",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-真子集|知识点-真子集]]",
+			"mathmap_file": "Mathmap/知识点/知识点-真子集.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K96f75f9170a006"
+		},
+		{
+			"id": "af86c9cc65c68734",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空集及其规定|知识点-空集及其规定]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空集及其规定.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5c7bfaa0b78749"
+		},
+		{
+			"id": "ed76ca1319a1fa69",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-集合包含关系的性质|知识点-集合包含关系的性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-集合包含关系的性质.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kd13905949eb23d"
+		},
+		{
+			"id": "a284000868800872",
+			"type": "text",
+			"text": "[课时详图：集合间的基本关系](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "ccf7dbe31d80e085",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-子集与Venn图|重点-子集与Venn图]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-子集与Venn图.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H1af61ded4ee0f9"
+		},
+		{
+			"id": "a1939de8ca64361b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-子集|概念-子集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-子集.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C55864ce814fc9c"
+		},
+		{
+			"id": "6e2f4fb523ab878d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-子集的符号表示|公式-子集的符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-子集的符号表示.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C61c8def74427b7"
+		},
+		{
+			"id": "4985e342b476bbfa",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-Venn图|概念-Venn图]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-Venn图.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C9a42fbb054ecff"
+		},
+		{
+			"id": "2362e428eca4ab19",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-集合相等及其双向包含判定|重点-集合相等及其双向包含判定]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-集合相等及其双向包含判定.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "He9a7dc13985d05"
+		},
+		{
+			"id": "3ea85982fc68d6c5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-集合相等|概念-集合相等]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-集合相等.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C6706935775580b"
+		},
+		{
+			"id": "6d07ddcd30883c58",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-集合相等的双向包含判定式|公式-集合相等的双向包含判定式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-集合相等的双向包含判定式.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C145e5a173953a2"
+		},
+		{
+			"id": "57aa6b0686f97fc2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-真子集|重点-真子集]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-真子集.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H96f75f9170a006"
+		},
+		{
+			"id": "38f4f782b904e631",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-真子集|概念-真子集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-真子集.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C21d3226b9ff95d"
+		},
+		{
+			"id": "5b0facd44d845d9a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-真子集的符号表示|公式-真子集的符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-真子集的符号表示.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C8776fa59a388c3"
+		},
+		{
+			"id": "0fab00e9ebcead1a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-空集及其规定|重点-空集及其规定]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-空集及其规定.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5c7bfaa0b78749"
+		},
+		{
+			"id": "bc20e27df4868f32",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-空集|概念-空集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-空集.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C65c525ab0f7d9c"
+		},
+		{
+			"id": "d3421fcd5608c2ba",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-集合包含关系的性质|重点-集合包含关系的性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-集合包含关系的性质.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hd13905949eb23d"
+		},
+		{
+			"id": "2892e075fd892d31",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-集合包含关系的反身性与传递性|公式-集合包含关系的反身性与传递性]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-集合包含关系的反身性与传递性.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C3239fb5537e19b"
+		}
+	],
+	"edges": [
+		{
+			"id": "7ba671b551083163",
+			"fromNode": "f60030463dcdfa1b",
+			"fromSide": "right",
+			"toNode": "3e77a093eb4bda4c",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "bd0a949d9616b64a",
+			"fromNode": "3e77a093eb4bda4c",
+			"fromSide": "right",
+			"toNode": "65de072aff0a6a0c",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "01304ff6c12d56d1",
+			"fromNode": "3e77a093eb4bda4c",
+			"fromSide": "right",
+			"toNode": "cd6af63661809945",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "f8c4a81bfb76ff50",
+			"fromNode": "3e77a093eb4bda4c",
+			"fromSide": "right",
+			"toNode": "af86c9cc65c68734",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "20fa8ee53eedfaac",
+			"fromNode": "3e77a093eb4bda4c",
+			"fromSide": "right",
+			"toNode": "ed76ca1319a1fa69",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.2 集合间的基本关系",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,107 @@
+{
+	"nodes": [
+		{
+			"id": "afc0762b806222e2",
+			"type": "text",
+			"text": "# 函数的应用（一）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "748b44082dbecc0e",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "8f0037a32f1a19d6",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的应用（一）练习|函数的应用（一）练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cc6fe4c03cd44f84",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-利用函数模型解决实际问题|知识点-利用函数模型解决实际问题]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "20690025189ffdf5",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000223|Q070000000223]]",
+			"x": 845,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7abc6afcd57869b6",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000224|Q070000000224]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fafe83f082c2393e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-根据平均速率图绘制汽车行驶路程变化图象|思考-根据平均速率图绘制汽车行驶路程变化图象]]",
+			"x": 845,
+			"y": 310,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8c8bda942ee665c7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-利用函数模型解决实际问题|重点-利用函数模型解决实际问题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-利用函数模型解决实际问题.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H21354cac493f5b"
+		}
+	],
+	"edges": [
+		{
+			"id": "37abe72c5f39a25b",
+			"fromNode": "cc6fe4c03cd44f84",
+			"fromSide": "right",
+			"toNode": "20690025189ffdf5",
+			"toSide": "left"
+		},
+		{
+			"id": "ccbb3ed0a03c0040",
+			"fromNode": "cc6fe4c03cd44f84",
+			"fromSide": "right",
+			"toNode": "7abc6afcd57869b6",
+			"toSide": "left"
+		},
+		{
+			"id": "7586e2bf6f3c43de",
+			"fromNode": "cc6fe4c03cd44f84",
+			"fromSide": "right",
+			"toNode": "fafe83f082c2393e",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.4.1",
+		"source_id": "rja-required-1"
+	}
+}

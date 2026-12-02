@@ -1,0 +1,329 @@
+{
+	"nodes": [
+		{
+			"id": "e619cf384da763a3",
+			"type": "text",
+			"text": "# 正弦函数、余弦函数的图象",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "555670a8cb0671a6",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e38feebf2ba7dd6a",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/正弦函数、余弦函数的图象练习|正弦函数、余弦函数的图象练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "198dcbe011e400b4",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象|知识点-利用单位圆画正弦函数在[0,2π]上的图象]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5398240054f4b826",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-三角函数图象与性质的研究思路|情境引入-三角函数图象与性质的研究思路]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8ecc30978541f128",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-利用单位圆确定正弦函数图象上的点|思考-利用单位圆确定正弦函数图象上的点]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "945c572435b4c369",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正弦曲线的形成与特征|知识点-正弦曲线的形成与特征]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ce9a712f041f2c23",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-由[0,2π]上图象想象正弦函数在R上的图象|思考-由[0,2π]上图象想象正弦函数在R上的图象]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e35d455bd4fcfa9c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正弦函数的五点画图法|知识点-正弦函数的五点画图法]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "81edf11b4078c157",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-确定正弦函数图象形状的五个关键点|思考-确定正弦函数图象形状的五个关键点]]",
+			"x": -36,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2b504b75a90f82e1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-余弦函数的图象与余弦曲线|知识点-余弦函数的图象与余弦曲线]]",
+			"x": 450,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b401b3bb7f8f56bb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-由正弦曲线通过图形变换得到余弦曲线|思考-由正弦曲线通过图形变换得到余弦曲线]]",
+			"x": -36,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "18b90d75bac690ef",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-说明正弦曲线向左平移二分之π得到余弦曲线的理由|问题-说明正弦曲线向左平移二分之π得到余弦曲线的理由]]",
+			"x": 845,
+			"y": 815,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ee8afa52c9d15949",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-用五点法画余弦函数在[-π,π]上的简图|探究-用五点法画余弦函数在[-π,π]上的简图]]",
+			"x": 845,
+			"y": 925,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "578583d5619cff93",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000466|Q070000000466]]",
+			"x": 845,
+			"y": 1035,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e0c4f1ca31b2637f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-通过图象变换画出变形正弦与余弦函数简图|思考-通过图象变换画出变形正弦与余弦函数简图]]",
+			"x": 845,
+			"y": 1145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cff78254e1e6a7f0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-利用单位圆画正弦函数在[0,2π]上的图象|重点-利用单位圆画正弦函数在[0,2π]上的图象]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-利用单位圆画正弦函数在[0,2π]上的图象.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H6d60e790f1cac6"
+		},
+		{
+			"id": "46ab6db647005250",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-利用单位圆作正弦函数图象的方法|概念-利用单位圆作正弦函数图象的方法]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-利用单位圆作正弦函数图象的方法.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cdf52e20a52442d"
+		},
+		{
+			"id": "1300968e99a475aa",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-正弦曲线的形成与特征|重点-正弦曲线的形成与特征]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-正弦曲线的形成与特征.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hb13a6052e04fc5"
+		},
+		{
+			"id": "c6aa5b1f954dd962",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-正弦曲线|概念-正弦曲线]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-正弦曲线.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C9be4bff8696d1d"
+		},
+		{
+			"id": "bf7c6a4861c77c09",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-正弦函数的五点画图法|重点-正弦函数的五点画图法]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-正弦函数的五点画图法.md",
+			"x": 450,
+			"y": 802,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H8e64e1fde6c669"
+		},
+		{
+			"id": "719fa17db416850d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-五点画图法|概念-五点画图法]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-五点画图法.md",
+			"x": 450,
+			"y": 876,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5f900aeb7a1bb7"
+		},
+		{
+			"id": "21af2d2a6e86ac12",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正弦函数与余弦函数五点画图法的关键点坐标|公式-正弦函数与余弦函数五点画图法的关键点坐标]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦函数与余弦函数五点画图法的关键点坐标.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C77e27137f24969"
+		},
+		{
+			"id": "e25f485394fb2ae1",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-余弦函数的图象与余弦曲线|重点-余弦函数的图象与余弦曲线]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-余弦函数的图象与余弦曲线.md",
+			"x": 450,
+			"y": 1210,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H114729697ab3d2"
+		},
+		{
+			"id": "8b208360028fb4c4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-余弦曲线|概念-余弦曲线]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-余弦曲线.md",
+			"x": 450,
+			"y": 1284,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C181c47c4ce3536"
+		},
+		{
+			"id": "a42000374727e6c0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-余弦函数与正弦函数的平移变换关系式|公式-余弦函数与正弦函数的平移变换关系式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-余弦函数与正弦函数的平移变换关系式.md",
+			"x": 450,
+			"y": 1358,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C4d362f3582e3d5"
+		}
+	],
+	"edges": [
+		{
+			"id": "02c99304135cb8f4",
+			"fromNode": "5398240054f4b826",
+			"fromSide": "right",
+			"toNode": "198dcbe011e400b4",
+			"toSide": "left"
+		},
+		{
+			"id": "386c560230da12e3",
+			"fromNode": "8ecc30978541f128",
+			"fromSide": "right",
+			"toNode": "198dcbe011e400b4",
+			"toSide": "left"
+		},
+		{
+			"id": "95ef55324f1e6b85",
+			"fromNode": "ce9a712f041f2c23",
+			"fromSide": "right",
+			"toNode": "945c572435b4c369",
+			"toSide": "left"
+		},
+		{
+			"id": "dbe8fa60aa93fad1",
+			"fromNode": "81edf11b4078c157",
+			"fromSide": "right",
+			"toNode": "e35d455bd4fcfa9c",
+			"toSide": "left"
+		},
+		{
+			"id": "6a75558495cdb361",
+			"fromNode": "b401b3bb7f8f56bb",
+			"fromSide": "right",
+			"toNode": "2b504b75a90f82e1",
+			"toSide": "left"
+		},
+		{
+			"id": "7ce9cfac2b300b85",
+			"fromNode": "2b504b75a90f82e1",
+			"fromSide": "right",
+			"toNode": "18b90d75bac690ef",
+			"toSide": "left"
+		},
+		{
+			"id": "e7e5e17c1f2c5cb6",
+			"fromNode": "2b504b75a90f82e1",
+			"fromSide": "right",
+			"toNode": "ee8afa52c9d15949",
+			"toSide": "left"
+		},
+		{
+			"id": "45a8dcc5f2ca9884",
+			"fromNode": "2b504b75a90f82e1",
+			"fromSide": "right",
+			"toNode": "578583d5619cff93",
+			"toSide": "left"
+		},
+		{
+			"id": "1a44dac224c955bd",
+			"fromNode": "2b504b75a90f82e1",
+			"fromSide": "right",
+			"toNode": "e0c4f1ca31b2637f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.4.1",
+		"source_id": "rja-required-1"
+	}
+}

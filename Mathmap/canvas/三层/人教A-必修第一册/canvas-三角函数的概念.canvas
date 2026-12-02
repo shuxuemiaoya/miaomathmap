@@ -1,0 +1,343 @@
+{
+	"nodes": [
+		{
+			"id": "f922707edb55ceb9",
+			"type": "text",
+			"text": "# 5.2 三角函数的概念\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "483bb14a2f928b7a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4b52ad672c872050",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.2|习题5.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "901a30824c8ae259",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%8D%95%E4%BD%8D%E5%9C%86%E4%B8%8A%E7%82%B9%E8%BF%90%E5%8A%A8%E4%BD%8D%E7%BD%AE%E7%9A%84%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%BB%BB%E5%8A%A1.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "cd61fca2951973c6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-三角函数的定义|知识点-三角函数的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-三角函数的定义.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K4fef0976bab5be"
+		},
+		{
+			"id": "a32b1d9925ea1deb",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式|知识点-终边上任意一点的三角函数坐标公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K52d166a2c3dfd4"
+		},
+		{
+			"id": "3336d1b856329c78",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]",
+			"mathmap_file": "Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kf12678a8995145"
+		},
+		{
+			"id": "ec81be6995fb4f47",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-诱导公式一|知识点-诱导公式一]]",
+			"mathmap_file": "Mathmap/知识点/知识点-诱导公式一.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K36023b4ca68112"
+		},
+		{
+			"id": "31bc4306990a7a87",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-同角三角函数的基本关系|知识点-同角三角函数的基本关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-同角三角函数的基本关系.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kcb7258df295d92"
+		},
+		{
+			"id": "61aabe0b20062619",
+			"type": "text",
+			"text": "[课时详图：5.2.1 三角函数的定义](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%AE%9A%E4%B9%89.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "111ef07ddc94a566",
+			"type": "text",
+			"text": "[课时详图：5.2.1 三角函数值的符号与公式一](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%80%BC%E7%9A%84%E7%AC%A6%E5%8F%B7%E4%B8%8E%E5%85%AC%E5%BC%8F%E4%B8%80.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "6d8743b486dddb1d",
+			"type": "text",
+			"text": "[课时详图：5.2.2 同角三角函数的基本关系](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%90%8C%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 720,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "a8768d527ce6b25f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-三角函数的定义|重点-三角函数的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-三角函数的定义.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H4fef0976bab5be"
+		},
+		{
+			"id": "40d390b4a181745b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-正弦函数|概念-正弦函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-正弦函数.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C2ef8461f75b37f"
+		},
+		{
+			"id": "4d2636be50623f3d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-余弦函数|概念-余弦函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-余弦函数.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cda950f0a30f386"
+		},
+		{
+			"id": "5254c71208c6cb06",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-正切函数|概念-正切函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-正切函数.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C8e97bf6764fabd"
+		},
+		{
+			"id": "f83c2efac5bc9bc2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-三角函数|概念-三角函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角函数.md",
+			"x": 260,
+			"y": 578,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cc10b9240a81203"
+		},
+		{
+			"id": "c7b442e089414ba1",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-单位圆三角函数定义式|公式-单位圆三角函数定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-单位圆三角函数定义式.md",
+			"x": 260,
+			"y": 652,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ccd7a38c5053d82"
+		},
+		{
+			"id": "0d5ccff615e44712",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式|重点-终边上任意一点的三角函数坐标公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H52d166a2c3dfd4"
+		},
+		{
+			"id": "ecb91f80ca753434",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-终边上任意一点求三角函数值公式|公式-终边上任意一点求三角函数值公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-终边上任意一点求三角函数值公式.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C9e8f4eef437aa8"
+		},
+		{
+			"id": "3e0c2ea29422975d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hf12678a8995145"
+		},
+		{
+			"id": "71df4a38790231cd",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-三角函数的定义域表|公式-三角函数的定义域表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-三角函数的定义域表.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C0319012e8c1d98"
+		},
+		{
+			"id": "5e8f9d49a4e8b832",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-各象限三角函数值符号表|公式-各象限三角函数值符号表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-各象限三角函数值符号表.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cc74de2c1d4b8b7"
+		},
+		{
+			"id": "57792fd09355958d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-诱导公式一.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H36023b4ca68112"
+		},
+		{
+			"id": "151d059e00f36841",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式一|公式-诱导公式一]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式一.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cee07d7d3584c68"
+		},
+		{
+			"id": "d1d1ac3770c73592",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-同角三角函数的基本关系|重点-同角三角函数的基本关系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-同角三角函数的基本关系.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hcb7258df295d92"
+		},
+		{
+			"id": "e6212febf78ff40e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-同角三角函数的基本关系|公式-同角三角函数的基本关系]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-同角三角函数的基本关系.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C6d44bc1148de16"
+		}
+	],
+	"edges": [
+		{
+			"id": "8611d68e4ea8518b",
+			"fromNode": "901a30824c8ae259",
+			"fromSide": "right",
+			"toNode": "cd61fca2951973c6",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "a1b80dbc46a57d32",
+			"fromNode": "cd61fca2951973c6",
+			"fromSide": "right",
+			"toNode": "a32b1d9925ea1deb",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "30d15dd123636dfe",
+			"fromNode": "cd61fca2951973c6",
+			"fromSide": "right",
+			"toNode": "3336d1b856329c78",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "b4b67da4245464fa",
+			"fromNode": "cd61fca2951973c6",
+			"fromSide": "right",
+			"toNode": "ec81be6995fb4f47",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "e7691c5ae0197a45",
+			"fromNode": "cd61fca2951973c6",
+			"fromSide": "right",
+			"toNode": "31bc4306990a7a87",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "d25530c8f613f764",
+			"fromNode": "ec81be6995fb4f47",
+			"fromSide": "right",
+			"toNode": "31bc4306990a7a87",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.2 三角函数的概念",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,137 @@
+{
+	"nodes": [
+		{
+			"id": "af27073c5a95ec53",
+			"type": "text",
+			"text": "# 第四章 指数函数与对数函数\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 120
+		},
+		{
+			"id": "57960c792cded8ce",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "09bf0448bf34c8f7",
+			"type": "text",
+			"text": "[4.1 指数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0.canvas)",
+			"x": 0,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "bdf6388d8552822b",
+			"type": "text",
+			"text": "[4.2 指数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 400,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "292faa182a0cff0d",
+			"type": "text",
+			"text": "[4.3 对数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0.canvas)",
+			"x": 800,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "b9e26c379fdefbaf",
+			"type": "text",
+			"text": "[4.4 对数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 0,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "2897cac11eb8e33e",
+			"type": "text",
+			"text": "[4.5 函数的应用（二）](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 400,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "a1c72c93e7926464",
+			"type": "text",
+			"text": "[阅读与思考 放射性物质的衰减](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%94%BE%E5%B0%84%E6%80%A7%E7%89%A9%E8%B4%A8%E7%9A%84%E8%A1%B0%E5%87%8F.canvas)",
+			"x": 800,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "89521cdc32ffcf8e",
+			"type": "text",
+			"text": "[信息技术应用 探究指数函数的性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E6%8E%A2%E7%A9%B6%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 0,
+			"y": 360,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "cefc04409bf6f909",
+			"type": "text",
+			"text": "[阅读与思考 对数的发明](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%AF%B9%E6%95%B0%E7%9A%84%E5%8F%91%E6%98%8E.canvas)",
+			"x": 400,
+			"y": 360,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "b5d51f7c232b19b0",
+			"type": "text",
+			"text": "[探究与发现 互为反函数的两个函数图象间的关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E4%BA%92%E4%B8%BA%E5%8F%8D%E5%87%BD%E6%95%B0%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%87%BD%E6%95%B0%E5%9B%BE%E8%B1%A1%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 800,
+			"y": 360,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "f2f3ab69a0fcf638",
+			"type": "text",
+			"text": "[阅读与思考 中外历史上的方程求解](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E4%B8%AD%E5%A4%96%E5%8E%86%E5%8F%B2%E4%B8%8A%E7%9A%84%E6%96%B9%E7%A8%8B%E6%B1%82%E8%A7%A3.canvas)",
+			"x": 0,
+			"y": 500,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "2ad07a029f51a39a",
+			"type": "text",
+			"text": "[文献阅读与数学写作 对数概念的形成与发展](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%86%99%E4%BD%9C%20%E5%AF%B9%E6%95%B0%E6%A6%82%E5%BF%B5%E7%9A%84%E5%BD%A2%E6%88%90%E4%B8%8E%E5%8F%91%E5%B1%95.canvas)",
+			"x": 400,
+			"y": 500,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "e8df2131697d3d5a",
+			"type": "text",
+			"text": "[指数函数与对数函数 小结](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%20%E5%B0%8F%E7%BB%93.canvas)",
+			"x": 800,
+			"y": 500,
+			"width": 340,
+			"height": 84
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第四章 指数函数与对数函数",
+		"source_id": "rja-required-1"
+	}
+}

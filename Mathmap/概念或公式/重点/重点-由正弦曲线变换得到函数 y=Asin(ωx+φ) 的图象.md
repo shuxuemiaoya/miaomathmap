@@ -1,0 +1,10 @@
+---
+id: "Hcbc992d5d4cd24"
+kind: "focus"
+title: "由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象"
+knowledge_id: "Kcbc992d5d4cd24"
+知识点: "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]"
+被画布引用: ["[[Mathmap/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+---
+
+正弦曲线 $y = \sin x$ 依次经左/右平移 $|\varphi|$、横坐标缩伸 $\frac{1}{\omega}$ 倍、纵坐标伸缩 $A$ 倍得到 $y = A\sin(\omega x + \varphi)$。

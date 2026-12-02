@@ -1,0 +1,235 @@
+{
+	"nodes": [
+		{
+			"id": "c62ef6b0d4bf7874",
+			"type": "text",
+			"text": "# 诱导公式五至六",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c249356f5cab1eaa",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f35f2f59cabae22c",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/诱导公式五至六练习|诱导公式五至六练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7ee15d0af08f3ef3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-诱导公式五|知识点-诱导公式五]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "42016b490cd1eff9",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-利用单位圆关于直线y=x的对称性探究诱导公式五|探究-利用单位圆关于直线y=x的对称性探究诱导公式五]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "35c089b7f03d16b1",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用平面几何知识证明关于直线y=x对称点的坐标关系|思考-用平面几何知识证明关于直线y=x对称点的坐标关系]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "38284b7ece5c72d8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-诱导公式六与诱导公式体系|知识点-诱导公式六与诱导公式体系]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7bd9e62a94ee3112",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-利用关于y轴对称探究诱导公式六|探究-利用关于y轴对称探究诱导公式六]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "62624a520abe516c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-从终边对称性角度证明公式六|思考-从终边对称性角度证明公式六]]",
+			"x": 845,
+			"y": 295,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a6be59d61d520409",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000450|Q070000000450]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "787e18a1c2d33500",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000451|Q070000000451]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "92df5176c0f2b021",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000452|Q070000000452]]",
+			"x": 845,
+			"y": 625,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2046a1996c17ba0b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-诱导公式五|重点-诱导公式五]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-诱导公式五.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H95094414ec1bdf"
+		},
+		{
+			"id": "d1745cda4703c5a7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-诱导公式的单位圆对称思想|概念-诱导公式的单位圆对称思想]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-诱导公式的单位圆对称思想.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5e3e617a3de90a"
+		},
+		{
+			"id": "1af9e293a7ee41e7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式五|公式-诱导公式五]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式五.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C61090b6ed4c3ad"
+		},
+		{
+			"id": "1fde4184b20be277",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-诱导公式六与诱导公式体系|重点-诱导公式六与诱导公式体系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-诱导公式六与诱导公式体系.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H0e6daf8d1094af"
+		},
+		{
+			"id": "4f3b123083ac6a44",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式六|公式-诱导公式六]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式六.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2496e5f7a39e76"
+		},
+		{
+			"id": "db7cbd58641554c3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-诱导公式|概念-诱导公式]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-诱导公式.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C65223d91e78728"
+		}
+	],
+	"edges": [
+		{
+			"id": "80f28ac326f1c15d",
+			"fromNode": "42016b490cd1eff9",
+			"fromSide": "right",
+			"toNode": "7ee15d0af08f3ef3",
+			"toSide": "left"
+		},
+		{
+			"id": "c27a57f9dc1b920e",
+			"fromNode": "7ee15d0af08f3ef3",
+			"fromSide": "right",
+			"toNode": "35c089b7f03d16b1",
+			"toSide": "left"
+		},
+		{
+			"id": "19df8cec9bbb1a97",
+			"fromNode": "7bd9e62a94ee3112",
+			"fromSide": "right",
+			"toNode": "38284b7ece5c72d8",
+			"toSide": "left"
+		},
+		{
+			"id": "6d79b4f5de7efd8a",
+			"fromNode": "38284b7ece5c72d8",
+			"fromSide": "right",
+			"toNode": "62624a520abe516c",
+			"toSide": "left"
+		},
+		{
+			"id": "7890c71065aba3d9",
+			"fromNode": "38284b7ece5c72d8",
+			"fromSide": "right",
+			"toNode": "a6be59d61d520409",
+			"toSide": "left"
+		},
+		{
+			"id": "28463ab9ba901218",
+			"fromNode": "38284b7ece5c72d8",
+			"fromSide": "right",
+			"toNode": "787e18a1c2d33500",
+			"toSide": "left"
+		},
+		{
+			"id": "a2ea0fdec11c93ea",
+			"fromNode": "38284b7ece5c72d8",
+			"fromSide": "right",
+			"toNode": "92df5176c0f2b021",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.3.2",
+		"source_id": "rja-required-1"
+	}
+}

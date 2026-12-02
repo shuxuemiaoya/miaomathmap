@@ -1,0 +1,225 @@
+{
+	"nodes": [
+		{
+			"id": "44cb8d1667be7255",
+			"type": "text",
+			"text": "# 5.2.1 三角函数的定义",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9d12b8a58880e327",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c19ce7c59e68f780",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/5.2.1 三角函数的定义练习|5.2.1 三角函数的定义练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c9d322f5df354f9a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-三角函数的定义|知识点-三角函数的定义]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "03e95a543af9ea41",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-单位圆上点运动位置的数学建模任务|情境引入-单位圆上点运动位置的数学建模任务]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e6aa58efd470afcb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-角与单位圆交点坐标的唯一对应关系|探究-角与单位圆交点坐标的唯一对应关系]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dc71be5719a9b3f4",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-任意角三角函数与初中锐角三角函数定义的一致性|探究-任意角三角函数与初中锐角三角函数定义的一致性]]",
+			"x": 845,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "55d8ec3e6506c654",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000405|Q070000000405]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f2e19549589edfba",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000406|Q070000000406]]",
+			"x": 845,
+			"y": 310,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8f6b89a766ba3c68",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式|知识点-终边上任意一点的三角函数坐标公式]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a8768d527ce6b25f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-三角函数的定义|重点-三角函数的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-三角函数的定义.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H4fef0976bab5be"
+		},
+		{
+			"id": "40d390b4a181745b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-正弦函数|概念-正弦函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-正弦函数.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2ef8461f75b37f"
+		},
+		{
+			"id": "4d2636be50623f3d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-余弦函数|概念-余弦函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-余弦函数.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cda950f0a30f386"
+		},
+		{
+			"id": "5254c71208c6cb06",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-正切函数|概念-正切函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-正切函数.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C8e97bf6764fabd"
+		},
+		{
+			"id": "f83c2efac5bc9bc2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-三角函数|概念-三角函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角函数.md",
+			"x": 450,
+			"y": 726,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cc10b9240a81203"
+		},
+		{
+			"id": "c7b442e089414ba1",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-单位圆三角函数定义式|公式-单位圆三角函数定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-单位圆三角函数定义式.md",
+			"x": 450,
+			"y": 800,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ccd7a38c5053d82"
+		},
+		{
+			"id": "0d5ccff615e44712",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式|重点-终边上任意一点的三角函数坐标公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H52d166a2c3dfd4"
+		},
+		{
+			"id": "ecb91f80ca753434",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-终边上任意一点求三角函数值公式|公式-终边上任意一点求三角函数值公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-终边上任意一点求三角函数值公式.md",
+			"x": 450,
+			"y": 986,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C9e8f4eef437aa8"
+		}
+	],
+	"edges": [
+		{
+			"id": "a095a4b10370469d",
+			"fromNode": "03e95a543af9ea41",
+			"fromSide": "right",
+			"toNode": "c9d322f5df354f9a",
+			"toSide": "left"
+		},
+		{
+			"id": "f277367c4ee46a40",
+			"fromNode": "e6aa58efd470afcb",
+			"fromSide": "right",
+			"toNode": "c9d322f5df354f9a",
+			"toSide": "left"
+		},
+		{
+			"id": "6e3d9c295e886122",
+			"fromNode": "c9d322f5df354f9a",
+			"fromSide": "right",
+			"toNode": "dc71be5719a9b3f4",
+			"toSide": "left"
+		},
+		{
+			"id": "6a726d419b0bcadc",
+			"fromNode": "c9d322f5df354f9a",
+			"fromSide": "right",
+			"toNode": "55d8ec3e6506c654",
+			"toSide": "left"
+		},
+		{
+			"id": "5d101f545d2b49a3",
+			"fromNode": "c9d322f5df354f9a",
+			"fromSide": "right",
+			"toNode": "f2e19549589edfba",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.2.1",
+		"source_id": "rja-required-1"
+	}
+}

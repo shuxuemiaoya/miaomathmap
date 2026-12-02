@@ -1,0 +1,212 @@
+{
+	"nodes": [
+		{
+			"id": "99fef99edfc39496",
+			"type": "text",
+			"text": "# 全称量词命题和存在量词命题的否定",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4124ba6eb32ecfd3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f1854c905e0e254f",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/全称量词命题和存在量词命题的否定练习|全称量词命题和存在量词命题的否定练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6480ae4640c3d7a7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-命题的否定及其真假关系|知识点-命题的否定及其真假关系]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f997ceade1e58431",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "37d647f10697b467",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-探究全称量词命题的否定形式|探究-探究全称量词命题的否定形式]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "76ff72d636a1bea2",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000061|Q070000000061]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "64c7d0ba877acbaa",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "569a50f994786b40",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-探究存在量词命题的否定形式|探究-探究存在量词命题的否定形式]]",
+			"x": -36,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4783e3fa6bbfbdb4",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000062|Q070000000062]]",
+			"x": 845,
+			"y": 665,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e70b56849deebf70",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000063|Q070000000063]]",
+			"x": 845,
+			"y": 775,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "57841a80bc889d1c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-命题的否定及其真假关系|重点-命题的否定及其真假关系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-命题的否定及其真假关系.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H62deb4f11088e6"
+		},
+		{
+			"id": "4a1fe1157e75f457",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-命题的否定|概念-命题的否定]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题的否定.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd27afa7ff1e6ac"
+		},
+		{
+			"id": "3aa6ed08e977ba04",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-全称量词命题的否定|重点-全称量词命题的否定]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-全称量词命题的否定.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H65521e7db5780d"
+		},
+		{
+			"id": "71f62d3235df805b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-全称量词命题的否定公式|公式-全称量词命题的否定公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-全称量词命题的否定公式.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5457515bc84be6"
+		},
+		{
+			"id": "55f78c3a9c0e9905",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-存在量词命题的否定|重点-存在量词命题的否定]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-存在量词命题的否定.md",
+			"x": 450,
+			"y": 802,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ha81b0b84638046"
+		},
+		{
+			"id": "e9e10795cdd12752",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-存在量词命题的否定公式|公式-存在量词命题的否定公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-存在量词命题的否定公式.md",
+			"x": 450,
+			"y": 876,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Caffd1f544b7ab8"
+		}
+	],
+	"edges": [
+		{
+			"id": "16bb1211e2879c8d",
+			"fromNode": "37d647f10697b467",
+			"fromSide": "right",
+			"toNode": "f997ceade1e58431",
+			"toSide": "left"
+		},
+		{
+			"id": "f406b2b4ee8c168d",
+			"fromNode": "f997ceade1e58431",
+			"fromSide": "right",
+			"toNode": "76ff72d636a1bea2",
+			"toSide": "left"
+		},
+		{
+			"id": "02e0a9206be384f1",
+			"fromNode": "569a50f994786b40",
+			"fromSide": "right",
+			"toNode": "64c7d0ba877acbaa",
+			"toSide": "left"
+		},
+		{
+			"id": "42a7d6be2ee39225",
+			"fromNode": "64c7d0ba877acbaa",
+			"fromSide": "right",
+			"toNode": "4783e3fa6bbfbdb4",
+			"toSide": "left"
+		},
+		{
+			"id": "73a59551f946494d",
+			"fromNode": "64c7d0ba877acbaa",
+			"fromSide": "right",
+			"toNode": "e70b56849deebf70",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.5.2",
+		"source_id": "rja-required-1"
+	}
+}

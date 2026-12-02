@@ -1,0 +1,235 @@
+{
+	"nodes": [
+		{
+			"id": "c519faf8919588e4",
+			"type": "text",
+			"text": "# 函数的概念",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5b3ce5ac467b9cca",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b568539096ea6026",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的概念练习|函数的概念练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a3b6a11dfe7d6746",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用集合语言刻画具体问题中的函数关系|知识点-用集合语言刻画具体问题中的函数关系]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "69e117e148d7e914",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-从初中函数到高中函数概念的引入|情境引入-从初中函数到高中函数概念的引入]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4167044f0c6f7191",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-依据空气质量指数变化图读取特定时刻函数值|问题-依据空气质量指数变化图读取特定时刻函数值]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2bb6a67d7dc87345",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数的概念、定义域与值域|知识点-函数的概念、定义域与值域]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1aa8e30699888117",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-判断对应关系相同的两实例是否为同一函数|问题-判断对应关系相同的两实例是否为同一函数]]",
+			"x": -36,
+			"y": 415,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1bed884df69a5ea0",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-归纳具体实例概括函数概念的本质特征|问题-归纳具体实例概括函数概念的本质特征]]",
+			"x": -36,
+			"y": 505,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bfc7305770e1c3cd",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用函数定义描述反比例函数的三要素|思考-用函数定义描述反比例函数的三要素]]",
+			"x": 845,
+			"y": 350,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5386a55bfbc26821",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000150|Q070000000150]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d88c6ed66a399673",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-构建二次解析式的其他实际问题情境|探究-构建二次解析式的其他实际问题情境]]",
+			"x": 845,
+			"y": 570,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "80f48107ba40ca39",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用集合语言刻画具体问题中的函数关系|重点-用集合语言刻画具体问题中的函数关系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用集合语言刻画具体问题中的函数关系.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hc7d9ca02397028"
+		},
+		{
+			"id": "f064a497fd1fe66f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数的概念、定义域与值域|重点-函数的概念、定义域与值域]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的概念、定义域与值域.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hc0121f42dcd4b4"
+		},
+		{
+			"id": "48395ea3bcb946d3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的概念|概念-函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的概念.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C8c8299df1f71b5"
+		},
+		{
+			"id": "7f40ea45ac43c3f7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-函数符号表示与值域表达式|公式-函数符号表示与值域表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-函数符号表示与值域表达式.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2254742e1b7754"
+		},
+		{
+			"id": "24d24f9c87a6165d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-自变量、定义域、函数值与值域|概念-自变量、定义域、函数值与值域]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-自变量、定义域、函数值与值域.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C3ec319405c5ef4"
+		},
+		{
+			"id": "39b54cf03b6ab9e0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-一次函数与二次函数的定义域和值域公式|公式-一次函数与二次函数的定义域和值域公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-一次函数与二次函数的定义域和值域公式.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0d7fbff5881e80"
+		}
+	],
+	"edges": [
+		{
+			"id": "484fe471030e78cb",
+			"fromNode": "69e117e148d7e914",
+			"fromSide": "right",
+			"toNode": "a3b6a11dfe7d6746",
+			"toSide": "left"
+		},
+		{
+			"id": "c5d89caafebf09a0",
+			"fromNode": "a3b6a11dfe7d6746",
+			"fromSide": "right",
+			"toNode": "4167044f0c6f7191",
+			"toSide": "left"
+		},
+		{
+			"id": "9f6ca79768fdd4d3",
+			"fromNode": "1aa8e30699888117",
+			"fromSide": "right",
+			"toNode": "2bb6a67d7dc87345",
+			"toSide": "left"
+		},
+		{
+			"id": "66f66248712eded9",
+			"fromNode": "1bed884df69a5ea0",
+			"fromSide": "right",
+			"toNode": "2bb6a67d7dc87345",
+			"toSide": "left"
+		},
+		{
+			"id": "1563928fde6be14c",
+			"fromNode": "2bb6a67d7dc87345",
+			"fromSide": "right",
+			"toNode": "bfc7305770e1c3cd",
+			"toSide": "left"
+		},
+		{
+			"id": "b4cd257988e094e3",
+			"fromNode": "2bb6a67d7dc87345",
+			"fromSide": "right",
+			"toNode": "5386a55bfbc26821",
+			"toSide": "left"
+		},
+		{
+			"id": "dc14eae5f98abf13",
+			"fromNode": "2bb6a67d7dc87345",
+			"fromSide": "right",
+			"toNode": "d88c6ed66a399673",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.1.1",
+		"source_id": "rja-required-1"
+	}
+}

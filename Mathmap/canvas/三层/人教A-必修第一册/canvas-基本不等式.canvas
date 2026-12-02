@@ -1,0 +1,274 @@
+{
+	"nodes": [
+		{
+			"id": "15d8ebf1e4e559b5",
+			"type": "text",
+			"text": "# 2.2 基本不等式\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "01e1a01472049581",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E3%80%81%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "77e25d60e95c5b3e",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第二章 一元二次函数、方程和不等式/习题2.2|习题2.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "1c01f4978c63cfdf",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E4%B9%98%E6%B3%95%E5%85%AC%E5%BC%8F%E6%8E%A2%E5%AF%BB%E9%87%8D%E8%A6%81%E4%B8%8D%E7%AD%89%E5%BC%8F.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "0f24d98f1e4db9ed",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数|知识点-基本不等式与算术平均数、几何平均数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K92b62899a70031"
+		},
+		{
+			"id": "de6d3c89760aca62",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用分析法推导基本不等式|知识点-用分析法推导基本不等式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用分析法推导基本不等式.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K9d3628653276d7"
+		},
+		{
+			"id": "02e2b5ae78e410d3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-基本不等式的几何解释|知识点-基本不等式的几何解释]]",
+			"mathmap_file": "Mathmap/知识点/知识点-基本不等式的几何解释.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kf23d7bf763e5f8"
+		},
+		{
+			"id": "75fcceffedec9928",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用基本不等式解决实际最值问题|知识点-用基本不等式解决实际最值问题]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用基本不等式解决实际最值问题.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K1cad5332ea922d"
+		},
+		{
+			"id": "54348360ecede21a",
+			"type": "text",
+			"text": "[课时详图：基本不等式的推导、几何解释与最值原理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%9A%84%E6%8E%A8%E5%AF%BC%E3%80%81%E5%87%A0%E4%BD%95%E8%A7%A3%E9%87%8A%E4%B8%8E%E6%9C%80%E5%80%BC%E5%8E%9F%E7%90%86.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "39dd43ce27072394",
+			"type": "text",
+			"text": "[课时详图：用基本不等式解决实际最值问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E5%9F%BA%E6%9C%AC%E4%B8%8D%E7%AD%89%E5%BC%8F%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E6%9C%80%E5%80%BC%E9%97%AE%E9%A2%98.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "0781c10bcdb18eaa",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-基本不等式与算术平均数、几何平均数|重点-基本不等式与算术平均数、几何平均数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-基本不等式与算术平均数、几何平均数.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H92b62899a70031"
+		},
+		{
+			"id": "312395b22fa170d1",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-重要不等式|公式-重要不等式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-重要不等式.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C266362e04bfa0b"
+		},
+		{
+			"id": "55d791771f2f3149",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式|公式-基本不等式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cb027fdb148b6f0"
+		},
+		{
+			"id": "ffc6332e853e235a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-算术平均数与几何平均数|概念-算术平均数与几何平均数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-算术平均数与几何平均数.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cc6819e2efaf484"
+		},
+		{
+			"id": "748c92c92f642db0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用分析法推导基本不等式|重点-用分析法推导基本不等式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用分析法推导基本不等式.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H9d3628653276d7"
+		},
+		{
+			"id": "93f8330151565cb3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-基本不等式的分析法证明思路|概念-基本不等式的分析法证明思路]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-基本不等式的分析法证明思路.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C2261f892d06d49"
+		},
+		{
+			"id": "e576b0ab205fd2df",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式的分析法等价变形链|公式-基本不等式的分析法等价变形链]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式的分析法等价变形链.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C8e44d91327b08d"
+		},
+		{
+			"id": "53eb4fa9e5c0f2c3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-基本不等式的几何解释|重点-基本不等式的几何解释]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-基本不等式的几何解释.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hf23d7bf763e5f8"
+		},
+		{
+			"id": "dbe2bf22b1505b52",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-基本不等式的圆中几何解释|概念-基本不等式的圆中几何解释]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-基本不等式的圆中几何解释.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C0a906ecf967fc9"
+		},
+		{
+			"id": "11e8a5cdded28037",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式|公式-基本不等式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cb027fdb148b6f0"
+		},
+		{
+			"id": "ff7f06c823998f2b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用基本不等式解决实际最值问题|重点-用基本不等式解决实际最值问题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用基本不等式解决实际最值问题.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H1cad5332ea922d"
+		},
+		{
+			"id": "97e316f363c4266f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式最值定理（积定和最小、和定积最大）|公式-基本不等式最值定理（积定和最小、和定积最大）]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式最值定理（积定和最小、和定积最大）.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cadee2ebfda120b"
+		}
+	],
+	"edges": [
+		{
+			"id": "96a5f2242a7ea914",
+			"fromNode": "1c01f4978c63cfdf",
+			"fromSide": "right",
+			"toNode": "0f24d98f1e4db9ed",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "ea79f0dfcb53aeb9",
+			"fromNode": "0f24d98f1e4db9ed",
+			"fromSide": "right",
+			"toNode": "de6d3c89760aca62",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "78a761cd03e0f4ea",
+			"fromNode": "0f24d98f1e4db9ed",
+			"fromSide": "right",
+			"toNode": "02e2b5ae78e410d3",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "d45e1f35dbc0b1cc",
+			"fromNode": "0f24d98f1e4db9ed",
+			"fromSide": "right",
+			"toNode": "75fcceffedec9928",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:2.2 基本不等式",
+		"source_id": "rja-required-1"
+	}
+}

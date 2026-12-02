@@ -1,0 +1,219 @@
+{
+	"nodes": [
+		{
+			"id": "27331c8d23352100",
+			"type": "text",
+			"text": "# 5.7 三角函数的应用\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "a2b8120dbe830707",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3fc9793fc550afc3",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.7|习题5.7]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "ff7288d217946550",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB%E4%B8%AD%E5%91%A8%E6%9C%9F%E7%8E%B0%E8%B1%A1%E4%B8%8E%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%95%E5%85%A5.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "87c035599e8fe075",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量|知识点-简谐运动的三角函数模型与物理量]]",
+			"mathmap_file": "Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5c7a8b389d52f1"
+		},
+		{
+			"id": "8f8e55313d57ae39",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-交变电流的三角函数模型|知识点-交变电流的三角函数模型]]",
+			"mathmap_file": "Mathmap/知识点/知识点-交变电流的三角函数模型.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kbcb54d5fe55a02"
+		},
+		{
+			"id": "dee3e0acda21830c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用三角函数模型解决实际周期问题的一般步骤|知识点-用三角函数模型解决实际周期问题的一般步骤]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用三角函数模型解决实际周期问题的一般步骤.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K908c28eeb89b0e"
+		},
+		{
+			"id": "af770bc063708269",
+			"type": "text",
+			"text": "[课时详图：简谐运动与交变电流的三角函数模型](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AE%80%E8%B0%90%E8%BF%90%E5%8A%A8%E4%B8%8E%E4%BA%A4%E5%8F%98%E7%94%B5%E6%B5%81%E7%9A%84%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "beca4f375b669c20",
+			"type": "text",
+			"text": "[课时详图：近似周期现象的三角函数模型与应用](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%BF%91%E4%BC%BC%E5%91%A8%E6%9C%9F%E7%8E%B0%E8%B1%A1%E7%9A%84%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%BA%94%E7%94%A8.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "6d112643b7d7a42b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-简谐运动的三角函数模型与物理量|重点-简谐运动的三角函数模型与物理量]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-简谐运动的三角函数模型与物理量.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5c7a8b389d52f1"
+		},
+		{
+			"id": "793ad81da482bf3c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-简谐运动|概念-简谐运动]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-简谐运动.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd02e825fb72564"
+		},
+		{
+			"id": "b446f0b8ed3ed81f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-简谐运动的振幅、周期、频率、相位与初相|概念-简谐运动的振幅、周期、频率、相位与初相]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-简谐运动的振幅、周期、频率、相位与初相.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C2966dac37f4969"
+		},
+		{
+			"id": "bf16766e519c3584",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式|公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cf24a9a2fbae170"
+		},
+		{
+			"id": "c18a8d31cf3c70e9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-交变电流的三角函数模型|重点-交变电流的三角函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-交变电流的三角函数模型.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hbcb54d5fe55a02"
+		},
+		{
+			"id": "16880be413488065",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-交变电流正弦函数模型表达式|公式-交变电流正弦函数模型表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-交变电流正弦函数模型表达式.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C3699737f8d177b"
+		},
+		{
+			"id": "06a9a6c615657f91",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用三角函数模型解决实际周期问题的一般步骤|重点-用三角函数模型解决实际周期问题的一般步骤]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用三角函数模型解决实际周期问题的一般步骤.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H908c28eeb89b0e"
+		},
+		{
+			"id": "1cdd4b71d7667925",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-用三角函数模型解决周期现象实际问题的一般步骤|概念-用三角函数模型解决周期现象实际问题的一般步骤]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-用三角函数模型解决周期现象实际问题的一般步骤.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C05bee5803eea14"
+		}
+	],
+	"edges": [
+		{
+			"id": "59c31ce2bc497d39",
+			"fromNode": "ff7288d217946550",
+			"fromSide": "right",
+			"toNode": "87c035599e8fe075",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "2617d3687382db25",
+			"fromNode": "87c035599e8fe075",
+			"fromSide": "right",
+			"toNode": "8f8e55313d57ae39",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "cf8030f91bb787de",
+			"fromNode": "87c035599e8fe075",
+			"fromSide": "right",
+			"toNode": "dee3e0acda21830c",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "24963d0ef23b101a",
+			"fromNode": "8f8e55313d57ae39",
+			"fromSide": "right",
+			"toNode": "dee3e0acda21830c",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.7 三角函数的应用",
+		"source_id": "rja-required-1"
+	}
+}

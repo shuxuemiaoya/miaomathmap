@@ -1,0 +1,209 @@
+{
+	"nodes": [
+		{
+			"id": "45783e410d019be7",
+			"type": "text",
+			"text": "# 4.3.1 对数的概念",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "30d4685f89c9c94b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fc714d81e6e19058",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/4.3.1 对数的概念练习|4.3.1 对数的概念练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2ddb32e485f2e5cf",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9973ac0e2d98c2ff",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-由指数方程求指数引出对数|情境引入-由指数方程求指数引出对数]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e3a2ce0ec5a729f8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "52cc99d084d2b633",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-利用指对互化证明对数基本性质|思考-利用指对互化证明对数基本性质]]",
+			"x": 845,
+			"y": 350,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3f9e7a0479d296f8",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000286|Q070000000286]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "832e65b368b2fae2",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000287|Q070000000287]]",
+			"x": 845,
+			"y": 570,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1a17c44fce8c744b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H88904de2a9cb01"
+		},
+		{
+			"id": "a8abc7d796077587",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-对数、底数与真数|概念-对数、底数与真数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-对数、底数与真数.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C11e33ac734e024"
+		},
+		{
+			"id": "d5cc638720d20070",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数与对数互化公式|公式-指数与对数互化公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数与对数互化公式.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd5b96c438bcf74"
+		},
+		{
+			"id": "74fce99545250885",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-常用对数|概念-常用对数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-常用对数.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5dd0af354cb5f1"
+		},
+		{
+			"id": "9895454b8f9e0e5c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-自然对数|概念-自然对数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-自然对数.md",
+			"x": 450,
+			"y": 726,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C66e000ae99f80b"
+		},
+		{
+			"id": "b6980b75ed74d9b4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-常用对数与自然对数记法|公式-常用对数与自然对数记法]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-常用对数与自然对数记法.md",
+			"x": 450,
+			"y": 800,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C4dc72560e13bf1"
+		},
+		{
+			"id": "61da49ec214ce3bc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hdc5a2e23bc3bae"
+		},
+		{
+			"id": "16c8ca04c8890682",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数的基本性质公式|公式-对数的基本性质公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数的基本性质公式.md",
+			"x": 450,
+			"y": 1060,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C13eee6cdaedca7"
+		}
+	],
+	"edges": [
+		{
+			"id": "c84032f048162f08",
+			"fromNode": "9973ac0e2d98c2ff",
+			"fromSide": "right",
+			"toNode": "2ddb32e485f2e5cf",
+			"toSide": "left"
+		},
+		{
+			"id": "4771d9540a81d522",
+			"fromNode": "e3a2ce0ec5a729f8",
+			"fromSide": "right",
+			"toNode": "52cc99d084d2b633",
+			"toSide": "left"
+		},
+		{
+			"id": "fc9803d23e171456",
+			"fromNode": "e3a2ce0ec5a729f8",
+			"fromSide": "right",
+			"toNode": "3f9e7a0479d296f8",
+			"toSide": "left"
+		},
+		{
+			"id": "349fe10a3b0867f8",
+			"fromNode": "e3a2ce0ec5a729f8",
+			"fromSide": "right",
+			"toNode": "832e65b368b2fae2",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.3.1",
+		"source_id": "rja-required-1"
+	}
+}

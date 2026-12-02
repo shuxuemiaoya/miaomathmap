@@ -1,0 +1,74 @@
+{
+	"nodes": [
+		{
+			"id": "97354e4c038f5f04",
+			"type": "text",
+			"text": "# 人教A-必修第一册\n\n全书知识图谱总览",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 120
+		},
+		{
+			"id": "58e32b993afddc90",
+			"type": "text",
+			"text": "[第一章 集合与常用逻辑用语](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+			"x": 0,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "e22f375cded83471",
+			"type": "text",
+			"text": "[第二章 一元二次函数、方程和不等式](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E3%80%81%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+			"x": 400,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "3be5c34ad90c9314",
+			"type": "text",
+			"text": "[第三章 函数的概念与性质](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 800,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "3e9a268356293126",
+			"type": "text",
+			"text": "[第四章 指数函数与对数函数](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 0,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "7d2e8904fcb62534",
+			"type": "text",
+			"text": "[数学建模 建立函数模型解决实际问题](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+			"x": 400,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "44a55c0514987a2b",
+			"type": "text",
+			"text": "[第五章 三角函数](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 800,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "一层",
+		"scope_key": "一层:人教A-必修第一册",
+		"source_id": "rja-required-1"
+	}
+}

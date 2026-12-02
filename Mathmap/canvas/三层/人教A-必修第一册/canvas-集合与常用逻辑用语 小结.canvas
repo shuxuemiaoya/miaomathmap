@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "5d37770c612a6916",
+			"type": "text",
+			"text": "# 小结",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4ab6d4f5f3d1b0f7",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d6fdc57363cd8083",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-集合与常用逻辑用语知识结构与研究路径|知识点-集合与常用逻辑用语知识结构与研究路径]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "86995a32172ed6f6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/回顾与思考-集合与常用逻辑用语全章复习问题|回顾与思考-集合与常用逻辑用语全章复习问题]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "19729994c516e097",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-集合与常用逻辑用语知识结构与研究路径|重点-集合与常用逻辑用语知识结构与研究路径]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-集合与常用逻辑用语知识结构与研究路径.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hc7f4b736adc8af"
+		}
+	],
+	"edges": [
+		{
+			"id": "6ec28441db4c1e3a",
+			"fromNode": "d6fdc57363cd8083",
+			"fromSide": "right",
+			"toNode": "86995a32172ed6f6",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-1-summary",
+		"source_id": "rja-required-1"
+	}
+}

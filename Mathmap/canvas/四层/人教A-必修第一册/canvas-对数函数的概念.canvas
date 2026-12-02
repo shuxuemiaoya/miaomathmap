@@ -1,0 +1,145 @@
+{
+	"nodes": [
+		{
+			"id": "c8a751327cbd4ee9",
+			"type": "text",
+			"text": "# 对数函数的概念",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "84f6965912e1e1ff",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "957e13ebe83b3587",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/对数函数的概念练习|对数函数的概念练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1304aa8722c69b3d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对数函数的概念|知识点-对数函数的概念]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "69586c338d360830",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-对数函数研究视角引入|情境引入-对数函数研究视角引入]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "77708f94310f786b",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-碳14含量与死亡时间的逆向函数关系|思考-碳14含量与死亡时间的逆向函数关系]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "430d5597acfea9d5",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000307|Q070000000307]]",
+			"x": 845,
+			"y": 145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7309b57d7474fdb4",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000308|Q070000000308]]",
+			"x": 845,
+			"y": 255,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3e7cf6041c49c2c9",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-对数函数的概念|重点-对数函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数函数的概念.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H1dd990a1c37238"
+		},
+		{
+			"id": "230cfaead467d513",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-对数函数|概念-对数函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-对数函数.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ce587150cb93f6a"
+		},
+		{
+			"id": "be2e94c8275b8ac2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-对数函数解析式|公式-对数函数解析式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数函数解析式.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cc2c772e2fe92ee"
+		}
+	],
+	"edges": [
+		{
+			"id": "3f78fcb81e3087c4",
+			"fromNode": "69586c338d360830",
+			"fromSide": "right",
+			"toNode": "1304aa8722c69b3d",
+			"toSide": "left"
+		},
+		{
+			"id": "c35e5e9b9933b2d1",
+			"fromNode": "77708f94310f786b",
+			"fromSide": "right",
+			"toNode": "1304aa8722c69b3d",
+			"toSide": "left"
+		},
+		{
+			"id": "ca52fe05a40b8940",
+			"fromNode": "1304aa8722c69b3d",
+			"fromSide": "right",
+			"toNode": "430d5597acfea9d5",
+			"toSide": "left"
+		},
+		{
+			"id": "f8f93116e110f30e",
+			"fromNode": "1304aa8722c69b3d",
+			"fromSide": "right",
+			"toNode": "7309b57d7474fdb4",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.4.1",
+		"source_id": "rja-required-1"
+	}
+}

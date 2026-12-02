@@ -1,0 +1,229 @@
+{
+	"nodes": [
+		{
+			"id": "5cfee588fdedd9d7",
+			"type": "text",
+			"text": "# 函数的表示法",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "affbe42db28a7587",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "225f3406acd54f64",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的表示法练习|函数的表示法练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "64ed1ec8186c5252",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数的三种表示法|知识点-函数的三种表示法]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3446c173c784db0a",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000159|Q070000000159]]",
+			"x": 845,
+			"y": 35,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a0b872e63b16b0c6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-判断图形是否为函数图象的依据|问题-判断图形是否为函数图象的依据]]",
+			"x": 845,
+			"y": 145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3eb1dab90ebe428a",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-比较函数三种表示法的特点与解析法的局限|思考-比较函数三种表示法的特点与解析法的局限]]",
+			"x": 845,
+			"y": 255,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "deb5d426edc660eb",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000160|Q070000000160]]",
+			"x": 845,
+			"y": 365,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8f399a2d4b3cf8d9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-分段函数|知识点-分段函数]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d09e467a2766a721",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000161|Q070000000161]]",
+			"x": 845,
+			"y": 443,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8056d7ec5385b39f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-探索求最大值函数解析式的其他方法|思考-探索求最大值函数解析式的其他方法]]",
+			"x": 845,
+			"y": 553,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b7e7ae492132c085",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000165|Q070000000165]]",
+			"x": 845,
+			"y": 663,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0cdb67b20392ee57",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000166|Q070000000166]]",
+			"x": 845,
+			"y": 773,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7aea964e6cad4c9c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数的三种表示法|重点-函数的三种表示法]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的三种表示法.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H60e9a4965ea335"
+		},
+		{
+			"id": "41177bb51c9a4138",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的三种表示法（解析法、列表法、图象法）|概念-函数的三种表示法（解析法、列表法、图象法）]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的三种表示法（解析法、列表法、图象法）.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C887a4e720df0dd"
+		},
+		{
+			"id": "44ae151129bcf7f0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-分段函数|重点-分段函数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-分段函数.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H452660a1cd6ce9"
+		},
+		{
+			"id": "a7a31e4d3e7b1bb6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-分段函数|概念-分段函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-分段函数.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cdb1e01843f23e4"
+		}
+	],
+	"edges": [
+		{
+			"id": "ce2d63053ad8a650",
+			"fromNode": "64ed1ec8186c5252",
+			"fromSide": "right",
+			"toNode": "3446c173c784db0a",
+			"toSide": "left"
+		},
+		{
+			"id": "2b2425971c38f9b6",
+			"fromNode": "64ed1ec8186c5252",
+			"fromSide": "right",
+			"toNode": "a0b872e63b16b0c6",
+			"toSide": "left"
+		},
+		{
+			"id": "bbce83412013ce9a",
+			"fromNode": "64ed1ec8186c5252",
+			"fromSide": "right",
+			"toNode": "3eb1dab90ebe428a",
+			"toSide": "left"
+		},
+		{
+			"id": "2e8f9aac729388ba",
+			"fromNode": "64ed1ec8186c5252",
+			"fromSide": "right",
+			"toNode": "deb5d426edc660eb",
+			"toSide": "left"
+		},
+		{
+			"id": "e5eb2bd908b88e05",
+			"fromNode": "8f399a2d4b3cf8d9",
+			"fromSide": "right",
+			"toNode": "d09e467a2766a721",
+			"toSide": "left"
+		},
+		{
+			"id": "76ad3dc976dafb2e",
+			"fromNode": "8f399a2d4b3cf8d9",
+			"fromSide": "right",
+			"toNode": "8056d7ec5385b39f",
+			"toSide": "left"
+		},
+		{
+			"id": "ddf833846b32ca4f",
+			"fromNode": "8f399a2d4b3cf8d9",
+			"fromSide": "right",
+			"toNode": "b7e7ae492132c085",
+			"toSide": "left"
+		},
+		{
+			"id": "1d602eca0661fa70",
+			"fromNode": "8f399a2d4b3cf8d9",
+			"fromSide": "right",
+			"toNode": "0cdb67b20392ee57",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.1.3",
+		"source_id": "rja-required-1"
+	}
+}

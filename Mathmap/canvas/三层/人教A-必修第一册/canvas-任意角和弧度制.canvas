@@ -1,0 +1,482 @@
+{
+	"nodes": [
+		{
+			"id": "93fdff6b2856ea89",
+			"type": "text",
+			"text": "# 5.1 任意角和弧度制\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "7dd0b271eed191a8",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c982c3f89a2cac8c",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.1|习题5.1]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "79cbaa03b6b58269",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E4%B8%8E%E8%A7%92%E7%9A%84%E8%8C%83%E5%9B%B4%E6%8E%A8%E5%B9%BF.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "2ac3d5d8cab3e276",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-任意角的概念|知识点-任意角的概念]]",
+			"mathmap_file": "Mathmap/知识点/知识点-任意角的概念.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K2a660e54adddd9"
+		},
+		{
+			"id": "8694fba154481606",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-任意角的加法与减法|知识点-任意角的加法与减法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-任意角的加法与减法.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K9067de25960148"
+		},
+		{
+			"id": "23f15b193dd6bdd8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-象限角与轴线角|知识点-象限角与轴线角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-象限角与轴线角.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K35210e9f1fa13c"
+		},
+		{
+			"id": "8ffcbf22e52f4567",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-终边相同的角|知识点-终边相同的角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-终边相同的角.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kde8c851e26c583"
+		},
+		{
+			"id": "a9a1dabfd272bdcf",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-角度制与弧长半径比值|知识点-角度制与弧长半径比值]]",
+			"mathmap_file": "Mathmap/知识点/知识点-角度制与弧长半径比值.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kf174f4e129bd47"
+		},
+		{
+			"id": "4fe4101ce1e4a6d4",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-弧度制与1弧度的角|知识点-弧度制与1弧度的角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-弧度制与1弧度的角.md",
+			"x": 1960,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kf01c50e8a42f05"
+		},
+		{
+			"id": "d05597a15e7503b6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-角度与弧度的换算|知识点-角度与弧度的换算]]",
+			"mathmap_file": "Mathmap/知识点/知识点-角度与弧度的换算.md",
+			"x": 2300,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kce9a700d643cc1"
+		},
+		{
+			"id": "e62c389471229c10",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-弧度制下角与实数的一一对应及扇形公式|知识点-弧度制下角与实数的一一对应及扇形公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-弧度制下角与实数的一一对应及扇形公式.md",
+			"x": 2640,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K8511cdbe6669b4"
+		},
+		{
+			"id": "91fa80dde844935f",
+			"type": "text",
+			"text": "[课时详图：5.1.1 任意角](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "1101d6179d21454a",
+			"type": "text",
+			"text": "[课时详图：5.1.2 弧度制](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "84c8f33430096d0a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-任意角的概念|重点-任意角的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-任意角的概念.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H2a660e54adddd9"
+		},
+		{
+			"id": "03280372f20e2fe6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-任意角|概念-任意角]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-任意角.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C42f88b65b35e47"
+		},
+		{
+			"id": "f3f9bf230a795f0e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-相等的角|概念-相等的角]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-相等的角.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C655efc8ba155a3"
+		},
+		{
+			"id": "4cc198c267af86d3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-任意角的加法与减法|重点-任意角的加法与减法]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-任意角的加法与减法.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H9067de25960148"
+		},
+		{
+			"id": "fbc3a6cb27e65203",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-相反角|概念-相反角]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-相反角.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ce0c2cd8ac7913c"
+		},
+		{
+			"id": "12b2f24f7ecde4bc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-任意角的减法公式|公式-任意角的减法公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-任意角的减法公式.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C5e3c0a2cdfbfc7"
+		},
+		{
+			"id": "de120587c194efdc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-象限角与轴线角|重点-象限角与轴线角]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-象限角与轴线角.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H35210e9f1fa13c"
+		},
+		{
+			"id": "0d6b94bdb518d9eb",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-象限角与轴线角|概念-象限角与轴线角]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-象限角与轴线角.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cfaecbb0e6b139c"
+		},
+		{
+			"id": "eb6368c00efa7aa8",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-终边相同的角|重点-终边相同的角]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-终边相同的角.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hde8c851e26c583"
+		},
+		{
+			"id": "b10630bce8a77621",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-终边相同的角|概念-终边相同的角]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-终边相同的角.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C639db56c3819dc"
+		},
+		{
+			"id": "e78952e3d84cc55d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-终边相同的角的集合表示|公式-终边相同的角的集合表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-终边相同的角的集合表示.md",
+			"x": 1280,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C76a6ca937bb02a"
+		},
+		{
+			"id": "01c1b83b0e7b2b9e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-角度制与弧长半径比值|重点-角度制与弧长半径比值]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-角度制与弧长半径比值.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hf174f4e129bd47"
+		},
+		{
+			"id": "34e25324b1e92dd4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-角度制|概念-角度制]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-角度制.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C4385edb91ae8ce"
+		},
+		{
+			"id": "bc1f6030f2523fc8",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-角度制下弧长与半径之比公式|公式-角度制下弧长与半径之比公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-角度制下弧长与半径之比公式.md",
+			"x": 1620,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C3e3108c4803b32"
+		},
+		{
+			"id": "94e0815ae91d85e5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-弧度制与1弧度的角|重点-弧度制与1弧度的角]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-弧度制与1弧度的角.md",
+			"x": 1960,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hf01c50e8a42f05"
+		},
+		{
+			"id": "c6fbcf0e1e507c4f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-1弧度的角与弧度制|概念-1弧度的角与弧度制]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-1弧度的角与弧度制.md",
+			"x": 1960,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cb9f25480101d0e"
+		},
+		{
+			"id": "aa68545e3787e997",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-单位圆|概念-单位圆]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-单位圆.md",
+			"x": 1960,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cf93392ee2d1839"
+		},
+		{
+			"id": "1817f3d09f07a76f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-弧度数定义式|公式-弧度数定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-弧度数定义式.md",
+			"x": 1960,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C4d0e21e603de5d"
+		},
+		{
+			"id": "94a645d48464b21e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-角度与弧度的换算|重点-角度与弧度的换算]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-角度与弧度的换算.md",
+			"x": 2300,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hce9a700d643cc1"
+		},
+		{
+			"id": "5b7b757e74a9a1d6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-角度与弧度换算公式|公式-角度与弧度换算公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-角度与弧度换算公式.md",
+			"x": 2300,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cc4ec31bb6f327d"
+		},
+		{
+			"id": "0ba48da5a14fd702",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-弧度制下角与实数的一一对应及扇形公式|重点-弧度制下角与实数的一一对应及扇形公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-弧度制下角与实数的一一对应及扇形公式.md",
+			"x": 2640,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H8511cdbe6669b4"
+		},
+		{
+			"id": "5cf365a6b01d0d7e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-角的集合与实数集的一一对应关系|概念-角的集合与实数集的一一对应关系]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-角的集合与实数集的一一对应关系.md",
+			"x": 2640,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cda1aacb8f9c446"
+		},
+		{
+			"id": "2f7ee0e11a89aa2d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-特殊角的度数与弧度数对应表|公式-特殊角的度数与弧度数对应表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-特殊角的度数与弧度数对应表.md",
+			"x": 2640,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cdc7c721d1c0b01"
+		},
+		{
+			"id": "9981a7e5c4e8d8e4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-扇形的弧长与面积公式|公式-扇形的弧长与面积公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-扇形的弧长与面积公式.md",
+			"x": 2640,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C0fb4f8ed37b7ef"
+		}
+	],
+	"edges": [
+		{
+			"id": "00e893777fe4ee51",
+			"fromNode": "79cbaa03b6b58269",
+			"fromSide": "right",
+			"toNode": "2ac3d5d8cab3e276",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "adffd6b1e83ec2ee",
+			"fromNode": "2ac3d5d8cab3e276",
+			"fromSide": "right",
+			"toNode": "8694fba154481606",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "5fdaf4982c5ef2e3",
+			"fromNode": "2ac3d5d8cab3e276",
+			"fromSide": "right",
+			"toNode": "23f15b193dd6bdd8",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "9993866728bcb72e",
+			"fromNode": "23f15b193dd6bdd8",
+			"fromSide": "right",
+			"toNode": "8ffcbf22e52f4567",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "aaf984ff4ac66b1f",
+			"fromNode": "2ac3d5d8cab3e276",
+			"fromSide": "right",
+			"toNode": "4fe4101ce1e4a6d4",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "972226d6b2c920a5",
+			"fromNode": "a9a1dabfd272bdcf",
+			"fromSide": "right",
+			"toNode": "4fe4101ce1e4a6d4",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "050bfa7dab9ccc5a",
+			"fromNode": "4fe4101ce1e4a6d4",
+			"fromSide": "right",
+			"toNode": "d05597a15e7503b6",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "3c0799be644872ac",
+			"fromNode": "d05597a15e7503b6",
+			"fromSide": "right",
+			"toNode": "e62c389471229c10",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.1 任意角和弧度制",
+		"source_id": "rja-required-1"
+	}
+}

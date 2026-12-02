@@ -1,0 +1,358 @@
+{
+	"nodes": [
+		{
+			"id": "004fbbdd726b54cd",
+			"type": "text",
+			"text": "# 1.5 全称量词与存在量词\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "fafa056e6a7c9e36",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1fc2eae1f97584fa",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.5|习题1.5]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "3e5921ca1ce39966",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%80%9D%E8%80%83-%E7%94%A8%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E9%99%90%E5%AE%9A%E5%8F%98%E9%87%8F%E6%9E%84%E9%80%A0%E5%91%BD%E9%A2%98.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "1f1dac6f180d2d4b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-量词的概念与作用|知识点-量词的概念与作用]]",
+			"mathmap_file": "Mathmap/知识点/知识点-量词的概念与作用.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K4c50894dcfcfe1"
+		},
+		{
+			"id": "fe0c09ee2143b769",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全称量词与全称量词命题|知识点-全称量词与全称量词命题]]",
+			"mathmap_file": "Mathmap/知识点/知识点-全称量词与全称量词命题.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kaae1a6acf89946"
+		},
+		{
+			"id": "3b86932eb19e1971",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-存在量词与存在量词命题|知识点-存在量词与存在量词命题]]",
+			"mathmap_file": "Mathmap/知识点/知识点-存在量词与存在量词命题.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K1b83ed03e7bec5"
+		},
+		{
+			"id": "fe35724ce5ae264f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-命题的否定及其真假关系|知识点-命题的否定及其真假关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-命题的否定及其真假关系.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K62deb4f11088e6"
+		},
+		{
+			"id": "7a79c95434607565",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]",
+			"mathmap_file": "Mathmap/知识点/知识点-全称量词命题的否定.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K65521e7db5780d"
+		},
+		{
+			"id": "13584190fa44dcc8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]",
+			"mathmap_file": "Mathmap/知识点/知识点-存在量词命题的否定.md",
+			"x": 1960,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Ka81b0b84638046"
+		},
+		{
+			"id": "8453daec38f2a5c2",
+			"type": "text",
+			"text": "[课时详图：全称量词与存在量词](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "a9056c5b81816783",
+			"type": "text",
+			"text": "[课时详图：全称量词命题和存在量词命题的否定](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E5%91%BD%E9%A2%98%E5%92%8C%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D%E5%91%BD%E9%A2%98%E7%9A%84%E5%90%A6%E5%AE%9A.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "222a77517e921301",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-量词的概念与作用|重点-量词的概念与作用]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-量词的概念与作用.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H4c50894dcfcfe1"
+		},
+		{
+			"id": "f361a5520f5592c4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-量词|概念-量词]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-量词.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C0eda0ef9638c14"
+		},
+		{
+			"id": "65459c743232e34b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-全称量词与全称量词命题|重点-全称量词与全称量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-全称量词与全称量词命题.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Haae1a6acf89946"
+		},
+		{
+			"id": "f26b33a616807217",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-全称量词与全称量词命题|概念-全称量词与全称量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-全称量词与全称量词命题.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cba4ed5ac08608e"
+		},
+		{
+			"id": "4c5fc0af0680dd3d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-全称量词命题的符号表示|公式-全称量词命题的符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-全称量词命题的符号表示.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cb0f424ddc5c7f5"
+		},
+		{
+			"id": "17e436e9fcc822cf",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-存在量词与存在量词命题|重点-存在量词与存在量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-存在量词与存在量词命题.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H1b83ed03e7bec5"
+		},
+		{
+			"id": "b81e793d829f1fd3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-存在量词与存在量词命题|概念-存在量词与存在量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-存在量词与存在量词命题.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C3f6ad89d3aa602"
+		},
+		{
+			"id": "172ec79215d1e45b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-存在量词命题的符号表示|公式-存在量词命题的符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-存在量词命题的符号表示.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C433888aadb85b9"
+		},
+		{
+			"id": "57841a80bc889d1c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-命题的否定及其真假关系|重点-命题的否定及其真假关系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-命题的否定及其真假关系.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H62deb4f11088e6"
+		},
+		{
+			"id": "4a1fe1157e75f457",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-命题的否定|概念-命题的否定]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题的否定.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd27afa7ff1e6ac"
+		},
+		{
+			"id": "3aa6ed08e977ba04",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-全称量词命题的否定|重点-全称量词命题的否定]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-全称量词命题的否定.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H65521e7db5780d"
+		},
+		{
+			"id": "71f62d3235df805b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-全称量词命题的否定公式|公式-全称量词命题的否定公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-全称量词命题的否定公式.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C5457515bc84be6"
+		},
+		{
+			"id": "55f78c3a9c0e9905",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-存在量词命题的否定|重点-存在量词命题的否定]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-存在量词命题的否定.md",
+			"x": 1960,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ha81b0b84638046"
+		},
+		{
+			"id": "e9e10795cdd12752",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-存在量词命题的否定公式|公式-存在量词命题的否定公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-存在量词命题的否定公式.md",
+			"x": 1960,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Caffd1f544b7ab8"
+		}
+	],
+	"edges": [
+		{
+			"id": "a59b66a9833555de",
+			"fromNode": "3e5921ca1ce39966",
+			"fromSide": "bottom",
+			"toNode": "fe0c09ee2143b769",
+			"toSide": "bottom",
+			"label": "引出"
+		},
+		{
+			"id": "7f0f7603475b7178",
+			"fromNode": "1f1dac6f180d2d4b",
+			"fromSide": "right",
+			"toNode": "fe0c09ee2143b769",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "3bcb16afe536593f",
+			"fromNode": "fe0c09ee2143b769",
+			"fromSide": "right",
+			"toNode": "3b86932eb19e1971",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "2a5f9ba556792917",
+			"fromNode": "fe35724ce5ae264f",
+			"fromSide": "right",
+			"toNode": "7a79c95434607565",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "f1a60c7daec61db0",
+			"fromNode": "fe0c09ee2143b769",
+			"fromSide": "right",
+			"toNode": "7a79c95434607565",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "ac300fb837e53ec6",
+			"fromNode": "3b86932eb19e1971",
+			"fromSide": "right",
+			"toNode": "7a79c95434607565",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "db815decd4d7759b",
+			"fromNode": "fe35724ce5ae264f",
+			"fromSide": "right",
+			"toNode": "13584190fa44dcc8",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "1ce7a1fb292dfff7",
+			"fromNode": "3b86932eb19e1971",
+			"fromSide": "right",
+			"toNode": "13584190fa44dcc8",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "6a28573b482acb24",
+			"fromNode": "fe0c09ee2143b769",
+			"fromSide": "right",
+			"toNode": "13584190fa44dcc8",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.5 全称量词与存在量词",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,181 @@
+{
+	"nodes": [
+		{
+			"id": "5d797ba65f93982c",
+			"type": "text",
+			"text": "# 4.2.2 指数函数的图象和性质",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "16557a32178cc070",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "8d34d49b6ec019d2",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/4.2.2 指数函数的图象和性质练习|4.2.2 指数函数的图象和性质练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4649fe0cf93a6ef3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-底数互为倒数的指数函数图象对称性|知识点-底数互为倒数的指数函数图象对称性]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b4b6e47ace1c91a1",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-描点法画指数函数y=2^x的图象|情境引入-描点法画指数函数y=2^x的图象]]",
+			"x": -36,
+			"y": 155,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "db4895dd7139f274",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-底数互为倒数的指数函数图象关系|探究-底数互为倒数的指数函数图象关系]]",
+			"x": -36,
+			"y": 245,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b48a87d1faab0509",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数函数的图象和性质|知识点-指数函数的图象和性质]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ab38f4a30125124c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-归纳一般指数函数的图象与性质|探究-归纳一般指数函数的图象与性质]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d788b9687a854e4d",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000271|Q070000000271]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9e2c5d6c3b26f00a",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000272|Q070000000272]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5dd499863430d1fb",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-底数互为倒数的指数函数图象对称性|重点-底数互为倒数的指数函数图象对称性]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-底数互为倒数的指数函数图象对称性.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H6f7fbb29de869e"
+		},
+		{
+			"id": "c989569b1dfe22de",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-底数互为倒数的指数函数图象对称关系|公式-底数互为倒数的指数函数图象对称关系]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-底数互为倒数的指数函数图象对称关系.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C08eb8f21f1d357"
+		},
+		{
+			"id": "8350bb95dd13e8ef",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数函数的图象和性质|重点-指数函数的图象和性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数函数的图象和性质.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hb85a0080dad142"
+		},
+		{
+			"id": "fae2f3e3505a16f0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数函数的图象与性质对照|公式-指数函数的图象与性质对照]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数函数的图象与性质对照.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2108f3e74491ab"
+		}
+	],
+	"edges": [
+		{
+			"id": "47a826c537ecb51c",
+			"fromNode": "b4b6e47ace1c91a1",
+			"fromSide": "right",
+			"toNode": "4649fe0cf93a6ef3",
+			"toSide": "left"
+		},
+		{
+			"id": "e90bf14ea53f3b41",
+			"fromNode": "db4895dd7139f274",
+			"fromSide": "right",
+			"toNode": "4649fe0cf93a6ef3",
+			"toSide": "left"
+		},
+		{
+			"id": "ed5be02a8211c743",
+			"fromNode": "ab38f4a30125124c",
+			"fromSide": "right",
+			"toNode": "b48a87d1faab0509",
+			"toSide": "left"
+		},
+		{
+			"id": "6df3ddac1f135c4f",
+			"fromNode": "b48a87d1faab0509",
+			"fromSide": "right",
+			"toNode": "d788b9687a854e4d",
+			"toSide": "left"
+		},
+		{
+			"id": "f3a08758c094b02c",
+			"fromNode": "b48a87d1faab0509",
+			"fromSide": "right",
+			"toNode": "9e2c5d6c3b26f00a",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.2.2",
+		"source_id": "rja-required-1"
+	}
+}

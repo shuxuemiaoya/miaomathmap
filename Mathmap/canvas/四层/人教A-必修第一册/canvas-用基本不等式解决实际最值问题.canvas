@@ -1,0 +1,102 @@
+{
+	"nodes": [
+		{
+			"id": "ca19fb8e5695a611",
+			"type": "text",
+			"text": "# 用基本不等式解决实际最值问题",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c6d4fc3703d824ca",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3917ce3de0d09212",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第二章 一元二次函数、方程和不等式/用基本不等式解决实际最值问题练习|用基本不等式解决实际最值问题练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3a5dffa8f74bf45f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用基本不等式解决实际最值问题|知识点-用基本不等式解决实际最值问题]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "15ba20fa8c07388a",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000110|Q070000000110]]",
+			"x": 845,
+			"y": 145,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "86b27e770da47803",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000111|Q070000000111]]",
+			"x": 845,
+			"y": 255,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ff7f06c823998f2b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用基本不等式解决实际最值问题|重点-用基本不等式解决实际最值问题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用基本不等式解决实际最值问题.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H1cad5332ea922d"
+		},
+		{
+			"id": "97e316f363c4266f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式最值定理（积定和最小、和定积最大）|公式-基本不等式最值定理（积定和最小、和定积最大）]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式最值定理（积定和最小、和定积最大）.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cadee2ebfda120b"
+		}
+	],
+	"edges": [
+		{
+			"id": "644698aa6062febd",
+			"fromNode": "3a5dffa8f74bf45f",
+			"fromSide": "right",
+			"toNode": "15ba20fa8c07388a",
+			"toSide": "left"
+		},
+		{
+			"id": "f96ed0266768c8b7",
+			"fromNode": "3a5dffa8f74bf45f",
+			"fromSide": "right",
+			"toNode": "86b27e770da47803",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-2.2.2",
+		"source_id": "rja-required-1"
+	}
+}

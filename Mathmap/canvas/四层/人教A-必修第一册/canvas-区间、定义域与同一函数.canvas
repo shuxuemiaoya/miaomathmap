@@ -1,0 +1,160 @@
+{
+	"nodes": [
+		{
+			"id": "e57580ed72385e5f",
+			"type": "text",
+			"text": "# 区间、定义域与同一函数",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "fc6fd87c498634ec",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3f99272a360c443f",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/区间、定义域与同一函数练习|区间、定义域与同一函数练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ce96bb8618218f61",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-区间的概念与数轴表示|知识点-区间的概念与数轴表示]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1778097cce60d8c1",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000154|Q070000000154]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9c818c3900b9fcce",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数的构成要素与同一函数|知识点-函数的构成要素与同一函数]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d3c00bb44fb1ee63",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000155|Q070000000155]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7da4535bbde7db59",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-比较初中与高中函数定义的新认识|思考-比较初中与高中函数定义的新认识]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "214ca388c16261fb",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-区间的概念与数轴表示|重点-区间的概念与数轴表示]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-区间的概念与数轴表示.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H447bb92dc5313d"
+		},
+		{
+			"id": "2c930427f7fc0883",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-区间与区间端点|概念-区间与区间端点]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-区间与区间端点.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C1b7936a330f4d6"
+		},
+		{
+			"id": "4b9836602a22e7e4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-区间表示法对照表|公式-区间表示法对照表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-区间表示法对照表.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0112fcaaa15964"
+		},
+		{
+			"id": "6cd126c57e96c98d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数的构成要素与同一函数|重点-函数的构成要素与同一函数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的构成要素与同一函数.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H458e7bbb6860fa"
+		},
+		{
+			"id": "07ea9b62614939e8",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的构成要素与同一函数|概念-函数的构成要素与同一函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的构成要素与同一函数.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C8f830ec485595f"
+		}
+	],
+	"edges": [
+		{
+			"id": "4d1d342c41090cb4",
+			"fromNode": "ce96bb8618218f61",
+			"fromSide": "right",
+			"toNode": "1778097cce60d8c1",
+			"toSide": "left"
+		},
+		{
+			"id": "40cbbf02c3e9d777",
+			"fromNode": "9c818c3900b9fcce",
+			"fromSide": "right",
+			"toNode": "d3c00bb44fb1ee63",
+			"toSide": "left"
+		},
+		{
+			"id": "c8c138a438f3f1de",
+			"fromNode": "9c818c3900b9fcce",
+			"fromSide": "right",
+			"toNode": "7da4535bbde7db59",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.1.2",
+		"source_id": "rja-required-1"
+	}
+}

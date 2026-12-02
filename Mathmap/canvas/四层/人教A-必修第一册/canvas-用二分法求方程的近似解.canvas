@@ -1,0 +1,197 @@
+{
+	"nodes": [
+		{
+			"id": "5c4d82bf9e024bed",
+			"type": "text",
+			"text": "# 用二分法求方程的近似解",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "3263af5bb555c1ee",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "519fbebd710687a0",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/用二分法求方程的近似解练习|用二分法求方程的近似解练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b9fb9d15e3ea60fa",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二分法的思想与概念|知识点-二分法的思想与概念]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "65deefd72b17bb1e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-如何求函数在给定区间内的零点|问题-如何求函数在给定区间内的零点]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f1bb1a423b221213",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度|知识点-用二分法求方程近似解的一般步骤与精确度]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dc656963e4468e81",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000337|Q070000000337]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6838ad525f44d794",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二分法求方程近似解的程序框图与算法实现|知识点-二分法求方程近似解的程序框图与算法实现]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "23b72b6c8283953e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-二分法的思想与概念|重点-二分法的思想与概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-二分法的思想与概念.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H1c23041b430720"
+		},
+		{
+			"id": "0b8a6062429b9d83",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-区间的中点|概念-区间的中点]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-区间的中点.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C09d7e89cc2cd5b"
+		},
+		{
+			"id": "e2f0df7f42f5231a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-区间中点公式|公式-区间中点公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-区间中点公式.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd85a2de3ddde3f"
+		},
+		{
+			"id": "13086985f602a772",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-二分法|概念-二分法]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-二分法.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5c4af8c8ab53d9"
+		},
+		{
+			"id": "d674cee8e45dd3b5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-用二分法求方程近似解的一般步骤与精确度|重点-用二分法求方程近似解的一般步骤与精确度]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-用二分法求方程近似解的一般步骤与精确度.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H003ee740535f66"
+		},
+		{
+			"id": "9dc9631b506d0bd6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-精确度|概念-精确度]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-精确度.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0271c6692b5ad2"
+		},
+		{
+			"id": "a76083efa57c9caa",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-二分法区间判别与精确度终止条件|公式-二分法区间判别与精确度终止条件]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-二分法区间判别与精确度终止条件.md",
+			"x": 450,
+			"y": 986,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd705f14fb9166a"
+		},
+		{
+			"id": "796338cb34937f3e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-二分法求方程近似解的程序框图与算法实现|重点-二分法求方程近似解的程序框图与算法实现]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-二分法求方程近似解的程序框图与算法实现.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H0a1fd794bfec07"
+		},
+		{
+			"id": "3e7213cb0afb1293",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-二分法算法程序框图|概念-二分法算法程序框图]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-二分法算法程序框图.md",
+			"x": 450,
+			"y": 1172,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cfab7673e19a78b"
+		}
+	],
+	"edges": [
+		{
+			"id": "f2f5d0f4ac310ec3",
+			"fromNode": "65deefd72b17bb1e",
+			"fromSide": "right",
+			"toNode": "b9fb9d15e3ea60fa",
+			"toSide": "left"
+		},
+		{
+			"id": "978d131dc18bc5ee",
+			"fromNode": "f1bb1a423b221213",
+			"fromSide": "right",
+			"toNode": "dc656963e4468e81",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-4.5.2",
+		"source_id": "rja-required-1"
+	}
+}

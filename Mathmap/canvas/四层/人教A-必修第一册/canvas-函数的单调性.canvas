@@ -1,0 +1,235 @@
+{
+	"nodes": [
+		{
+			"id": "22dfbccb312d8272",
+			"type": "text",
+			"text": "# 函数的单调性",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b56dfd7439fc988d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fa2babaf7bdb3103",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的单调性练习|函数的单调性练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4d2aac114ad751d3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二次函数单调性的图象直观与符号刻画|知识点-二次函数单调性的图象直观与符号刻画]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "96a0311e464ef97a",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-观察函数图象引出函数的基本性质|情境引入-观察函数图象引出函数的基本性质]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bd3f007123575e1a",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-用代数推理说明二次函数左右两侧函数值大小关系|问题-用代数推理说明二次函数左右两侧函数值大小关系]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6d062037b41ccdc1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数单调性与单调区间的定义|知识点-函数单调性与单调区间的定义]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "98c97f3ca76a1305",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-观察绝对值函数与开口向下二次函数的单调性|思考-观察绝对值函数与开口向下二次函数的单调性]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fa105660f9b81226",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-辨析函数单调性定义中的任意性与区间局部性|思考-辨析函数单调性定义中的任意性与区间局部性]]",
+			"x": 845,
+			"y": 295,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "984f0828bf9cc13b",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000187|Q070000000187]]",
+			"x": 845,
+			"y": 405,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3e6f327c3c0760ec",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000188|Q070000000188]]",
+			"x": 845,
+			"y": 515,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0d5fef2261ef8153",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000189|Q070000000189]]",
+			"x": 845,
+			"y": 625,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6f25d0f00973aa2d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-二次函数单调性的图象直观与符号刻画|重点-二次函数单调性的图象直观与符号刻画]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-二次函数单调性的图象直观与符号刻画.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hcbc63fe49b52ea"
+		},
+		{
+			"id": "718a5e138ab16530",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）|概念-单调递增与单调递减（增函数与减函数）]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C047fd6a8dbc5cb"
+		},
+		{
+			"id": "231470802d234d89",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数单调性与单调区间的定义|重点-函数单调性与单调区间的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数单调性与单调区间的定义.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ha4d9d8bdc66345"
+		},
+		{
+			"id": "7149651e9c0cf681",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）|概念-单调递增与单调递减（增函数与减函数）]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C047fd6a8dbc5cb"
+		},
+		{
+			"id": "2894fd52b60f9ad6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-增函数与减函数的符号定义式|公式-增函数与减函数的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-增函数与减函数的符号定义式.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C72217621b661ac"
+		},
+		{
+			"id": "28517a887feb2886",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的单调性与单调区间|概念-函数的单调性与单调区间]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的单调性与单调区间.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cdffb40bbd5a13f"
+		}
+	],
+	"edges": [
+		{
+			"id": "a07fb4b96764c592",
+			"fromNode": "96a0311e464ef97a",
+			"fromSide": "right",
+			"toNode": "4d2aac114ad751d3",
+			"toSide": "left"
+		},
+		{
+			"id": "b5a4a20ab72cda9b",
+			"fromNode": "4d2aac114ad751d3",
+			"fromSide": "right",
+			"toNode": "bd3f007123575e1a",
+			"toSide": "left"
+		},
+		{
+			"id": "b0c2dc289cf0e580",
+			"fromNode": "98c97f3ca76a1305",
+			"fromSide": "right",
+			"toNode": "6d062037b41ccdc1",
+			"toSide": "left"
+		},
+		{
+			"id": "d75913ca0c8e77e4",
+			"fromNode": "6d062037b41ccdc1",
+			"fromSide": "right",
+			"toNode": "fa105660f9b81226",
+			"toSide": "left"
+		},
+		{
+			"id": "f5e6ed8aaef7da51",
+			"fromNode": "6d062037b41ccdc1",
+			"fromSide": "right",
+			"toNode": "984f0828bf9cc13b",
+			"toSide": "left"
+		},
+		{
+			"id": "3902013b01f5204c",
+			"fromNode": "6d062037b41ccdc1",
+			"fromSide": "right",
+			"toNode": "3e6f327c3c0760ec",
+			"toSide": "left"
+		},
+		{
+			"id": "c61134e67ed5b392",
+			"fromNode": "6d062037b41ccdc1",
+			"fromSide": "right",
+			"toNode": "0d5fef2261ef8153",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.2.1",
+		"source_id": "rja-required-1"
+	}
+}

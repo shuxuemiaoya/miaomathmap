@@ -1,0 +1,176 @@
+{
+	"nodes": [
+		{
+			"id": "a7595944eac1ec36",
+			"type": "text",
+			"text": "# 幂函数",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5bd2e24960d209dd",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%82%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b1f21d1148f67e9a",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/幂函数练习|幂函数练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2e27e19c8f39842c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-幂函数的概念|知识点-幂函数的概念]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "51f6d48a6ffb6b89",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-由五个具体实例观察幂函数解析式的共同特征|观察-由五个具体实例观察幂函数解析式的共同特征]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f60f33abd5a0232b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-五个典型幂函数的图象与性质|知识点-五个典型幂函数的图象与性质]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d2f3b1948e2179e2",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-结合已有学习经验规划幂函数的研究方法|思考-结合已有学习经验规划幂函数的研究方法]]",
+			"x": -36,
+			"y": 415,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c93e49b62617aec4",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-结合图象与解析式归纳五个典型幂函数的性质对照表|探究-结合图象与解析式归纳五个典型幂函数的性质对照表]]",
+			"x": -36,
+			"y": 505,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a912f0a181c472d7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000216|Q070000000216]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "10f33ae7e61ffdd7",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-幂函数的概念|重点-幂函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-幂函数的概念.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H9b8eab317df7f1"
+		},
+		{
+			"id": "4baa24863cd42328",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-幂函数|概念-幂函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-幂函数.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cd9cec86454f987"
+		},
+		{
+			"id": "d50a761386037598",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-幂函数的一般解析式|公式-幂函数的一般解析式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-幂函数的一般解析式.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C540c83973eb14c"
+		},
+		{
+			"id": "03d017cc325ddf56",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-五个典型幂函数的图象与性质|重点-五个典型幂函数的图象与性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-五个典型幂函数的图象与性质.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H17b3590f9eee62"
+		},
+		{
+			"id": "11b13fbeef3100ec",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-五个典型幂函数的性质对照|公式-五个典型幂函数的性质对照]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-五个典型幂函数的性质对照.md",
+			"x": 450,
+			"y": 764,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C8b8ba4b805a2cd"
+		}
+	],
+	"edges": [
+		{
+			"id": "cc8ade998756252f",
+			"fromNode": "51f6d48a6ffb6b89",
+			"fromSide": "right",
+			"toNode": "2e27e19c8f39842c",
+			"toSide": "left"
+		},
+		{
+			"id": "20781d90ebb05dc4",
+			"fromNode": "d2f3b1948e2179e2",
+			"fromSide": "right",
+			"toNode": "f60f33abd5a0232b",
+			"toSide": "left"
+		},
+		{
+			"id": "05bdf23f5e2b66aa",
+			"fromNode": "c93e49b62617aec4",
+			"fromSide": "right",
+			"toNode": "f60f33abd5a0232b",
+			"toSide": "left"
+		},
+		{
+			"id": "a7a781c311078750",
+			"fromNode": "f60f33abd5a0232b",
+			"fromSide": "right",
+			"toNode": "a912f0a181c472d7",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-3.3.1",
+		"source_id": "rja-required-1"
+	}
+}

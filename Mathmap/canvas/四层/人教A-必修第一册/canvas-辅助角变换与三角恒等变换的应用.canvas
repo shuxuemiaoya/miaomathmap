@@ -1,0 +1,107 @@
+{
+	"nodes": [
+		{
+			"id": "0288fe6c4b8dedd8",
+			"type": "text",
+			"text": "# 辅助角变换与三角恒等变换的应用",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5d8ddbd2ed6d9afa",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "227e5cc54c17a911",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/辅助角变换与三角恒等变换的应用练习|辅助角变换与三角恒等变换的应用练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "69ab2d1b92711842",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000537|Q070000000537]]",
+			"x": 845,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bb01121f4087836f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-说明辅助角提取系数变形步骤的理由|思考-说明辅助角提取系数变形步骤的理由]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "92ec3410eee473f0",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000538|Q070000000538]]",
+			"x": 845,
+			"y": 310,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "46015958fb2469b7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用|知识点-辅助角变换与三角恒等变换的化归应用]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7ca724801c263ebc",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-辅助角变换与三角恒等变换的化归应用|重点-辅助角变换与三角恒等变换的化归应用]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-辅助角变换与三角恒等变换的化归应用.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H7e34994c93c770"
+		},
+		{
+			"id": "6d960ede15b0881f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-辅助角公式|公式-辅助角公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-辅助角公式.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C44a47fd827d1a0"
+		},
+		{
+			"id": "3511dd2d2f81b3e6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-三角恒等变换中的换元与化归思想|概念-三角恒等变换中的换元与化归思想]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角恒等变换中的换元与化归思想.md",
+			"x": 450,
+			"y": 690,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C531075ebcd9fbe"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.5.2-2",
+		"source_id": "rja-required-1"
+	}
+}

@@ -1,0 +1,323 @@
+{
+	"nodes": [
+		{
+			"id": "cb9fbbfc8840311a",
+			"type": "text",
+			"text": "# 4.2 指数函数\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "2c8aeab155818121",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "272b0b30dcd3a81f",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/习题4.2|习题4.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "749cafdde6aa9a5e",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E5%B9%82%E5%87%BD%E6%95%B0%E7%A0%94%E7%A9%B6%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "2a25db624c8fadb3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数增长现象与函数模型|知识点-指数增长现象与函数模型]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数增长现象与函数模型.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K5a4d9dda420da7"
+		},
+		{
+			"id": "0b245c0b80bab999",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数衰减现象与函数模型|知识点-指数衰减现象与函数模型]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数衰减现象与函数模型.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K2f37919a4d699a"
+		},
+		{
+			"id": "136f4984cc35837c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数函数的概念|知识点-指数函数的概念]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数函数的概念.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K2c5a7ba090005c"
+		},
+		{
+			"id": "349cbc0a5f603e07",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数增长模型与指数型函数|知识点-指数增长模型与指数型函数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数增长模型与指数型函数.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K732c640efaa550"
+		},
+		{
+			"id": "2f39bb5af64b1bf8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-底数互为倒数的指数函数图象对称性|知识点-底数互为倒数的指数函数图象对称性]]",
+			"mathmap_file": "Mathmap/知识点/知识点-底数互为倒数的指数函数图象对称性.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K6f7fbb29de869e"
+		},
+		{
+			"id": "3e9ed1065bf56d1e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数函数的图象和性质|知识点-指数函数的图象和性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数函数的图象和性质.md",
+			"x": 1960,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kb85a0080dad142"
+		},
+		{
+			"id": "55800e12468779c5",
+			"type": "text",
+			"text": "[课时详图：4.2.1 指数函数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "72a465d463b74b65",
+			"type": "text",
+			"text": "[课时详图：4.2.2 指数函数的图象和性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E5%92%8C%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "280a5c4bc9060b0a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数增长现象与函数模型|重点-指数增长现象与函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数增长现象与函数模型.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H5a4d9dda420da7"
+		},
+		{
+			"id": "f1f212504ee8eb80",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指数增长|概念-指数增长]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指数增长.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ca4096872c79cab"
+		},
+		{
+			"id": "c1824c877160345c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数衰减现象与函数模型|重点-指数衰减现象与函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数衰减现象与函数模型.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H2f37919a4d699a"
+		},
+		{
+			"id": "ba80d0b1cdabeab5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指数衰减|概念-指数衰减]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指数衰减.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C9ce64fc9e77b8e"
+		},
+		{
+			"id": "c5488d03ee0417df",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数函数的概念|重点-指数函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数函数的概念.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H2c5a7ba090005c"
+		},
+		{
+			"id": "fa4f8607d2669522",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-指数函数|概念-指数函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-指数函数.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cede53b67bd7984"
+		},
+		{
+			"id": "1172eff9cc61ef43",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数函数解析式|公式-指数函数解析式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数函数解析式.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C148d170f0223f1"
+		},
+		{
+			"id": "e7126f283300534a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数增长模型与指数型函数|重点-指数增长模型与指数型函数]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数增长模型与指数型函数.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H732c640efaa550"
+		},
+		{
+			"id": "0af1191e931fac84",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数增长模型与指数型函数公式|公式-指数增长模型与指数型函数公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数增长模型与指数型函数公式.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ca8b3c741e55611"
+		},
+		{
+			"id": "5dd499863430d1fb",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-底数互为倒数的指数函数图象对称性|重点-底数互为倒数的指数函数图象对称性]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-底数互为倒数的指数函数图象对称性.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H6f7fbb29de869e"
+		},
+		{
+			"id": "c989569b1dfe22de",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-底数互为倒数的指数函数图象对称关系|公式-底数互为倒数的指数函数图象对称关系]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-底数互为倒数的指数函数图象对称关系.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C08eb8f21f1d357"
+		},
+		{
+			"id": "8350bb95dd13e8ef",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-指数函数的图象和性质|重点-指数函数的图象和性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数函数的图象和性质.md",
+			"x": 1960,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hb85a0080dad142"
+		},
+		{
+			"id": "fae2f3e3505a16f0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-指数函数的图象与性质对照|公式-指数函数的图象与性质对照]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数函数的图象与性质对照.md",
+			"x": 1960,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C2108f3e74491ab"
+		}
+	],
+	"edges": [
+		{
+			"id": "1a520432f659a405",
+			"fromNode": "749cafdde6aa9a5e",
+			"fromSide": "right",
+			"toNode": "2a25db624c8fadb3",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "65c5cb4d7536d49c",
+			"fromNode": "2a25db624c8fadb3",
+			"fromSide": "right",
+			"toNode": "136f4984cc35837c",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "db7d24b0e333ce96",
+			"fromNode": "0b245c0b80bab999",
+			"fromSide": "right",
+			"toNode": "136f4984cc35837c",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "16105a18d9f6981e",
+			"fromNode": "136f4984cc35837c",
+			"fromSide": "right",
+			"toNode": "349cbc0a5f603e07",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "0a151a5ed2d1a5e7",
+			"fromNode": "136f4984cc35837c",
+			"fromSide": "right",
+			"toNode": "2f39bb5af64b1bf8",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "2679df08f7937883",
+			"fromNode": "2f39bb5af64b1bf8",
+			"fromSide": "right",
+			"toNode": "3e9ed1065bf56d1e",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.2 指数函数",
+		"source_id": "rja-required-1"
+	}
+}

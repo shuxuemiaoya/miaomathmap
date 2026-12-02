@@ -1,0 +1,172 @@
+{
+	"nodes": [
+		{
+			"id": "550c7aa669a41dc8",
+			"type": "text",
+			"text": "# 集合的含义与常用数集",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c8b8c4162a93bd4d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e7cd66a1b7cb57fc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "706eeade28b6c1ff",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-从具体实例认识集合与元素|情境引入-从具体实例认识集合与元素]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "33e80843cc25440a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6e1ea8698eb4f00b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "613dc9ab90502c97",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-元素与集合的含义及元素特征|重点-元素与集合的含义及元素特征]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-元素与集合的含义及元素特征.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H95e5805cae7708"
+		},
+		{
+			"id": "4914c38e0f6051e1",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-元素与集合|概念-元素与集合]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-元素与集合.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cf288e5a48b6ffe"
+		},
+		{
+			"id": "59ac6cecb7a5a89e",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-集合元素的确定性与互异性|概念-集合元素的确定性与互异性]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-集合元素的确定性与互异性.md",
+			"x": 450,
+			"y": 578,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cbbe777d12101c3"
+		},
+		{
+			"id": "4092b54022d5fc26",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-集合相等|概念-集合相等]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-集合相等.md",
+			"x": 450,
+			"y": 652,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C6706935775580b"
+		},
+		{
+			"id": "98017e22501eba7a",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-元素与集合的属于关系|重点-元素与集合的属于关系]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-元素与集合的属于关系.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hf6067c4c65f7e8"
+		},
+		{
+			"id": "67a71305511ad01c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-属于与不属于|概念-属于与不属于]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-属于与不属于.md",
+			"x": 450,
+			"y": 912,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C17e942a6322d94"
+		},
+		{
+			"id": "cf463356b1b40718",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-元素与集合的属于关系符号表示|公式-元素与集合的属于关系符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-元素与集合的属于关系符号表示.md",
+			"x": 450,
+			"y": 986,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5ae95e4bb47662"
+		},
+		{
+			"id": "fc3ff63c3139b091",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-常用数集及其记法|重点-常用数集及其记法]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-常用数集及其记法.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H045cea16a58229"
+		},
+		{
+			"id": "ae71c3bafbbabf72",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-常用数集及其记法|公式-常用数集及其记法]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-常用数集及其记法.md",
+			"x": 450,
+			"y": 1172,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C2e3ec8a8b56e2a"
+		}
+	],
+	"edges": [
+		{
+			"id": "972c08d7a1a06063",
+			"fromNode": "706eeade28b6c1ff",
+			"fromSide": "right",
+			"toNode": "e7cd66a1b7cb57fc",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.1.1",
+		"source_id": "rja-required-1"
+	}
+}

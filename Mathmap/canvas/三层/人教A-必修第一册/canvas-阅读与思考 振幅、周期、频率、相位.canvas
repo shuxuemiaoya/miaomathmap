@@ -1,0 +1,82 @@
+{
+	"nodes": [
+		{
+			"id": "ae2960ba1d10d38b",
+			"type": "text",
+			"text": "# 阅读与思考 振幅、周期、频率、相位",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "23c1a8b66a1be8bb",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6f8f9778a9ad0c14",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-人体周期运动与声音中的正弦函数模型|知识点-人体周期运动与声音中的正弦函数模型]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "62c47d7478a6da6b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-人体周期运动与声音中的正弦函数模型|重点-人体周期运动与声音中的正弦函数模型]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-人体周期运动与声音中的正弦函数模型.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H35ae54360857a3"
+		},
+		{
+			"id": "9c3085a94155ed1c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-人体生理周期运动分类|概念-人体生理周期运动分类]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-人体生理周期运动分类.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cef717eb304288a"
+		},
+		{
+			"id": "4f46ee7d56dcd2d5",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-声音四要素与正弦波参数的对应关系|概念-声音四要素与正弦波参数的对应关系]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-声音四要素与正弦波参数的对应关系.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C7ecf8c546226fd"
+		},
+		{
+			"id": "d0c655443bec8547",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-纯音与复合音正弦波数学模型|公式-纯音与复合音正弦波数学模型]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-纯音与复合音正弦波数学模型.md",
+			"x": 450,
+			"y": 504,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C11035f3a734787"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-5-amp-freq",
+		"source_id": "rja-required-1"
+	}
+}

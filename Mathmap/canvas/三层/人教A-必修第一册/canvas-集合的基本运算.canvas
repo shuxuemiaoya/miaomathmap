@@ -1,0 +1,277 @@
+{
+	"nodes": [
+		{
+			"id": "83a7bd7cc2182fe9",
+			"type": "text",
+			"text": "# 1.3 集合的基本运算\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "702b8a62417011ce",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e4893930f932cce5",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.3|习题1.3]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "3e21380092ed1271",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E5%AE%9E%E6%95%B0%E8%BF%90%E7%AE%97%E5%BC%95%E5%85%A5%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "b3b92bd590945b3c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-并集的概念与基本运算性质|知识点-并集的概念与基本运算性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-并集的概念与基本运算性质.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K121b61a6d8689b"
+		},
+		{
+			"id": "b52d1e0a55d683d6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-交集的概念与基本运算性质|知识点-交集的概念与基本运算性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-交集的概念与基本运算性质.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K48fb147bce6c81"
+		},
+		{
+			"id": "619dca04012c01dc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]",
+			"mathmap_file": "Mathmap/知识点/知识点-全集的概念与研究范围.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K0b57ac2cea9d3e"
+		},
+		{
+			"id": "f2d627da1a47f388",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-补集的概念与表示.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K6fb60c5c28ffb5"
+		},
+		{
+			"id": "f1daba1a85a6598a",
+			"type": "text",
+			"text": "[课时详图：并集与交集](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%B6%E9%9B%86%E4%B8%8E%E4%BA%A4%E9%9B%86.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "76954d7180cdf68a",
+			"type": "text",
+			"text": "[课时详图：全集与补集](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E9%9B%86%E4%B8%8E%E8%A1%A5%E9%9B%86.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "6478c4bd12c1d3fe",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-并集的概念与基本运算性质|重点-并集的概念与基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-并集的概念与基本运算性质.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H121b61a6d8689b"
+		},
+		{
+			"id": "e990bf4552091434",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-并集|概念-并集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-并集.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C21bca7aebd4f9a"
+		},
+		{
+			"id": "3b30b0eb33fe7821",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-并集的符号表达式|公式-并集的符号表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-并集的符号表达式.md",
+			"x": 260,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cedf47c2b7d4bba"
+		},
+		{
+			"id": "02e6755c1f13cae8",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-并集的基本运算性质|公式-并集的基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-并集的基本运算性质.md",
+			"x": 260,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cb96194a0204160"
+		},
+		{
+			"id": "ad4b5def3469e65f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-交集的概念与基本运算性质|重点-交集的概念与基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-交集的概念与基本运算性质.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H48fb147bce6c81"
+		},
+		{
+			"id": "d4faadbaa07177ae",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-交集|概念-交集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-交集.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cce687e214407e4"
+		},
+		{
+			"id": "138a8f51308db322",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-交集的符号表达式|公式-交集的符号表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-交集的符号表达式.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C15bed63fc87ea2"
+		},
+		{
+			"id": "d2b423d9f637d5a3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-交集的基本运算性质|公式-交集的基本运算性质]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-交集的基本运算性质.md",
+			"x": 600,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C97f52ec58efed7"
+		},
+		{
+			"id": "177cb00758cfae35",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-全集的概念与研究范围|重点-全集的概念与研究范围]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-全集的概念与研究范围.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H0b57ac2cea9d3e"
+		},
+		{
+			"id": "765509a4f326fe0f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-全集|概念-全集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-全集.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cd6539adc4684d6"
+		},
+		{
+			"id": "a4935f65a0d4d15f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-补集的概念与表示|重点-补集的概念与表示]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-补集的概念与表示.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H6fb60c5c28ffb5"
+		},
+		{
+			"id": "f455192328345dfa",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-补集|概念-补集]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-补集.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cf8dabc93594caf"
+		},
+		{
+			"id": "c09779221ffacd6c",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-补集的符号表达式|公式-补集的符号表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-补集的符号表达式.md",
+			"x": 1280,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cc0d14519204d9b"
+		}
+	],
+	"edges": [
+		{
+			"id": "bea922152baf6d11",
+			"fromNode": "3e21380092ed1271",
+			"fromSide": "right",
+			"toNode": "b3b92bd590945b3c",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "e2022fcb20d2c206",
+			"fromNode": "b3b92bd590945b3c",
+			"fromSide": "right",
+			"toNode": "b52d1e0a55d683d6",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "ddee53ee8fced58f",
+			"fromNode": "619dca04012c01dc",
+			"fromSide": "right",
+			"toNode": "f2d627da1a47f388",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.3 集合的基本运算",
+		"source_id": "rja-required-1"
+	}
+}

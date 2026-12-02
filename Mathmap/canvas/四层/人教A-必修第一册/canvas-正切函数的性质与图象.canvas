@@ -1,0 +1,254 @@
+{
+	"nodes": [
+		{
+			"id": "f589a4140a19d6ed",
+			"type": "text",
+			"text": "# 正切函数的性质与图象",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b50ae7699ac34759",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2312c645ef925811",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/正切函数的性质与图象练习|正切函数的性质与图象练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b7c2cae817dac642",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正切函数的周期性与奇偶性|知识点-正切函数的周期性与奇偶性]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "947258e5ecf68b4c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-正切函数图象与性质的研究思路|思考-正切函数图象与性质的研究思路]]",
+			"x": -36,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "62f1bac1ee025ca5",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-正切函数周期性与奇偶性对研究图象与性质的帮助|思考-正切函数周期性与奇偶性对研究图象与性质的帮助]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e7c4da3f748c0d94",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象|知识点-利用单位圆作正切函数在0至二分之π上的图象]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c34d881a76e7e8f5",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-如何画出正切函数在0至二分之π上的图象|探究-如何画出正切函数在0至二分之π上的图象]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b3d4444efd96d29e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正切曲线及其图象特征|知识点-正切曲线及其图象特征]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "be70a46604faca1b",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-根据性质画出正切曲线并分析图象特征|探究-根据性质画出正切曲线并分析图象特征]]",
+			"x": -36,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d0caae2fd2653e4e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正切函数的单调性与值域|知识点-正切函数的单调性与值域]]",
+			"x": 450,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "de19c35e831b5f68",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000484|Q070000000484]]",
+			"x": 845,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "44908b76d7603eee",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-正切函数的周期性与奇偶性|重点-正切函数的周期性与奇偶性]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-正切函数的周期性与奇偶性.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H8bbaacbaba883a"
+		},
+		{
+			"id": "0b4e7fa5d1a48a35",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正切函数的定义域、周期性与奇偶性公式|公式-正切函数的定义域、周期性与奇偶性公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正切函数的定义域、周期性与奇偶性公式.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C237c4aed302dab"
+		},
+		{
+			"id": "c46661ff390a6794",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-利用单位圆作正切函数在0至二分之π上的图象|重点-利用单位圆作正切函数在0至二分之π上的图象]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-利用单位圆作正切函数在0至二分之π上的图象.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H6a1a8abfa5a765"
+		},
+		{
+			"id": "72b7a9c130016da0",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-锐角正切值的单位圆切线段表达式|公式-锐角正切值的单位圆切线段表达式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-锐角正切值的单位圆切线段表达式.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cb9bccc56d543ea"
+		},
+		{
+			"id": "a1fae51288477df3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-正切曲线及其图象特征|重点-正切曲线及其图象特征]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-正切曲线及其图象特征.md",
+			"x": 450,
+			"y": 802,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hf5f6beb9c4d21b"
+		},
+		{
+			"id": "e546ed6bb6b0dfd4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-正切曲线|概念-正切曲线]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-正切曲线.md",
+			"x": 450,
+			"y": 876,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C3fc1b7c6befe7f"
+		},
+		{
+			"id": "5ebaf377795461ee",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正切曲线的渐近线方程|公式-正切曲线的渐近线方程]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正切曲线的渐近线方程.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C6580327763b4b7"
+		},
+		{
+			"id": "3889c019463aed34",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-正切函数的单调性与值域|重点-正切函数的单调性与值域]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-正切函数的单调性与值域.md",
+			"x": 450,
+			"y": 1210,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ha69454566700e5"
+		},
+		{
+			"id": "bfcbc1b8cc60c6ec",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正切函数的单调区间、值域与性质公式表|公式-正切函数的单调区间、值域与性质公式表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正切函数的单调区间、值域与性质公式表.md",
+			"x": 450,
+			"y": 1284,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C5bad9cb48ad9af"
+		}
+	],
+	"edges": [
+		{
+			"id": "866bfb82b4489c86",
+			"fromNode": "947258e5ecf68b4c",
+			"fromSide": "right",
+			"toNode": "b7c2cae817dac642",
+			"toSide": "left"
+		},
+		{
+			"id": "9fe4957715fbcfe4",
+			"fromNode": "b7c2cae817dac642",
+			"fromSide": "right",
+			"toNode": "62f1bac1ee025ca5",
+			"toSide": "left"
+		},
+		{
+			"id": "ed804cec365e0d12",
+			"fromNode": "c34d881a76e7e8f5",
+			"fromSide": "right",
+			"toNode": "e7c4da3f748c0d94",
+			"toSide": "left"
+		},
+		{
+			"id": "833e4e35c9a82717",
+			"fromNode": "be70a46604faca1b",
+			"fromSide": "right",
+			"toNode": "b3d4444efd96d29e",
+			"toSide": "left"
+		},
+		{
+			"id": "42bd8dec5813d16d",
+			"fromNode": "d0caae2fd2653e4e",
+			"fromSide": "right",
+			"toNode": "de19c35e831b5f68",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-5.4.3",
+		"source_id": "rja-required-1"
+	}
+}

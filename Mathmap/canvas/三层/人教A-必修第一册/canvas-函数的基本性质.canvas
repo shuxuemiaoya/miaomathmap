@@ -1,0 +1,327 @@
+{
+	"nodes": [
+		{
+			"id": "73815f38e8c03b97",
+			"type": "text",
+			"text": "# 3.2 函数的基本性质\n\n人教A-必修第一册",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "430db99313084762",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b5342d009a22725c",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/习题3.2|习题3.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "4d6f8df913d95178",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%A7%82%E5%AF%9F%E5%87%BD%E6%95%B0%E5%9B%BE%E8%B1%A1%E5%BC%95%E5%87%BA%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8.md)",
+			"x": -180,
+			"y": 200,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "cba42a2277604abb",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二次函数单调性的图象直观与符号刻画|知识点-二次函数单调性的图象直观与符号刻画]]",
+			"mathmap_file": "Mathmap/知识点/知识点-二次函数单调性的图象直观与符号刻画.md",
+			"x": 260,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kcbc63fe49b52ea"
+		},
+		{
+			"id": "f7e15c174144253e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数单调性与单调区间的定义|知识点-函数单调性与单调区间的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-函数单调性与单调区间的定义.md",
+			"x": 600,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Ka4d9d8bdc66345"
+		},
+		{
+			"id": "07db0d4d4104077f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数的最大值与最小值|知识点-函数的最大值与最小值]]",
+			"mathmap_file": "Mathmap/知识点/知识点-函数的最大值与最小值.md",
+			"x": 940,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "Kd75b5121390b52"
+		},
+		{
+			"id": "1f223715d0a6a363",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-偶函数的概念|知识点-偶函数的概念]]",
+			"mathmap_file": "Mathmap/知识点/知识点-偶函数的概念.md",
+			"x": 1280,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K25eef0e7c68a21"
+		},
+		{
+			"id": "89176d219fee019b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提|知识点-奇函数的概念与奇偶性判断前提]]",
+			"mathmap_file": "Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提.md",
+			"x": 1620,
+			"y": 200,
+			"width": 260,
+			"height": 60,
+			"mathmap_atom_id": "K7403fbaf67bb39"
+		},
+		{
+			"id": "72afd51b80fc9f24",
+			"type": "text",
+			"text": "[课时详图：函数的单调性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%8D%95%E8%B0%83%E6%80%A7.canvas)",
+			"x": 0,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "f9b7519f662a65a7",
+			"type": "text",
+			"text": "[课时详图：函数的最大（小）值](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%9C%80%E5%A4%A7%EF%BC%88%E5%B0%8F%EF%BC%89%E5%80%BC.canvas)",
+			"x": 360,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "fd89a807c4b99086",
+			"type": "text",
+			"text": "[课时详图：函数的奇偶性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%A5%87%E5%81%B6%E6%80%A7.canvas)",
+			"x": 720,
+			"y": 20,
+			"width": 320,
+			"height": 64
+		},
+		{
+			"id": "6f25d0f00973aa2d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-二次函数单调性的图象直观与符号刻画|重点-二次函数单调性的图象直观与符号刻画]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-二次函数单调性的图象直观与符号刻画.md",
+			"x": 260,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hcbc63fe49b52ea"
+		},
+		{
+			"id": "718a5e138ab16530",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）|概念-单调递增与单调递减（增函数与减函数）]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）.md",
+			"x": 260,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C047fd6a8dbc5cb"
+		},
+		{
+			"id": "231470802d234d89",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数单调性与单调区间的定义|重点-函数单调性与单调区间的定义]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数单调性与单调区间的定义.md",
+			"x": 600,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ha4d9d8bdc66345"
+		},
+		{
+			"id": "7149651e9c0cf681",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）|概念-单调递增与单调递减（增函数与减函数）]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-单调递增与单调递减（增函数与减函数）.md",
+			"x": 600,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C047fd6a8dbc5cb"
+		},
+		{
+			"id": "2894fd52b60f9ad6",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-增函数与减函数的符号定义式|公式-增函数与减函数的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-增函数与减函数的符号定义式.md",
+			"x": 600,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C72217621b661ac"
+		},
+		{
+			"id": "28517a887feb2886",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的单调性与单调区间|概念-函数的单调性与单调区间]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的单调性与单调区间.md",
+			"x": 600,
+			"y": 504,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Cdffb40bbd5a13f"
+		},
+		{
+			"id": "d71ec9c95c57a824",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数的最大值与最小值|重点-函数的最大值与最小值]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的最大值与最小值.md",
+			"x": 940,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Hd75b5121390b52"
+		},
+		{
+			"id": "0f0de4444b36827f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-函数的最大值与最小值|概念-函数的最大值与最小值]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的最大值与最小值.md",
+			"x": 940,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C34614fef681bba"
+		},
+		{
+			"id": "d157014a82ea1164",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-函数最大值与最小值的符号定义式|公式-函数最大值与最小值的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-函数最大值与最小值的符号定义式.md",
+			"x": 940,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C0881c5e081712e"
+		},
+		{
+			"id": "5e87c8f8a9c4e14f",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-偶函数的概念|重点-偶函数的概念]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-偶函数的概念.md",
+			"x": 1280,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H25eef0e7c68a21"
+		},
+		{
+			"id": "232f712e2c4ddf9b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-偶函数|概念-偶函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-偶函数.md",
+			"x": 1280,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "Ca36bc8486c9f2e"
+		},
+		{
+			"id": "533d08721a9de128",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-偶函数的符号定义式|公式-偶函数的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-偶函数的符号定义式.md",
+			"x": 1280,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C24c5a135816bb5"
+		},
+		{
+			"id": "e8b867cfd9a3705b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提|重点-奇函数的概念与奇偶性判断前提]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提.md",
+			"x": 1620,
+			"y": 282,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "H7403fbaf67bb39"
+		},
+		{
+			"id": "b8f4ae0d7bc15151",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-奇函数|概念-奇函数]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-奇函数.md",
+			"x": 1620,
+			"y": 356,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C87851b74671b20"
+		},
+		{
+			"id": "37fca8090fc5f5ad",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-奇函数的符号定义式|公式-奇函数的符号定义式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-奇函数的符号定义式.md",
+			"x": 1620,
+			"y": 430,
+			"width": 260,
+			"height": 56,
+			"mathmap_atom_id": "C291acd9ae26e46"
+		}
+	],
+	"edges": [
+		{
+			"id": "a04236627ad3a644",
+			"fromNode": "4d6f8df913d95178",
+			"fromSide": "right",
+			"toNode": "cba42a2277604abb",
+			"toSide": "left",
+			"label": "引出"
+		},
+		{
+			"id": "53a23cb6391d21b2",
+			"fromNode": "cba42a2277604abb",
+			"fromSide": "right",
+			"toNode": "f7e15c174144253e",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "2608c3272b101427",
+			"fromNode": "f7e15c174144253e",
+			"fromSide": "right",
+			"toNode": "07db0d4d4104077f",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "22c57e5d85626096",
+			"fromNode": "1f223715d0a6a363",
+			"fromSide": "right",
+			"toNode": "89176d219fee019b",
+			"toSide": "left",
+			"label": "先修推导"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:3.2 函数的基本性质",
+		"source_id": "rja-required-1"
+	}
+}

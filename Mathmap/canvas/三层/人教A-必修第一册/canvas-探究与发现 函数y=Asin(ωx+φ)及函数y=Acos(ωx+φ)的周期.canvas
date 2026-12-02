@@ -1,0 +1,77 @@
+{
+	"nodes": [
+		{
+			"id": "866b4e443d325a95",
+			"type": "text",
+			"text": "# 探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "bae16af4d8e77d23",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f9c29ba4fd1791cd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dc6cf7f7f94ea158",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/想一想-一般周期函数f(ωx)周期规律的推广探究|想一想-一般周期函数f(ωx)周期规律的推广探究]]",
+			"x": 845,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1178172dd0f137f4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Hb0ca5822d42fec"
+		},
+		{
+			"id": "cce0c2df7f715701",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正弦型与余弦型函数的周期公式|公式-正弦型与余弦型函数的周期公式]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦型与余弦型函数的周期公式.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Ca6dc47fdc9d3aa"
+		}
+	],
+	"edges": [
+		{
+			"id": "367508f252c7ef24",
+			"fromNode": "f9c29ba4fd1791cd",
+			"fromSide": "right",
+			"toNode": "dc6cf7f7f94ea158",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-5-period",
+		"source_id": "rja-required-1"
+	}
+}

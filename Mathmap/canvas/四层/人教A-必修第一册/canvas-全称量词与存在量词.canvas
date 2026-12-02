@@ -1,0 +1,218 @@
+{
+	"nodes": [
+		{
+			"id": "27fd3b00555434dd",
+			"type": "text",
+			"text": "# 全称量词与存在量词",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9fdfb942fada1dc6",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4919ce23a7af1287",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/全称量词与存在量词练习|全称量词与存在量词练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "319cfcd8cf40545f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-量词的概念与作用|知识点-量词的概念与作用]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "137168b9312a6510",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全称量词与全称量词命题|知识点-全称量词与全称量词命题]]",
+			"x": 450,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "de5940b5b43ebbd1",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用全称量词限定变量构造命题|思考-用全称量词限定变量构造命题]]",
+			"x": -36,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ade52ddab47f2222",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000057|Q070000000057]]",
+			"x": 845,
+			"y": 460,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b1a0c9aa060e9a6e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-存在量词与存在量词命题|知识点-存在量词与存在量词命题]]",
+			"x": 450,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3bc9ab3d1a31629b",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用存在量词限定变量构造命题|思考-用存在量词限定变量构造命题]]",
+			"x": -36,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "93ad17191cd7cfee",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000058|Q070000000058]]",
+			"x": 845,
+			"y": 720,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "222a77517e921301",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-量词的概念与作用|重点-量词的概念与作用]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-量词的概念与作用.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H4c50894dcfcfe1"
+		},
+		{
+			"id": "f361a5520f5592c4",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-量词|概念-量词]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-量词.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0eda0ef9638c14"
+		},
+		{
+			"id": "65459c743232e34b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-全称量词与全称量词命题|重点-全称量词与全称量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-全称量词与全称量词命题.md",
+			"x": 450,
+			"y": 542,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Haae1a6acf89946"
+		},
+		{
+			"id": "f26b33a616807217",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-全称量词与全称量词命题|概念-全称量词与全称量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-全称量词与全称量词命题.md",
+			"x": 450,
+			"y": 616,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cba4ed5ac08608e"
+		},
+		{
+			"id": "4c5fc0af0680dd3d",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-全称量词命题的符号表示|公式-全称量词命题的符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-全称量词命题的符号表示.md",
+			"x": 450,
+			"y": 838,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "Cb0f424ddc5c7f5"
+		},
+		{
+			"id": "17e436e9fcc822cf",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-存在量词与存在量词命题|重点-存在量词与存在量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-存在量词与存在量词命题.md",
+			"x": 450,
+			"y": 950,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H1b83ed03e7bec5"
+		},
+		{
+			"id": "b81e793d829f1fd3",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-存在量词与存在量词命题|概念-存在量词与存在量词命题]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-存在量词与存在量词命题.md",
+			"x": 450,
+			"y": 1024,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C3f6ad89d3aa602"
+		},
+		{
+			"id": "172ec79215d1e45b",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-存在量词命题的符号表示|公式-存在量词命题的符号表示]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-存在量词命题的符号表示.md",
+			"x": 450,
+			"y": 1098,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C433888aadb85b9"
+		}
+	],
+	"edges": [
+		{
+			"id": "9b7a62bab2063834",
+			"fromNode": "de5940b5b43ebbd1",
+			"fromSide": "right",
+			"toNode": "137168b9312a6510",
+			"toSide": "left"
+		},
+		{
+			"id": "ebd2b8b2925ecfac",
+			"fromNode": "137168b9312a6510",
+			"fromSide": "right",
+			"toNode": "ade52ddab47f2222",
+			"toSide": "left"
+		},
+		{
+			"id": "d20c7dc5c10b11cc",
+			"fromNode": "3bc9ab3d1a31629b",
+			"fromSide": "right",
+			"toNode": "b1a0c9aa060e9a6e",
+			"toSide": "left"
+		},
+		{
+			"id": "16209d97884216ed",
+			"fromNode": "b1a0c9aa060e9a6e",
+			"fromSide": "right",
+			"toNode": "93ad17191cd7cfee",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-1.5.1",
+		"source_id": "rja-required-1"
+	}
+}

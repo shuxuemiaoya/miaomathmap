@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "665c42b7fb86650d",
+			"type": "text",
+			"text": "# 探究与发现 利用单位圆的性质研究正弦函数、余弦函数的性质",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4d3e217eba81fdda",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "dfd9315563b87321",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-利用单位圆的性质研究正弦函数、余弦函数的性质|知识点-利用单位圆的性质研究正弦函数、余弦函数的性质]]",
+			"x": 450,
+			"y": 200,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9da71a42799ab9ca",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/重点/重点-利用单位圆的性质研究正弦函数、余弦函数的性质|重点-利用单位圆的性质研究正弦函数、余弦函数的性质]]",
+			"mathmap_file": "Mathmap/概念或公式/重点/重点-利用单位圆的性质研究正弦函数、余弦函数的性质.md",
+			"x": 450,
+			"y": 282,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "H266573919f1f1d"
+		},
+		{
+			"id": "da3a57e537fff9c2",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/概念/概念-借助单位圆研究三角函数性质的数形结合思想|概念-借助单位圆研究三角函数性质的数形结合思想]]",
+			"mathmap_file": "Mathmap/概念或公式/概念/概念-借助单位圆研究三角函数性质的数形结合思想.md",
+			"x": 450,
+			"y": 356,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C0ace99bf2a1a22"
+		},
+		{
+			"id": "8ccc9dd0a3c2ee00",
+			"type": "text",
+			"text": "[[Mathmap/概念或公式/公式/公式-正弦函数与余弦函数的性质公式表|公式-正弦函数与余弦函数的性质公式表]]",
+			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦函数与余弦函数的性质公式表.md",
+			"x": 450,
+			"y": 430,
+			"width": 250,
+			"height": 56,
+			"mathmap_atom_id": "C4653043abe9475"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "ext-5-unit-circle",
+		"source_id": "rja-required-1"
+	}
+}
