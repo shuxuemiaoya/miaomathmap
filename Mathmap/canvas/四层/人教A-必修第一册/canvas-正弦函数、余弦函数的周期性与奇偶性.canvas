@@ -30,11 +30,11 @@
 		{
 			"id": "a4fbbd476ff5ccc8",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性|知识点-周期函数及正弦函数、余弦函数的周期性]]",
+			"text": "[[Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性|知识点-周期函数及正弦函数、余弦函数的周期性]]\n![[Mathmap/概念或公式/重点/重点-周期函数及正弦函数、余弦函数的周期性|重点-周期函数及正弦函数、余弦函数的周期性]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "81b762235af19fcd",
@@ -57,11 +57,11 @@
 		{
 			"id": "fcd2012e66a0aef3",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的奇偶性|知识点-正弦函数、余弦函数的奇偶性]]",
+			"text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的奇偶性|知识点-正弦函数、余弦函数的奇偶性]]\n![[Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的奇偶性|重点-正弦函数、余弦函数的奇偶性]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "630dea8c70a90497",
@@ -80,94 +80,6 @@
 			"y": 460,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "7f953aa73efee07f",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-周期函数及正弦函数、余弦函数的周期性|重点-周期函数及正弦函数、余弦函数的周期性]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-周期函数及正弦函数、余弦函数的周期性.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H43713c67f6b8df"
-		},
-		{
-			"id": "28ae36a9e07eba9c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-周期函数与周期|概念-周期函数与周期]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-周期函数与周期.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C158bbbd19c22ce"
-		},
-		{
-			"id": "ebe310401f7539e3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-最小正周期|概念-最小正周期]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-最小正周期.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C1ecee41ac3cc29"
-		},
-		{
-			"id": "903ba5e2844a5e87",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-周期函数定义式|公式-周期函数定义式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-周期函数定义式.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd2df4b625eea9c"
-		},
-		{
-			"id": "6f250aefd4f50b68",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-正弦函数与余弦函数的周期性公式|公式-正弦函数与余弦函数的周期性公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦函数与余弦函数的周期性公式.md",
-			"x": 450,
-			"y": 726,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C1c67bdbe61cfb8"
-		},
-		{
-			"id": "54507ad0ec1be5b2",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的奇偶性|重点-正弦函数、余弦函数的奇偶性]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的奇偶性.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hda4f58b6857b76"
-		},
-		{
-			"id": "91e14ef4464b4985",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-正弦函数与余弦函数的奇偶性|概念-正弦函数与余弦函数的奇偶性]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-正弦函数与余弦函数的奇偶性.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C6ad8fc3d986152"
-		},
-		{
-			"id": "9a41b4f0038c8847",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-正弦函数与余弦函数的奇偶性公式|公式-正弦函数与余弦函数的奇偶性公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦函数与余弦函数的奇偶性公式.md",
-			"x": 450,
-			"y": 986,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ce9010f4cedcf10"
 		}
 	],
 	"edges": [

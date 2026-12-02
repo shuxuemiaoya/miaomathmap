@@ -30,11 +30,11 @@
 		{
 			"id": "b1da6e4bb92b4066",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数|知识点-基本不等式与算术平均数、几何平均数]]",
+			"text": "[[Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数|知识点-基本不等式与算术平均数、几何平均数]]\n![[Mathmap/概念或公式/重点/重点-基本不等式与算术平均数、几何平均数|重点-基本不等式与算术平均数、几何平均数]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "c24e9b5135ce20cb",
@@ -48,11 +48,11 @@
 		{
 			"id": "77add17b0306c0e5",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-用分析法推导基本不等式|知识点-用分析法推导基本不等式]]",
+			"text": "[[Mathmap/知识点/知识点-用分析法推导基本不等式|知识点-用分析法推导基本不等式]]\n![[Mathmap/概念或公式/重点/重点-用分析法推导基本不等式|重点-用分析法推导基本不等式]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "550a36e118ba7e63",
@@ -66,11 +66,11 @@
 		{
 			"id": "d97eacd28bcd4778",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-基本不等式的几何解释|知识点-基本不等式的几何解释]]",
+			"text": "[[Mathmap/知识点/知识点-基本不等式的几何解释|知识点-基本不等式的几何解释]]\n![[Mathmap/概念或公式/重点/重点-基本不等式的几何解释|重点-基本不等式的几何解释]]",
 			"x": 450,
 			"y": 720,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "a439cc1b484a59ae",
@@ -107,116 +107,6 @@
 			"y": 830,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "0781c10bcdb18eaa",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-基本不等式与算术平均数、几何平均数|重点-基本不等式与算术平均数、几何平均数]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-基本不等式与算术平均数、几何平均数.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H92b62899a70031"
-		},
-		{
-			"id": "312395b22fa170d1",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-重要不等式|公式-重要不等式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-重要不等式.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C266362e04bfa0b"
-		},
-		{
-			"id": "55d791771f2f3149",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式|公式-基本不等式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cb027fdb148b6f0"
-		},
-		{
-			"id": "ffc6332e853e235a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-算术平均数与几何平均数|概念-算术平均数与几何平均数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-算术平均数与几何平均数.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc6819e2efaf484"
-		},
-		{
-			"id": "748c92c92f642db0",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-用分析法推导基本不等式|重点-用分析法推导基本不等式]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-用分析法推导基本不等式.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H9d3628653276d7"
-		},
-		{
-			"id": "93f8330151565cb3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-基本不等式的分析法证明思路|概念-基本不等式的分析法证明思路]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-基本不等式的分析法证明思路.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C2261f892d06d49"
-		},
-		{
-			"id": "e576b0ab205fd2df",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式的分析法等价变形链|公式-基本不等式的分析法等价变形链]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式的分析法等价变形链.md",
-			"x": 450,
-			"y": 986,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C8e44d91327b08d"
-		},
-		{
-			"id": "53eb4fa9e5c0f2c3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-基本不等式的几何解释|重点-基本不等式的几何解释]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-基本不等式的几何解释.md",
-			"x": 450,
-			"y": 1098,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hf23d7bf763e5f8"
-		},
-		{
-			"id": "dbe2bf22b1505b52",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-基本不等式的圆中几何解释|概念-基本不等式的圆中几何解释]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-基本不等式的圆中几何解释.md",
-			"x": 450,
-			"y": 1172,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C0a906ecf967fc9"
-		},
-		{
-			"id": "11e8a5cdded28037",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-基本不等式|公式-基本不等式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-基本不等式.md",
-			"x": 450,
-			"y": 1246,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cb027fdb148b6f0"
 		}
 	],
 	"edges": [

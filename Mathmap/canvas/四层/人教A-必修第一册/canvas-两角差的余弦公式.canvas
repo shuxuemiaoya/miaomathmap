@@ -30,11 +30,11 @@
 		{
 			"id": "86b9532ffdaa7a79",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-两角差的余弦公式|知识点-两角差的余弦公式]]",
+			"text": "[[Mathmap/知识点/知识点-两角差的余弦公式|知识点-两角差的余弦公式]]\n![[Mathmap/概念或公式/重点/重点-两角差的余弦公式|重点-两角差的余弦公式]]\n![[Mathmap/概念或公式/公式/公式-平面上两点间的距离公式|公式-平面上两点间的距离公式]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 265
 		},
 		{
 			"id": "5c85f9c20473ad37",
@@ -71,50 +71,6 @@
 			"y": 255,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "4444335354449ba2",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-两角差的余弦公式|重点-两角差的余弦公式]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-两角差的余弦公式.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H520663986f1dca"
-		},
-		{
-			"id": "cb13140f04d97feb",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-圆的旋转对称性|概念-圆的旋转对称性]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-圆的旋转对称性.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C55f648871e7ca1"
-		},
-		{
-			"id": "71c5cc8c22bb2cae",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-平面上两点间的距离公式|公式-平面上两点间的距离公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-平面上两点间的距离公式.md",
-			"x": 450,
-			"y": 430,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd1c0f789cd5226"
-		},
-		{
-			"id": "293f8362f38a7567",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-两角差的余弦公式|公式-两角差的余弦公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-两角差的余弦公式.md",
-			"x": 450,
-			"y": 504,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cdbefb91af7f71c"
 		}
 	],
 	"edges": [

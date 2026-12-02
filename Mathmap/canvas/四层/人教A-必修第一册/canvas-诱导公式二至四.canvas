@@ -30,11 +30,11 @@
 		{
 			"id": "df60137f463bce1e",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-诱导公式二至公式四|知识点-诱导公式二至公式四]]",
+			"text": "[[Mathmap/知识点/知识点-诱导公式二至公式四|知识点-诱导公式二至公式四]]\n![[Mathmap/概念或公式/重点/重点-诱导公式二至公式四|重点-诱导公式二至公式四]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "2724680cc1707722",
@@ -75,11 +75,11 @@
 		{
 			"id": "d534029a3202e587",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-利用公式一至四将任意角化为锐角的步骤|知识点-利用公式一至四将任意角化为锐角的步骤]]",
+			"text": "[[Mathmap/知识点/知识点-利用公式一至四将任意角化为锐角的步骤|知识点-利用公式一至四将任意角化为锐角的步骤]]\n![[Mathmap/概念或公式/重点/重点-利用公式一至四将任意角化为锐角的步骤|重点-利用公式一至四将任意角化为锐角的步骤]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "d8f3c28b67f0ef85",
@@ -98,83 +98,6 @@
 			"y": 460,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "bd8491a32723ba95",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-诱导公式二至公式四|重点-诱导公式二至公式四]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-诱导公式二至公式四.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hbe30b283c2f5f4"
-		},
-		{
-			"id": "d27b90c2abccca32",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-诱导公式的单位圆对称思想|概念-诱导公式的单位圆对称思想]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-诱导公式的单位圆对称思想.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C5e3e617a3de90a"
-		},
-		{
-			"id": "d3410118849b2097",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式二|公式-诱导公式二]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式二.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C4ea937e9384ade"
-		},
-		{
-			"id": "c82daff0a639b93c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式三|公式-诱导公式三]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式三.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ce869c052fedd74"
-		},
-		{
-			"id": "e0bf337bcfd0f620",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式四|公式-诱导公式四]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式四.md",
-			"x": 450,
-			"y": 726,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C36e189469a2132"
-		},
-		{
-			"id": "2e28a859d593f097",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-利用公式一至四将任意角化为锐角的步骤|重点-利用公式一至四将任意角化为锐角的步骤]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-利用公式一至四将任意角化为锐角的步骤.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hfe02714d460578"
-		},
-		{
-			"id": "7e8aa471fc5dfcca",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-用诱导公式一至四化任意角为锐角的步骤|概念-用诱导公式一至四化任意角为锐角的步骤]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-用诱导公式一至四化任意角为锐角的步骤.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc59246c1e889ee"
 		}
 	],
 	"edges": [

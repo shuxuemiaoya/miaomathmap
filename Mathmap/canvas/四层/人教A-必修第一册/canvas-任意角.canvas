@@ -30,11 +30,11 @@
 		{
 			"id": "a5862143ec99487f",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-任意角的概念|知识点-任意角的概念]]",
+			"text": "[[Mathmap/知识点/知识点-任意角的概念|知识点-任意角的概念]]\n![[Mathmap/概念或公式/重点/重点-任意角的概念|重点-任意角的概念]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "5d6f6b6ecb7c1415",
@@ -48,20 +48,20 @@
 		{
 			"id": "ed8f503b581748e2",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-任意角的加法与减法|知识点-任意角的加法与减法]]",
+			"text": "[[Mathmap/知识点/知识点-任意角的加法与减法|知识点-任意角的加法与减法]]\n![[Mathmap/概念或公式/重点/重点-任意角的加法与减法|重点-任意角的加法与减法]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "251ddf789da2ae13",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-象限角与轴线角|知识点-象限角与轴线角]]",
+			"text": "[[Mathmap/知识点/知识点-象限角与轴线角|知识点-象限角与轴线角]]\n![[Mathmap/概念或公式/重点/重点-象限角与轴线角|重点-象限角与轴线角]]",
 			"x": 450,
 			"y": 720,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "757b31ddeded8ada",
@@ -75,11 +75,11 @@
 		{
 			"id": "8a510d30e80375ae",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-终边相同的角|知识点-终边相同的角]]",
+			"text": "[[Mathmap/知识点/知识点-终边相同的角|知识点-终边相同的角]]\n![[Mathmap/概念或公式/重点/重点-终边相同的角|重点-终边相同的角]]",
 			"x": 450,
 			"y": 980,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "3dbd2b0b02f23555",
@@ -116,127 +116,6 @@
 			"y": 1090,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "84c8f33430096d0a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-任意角的概念|重点-任意角的概念]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-任意角的概念.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H2a660e54adddd9"
-		},
-		{
-			"id": "03280372f20e2fe6",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-任意角|概念-任意角]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-任意角.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C42f88b65b35e47"
-		},
-		{
-			"id": "f3f9bf230a795f0e",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-相等的角|概念-相等的角]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-相等的角.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C655efc8ba155a3"
-		},
-		{
-			"id": "4cc198c267af86d3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-任意角的加法与减法|重点-任意角的加法与减法]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-任意角的加法与减法.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H9067de25960148"
-		},
-		{
-			"id": "fbc3a6cb27e65203",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-相反角|概念-相反角]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-相反角.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ce0c2cd8ac7913c"
-		},
-		{
-			"id": "12b2f24f7ecde4bc",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-任意角的减法公式|公式-任意角的减法公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-任意角的减法公式.md",
-			"x": 450,
-			"y": 1060,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C5e3c0a2cdfbfc7"
-		},
-		{
-			"id": "de120587c194efdc",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-象限角与轴线角|重点-象限角与轴线角]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-象限角与轴线角.md",
-			"x": 450,
-			"y": 1172,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H35210e9f1fa13c"
-		},
-		{
-			"id": "0d6b94bdb518d9eb",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-象限角与轴线角|概念-象限角与轴线角]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-象限角与轴线角.md",
-			"x": 450,
-			"y": 1246,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cfaecbb0e6b139c"
-		},
-		{
-			"id": "eb6368c00efa7aa8",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-终边相同的角|重点-终边相同的角]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-终边相同的角.md",
-			"x": 450,
-			"y": 1358,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hde8c851e26c583"
-		},
-		{
-			"id": "b10630bce8a77621",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-终边相同的角|概念-终边相同的角]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-终边相同的角.md",
-			"x": 450,
-			"y": 1432,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C639db56c3819dc"
-		},
-		{
-			"id": "e78952e3d84cc55d",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-终边相同的角的集合表示|公式-终边相同的角的集合表示]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-终边相同的角的集合表示.md",
-			"x": 450,
-			"y": 1506,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C76a6ca937bb02a"
 		}
 	],
 	"edges": [

@@ -30,11 +30,11 @@
 		{
 			"id": "acbd1ade31a22781",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-函数的零点与方程解的关系|知识点-函数的零点与方程解的关系]]",
+			"text": "[[Mathmap/知识点/知识点-函数的零点与方程解的关系|知识点-函数的零点与方程解的关系]]\n![[Mathmap/概念或公式/重点/重点-函数的零点与方程解的关系|重点-函数的零点与方程解的关系]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "157c544a170cb77e",
@@ -57,11 +57,11 @@
 		{
 			"id": "9156e3bfd1bf8b57",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-函数零点存在定理|知识点-函数零点存在定理]]",
+			"text": "[[Mathmap/知识点/知识点-函数零点存在定理|知识点-函数零点存在定理]]\n![[Mathmap/概念或公式/重点/重点-函数零点存在定理|重点-函数零点存在定理]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "d11be403531880e9",
@@ -89,72 +89,6 @@
 			"y": 515,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "95368bd1c0e2f54b",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-函数的零点与方程解的关系|重点-函数的零点与方程解的关系]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的零点与方程解的关系.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hb61475614b6109"
-		},
-		{
-			"id": "377b9a71bb303e3a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-函数的零点|概念-函数的零点]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的零点.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cf856d72e8250e6"
-		},
-		{
-			"id": "a9719dcccabb4fe8",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-函数零点与方程实数解的等价关系|公式-函数零点与方程实数解的等价关系]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-函数零点与方程实数解的等价关系.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C9c93c127485b73"
-		},
-		{
-			"id": "8a77aeb16e8045f3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-函数零点存在定理|重点-函数零点存在定理]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数零点存在定理.md",
-			"x": 450,
-			"y": 690,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hc78f4f499ebd07"
-		},
-		{
-			"id": "68be843459b062e6",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-函数零点存在定理|概念-函数零点存在定理]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数零点存在定理.md",
-			"x": 450,
-			"y": 764,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C26b13f77f869c6"
-		},
-		{
-			"id": "9870b76d169a7943",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-函数零点存在定理符号条件|公式-函数零点存在定理符号条件]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-函数零点存在定理符号条件.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C1b962d7b9ca41a"
 		}
 	],
 	"edges": [

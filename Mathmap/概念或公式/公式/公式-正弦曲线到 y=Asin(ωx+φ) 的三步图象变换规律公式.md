@@ -4,7 +4,6 @@ kind: "concept_formula"
 title: "正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式"
 来源: ["人教A版高中数学·必修第一册"]
 被引用: ["[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]"]
-被画布引用: ["[[Mathmap/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 由正弦曲线 $y = \sin x$ 变换得到函数 $y = A\sin(\omega x + \varphi)$（$A > 0, \omega > 0$）的标准三步图象变换规律为：

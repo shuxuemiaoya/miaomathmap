@@ -30,11 +30,11 @@
 		{
 			"id": "ef6b56f0dbe46cf4",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-偶函数的概念|知识点-偶函数的概念]]",
+			"text": "[[Mathmap/知识点/知识点-偶函数的概念|知识点-偶函数的概念]]\n![[Mathmap/概念或公式/重点/重点-偶函数的概念|重点-偶函数的概念]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "598470514162ebd9",
@@ -66,11 +66,11 @@
 		{
 			"id": "96ecd091253f7647",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提|知识点-奇函数的概念与奇偶性判断前提]]",
+			"text": "[[Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提|知识点-奇函数的概念与奇偶性判断前提]]\n![[Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提|重点-奇函数的概念与奇偶性判断前提]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "b8fcf9a3384a8097",
@@ -107,72 +107,6 @@
 			"y": 570,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "5e87c8f8a9c4e14f",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-偶函数的概念|重点-偶函数的概念]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-偶函数的概念.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H25eef0e7c68a21"
-		},
-		{
-			"id": "232f712e2c4ddf9b",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-偶函数|概念-偶函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-偶函数.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ca36bc8486c9f2e"
-		},
-		{
-			"id": "533d08721a9de128",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-偶函数的符号定义式|公式-偶函数的符号定义式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-偶函数的符号定义式.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C24c5a135816bb5"
-		},
-		{
-			"id": "e8b867cfd9a3705b",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提|重点-奇函数的概念与奇偶性判断前提]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-奇函数的概念与奇偶性判断前提.md",
-			"x": 450,
-			"y": 690,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H7403fbaf67bb39"
-		},
-		{
-			"id": "b8f4ae0d7bc15151",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-奇函数|概念-奇函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-奇函数.md",
-			"x": 450,
-			"y": 764,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C87851b74671b20"
-		},
-		{
-			"id": "37fca8090fc5f5ad",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-奇函数的符号定义式|公式-奇函数的符号定义式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-奇函数的符号定义式.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C291acd9ae26e46"
 		}
 	],
 	"edges": [

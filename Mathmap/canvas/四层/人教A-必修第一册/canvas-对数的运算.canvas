@@ -30,11 +30,11 @@
 		{
 			"id": "4ddf7e11010ce9be",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-对数的运算性质|知识点-对数的运算性质]]",
+			"text": "[[Mathmap/知识点/知识点-对数的运算性质|知识点-对数的运算性质]]\n![[Mathmap/概念或公式/重点/重点-对数的运算性质|重点-对数的运算性质]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "ef5c08bae249e055",
@@ -66,11 +66,11 @@
 		{
 			"id": "58c282b98490c459",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-对数换底公式|知识点-对数换底公式]]",
+			"text": "[[Mathmap/知识点/知识点-对数换底公式|知识点-对数换底公式]]\n![[Mathmap/概念或公式/重点/重点-对数换底公式|重点-对数换底公式]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "01bc38d1f9d192bf",
@@ -98,50 +98,6 @@
 			"y": 515,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "46f125e608bb500e",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-对数的运算性质|重点-对数的运算性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的运算性质.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H5686249951d7bf"
-		},
-		{
-			"id": "78e6ff73c5a8ee70",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-对数的运算性质公式|公式-对数的运算性质公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数的运算性质公式.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cf71f30a765b2c5"
-		},
-		{
-			"id": "b59aa6e633969684",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-对数换底公式|重点-对数换底公式]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数换底公式.md",
-			"x": 450,
-			"y": 542,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "He928b8d523c4f6"
-		},
-		{
-			"id": "02d4d1944b63ebac",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-对数换底公式|公式-对数换底公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数换底公式.md",
-			"x": 450,
-			"y": 616,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C942f444678f2bf"
 		}
 	],
 	"edges": [

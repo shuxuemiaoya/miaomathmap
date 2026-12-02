@@ -30,11 +30,11 @@
 		{
 			"id": "1304aa8722c69b3d",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-对数函数的概念|知识点-对数函数的概念]]",
+			"text": "[[Mathmap/知识点/知识点-对数函数的概念|知识点-对数函数的概念]]\n![[Mathmap/概念或公式/重点/重点-对数函数的概念|重点-对数函数的概念]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "69586c338d360830",
@@ -71,39 +71,6 @@
 			"y": 255,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "3e7cf6041c49c2c9",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-对数函数的概念|重点-对数函数的概念]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数函数的概念.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H1dd990a1c37238"
-		},
-		{
-			"id": "230cfaead467d513",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-对数函数|概念-对数函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-对数函数.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ce587150cb93f6a"
-		},
-		{
-			"id": "be2e94c8275b8ac2",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-对数函数解析式|公式-对数函数解析式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数函数解析式.md",
-			"x": 450,
-			"y": 430,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc2c772e2fe92ee"
 		}
 	],
 	"edges": [

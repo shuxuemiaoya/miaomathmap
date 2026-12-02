@@ -30,11 +30,11 @@
 		{
 			"id": "1e2d4941408695a1",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]",
+			"text": "[[Mathmap/知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]\n![[Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "be952f7df3b6deec",
@@ -57,11 +57,11 @@
 		{
 			"id": "ce3b077cf56d7a37",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]",
+			"text": "[[Mathmap/知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]\n![[Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "6b70c8da77e93a20",
@@ -80,72 +80,6 @@
 			"y": 460,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "b9b38ea4713ac1e2",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-逆命题与充要条件的定义.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hf0f8760ce6003e"
-		},
-		{
-			"id": "2920aacca86a36ad",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-逆命题|概念-逆命题]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-逆命题.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ce5c85d116bc31b"
-		},
-		{
-			"id": "957f4190bded2669",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-充要条件|概念-充要条件]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-充要条件.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ccbf034dbe6cfb1"
-		},
-		{
-			"id": "27e1346512c644df",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-充要条件的等价符号表示|公式-充要条件的等价符号表示]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-充要条件的等价符号表示.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C3bd9d7a286270a"
-		},
-		{
-			"id": "93a512e4fdc94797",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-充要条件与概念的等价定义.md",
-			"x": 450,
-			"y": 764,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H76c24b770015e2"
-		},
-		{
-			"id": "d99da05107594d48",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-充要条件与等价定义|概念-充要条件与等价定义]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-充要条件与等价定义.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C569cce79695271"
 		}
 	],
 	"edges": [

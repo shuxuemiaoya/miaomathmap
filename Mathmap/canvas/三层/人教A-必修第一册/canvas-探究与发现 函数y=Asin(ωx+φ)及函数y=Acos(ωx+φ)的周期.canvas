@@ -21,11 +21,11 @@
 		{
 			"id": "f9c29ba4fd1791cd",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]",
+			"text": "[[Mathmap/知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]\n![[Mathmap/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "dc6cf7f7f94ea158",
@@ -35,28 +35,6 @@
 			"y": 200,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "1178172dd0f137f4",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hb0ca5822d42fec"
-		},
-		{
-			"id": "cce0c2df7f715701",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-正弦型与余弦型函数的周期公式|公式-正弦型与余弦型函数的周期公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦型与余弦型函数的周期公式.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ca6dc47fdc9d3aa"
 		}
 	],
 	"edges": [

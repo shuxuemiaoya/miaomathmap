@@ -30,11 +30,11 @@
 		{
 			"id": "fac8d08afb96ced1",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式|知识点-二倍角的正弦、余弦和正切公式]]",
+			"text": "[[Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式|知识点-二倍角的正弦、余弦和正切公式]]\n![[Mathmap/概念或公式/重点/重点-二倍角的正弦、余弦和正切公式|重点-二倍角的正弦、余弦和正切公式]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "ad48152ab2246707",
@@ -80,61 +80,6 @@
 			"y": 365,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "33629064be83d348",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-二倍角的正弦、余弦和正切公式|重点-二倍角的正弦、余弦和正切公式]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-二倍角的正弦、余弦和正切公式.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H2c827233ff324a"
-		},
-		{
-			"id": "5193f9f2e3c1ad4a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-倍角公式|概念-倍角公式]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-倍角公式.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C018fba4d2944b0"
-		},
-		{
-			"id": "14f968767c37d31c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-二倍角的正弦公式|公式-二倍角的正弦公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-二倍角的正弦公式.md",
-			"x": 450,
-			"y": 430,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C513edbfa0048fc"
-		},
-		{
-			"id": "e85e18aa24636678",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-二倍角的余弦公式及其等价变形|公式-二倍角的余弦公式及其等价变形]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-二倍角的余弦公式及其等价变形.md",
-			"x": 450,
-			"y": 504,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ca1bee39c6a377e"
-		},
-		{
-			"id": "5a4c1702aea86798",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-二倍角的正切公式|公式-二倍角的正切公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-二倍角的正切公式.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ca5e368e38ef25a"
 		}
 	],
 	"edges": [

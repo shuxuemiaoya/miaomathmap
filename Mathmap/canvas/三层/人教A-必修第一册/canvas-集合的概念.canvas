@@ -39,56 +39,56 @@
 		{
 			"id": "1ca3db0ce7a1d2cc",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]",
+			"text": "[[Mathmap/知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]\n![[Mathmap/概念或公式/重点/重点-元素与集合的含义及元素特征|重点-元素与集合的含义及元素特征]]",
 			"mathmap_file": "Mathmap/知识点/知识点-元素与集合的含义及元素特征.md",
 			"x": 260,
 			"y": 200,
-			"width": 260,
-			"height": 60,
+			"width": 330,
+			"height": 200,
 			"mathmap_atom_id": "K95e5805cae7708"
 		},
 		{
 			"id": "069f9d188369ca2d",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]",
+			"text": "[[Mathmap/知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]\n![[Mathmap/概念或公式/重点/重点-元素与集合的属于关系|重点-元素与集合的属于关系]]",
 			"mathmap_file": "Mathmap/知识点/知识点-元素与集合的属于关系.md",
 			"x": 600,
 			"y": 200,
-			"width": 260,
-			"height": 60,
+			"width": 330,
+			"height": 200,
 			"mathmap_atom_id": "Kf6067c4c65f7e8"
 		},
 		{
 			"id": "34c4c1806fbf2529",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]",
+			"text": "[[Mathmap/知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]\n![[Mathmap/概念或公式/重点/重点-常用数集及其记法|重点-常用数集及其记法]]",
 			"mathmap_file": "Mathmap/知识点/知识点-常用数集及其记法.md",
 			"x": 940,
 			"y": 200,
-			"width": 260,
-			"height": 60,
+			"width": 330,
+			"height": 200,
 			"mathmap_atom_id": "K045cea16a58229"
 		},
 		{
 			"id": "6cd209f57549b48d",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-集合的列举法表示|知识点-集合的列举法表示]]",
+			"text": "[[Mathmap/知识点/知识点-集合的列举法表示|知识点-集合的列举法表示]]\n![[Mathmap/概念或公式/重点/重点-集合的列举法表示|重点-集合的列举法表示]]",
 			"mathmap_file": "Mathmap/知识点/知识点-集合的列举法表示.md",
 			"x": 1280,
 			"y": 200,
-			"width": 260,
-			"height": 60,
+			"width": 330,
+			"height": 200,
 			"mathmap_atom_id": "K0633e7d65cc4ae"
 		},
 		{
 			"id": "1fd41a2f54827928",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-集合的描述法表示|知识点-集合的描述法表示]]",
+			"text": "[[Mathmap/知识点/知识点-集合的描述法表示|知识点-集合的描述法表示]]\n![[Mathmap/概念或公式/重点/重点-集合的描述法表示|重点-集合的描述法表示]]",
 			"mathmap_file": "Mathmap/知识点/知识点-集合的描述法表示.md",
 			"x": 1620,
 			"y": 200,
-			"width": 260,
-			"height": 60,
+			"width": 330,
+			"height": 200,
 			"mathmap_atom_id": "K901ceac1b7ccf0"
 		},
 		{
@@ -110,180 +110,15 @@
 			"height": 64
 		},
 		{
-			"id": "613dc9ab90502c97",
+			"id": "1406edac4b9be774",
 			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-元素与集合的含义及元素特征|重点-元素与集合的含义及元素特征]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-元素与集合的含义及元素特征.md",
-			"x": 260,
-			"y": 282,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "H95e5805cae7708"
-		},
-		{
-			"id": "4914c38e0f6051e1",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-元素与集合|概念-元素与集合]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-元素与集合.md",
-			"x": 260,
-			"y": 356,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "Cf288e5a48b6ffe"
-		},
-		{
-			"id": "59ac6cecb7a5a89e",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-集合元素的确定性与互异性|概念-集合元素的确定性与互异性]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-集合元素的确定性与互异性.md",
-			"x": 260,
-			"y": 430,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "Cbbe777d12101c3"
-		},
-		{
-			"id": "4092b54022d5fc26",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-集合相等|概念-集合相等]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-集合相等.md",
-			"x": 260,
-			"y": 504,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "C6706935775580b"
-		},
-		{
-			"id": "98017e22501eba7a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-元素与集合的属于关系|重点-元素与集合的属于关系]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-元素与集合的属于关系.md",
-			"x": 600,
-			"y": 282,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "Hf6067c4c65f7e8"
-		},
-		{
-			"id": "67a71305511ad01c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-属于与不属于|概念-属于与不属于]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-属于与不属于.md",
-			"x": 600,
-			"y": 356,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "C17e942a6322d94"
-		},
-		{
-			"id": "cf463356b1b40718",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-元素与集合的属于关系符号表示|公式-元素与集合的属于关系符号表示]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-元素与集合的属于关系符号表示.md",
-			"x": 600,
-			"y": 430,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "C5ae95e4bb47662"
-		},
-		{
-			"id": "fc3ff63c3139b091",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-常用数集及其记法|重点-常用数集及其记法]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-常用数集及其记法.md",
-			"x": 940,
-			"y": 282,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "H045cea16a58229"
-		},
-		{
-			"id": "ae71c3bafbbabf72",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-常用数集及其记法|公式-常用数集及其记法]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-常用数集及其记法.md",
-			"x": 940,
-			"y": 356,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "C2e3ec8a8b56e2a"
-		},
-		{
-			"id": "75491d233206a0d1",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-集合的列举法表示|重点-集合的列举法表示]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-集合的列举法表示.md",
-			"x": 1280,
-			"y": 282,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "H0633e7d65cc4ae"
-		},
-		{
-			"id": "a3ea79b03800dc76",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-列举法|概念-列举法]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-列举法.md",
-			"x": 1280,
-			"y": 356,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "Cb68247e35698d3"
-		},
-		{
-			"id": "fd2b01198cbd25fc",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-集合元素的无序性|概念-集合元素的无序性]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-集合元素的无序性.md",
-			"x": 1280,
-			"y": 430,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "C1f9d74cf99c3bc"
-		},
-		{
-			"id": "d45061a77bd50de8",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-集合的描述法表示|重点-集合的描述法表示]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-集合的描述法表示.md",
-			"x": 1620,
-			"y": 282,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "H901ceac1b7ccf0"
-		},
-		{
-			"id": "d14c2e5ffa1ffbab",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-描述法|概念-描述法]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-描述法.md",
-			"x": 1620,
-			"y": 356,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "Cd90863d002f475"
-		},
-		{
-			"id": "28cf2e7dca070b21",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-集合的描述法符号表达式|公式-集合的描述法符号表达式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-集合的描述法符号表达式.md",
-			"x": 1620,
-			"y": 430,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "Cde7a0c91d31d4a"
-		},
-		{
-			"id": "ef3aa41d3178ae52",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-有理数集的描述法表达式|公式-有理数集的描述法表达式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-有理数集的描述法表达式.md",
-			"x": 1620,
-			"y": 504,
-			"width": 260,
-			"height": 56,
-			"mathmap_atom_id": "C202c4a818b3531"
+			"text": "[[Mathmap/知识点/知识点-有理数集的描述法表达式|知识点-有理数集的描述法表达式]]\n![[Mathmap/概念或公式/重点/重点-有理数集的描述法表达式|重点-有理数集的描述法表达式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-有理数集的描述法表达式.md",
+			"x": 1960,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K42035d42643a66"
 		}
 	],
 	"edges": [
@@ -340,6 +175,22 @@
 			"fromNode": "6cd209f57549b48d",
 			"fromSide": "right",
 			"toNode": "1fd41a2f54827928",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "248b869b65059900",
+			"fromNode": "34c4c1806fbf2529",
+			"fromSide": "right",
+			"toNode": "1406edac4b9be774",
+			"toSide": "left",
+			"label": "先修推导"
+		},
+		{
+			"id": "c079da4fecfb3e8d",
+			"fromNode": "1fd41a2f54827928",
+			"fromSide": "right",
+			"toNode": "1406edac4b9be774",
 			"toSide": "left",
 			"label": "先修推导"
 		}

@@ -21,33 +21,11 @@
 		{
 			"id": "182c6b30ebc148ad",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-对勾函数的图象与性质|知识点-对勾函数的图象与性质]]",
+			"text": "[[Mathmap/知识点/知识点-对勾函数的图象与性质|知识点-对勾函数的图象与性质]]\n![[Mathmap/概念或公式/重点/重点-对勾函数的图象与性质|重点-对勾函数的图象与性质]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "092e8ab64dc79d95",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-对勾函数的图象与性质|重点-对勾函数的图象与性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-对勾函数的图象与性质.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hffa7da670be8fb"
-		},
-		{
-			"id": "5ae1c6fc499774f9",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-对勾函数的最值与取值范围性质|公式-对勾函数的最值与取值范围性质]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-对勾函数的最值与取值范围性质.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C0e50bf3d4e9699"
+			"width": 330,
+			"height": 200
 		}
 	],
 	"edges": [],

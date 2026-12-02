@@ -30,11 +30,11 @@
 		{
 			"id": "3da0835f9d0fc324",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
+			"text": "[[Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]\n![[Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "af5d60a07adffd8d",
@@ -57,11 +57,11 @@
 		{
 			"id": "96c4205d4cb6153a",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
+			"text": "[[Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]\n![[Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "36c3be39716a716e",
@@ -75,11 +75,11 @@
 		{
 			"id": "aad099523e09264e",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
+			"text": "[[Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]\n![[Mathmap/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
 			"x": 450,
 			"y": 720,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "9cd03ca685aea2af",
@@ -93,11 +93,11 @@
 		{
 			"id": "08d152028ec3ffa4",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
+			"text": "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]\n![[Mathmap/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
 			"x": 450,
 			"y": 980,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "ea426d90a0e00d68",
@@ -125,127 +125,6 @@
 			"y": 1035,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "9b036925e8099c14",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H5e2e696d35ba10"
-		},
-		{
-			"id": "2aabda54c2759414",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-相位参数对正弦曲线的平移变换|概念-相位参数对正弦曲线的平移变换]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-相位参数对正弦曲线的平移变换.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C041d7b833ed8f4"
-		},
-		{
-			"id": "b30c635b01de8a8a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-相位平移变换规律公式|公式-相位平移变换规律公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-相位平移变换规律公式.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C1cb143d17682f0"
-		},
-		{
-			"id": "44504862578f593c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hda078bd5cb3329"
-		},
-		{
-			"id": "b05645549db762c3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-周期参数对正弦型曲线的横坐标伸缩变换|概念-周期参数对正弦型曲线的横坐标伸缩变换]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-周期参数对正弦型曲线的横坐标伸缩变换.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cf0c98ca4cc1a36"
-		},
-		{
-			"id": "80bfc5094352cad9",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-周期伸缩变换与周期公式|公式-周期伸缩变换与周期公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-周期伸缩变换与周期公式.md",
-			"x": 450,
-			"y": 1060,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C5b9aba3a449743"
-		},
-		{
-			"id": "e0159b15db341aca",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
-			"x": 450,
-			"y": 1172,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H3820a3c96c90da"
-		},
-		{
-			"id": "b81c8efcf8d04b08",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-振幅参数对正弦型曲线的纵坐标伸缩变换|概念-振幅参数对正弦型曲线的纵坐标伸缩变换]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-振幅参数对正弦型曲线的纵坐标伸缩变换.md",
-			"x": 450,
-			"y": 1246,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C01c3b2428de451"
-		},
-		{
-			"id": "1f0afbedde58cb89",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-振幅伸缩变换与值域最值公式|公式-振幅伸缩变换与值域最值公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-振幅伸缩变换与值域最值公式.md",
-			"x": 450,
-			"y": 1320,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cb41d9b86403721"
-		},
-		{
-			"id": "a2e5d664d1e817e9",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
-			"x": 450,
-			"y": 1432,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hcbc992d5d4cd24"
-		},
-		{
-			"id": "5a0f55a092071b78",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式|公式-正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-正弦曲线到 y=Asin(ωx+φ) 的三步图象变换规律公式.md",
-			"x": 450,
-			"y": 1506,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C1e0a6dfd8b5923"
 		}
 	],
 	"edges": [

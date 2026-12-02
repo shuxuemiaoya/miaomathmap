@@ -21,33 +21,11 @@
 		{
 			"id": "f26ed51b1aeb5149",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-对数的发明史与思想方法|知识点-对数的发明史与思想方法]]",
+			"text": "[[Mathmap/知识点/知识点-对数的发明史与思想方法|知识点-对数的发明史与思想方法]]\n![[Mathmap/概念或公式/重点/重点-对数的发明史与思想方法|重点-对数的发明史与思想方法]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "d82ed7cfe7a4fb6c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-对数的发明史与思想方法|重点-对数的发明史与思想方法]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的发明史与思想方法.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ha5fc93d8469d64"
-		},
-		{
-			"id": "dde7c4033e2167dc",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-纳皮尔对数对应关系式|公式-纳皮尔对数对应关系式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-纳皮尔对数对应关系式.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cffa37c3a0f63ac"
+			"width": 330,
+			"height": 200
 		}
 	],
 	"edges": [],

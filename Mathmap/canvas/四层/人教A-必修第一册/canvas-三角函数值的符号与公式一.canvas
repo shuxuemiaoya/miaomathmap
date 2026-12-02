@@ -30,11 +30,11 @@
 		{
 			"id": "084dc1e9c70b98e0",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]",
+			"text": "[[Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]\n![[Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "97ea746a18dd4742",
@@ -48,11 +48,11 @@
 		{
 			"id": "780f6b88d0cb4240",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-诱导公式一|知识点-诱导公式一]]",
+			"text": "[[Mathmap/知识点/知识点-诱导公式一|知识点-诱导公式一]]\n![[Mathmap/概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "ae4beffdfd2f66e7",
@@ -71,61 +71,6 @@
 			"y": 515,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "3e0c2ea29422975d",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hf12678a8995145"
-		},
-		{
-			"id": "71df4a38790231cd",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-三角函数的定义域表|公式-三角函数的定义域表]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-三角函数的定义域表.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C0319012e8c1d98"
-		},
-		{
-			"id": "5e8f9d49a4e8b832",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-各象限三角函数值符号表|公式-各象限三角函数值符号表]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-各象限三角函数值符号表.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc74de2c1d4b8b7"
-		},
-		{
-			"id": "57792fd09355958d",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-诱导公式一.md",
-			"x": 450,
-			"y": 690,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H36023b4ca68112"
-		},
-		{
-			"id": "151d059e00f36841",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-诱导公式一|公式-诱导公式一]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-诱导公式一.md",
-			"x": 450,
-			"y": 764,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cee07d7d3584c68"
 		}
 	],
 	"edges": [

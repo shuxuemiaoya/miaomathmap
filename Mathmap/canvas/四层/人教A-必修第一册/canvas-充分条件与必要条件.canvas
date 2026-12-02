@@ -30,20 +30,20 @@
 		{
 			"id": "3accaff84b101d1a",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-命题及其条件与结论|知识点-命题及其条件与结论]]",
+			"text": "[[Mathmap/知识点/知识点-命题及其条件与结论|知识点-命题及其条件与结论]]\n![[Mathmap/概念或公式/重点/重点-命题及其条件与结论|重点-命题及其条件与结论]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "03fa05d0fa58670d",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-充分条件与必要条件的定义|知识点-充分条件与必要条件的定义]]",
+			"text": "[[Mathmap/知识点/知识点-充分条件与必要条件的定义|知识点-充分条件与必要条件的定义]]\n![[Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义|重点-充分条件与必要条件的定义]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "3bf865f28ea3255e",
@@ -66,11 +66,11 @@
 		{
 			"id": "f4d953c7824a7845",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-充分条件的不唯一性与判定定理|知识点-充分条件的不唯一性与判定定理]]",
+			"text": "[[Mathmap/知识点/知识点-充分条件的不唯一性与判定定理|知识点-充分条件的不唯一性与判定定理]]\n![[Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理|重点-充分条件的不唯一性与判定定理]]",
 			"x": 450,
 			"y": 720,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "5a2d7d63cb849599",
@@ -93,11 +93,11 @@
 		{
 			"id": "20b5506c2ee3922c",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-必要条件的不唯一性与性质定理|知识点-必要条件的不唯一性与性质定理]]",
+			"text": "[[Mathmap/知识点/知识点-必要条件的不唯一性与性质定理|知识点-必要条件的不唯一性与性质定理]]\n![[Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理|重点-必要条件的不唯一性与性质定理]]",
 			"x": 450,
 			"y": 980,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "fc275b6147022554",
@@ -107,127 +107,6 @@
 			"y": 980,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "6f21f1fd2bbaf421",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-命题及其条件与结论|重点-命题及其条件与结论]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-命题及其条件与结论.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H5f2e1135905507"
-		},
-		{
-			"id": "18205f94e7baa1ee",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-命题与真假命题|概念-命题与真假命题]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题与真假命题.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cea673e3312e700"
-		},
-		{
-			"id": "75f0d85fd492587a",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-命题的条件与结论|概念-命题的条件与结论]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题的条件与结论.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C1a733cda03cc32"
-		},
-		{
-			"id": "6fda0a50aa6587cf",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义|重点-充分条件与必要条件的定义]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-充分条件与必要条件的定义.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hd8c46d81870962"
-		},
-		{
-			"id": "06d27bf733bce9cd",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-充分条件|概念-充分条件]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-充分条件.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C97494200cec976"
-		},
-		{
-			"id": "26a66e351412ae56",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-必要条件|概念-必要条件]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-必要条件.md",
-			"x": 450,
-			"y": 1060,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C04b1b49bad20c5"
-		},
-		{
-			"id": "cb8475fdee1bed59",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-充分条件与必要条件的推出符号表示|公式-充分条件与必要条件的推出符号表示]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-充分条件与必要条件的推出符号表示.md",
-			"x": 450,
-			"y": 1134,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd06a9f214ffe82"
-		},
-		{
-			"id": "4b0e2b850fa1d9da",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理|重点-充分条件的不唯一性与判定定理]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-充分条件的不唯一性与判定定理.md",
-			"x": 450,
-			"y": 1246,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H1fe7f3cf756059"
-		},
-		{
-			"id": "67ebd378e7298e38",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-判定定理与充分条件的关系|概念-判定定理与充分条件的关系]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-判定定理与充分条件的关系.md",
-			"x": 450,
-			"y": 1320,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc2cc07c68c3348"
-		},
-		{
-			"id": "5f8c0fd520733fec",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理|重点-必要条件的不唯一性与性质定理]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-必要条件的不唯一性与性质定理.md",
-			"x": 450,
-			"y": 1432,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hc578cdf75428cc"
-		},
-		{
-			"id": "b4efcb3265eff8ac",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-性质定理与必要条件的关系|概念-性质定理与必要条件的关系]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-性质定理与必要条件的关系.md",
-			"x": 450,
-			"y": 1506,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cfe3d7cad48e79b"
 		}
 	],
 	"edges": [

@@ -21,11 +21,11 @@
 		{
 			"id": "2b43de271bea28e7",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-函数概念的发展历程|知识点-函数概念的发展历程]]",
+			"text": "[[Mathmap/知识点/知识点-函数概念的发展历程|知识点-函数概念的发展历程]]\n![[Mathmap/概念或公式/重点/重点-函数概念的发展历程|重点-函数概念的发展历程]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "81b7b9ead08a438a",
@@ -35,28 +35,6 @@
 			"y": 200,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "6ef36a63909252f0",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-函数概念的发展历程|重点-函数概念的发展历程]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数概念的发展历程.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hba66092d8e082f"
-		},
-		{
-			"id": "264420c81e1ecd7c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-狄利克雷函数|概念-狄利克雷函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-狄利克雷函数.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd070aebd2d35d1"
 		}
 	],
 	"edges": [

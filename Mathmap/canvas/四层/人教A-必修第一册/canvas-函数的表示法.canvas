@@ -30,11 +30,11 @@
 		{
 			"id": "64ed1ec8186c5252",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-函数的三种表示法|知识点-函数的三种表示法]]",
+			"text": "[[Mathmap/知识点/知识点-函数的三种表示法|知识点-函数的三种表示法]]\n![[Mathmap/概念或公式/重点/重点-函数的三种表示法|重点-函数的三种表示法]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "3446c173c784db0a",
@@ -75,11 +75,11 @@
 		{
 			"id": "8f399a2d4b3cf8d9",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-分段函数|知识点-分段函数]]",
+			"text": "[[Mathmap/知识点/知识点-分段函数|知识点-分段函数]]\n![[Mathmap/概念或公式/重点/重点-分段函数|重点-分段函数]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "d09e467a2766a721",
@@ -116,50 +116,6 @@
 			"y": 773,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "7aea964e6cad4c9c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-函数的三种表示法|重点-函数的三种表示法]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-函数的三种表示法.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H60e9a4965ea335"
-		},
-		{
-			"id": "41177bb51c9a4138",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-函数的三种表示法（解析法、列表法、图象法）|概念-函数的三种表示法（解析法、列表法、图象法）]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-函数的三种表示法（解析法、列表法、图象法）.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C887a4e720df0dd"
-		},
-		{
-			"id": "44ae151129bcf7f0",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-分段函数|重点-分段函数]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-分段函数.md",
-			"x": 450,
-			"y": 542,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H452660a1cd6ce9"
-		},
-		{
-			"id": "a7a31e4d3e7b1bb6",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-分段函数|概念-分段函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-分段函数.md",
-			"x": 450,
-			"y": 616,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cdb1e01843f23e4"
 		}
 	],
 	"edges": [

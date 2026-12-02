@@ -30,20 +30,20 @@
 		{
 			"id": "77eb48f2e810daa7",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]",
+			"text": "[[Mathmap/知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]\n![[Mathmap/概念或公式/重点/重点-全集的概念与研究范围|重点-全集的概念与研究范围]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "0788ce1bd638fbf6",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]",
+			"text": "[[Mathmap/知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]\n![[Mathmap/概念或公式/重点/重点-补集的概念与表示|重点-补集的概念与表示]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "5626df35f31345bc",
@@ -62,61 +62,6 @@
 			"y": 515,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "177cb00758cfae35",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-全集的概念与研究范围|重点-全集的概念与研究范围]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-全集的概念与研究范围.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H0b57ac2cea9d3e"
-		},
-		{
-			"id": "765509a4f326fe0f",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-全集|概念-全集]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-全集.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd6539adc4684d6"
-		},
-		{
-			"id": "a4935f65a0d4d15f",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-补集的概念与表示|重点-补集的概念与表示]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-补集的概念与表示.md",
-			"x": 450,
-			"y": 542,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H6fb60c5c28ffb5"
-		},
-		{
-			"id": "f455192328345dfa",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-补集|概念-补集]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-补集.md",
-			"x": 450,
-			"y": 616,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cf8dabc93594caf"
-		},
-		{
-			"id": "c09779221ffacd6c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-补集的符号表达式|公式-补集的符号表达式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-补集的符号表达式.md",
-			"x": 450,
-			"y": 690,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc0d14519204d9b"
 		}
 	],
 	"edges": [

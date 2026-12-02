@@ -30,11 +30,11 @@
 		{
 			"id": "2ddb32e485f2e5cf",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]",
+			"text": "[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]\n![[Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "9973ac0e2d98c2ff",
@@ -48,11 +48,11 @@
 		{
 			"id": "e3a2ce0ec5a729f8",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]",
+			"text": "[[Mathmap/知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]\n![[Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "52cc99d084d2b633",
@@ -80,94 +80,6 @@
 			"y": 570,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "1a17c44fce8c744b",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H88904de2a9cb01"
-		},
-		{
-			"id": "a8abc7d796077587",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-对数、底数与真数|概念-对数、底数与真数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-对数、底数与真数.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C11e33ac734e024"
-		},
-		{
-			"id": "d5cc638720d20070",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-指数与对数互化公式|公式-指数与对数互化公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-指数与对数互化公式.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd5b96c438bcf74"
-		},
-		{
-			"id": "74fce99545250885",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-常用对数|概念-常用对数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-常用对数.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C5dd0af354cb5f1"
-		},
-		{
-			"id": "9895454b8f9e0e5c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-自然对数|概念-自然对数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-自然对数.md",
-			"x": 450,
-			"y": 726,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C66e000ae99f80b"
-		},
-		{
-			"id": "b6980b75ed74d9b4",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-常用对数与自然对数记法|公式-常用对数与自然对数记法]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-常用对数与自然对数记法.md",
-			"x": 450,
-			"y": 800,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C4dc72560e13bf1"
-		},
-		{
-			"id": "61da49ec214ce3bc",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Hdc5a2e23bc3bae"
-		},
-		{
-			"id": "16c8ca04c8890682",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-对数的基本性质公式|公式-对数的基本性质公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-对数的基本性质公式.md",
-			"x": 450,
-			"y": 1060,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C13eee6cdaedca7"
 		}
 	],
 	"edges": [

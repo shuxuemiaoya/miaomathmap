@@ -30,11 +30,11 @@
 		{
 			"id": "2c17b9e21a17845e",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-n次方根与根式的概念|知识点-n次方根与根式的概念]]",
+			"text": "[[Mathmap/知识点/知识点-n次方根与根式的概念|知识点-n次方根与根式的概念]]\n![[Mathmap/概念或公式/重点/重点-n次方根与根式的概念|重点-n次方根与根式的概念]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "cc9935957930e780",
@@ -57,11 +57,11 @@
 		{
 			"id": "66a4afe8b5d15ebb",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-根式的化简性质|知识点-根式的化简性质]]",
+			"text": "[[Mathmap/知识点/知识点-根式的化简性质|知识点-根式的化简性质]]\n![[Mathmap/概念或公式/重点/重点-根式的化简性质|重点-根式的化简性质]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "e426d87ee8076dfe",
@@ -84,11 +84,11 @@
 		{
 			"id": "b4aa8e1bc711f365",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-分数指数幂的意义|知识点-分数指数幂的意义]]",
+			"text": "[[Mathmap/知识点/知识点-分数指数幂的意义|知识点-分数指数幂的意义]]\n![[Mathmap/概念或公式/重点/重点-分数指数幂的意义|重点-分数指数幂的意义]]",
 			"x": 450,
 			"y": 720,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "d892e3b91c31c3fd",
@@ -102,11 +102,11 @@
 		{
 			"id": "d7a00f9d86a8dc85",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-有理数指数幂的运算性质|知识点-有理数指数幂的运算性质]]",
+			"text": "[[Mathmap/知识点/知识点-有理数指数幂的运算性质|知识点-有理数指数幂的运算性质]]\n![[Mathmap/概念或公式/重点/重点-有理数指数幂的运算性质|重点-有理数指数幂的运算性质]]",
 			"x": 450,
 			"y": 980,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "79d72e314b79f3d9",
@@ -134,149 +134,6 @@
 			"y": 1090,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "268d7d47d3c0edfe",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-n次方根与根式的概念|重点-n次方根与根式的概念]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-n次方根与根式的概念.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Had5162c876a3d3"
-		},
-		{
-			"id": "3725bcd5bca75118",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-n次方根|概念-n次方根]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-n次方根.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ce355c38132f57a"
-		},
-		{
-			"id": "79b728505ecd763d",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-根式、根指数与被开方数|概念-根式、根指数与被开方数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-根式、根指数与被开方数.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C3d2ef6dbe7e127"
-		},
-		{
-			"id": "7e2c9c888707dd32",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-n次方根的符号表示与0的方根|公式-n次方根的符号表示与0的方根]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-n次方根的符号表示与0的方根.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd76775497dd4b5"
-		},
-		{
-			"id": "c7e11167ab9256e6",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-n次方根的乘方性质公式|公式-n次方根的乘方性质公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-n次方根的乘方性质公式.md",
-			"x": 450,
-			"y": 800,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C205b1f67180157"
-		},
-		{
-			"id": "04d0bd59aa007dfa",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-根式的化简性质|重点-根式的化简性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-根式的化简性质.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H92281a2f06dde1"
-		},
-		{
-			"id": "652252794ef0c259",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-根式的奇偶化简公式|公式-根式的奇偶化简公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-根式的奇偶化简公式.md",
-			"x": 450,
-			"y": 1060,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ccaac909fa39bce"
-		},
-		{
-			"id": "7e00c7c6211427e7",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-分数指数幂的意义|重点-分数指数幂的意义]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-分数指数幂的意义.md",
-			"x": 450,
-			"y": 1172,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H4a2211b94f5bda"
-		},
-		{
-			"id": "80c113497ca99868",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-分数指数幂|概念-分数指数幂]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-分数指数幂.md",
-			"x": 450,
-			"y": 1246,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cded190f6597856"
-		},
-		{
-			"id": "ace70adc8947e25e",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-正分数指数幂公式|公式-正分数指数幂公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-正分数指数幂公式.md",
-			"x": 450,
-			"y": 1320,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C14b7055ad829ed"
-		},
-		{
-			"id": "f13788d45e35cf3c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-负分数指数幂公式|公式-负分数指数幂公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-负分数指数幂公式.md",
-			"x": 450,
-			"y": 1394,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C68a2393889fd11"
-		},
-		{
-			"id": "3b6920ad268c8e93",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-有理数指数幂的运算性质|重点-有理数指数幂的运算性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-有理数指数幂的运算性质.md",
-			"x": 450,
-			"y": 1506,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H2404b886ff38ef"
-		},
-		{
-			"id": "f641788aa09b5946",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-有理数指数幂的运算性质|公式-有理数指数幂的运算性质]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-有理数指数幂的运算性质.md",
-			"x": 450,
-			"y": 1580,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ccc37158fdd940d"
 		}
 	],
 	"edges": [

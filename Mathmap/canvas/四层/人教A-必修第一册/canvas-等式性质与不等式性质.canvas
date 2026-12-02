@@ -30,11 +30,11 @@
 		{
 			"id": "c3bde31b8371297b",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-等式的基本性质|知识点-等式的基本性质]]",
+			"text": "[[Mathmap/知识点/知识点-等式的基本性质|知识点-等式的基本性质]]\n![[Mathmap/概念或公式/重点/重点-等式的基本性质|重点-等式的基本性质]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "3c09c3b58b3743ac",
@@ -48,11 +48,11 @@
 		{
 			"id": "3dffc396fd543c8e",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-不等式的基本性质|知识点-不等式的基本性质]]",
+			"text": "[[Mathmap/知识点/知识点-不等式的基本性质|知识点-不等式的基本性质]]\n![[Mathmap/概念或公式/重点/重点-不等式的基本性质|重点-不等式的基本性质]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "ef5d70c13c829628",
@@ -80,83 +80,6 @@
 			"y": 515,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "b5bae947c9bd4db0",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-等式的基本性质|重点-等式的基本性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-等式的基本性质.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H886c923efee11f"
-		},
-		{
-			"id": "c7e407f1cbcd2712",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-等式的基本性质|公式-等式的基本性质]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-等式的基本性质.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cf1714568775bab"
-		},
-		{
-			"id": "47d7d19ef91851a3",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-不等式的基本性质|重点-不等式的基本性质]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-不等式的基本性质.md",
-			"x": 450,
-			"y": 542,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ha727d4063e9936"
-		},
-		{
-			"id": "721d2a31cb6d1572",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-不等式的对称性与传递性|公式-不等式的对称性与传递性]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-不等式的对称性与传递性.md",
-			"x": 450,
-			"y": 616,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ceef1fd3e948e52"
-		},
-		{
-			"id": "a16f80a8fe6e174d",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-不等式的可加性与移项法则|公式-不等式的可加性与移项法则]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-不等式的可加性与移项法则.md",
-			"x": 450,
-			"y": 690,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C45907056171d55"
-		},
-		{
-			"id": "b0d109665baa96a6",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-不等式的可乘性|公式-不等式的可乘性]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-不等式的可乘性.md",
-			"x": 450,
-			"y": 764,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cf524c004fbe7da"
-		},
-		{
-			"id": "62690d15388dd73f",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-不等式的同向可加性、同向同正可乘性与正数乘方性|公式-不等式的同向可加性、同向同正可乘性与正数乘方性]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-不等式的同向可加性、同向同正可乘性与正数乘方性.md",
-			"x": 450,
-			"y": 838,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C958b14fc723e7b"
 		}
 	],
 	"edges": [

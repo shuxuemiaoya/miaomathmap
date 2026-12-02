@@ -30,11 +30,11 @@
 		{
 			"id": "c9d322f5df354f9a",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-三角函数的定义|知识点-三角函数的定义]]",
+			"text": "[[Mathmap/知识点/知识点-三角函数的定义|知识点-三角函数的定义]]\n![[Mathmap/概念或公式/重点/重点-三角函数的定义|重点-三角函数的定义]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "03e95a543af9ea41",
@@ -84,99 +84,11 @@
 		{
 			"id": "8f6b89a766ba3c68",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式|知识点-终边上任意一点的三角函数坐标公式]]",
+			"text": "[[Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式|知识点-终边上任意一点的三角函数坐标公式]]\n![[Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式|重点-终边上任意一点的三角函数坐标公式]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "a8768d527ce6b25f",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-三角函数的定义|重点-三角函数的定义]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-三角函数的定义.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H4fef0976bab5be"
-		},
-		{
-			"id": "40d390b4a181745b",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-正弦函数|概念-正弦函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-正弦函数.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C2ef8461f75b37f"
-		},
-		{
-			"id": "4d2636be50623f3d",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-余弦函数|概念-余弦函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-余弦函数.md",
-			"x": 450,
-			"y": 578,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cda950f0a30f386"
-		},
-		{
-			"id": "5254c71208c6cb06",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-正切函数|概念-正切函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-正切函数.md",
-			"x": 450,
-			"y": 652,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C8e97bf6764fabd"
-		},
-		{
-			"id": "f83c2efac5bc9bc2",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-三角函数|概念-三角函数]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-三角函数.md",
-			"x": 450,
-			"y": 726,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cc10b9240a81203"
-		},
-		{
-			"id": "c7b442e089414ba1",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-单位圆三角函数定义式|公式-单位圆三角函数定义式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-单位圆三角函数定义式.md",
-			"x": 450,
-			"y": 800,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ccd7a38c5053d82"
-		},
-		{
-			"id": "0d5ccff615e44712",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式|重点-终边上任意一点的三角函数坐标公式]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-终边上任意一点的三角函数坐标公式.md",
-			"x": 450,
-			"y": 912,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H52d166a2c3dfd4"
-		},
-		{
-			"id": "ecb91f80ca753434",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-终边上任意一点求三角函数值公式|公式-终边上任意一点求三角函数值公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-终边上任意一点求三角函数值公式.md",
-			"x": 450,
-			"y": 986,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C9e8f4eef437aa8"
+			"width": 330,
+			"height": 200
 		}
 	],
 	"edges": [

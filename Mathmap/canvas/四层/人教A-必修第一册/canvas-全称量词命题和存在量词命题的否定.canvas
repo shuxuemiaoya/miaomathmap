@@ -30,20 +30,20 @@
 		{
 			"id": "6480ae4640c3d7a7",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-命题的否定及其真假关系|知识点-命题的否定及其真假关系]]",
+			"text": "[[Mathmap/知识点/知识点-命题的否定及其真假关系|知识点-命题的否定及其真假关系]]\n![[Mathmap/概念或公式/重点/重点-命题的否定及其真假关系|重点-命题的否定及其真假关系]]",
 			"x": 450,
 			"y": 200,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "f997ceade1e58431",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]",
+			"text": "[[Mathmap/知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]\n![[Mathmap/概念或公式/重点/重点-全称量词命题的否定|重点-全称量词命题的否定]]",
 			"x": 450,
 			"y": 460,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "37d647f10697b467",
@@ -66,11 +66,11 @@
 		{
 			"id": "64c7d0ba877acbaa",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]",
+			"text": "[[Mathmap/知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]\n![[Mathmap/概念或公式/重点/重点-存在量词命题的否定|重点-存在量词命题的否定]]",
 			"x": 450,
 			"y": 720,
-			"width": 250,
-			"height": 60
+			"width": 330,
+			"height": 200
 		},
 		{
 			"id": "569a50f994786b40",
@@ -98,72 +98,6 @@
 			"y": 775,
 			"width": 250,
 			"height": 60
-		},
-		{
-			"id": "57841a80bc889d1c",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-命题的否定及其真假关系|重点-命题的否定及其真假关系]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-命题的否定及其真假关系.md",
-			"x": 450,
-			"y": 282,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H62deb4f11088e6"
-		},
-		{
-			"id": "4a1fe1157e75f457",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/概念/概念-命题的否定|概念-命题的否定]]",
-			"mathmap_file": "Mathmap/概念或公式/概念/概念-命题的否定.md",
-			"x": 450,
-			"y": 356,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Cd27afa7ff1e6ac"
-		},
-		{
-			"id": "3aa6ed08e977ba04",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-全称量词命题的否定|重点-全称量词命题的否定]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-全称量词命题的否定.md",
-			"x": 450,
-			"y": 542,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "H65521e7db5780d"
-		},
-		{
-			"id": "71f62d3235df805b",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-全称量词命题的否定公式|公式-全称量词命题的否定公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-全称量词命题的否定公式.md",
-			"x": 450,
-			"y": 616,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "C5457515bc84be6"
-		},
-		{
-			"id": "55f78c3a9c0e9905",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/重点/重点-存在量词命题的否定|重点-存在量词命题的否定]]",
-			"mathmap_file": "Mathmap/概念或公式/重点/重点-存在量词命题的否定.md",
-			"x": 450,
-			"y": 802,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Ha81b0b84638046"
-		},
-		{
-			"id": "e9e10795cdd12752",
-			"type": "text",
-			"text": "[[Mathmap/概念或公式/公式/公式-存在量词命题的否定公式|公式-存在量词命题的否定公式]]",
-			"mathmap_file": "Mathmap/概念或公式/公式/公式-存在量词命题的否定公式.md",
-			"x": 450,
-			"y": 876,
-			"width": 250,
-			"height": 56,
-			"mathmap_atom_id": "Caffd1f544b7ab8"
 		}
 	],
 	"edges": [
