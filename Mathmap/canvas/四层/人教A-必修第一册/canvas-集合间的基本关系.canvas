@@ -1,228 +1,37 @@
 {
-	"nodes": [
-		{
-			"id": "396bedd9cc260e33",
-			"type": "text",
-			"text": "# 集合间的基本关系",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "6489f59ba845c95a",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "5740eed5fc91cc43",
-			"type": "text",
-			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/集合间的基本关系练习|集合间的基本关系练习]]",
-			"x": 1360,
-			"y": -235,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "57c6f0e2466a648a",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-子集|知识点-子集]]\n![[Mathmap/概念或公式/重点/重点-子集|重点-子集]]",
-			"x": 450,
-			"y": 200,
-			"width": 330,
-			"height": 200
-		},
-		{
-			"id": "7537e2ecc1ab79cd",
-			"type": "text",
-			"text": "[[Mathmap/问题袋/情境引入-类比实数关系引入集合间的基本关系|情境引入-类比实数关系引入集合间的基本关系]]",
-			"x": -36,
-			"y": 155,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "7edd41de8df1fd36",
-			"type": "text",
-			"text": "[[Mathmap/问题袋/观察-观察集合实例发现包含与相等关系|观察-观察集合实例发现包含与相等关系]]",
-			"x": -36,
-			"y": 245,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "bd627191ce06e357",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-集合相等及其双向包含判定|知识点-集合相等及其双向包含判定]]\n![[Mathmap/概念或公式/重点/重点-集合相等及其双向包含判定|重点-集合相等及其双向包含判定]]",
-			"x": 450,
-			"y": 800,
-			"width": 330,
-			"height": 200
-		},
-		{
-			"id": "eb9570e9a15b9f28",
-			"type": "text",
-			"text": "[[Mathmap/问题袋/问题-举例说明集合的包含关系与相等关系|问题-举例说明集合的包含关系与相等关系]]",
-			"x": 845,
-			"y": 745,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "658cfc0860d683fb",
-			"type": "text",
-			"text": "[[Mathmap/问题袋/思考-类比实数大小关系理解集合相等的双向包含判定|思考-类比实数大小关系理解集合相等的双向包含判定]]",
-			"x": 845,
-			"y": 855,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "9107c0b22f9e3bd6",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-真子集|知识点-真子集]]\n![[Mathmap/概念或公式/重点/重点-真子集|重点-真子集]]",
-			"x": 450,
-			"y": 1060,
-			"width": 330,
-			"height": 200
-		},
-		{
-			"id": "f692250bc68d2f53",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-空集及其规定|知识点-空集及其规定]]\n![[Mathmap/概念或公式/重点/重点-空集及其规定|重点-空集及其规定]]",
-			"x": 450,
-			"y": 1320,
-			"width": 330,
-			"height": 200
-		},
-		{
-			"id": "90343c07d1f89b66",
-			"type": "text",
-			"text": "[[Mathmap/问题袋/问题-举出空集的实例|问题-举出空集的实例]]",
-			"x": 845,
-			"y": 1265,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "4df50a56e68a54e4",
-			"type": "text",
-			"text": "[[Mathmap/问题袋/思考-包含关系与属于关系的区别|思考-包含关系与属于关系的区别]]",
-			"x": 845,
-			"y": 1375,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "3349c7a4146128a5",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-集合包含关系的性质|知识点-集合包含关系的性质]]\n![[Mathmap/概念或公式/重点/重点-集合包含关系的性质|重点-集合包含关系的性质]]",
-			"x": 450,
-			"y": 1580,
-			"width": 330,
-			"height": 200
-		},
-		{
-			"id": "97dccab1d196223b",
-			"type": "text",
-			"text": "[[Mathmap/习题/Q070000000011|Q070000000011]]",
-			"x": 845,
-			"y": 1525,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "87ead5b4fa31ae69",
-			"type": "text",
-			"text": "[[Mathmap/习题/Q070000000012|Q070000000012]]",
-			"x": 845,
-			"y": 1635,
-			"width": 250,
-			"height": 60
-		},
-		{
-			"id": "a7171bba60e80511",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-Venn图|知识点-Venn图]]\n![[Mathmap/概念或公式/重点/重点-Venn图|重点-Venn图]]",
-			"x": 450,
-			"y": 540,
-			"width": 330,
-			"height": 200
-		}
+	"nodes":[
+		{"id":"396bedd9cc260e33","type":"text","text":"# 集合间的基本关系","x":0,"y":-240,"width":280,"height":66},
+		{"id":"7edd41de8df1fd36","type":"text","text":"[[Mathmap/问题袋/观察-观察集合实例发现包含与相等关系|观察-观察集合实例发现包含与相等关系]]","x":-36,"y":270,"width":250,"height":60},
+		{"id":"57c6f0e2466a648a","type":"text","text":"[[Mathmap/知识点/知识点-子集|知识点-子集]]\n![[Mathmap/概念或公式/重点/重点-子集|重点-子集]]","x":450,"y":220,"width":330,"height":160},
+		{"id":"6489f59ba845c95a","type":"text","text":"[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)","x":495,"y":-240,"width":240,"height":65},
+		{"id":"5740eed5fc91cc43","type":"text","text":"[[Mathmap/题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/集合间的基本关系练习|集合间的基本关系练习]]","x":935,"y":-240,"width":250,"height":60},
+		{"id":"4df50a56e68a54e4","type":"text","text":"[[Mathmap/问题袋/思考-包含关系与属于关系的区别|思考-包含关系与属于关系的区别]]","x":1030,"y":270,"width":250,"height":60},
+		{"id":"a7171bba60e80511","type":"text","text":"[[Mathmap/知识点/知识点-Venn图|知识点-Venn图]]\n![[Mathmap/概念或公式/重点/重点-Venn图|重点-Venn图]]","x":1030,"y":70,"width":330,"height":140},
+		{"id":"9107c0b22f9e3bd6","type":"text","text":"[[Mathmap/知识点/知识点-真子集|知识点-真子集]]\n![[Mathmap/概念或公式/重点/重点-真子集|重点-真子集]]","x":1030,"y":390,"width":330,"height":150},
+		{"id":"3349c7a4146128a5","type":"text","text":"[[Mathmap/知识点/知识点-集合包含关系的性质|知识点-集合包含关系的性质]]\n![[Mathmap/概念或公式/重点/重点-集合包含关系的性质|重点-集合包含关系的性质]]","x":1530,"y":230,"width":330,"height":140},
+		{"id":"87ead5b4fa31ae69","type":"text","text":"[[Mathmap/习题/Q070000000012|Q070000000012]]","x":2110,"y":330,"width":250,"height":60},
+		{"id":"97dccab1d196223b","type":"text","text":"[[Mathmap/习题/Q070000000011|Q070000000011]]","x":2110,"y":210,"width":250,"height":60},
+		{"id":"eb9570e9a15b9f28","type":"text","text":"[[Mathmap/问题袋/问题-举例说明集合的包含关系与相等关系|问题-举例说明集合的包含关系与相等关系]]","x":1030,"y":600,"width":250,"height":60},
+		{"id":"658cfc0860d683fb","type":"text","text":"[[Mathmap/问题袋/思考-类比实数大小关系理解集合相等的双向包含判定|思考-类比实数大小关系理解集合相等的双向包含判定]]","x":1030,"y":720,"width":250,"height":60},
+		{"id":"bd627191ce06e357","type":"text","text":"[[Mathmap/知识点/知识点-集合相等及其双向包含判定|知识点-集合相等及其双向包含判定]]\n![[Mathmap/概念或公式/重点/重点-集合相等及其双向包含判定|重点-集合相等及其双向包含判定]]","x":450,"y":633,"width":330,"height":115},
+		{"id":"90343c07d1f89b66","type":"text","text":"[[Mathmap/问题袋/问题-举出空集的实例|问题-举出空集的实例]]","x":1030,"y":840,"width":250,"height":60},
+		{"id":"f692250bc68d2f53","type":"text","text":"[[Mathmap/知识点/知识点-空集及其规定|知识点-空集及其规定]]\n![[Mathmap/概念或公式/重点/重点-空集及其规定|重点-空集及其规定]]","x":450,"y":795,"width":330,"height":150},
+		{"id":"c396b1c90d541fdc","type":"text","text":"[[Mathmap/问题袋/情境引入-方程无实数根引入空集|情境引入-方程无实数根引入空集]]","x":-36,"y":840,"width":250,"height":60}
 	],
-	"edges": [
-		{
-			"id": "1a2fd94f007d6f89",
-			"fromNode": "7537e2ecc1ab79cd",
-			"fromSide": "right",
-			"toNode": "57c6f0e2466a648a",
-			"toSide": "left"
-		},
-		{
-			"id": "81ab29e6f7fc1b8d",
-			"fromNode": "7edd41de8df1fd36",
-			"fromSide": "right",
-			"toNode": "57c6f0e2466a648a",
-			"toSide": "left"
-		},
-		{
-			"id": "2f6ef16c4f4f1d6b",
-			"fromNode": "bd627191ce06e357",
-			"fromSide": "right",
-			"toNode": "eb9570e9a15b9f28",
-			"toSide": "left"
-		},
-		{
-			"id": "289c1c3a35af32f3",
-			"fromNode": "bd627191ce06e357",
-			"fromSide": "right",
-			"toNode": "658cfc0860d683fb",
-			"toSide": "left"
-		},
-		{
-			"id": "7e4a44422979015e",
-			"fromNode": "f692250bc68d2f53",
-			"fromSide": "right",
-			"toNode": "90343c07d1f89b66",
-			"toSide": "left"
-		},
-		{
-			"id": "3340f4afaa53752d",
-			"fromNode": "f692250bc68d2f53",
-			"fromSide": "right",
-			"toNode": "4df50a56e68a54e4",
-			"toSide": "left"
-		},
-		{
-			"id": "c748b20c3bfd0928",
-			"fromNode": "3349c7a4146128a5",
-			"fromSide": "right",
-			"toNode": "97dccab1d196223b",
-			"toSide": "left"
-		},
-		{
-			"id": "7e411a6cb0c3346a",
-			"fromNode": "3349c7a4146128a5",
-			"fromSide": "right",
-			"toNode": "87ead5b4fa31ae69",
-			"toSide": "left"
-		},
-		{
-			"id": "35b34e6b301abdc5",
-			"fromNode": "57c6f0e2466a648a",
-			"fromSide": "bottom",
-			"toNode": "a7171bba60e80511",
-			"toSide": "top"
-		}
+	"edges":[
+		{"id":"81ab29e6f7fc1b8d","fromNode":"7edd41de8df1fd36","fromSide":"right","toNode":"57c6f0e2466a648a","toSide":"left"},
+		{"id":"2f6ef16c4f4f1d6b","fromNode":"bd627191ce06e357","fromSide":"right","toNode":"eb9570e9a15b9f28","toSide":"left"},
+		{"id":"289c1c3a35af32f3","fromNode":"bd627191ce06e357","fromSide":"right","toNode":"658cfc0860d683fb","toSide":"left"},
+		{"id":"7e4a44422979015e","fromNode":"f692250bc68d2f53","fromSide":"right","toNode":"90343c07d1f89b66","toSide":"left"},
+		{"id":"c748b20c3bfd0928","fromNode":"3349c7a4146128a5","fromSide":"right","toNode":"97dccab1d196223b","toSide":"left"},
+		{"id":"7e411a6cb0c3346a","fromNode":"3349c7a4146128a5","fromSide":"right","toNode":"87ead5b4fa31ae69","toSide":"left"},
+		{"id":"35b34e6b301abdc5","fromNode":"57c6f0e2466a648a","fromSide":"right","toNode":"a7171bba60e80511","toSide":"left"},
+		{"id":"bf86f6a6444e8307","fromNode":"7edd41de8df1fd36","fromSide":"right","toNode":"bd627191ce06e357","toSide":"left"},
+		{"id":"0a8fdc2bfa0c5729","fromNode":"4df50a56e68a54e4","fromSide":"right","toNode":"3349c7a4146128a5","toSide":"left"},
+		{"id":"3f243653f630305e","fromNode":"57c6f0e2466a648a","fromSide":"right","toNode":"9107c0b22f9e3bd6","toSide":"left"},
+		{"id":"4b90fc1dec07fcbd","fromNode":"c396b1c90d541fdc","fromSide":"right","toNode":"f692250bc68d2f53","toSide":"left"},
+		{"id":"3d42f811bec7b14d","fromNode":"57c6f0e2466a648a","fromSide":"right","toNode":"4df50a56e68a54e4","toSide":"left"},
+		{"id":"56f81494b93c6e80","fromNode":"57c6f0e2466a648a","fromSide":"bottom","toNode":"bd627191ce06e357","toSide":"top"}
 	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "四层",
-		"scope_key": "lesson-1.2.1",
-		"source_id": "rja-required-1"
-	}
+	"mathmap":{"contract":"knowledge-canvas/v1","level":"四层","scope_key":"lesson-1.2.1","source_id":"rja-required-1"}
 }
