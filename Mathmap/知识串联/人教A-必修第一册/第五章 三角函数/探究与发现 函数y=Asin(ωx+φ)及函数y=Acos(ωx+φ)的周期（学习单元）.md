@@ -12,8 +12,6 @@ knowledge_ids: ["Kb0ca5822d42fec"]
 title: "探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期"
 learning_objective: ""
 所属组织: ["[[Mathmap/组织层/人教A-必修第一册.md#第五章 三角函数]]"]
-canvas:
-  - "[[Mathmap/canvas/三层/人教A-必修第一册/canvas-探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期.canvas]]"
 被引用: ["[[Mathmap/组织层/人教A-必修第一册.md]]"]
 ---
 

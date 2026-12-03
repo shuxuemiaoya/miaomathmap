@@ -12,8 +12,6 @@ knowledge_ids: ["Kffa7da670be8fb"]
 title: "探究与发现 探究函数y=x+1/x的图象与性质"
 learning_objective: "经历自主构建函数研究路径的过程，探究并掌握函数 y=x+1/x 的定义域、奇偶性、单调性、最值界与图象变化趋势。"
 所属组织: ["[[Mathmap/组织层/人教A-必修第一册.md#第三章 函数的概念与性质]]"]
-canvas:
-  - "[[Mathmap/canvas/三层/人教A-必修第一册/canvas-探究与发现 探究函数y=x+1-x的图象与性质.canvas]]"
 被引用: ["[[Mathmap/组织层/人教A-必修第一册.md]]"]
 ---
 
