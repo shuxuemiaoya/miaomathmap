@@ -3,11 +3,11 @@
 		{
 			"id": "cf0eed24d263294b",
 			"type": "text",
-			"text": "# 5.4 三角函数的图象与性质\n\n人教A-必修第一册",
+			"text": "# 5.4 三角函数的图象与性质\n[课时详图：正弦函数、余弦函数的图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1.canvas)\n[课时详图：正弦函数、余弦函数的周期性与奇偶性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%91%A8%E6%9C%9F%E6%80%A7%E4%B8%8E%E5%A5%87%E5%81%B6%E6%80%A7.canvas)\n[课时详图：正弦函数、余弦函数的单调性与最值](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%8D%95%E8%B0%83%E6%80%A7%E4%B8%8E%E6%9C%80%E5%80%BC.canvas)\n[课时详图：正切函数的性质与图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%88%87%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8%E4%B8%8E%E5%9B%BE%E8%B1%A1.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
-			"height": 130
+			"height": 178
 		},
 		{
 			"id": "e55bf6a7cc3c33db",
@@ -31,8 +31,8 @@
 			"id": "b8ef3a073e197727",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8%E7%9A%84%E7%A0%94%E7%A9%B6%E6%80%9D%E8%B7%AF.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 380,
 			"width": 320,
 			"height": 120
 		},
@@ -41,8 +41,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象|知识点-利用单位圆画正弦函数在[0,2π]上的图象]]\n![[Mathmap/概念或公式/重点/重点-利用单位圆画正弦函数在[0,2π]上的图象|重点-利用单位圆画正弦函数在[0,2π]上的图象]]",
 			"mathmap_file": "Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象.md",
-			"x": 260,
-			"y": 200,
+			"x": 350,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K6d60e790f1cac6"
@@ -52,8 +52,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正弦曲线的形成与特征|知识点-正弦曲线的形成与特征]]\n![[Mathmap/概念或公式/重点/重点-正弦曲线的形成与特征|重点-正弦曲线的形成与特征]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正弦曲线的形成与特征.md",
-			"x": 600,
-			"y": 200,
+			"x": 930,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kb13a6052e04fc5"
@@ -63,8 +63,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正弦函数的五点画图法|知识点-正弦函数的五点画图法]]\n![[Mathmap/概念或公式/重点/重点-正弦函数的五点画图法|重点-正弦函数的五点画图法]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正弦函数的五点画图法.md",
-			"x": 940,
-			"y": 200,
+			"x": 1510,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K8e64e1fde6c669"
@@ -74,8 +74,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-余弦函数的图象与余弦曲线|知识点-余弦函数的图象与余弦曲线]]\n![[Mathmap/概念或公式/重点/重点-余弦函数的图象与余弦曲线|重点-余弦函数的图象与余弦曲线]]",
 			"mathmap_file": "Mathmap/知识点/知识点-余弦函数的图象与余弦曲线.md",
-			"x": 1280,
-			"y": 200,
+			"x": 1510,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K114729697ab3d2"
@@ -85,8 +85,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性|知识点-周期函数及正弦函数、余弦函数的周期性]]\n![[Mathmap/概念或公式/重点/重点-周期函数及正弦函数、余弦函数的周期性|重点-周期函数及正弦函数、余弦函数的周期性]]",
 			"mathmap_file": "Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md",
-			"x": 1620,
-			"y": 200,
+			"x": 1510,
+			"y": 600,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K43713c67f6b8df"
@@ -96,8 +96,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的奇偶性|知识点-正弦函数、余弦函数的奇偶性]]\n![[Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的奇偶性|重点-正弦函数、余弦函数的奇偶性]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的奇偶性.md",
-			"x": 1960,
-			"y": 200,
+			"x": 2090,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kda4f58b6857b76"
@@ -107,41 +107,41 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的单调性|知识点-正弦函数、余弦函数的单调性]]\n![[Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的单调性|重点-正弦函数、余弦函数的单调性]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的单调性.md",
-			"x": 2300,
-			"y": 200,
+			"x": 2090,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K1601fff7cf4fc6"
-		},
-		{
-			"id": "1d02486653ea00da",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的最大值与最小值|知识点-正弦函数、余弦函数的最大值与最小值]]\n![[Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的最大值与最小值|重点-正弦函数、余弦函数的最大值与最小值]]",
-			"mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的最大值与最小值.md",
-			"x": 2640,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "Ke947befcf3abd0"
 		},
 		{
 			"id": "259ebc31b549f1cb",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正切函数的周期性与奇偶性|知识点-正切函数的周期性与奇偶性]]\n![[Mathmap/概念或公式/重点/重点-正切函数的周期性与奇偶性|重点-正切函数的周期性与奇偶性]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正切函数的周期性与奇偶性.md",
-			"x": 2980,
-			"y": 200,
+			"x": 2090,
+			"y": 600,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K8bbaacbaba883a"
+		},
+		{
+			"id": "1d02486653ea00da",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的最大值与最小值|知识点-正弦函数、余弦函数的最大值与最小值]]\n![[Mathmap/概念或公式/重点/重点-正弦函数、余弦函数的最大值与最小值|重点-正弦函数、余弦函数的最大值与最小值]]",
+			"mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的最大值与最小值.md",
+			"x": 2670,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ke947befcf3abd0"
 		},
 		{
 			"id": "8ff60627d7b83f2e",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象|知识点-利用单位圆作正切函数在0至二分之π上的图象]]\n![[Mathmap/概念或公式/重点/重点-利用单位圆作正切函数在0至二分之π上的图象|重点-利用单位圆作正切函数在0至二分之π上的图象]]",
 			"mathmap_file": "Mathmap/知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象.md",
-			"x": 3320,
-			"y": 200,
+			"x": 2670,
+			"y": 470,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K6a1a8abfa5a765"
@@ -151,8 +151,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正切曲线及其图象特征|知识点-正切曲线及其图象特征]]\n![[Mathmap/概念或公式/重点/重点-正切曲线及其图象特征|重点-正切曲线及其图象特征]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正切曲线及其图象特征.md",
-			"x": 3660,
-			"y": 200,
+			"x": 3250,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kf5f6beb9c4d21b"
@@ -162,47 +162,11 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-正切函数的单调性与值域|知识点-正切函数的单调性与值域]]\n![[Mathmap/概念或公式/重点/重点-正切函数的单调性与值域|重点-正切函数的单调性与值域]]",
 			"mathmap_file": "Mathmap/知识点/知识点-正切函数的单调性与值域.md",
-			"x": 4000,
-			"y": 200,
+			"x": 3830,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Ka69454566700e5"
-		},
-		{
-			"id": "94c3bea024636f78",
-			"type": "text",
-			"text": "[课时详图：正弦函数、余弦函数的图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "c63b32cceb5baebe",
-			"type": "text",
-			"text": "[课时详图：正弦函数、余弦函数的周期性与奇偶性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%91%A8%E6%9C%9F%E6%80%A7%E4%B8%8E%E5%A5%87%E5%81%B6%E6%80%A7.canvas)",
-			"x": 360,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "e4fffd97a56faeb2",
-			"type": "text",
-			"text": "[课时详图：正弦函数、余弦函数的单调性与最值](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%8D%95%E8%B0%83%E6%80%A7%E4%B8%8E%E6%9C%80%E5%80%BC.canvas)",
-			"x": 720,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "cf0c3c87e393887c",
-			"type": "text",
-			"text": "[课时详图：正切函数的性质与图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%AD%A3%E5%88%87%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8%E4%B8%8E%E5%9B%BE%E8%B1%A1.canvas)",
-			"x": 1080,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -211,8 +175,7 @@
 			"fromNode": "b8ef3a073e197727",
 			"fromSide": "right",
 			"toNode": "b3129e09425991d7",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
 		},
 		{
 			"id": "09738a5894506216",
@@ -220,7 +183,7 @@
 			"fromSide": "right",
 			"toNode": "4b0b03d63aecd7aa",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "周期延拓"
 		},
 		{
 			"id": "8fe3c54b50fa1953",
@@ -228,7 +191,7 @@
 			"fromSide": "right",
 			"toNode": "a97470c69ffb113b",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "简图五点"
 		},
 		{
 			"id": "418e253a4fd37cef",
@@ -236,7 +199,7 @@
 			"fromSide": "right",
 			"toNode": "975922b48066db5b",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "平移变换"
 		},
 		{
 			"id": "1d952dcc71cb103a",
@@ -244,7 +207,7 @@
 			"fromSide": "right",
 			"toNode": "6782c49884f92ee3",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "定量刻画"
 		},
 		{
 			"id": "1283ece3e2e4137d",
@@ -252,7 +215,7 @@
 			"fromSide": "right",
 			"toNode": "87c71d4ef8aff283",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "图象对称"
 		},
 		{
 			"id": "c4df98d34133675b",
@@ -260,7 +223,7 @@
 			"fromSide": "right",
 			"toNode": "d483731d85dc8f3f",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "周期区间"
 		},
 		{
 			"id": "db632a37db074346",
@@ -268,7 +231,7 @@
 			"fromSide": "right",
 			"toNode": "1d02486653ea00da",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "单调求最值"
 		},
 		{
 			"id": "528301d7c175923a",
@@ -276,7 +239,7 @@
 			"fromSide": "right",
 			"toNode": "259ebc31b549f1cb",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "研究迁移"
 		},
 		{
 			"id": "b1fd665232c9cc79",
@@ -284,7 +247,7 @@
 			"fromSide": "right",
 			"toNode": "8ff60627d7b83f2e",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "单位圆正切线"
 		},
 		{
 			"id": "4af42f26a9f17adf",
@@ -292,7 +255,7 @@
 			"fromSide": "right",
 			"toNode": "152c4bf26f90d5cd",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "奇性周期延拓"
 		},
 		{
 			"id": "d37efb219d8fb0a1",
@@ -300,7 +263,7 @@
 			"fromSide": "right",
 			"toNode": "eeade1b797a2e5fe",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "渐近线与值域"
 		}
 	],
 	"mathmap": {

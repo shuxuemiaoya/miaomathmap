@@ -32,7 +32,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]\n![[Mathmap/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
 			"x": 450,
-			"y": 200,
+			"y": 140,
 			"width": 330,
 			"height": 200
 		},
@@ -40,8 +40,26 @@
 			"id": "9973ac0e2d98c2ff",
 			"type": "text",
 			"text": "[[Mathmap/问题袋/情境引入-由指数方程求指数引出对数|情境引入-由指数方程求指数引出对数]]",
-			"x": -36,
-			"y": 200,
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2c85de124cee7776",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-对数符号log的词源说明|小提示-对数符号log的词源说明]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3b8a64f2334713c7",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-拓展了解无理数e、常用对数与自然对数|小提示-拓展了解无理数e、常用对数与自然对数]]",
+			"x": 1030,
+			"y": 270,
 			"width": 250,
 			"height": 60
 		},
@@ -50,7 +68,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]\n![[Mathmap/概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
 			"x": 450,
-			"y": 460,
+			"y": 400,
 			"width": 330,
 			"height": 200
 		},
@@ -58,7 +76,7 @@
 			"id": "52cc99d084d2b633",
 			"type": "text",
 			"text": "[[Mathmap/问题袋/思考-利用指对互化证明对数基本性质|思考-利用指对互化证明对数基本性质]]",
-			"x": 845,
+			"x": 1030,
 			"y": 350,
 			"width": 250,
 			"height": 60
@@ -67,8 +85,8 @@
 			"id": "3f9e7a0479d296f8",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000286|Q070000000286]]",
-			"x": 845,
-			"y": 460,
+			"x": 1030,
+			"y": 470,
 			"width": 250,
 			"height": 60
 		},
@@ -76,8 +94,8 @@
 			"id": "832e65b368b2fae2",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000287|Q070000000287]]",
-			"x": 845,
-			"y": 570,
+			"x": 1030,
+			"y": 590,
 			"width": 250,
 			"height": 60
 		}
@@ -88,6 +106,20 @@
 			"fromNode": "9973ac0e2d98c2ff",
 			"fromSide": "right",
 			"toNode": "2ddb32e485f2e5cf",
+			"toSide": "left"
+		},
+		{
+			"id": "1e46dee632d3840b",
+			"fromNode": "2ddb32e485f2e5cf",
+			"fromSide": "right",
+			"toNode": "2c85de124cee7776",
+			"toSide": "left"
+		},
+		{
+			"id": "6ff3d6560a41b708",
+			"fromNode": "2ddb32e485f2e5cf",
+			"fromSide": "right",
+			"toNode": "3b8a64f2334713c7",
 			"toSide": "left"
 		},
 		{
@@ -110,6 +142,13 @@
 			"fromSide": "right",
 			"toNode": "832e65b368b2fae2",
 			"toSide": "left"
+		},
+		{
+			"id": "771f6860708bb1fa",
+			"fromNode": "2ddb32e485f2e5cf",
+			"fromSide": "bottom",
+			"toNode": "e3a2ce0ec5a729f8",
+			"toSide": "top"
 		}
 	],
 	"mathmap": {

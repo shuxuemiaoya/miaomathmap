@@ -1,146 +1,73 @@
 {
-	"nodes": [
-		{
-			"id": "f3c4b77765c3ca2e",
-			"type": "text",
-			"text": "# 第五章 三角函数\n\n人教A-必修第一册",
-			"x": 0,
-			"y": -220,
-			"width": 700,
-			"height": 120
-		},
-		{
-			"id": "c658718dd1fe38fe",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
-			"x": 780,
-			"y": -220,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "04c3f8a57a1c4e2e",
-			"type": "text",
-			"text": "[5.1 任意角和弧度制](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92%E5%92%8C%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)",
-			"x": 0,
-			"y": 80,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "a8458b9fe23938ef",
-			"type": "text",
-			"text": "[5.2 三角函数的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
-			"x": 400,
-			"y": 80,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "02f7eb3c2b88aa18",
-			"type": "text",
-			"text": "[5.3 诱导公式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F.canvas)",
-			"x": 800,
-			"y": 80,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "488942f27f32ef37",
-			"type": "text",
-			"text": "[5.4 三角函数的图象与性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
-			"x": 0,
-			"y": 220,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "06ebbdc3549b6d8e",
-			"type": "text",
-			"text": "[5.5 三角恒等变换](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)",
-			"x": 400,
-			"y": 220,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "ebe895dce44f51b9",
-			"type": "text",
-			"text": "[5.6 函数 y=Asin(ωx+φ)](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29.canvas)",
-			"x": 800,
-			"y": 220,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "4f57bf6d63360a2e",
-			"type": "text",
-			"text": "[5.7 三角函数的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
-			"x": 0,
-			"y": 360,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "c4ccbcf681bdb7e5",
-			"type": "text",
-			"text": "[阅读与思考 三角学与天文学](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E4%B8%89%E8%A7%92%E5%AD%A6%E4%B8%8E%E5%A4%A9%E6%96%87%E5%AD%A6.canvas)",
-			"x": 400,
-			"y": 360,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "8d06f83abfc95651",
-			"type": "text",
-			"text": "[探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E5%87%BD%E6%95%B0y%3DAsin%28%CF%89x%2B%CF%86%29%E5%8F%8A%E5%87%BD%E6%95%B0y%3DAcos%28%CF%89x%2B%CF%86%29%E7%9A%84%E5%91%A8%E6%9C%9F.canvas)",
-			"x": 800,
-			"y": 360,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "8adc3e8f7b4ddfe0",
-			"type": "text",
-			"text": "[探究与发现 利用单位圆的性质研究正弦函数、余弦函数的性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E5%88%A9%E7%94%A8%E5%8D%95%E4%BD%8D%E5%9C%86%E7%9A%84%E6%80%A7%E8%B4%A8%E7%A0%94%E7%A9%B6%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
-			"x": 0,
-			"y": 500,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "0bf1062ecac2d8c8",
-			"type": "text",
-			"text": "[信息技术应用 利用信息技术制作三角函数表](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E5%88%A9%E7%94%A8%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%88%B6%E4%BD%9C%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E8%A1%A8.canvas)",
-			"x": 400,
-			"y": 500,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "794d79727bd3b32f",
-			"type": "text",
-			"text": "[阅读与思考 振幅、周期、频率、相位](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%8C%AF%E5%B9%85%E3%80%81%E5%91%A8%E6%9C%9F%E3%80%81%E9%A2%91%E7%8E%87%E3%80%81%E7%9B%B8%E4%BD%8D.canvas)",
-			"x": 800,
-			"y": 500,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "499f3ebcf42e9911",
-			"type": "text",
-			"text": "[三角函数 小结](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%20%E5%B0%8F%E7%BB%93.canvas)",
-			"x": 0,
-			"y": 640,
-			"width": 340,
-			"height": 84
-		}
+	"nodes":[
+		{"id":"20a4cbb2fac07a5e","type":"text","text":"# 第五章 三角函数\n[5.1 任意角和弧度制](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92%E5%92%8C%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)\n[5.2 三角函数的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[5.3 诱导公式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F.canvas)\n[5.4 三角函数的图象与性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)\n[5.5 三角恒等变换](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)\n[5.6 函数 y=Asin(ωx+φ)](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29.canvas)\n[5.7 三角函数的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8.canvas)\n[阅读与思考 三角学与天文学](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E4%B8%89%E8%A7%92%E5%AD%A6%E4%B8%8E%E5%A4%A9%E6%96%87%E5%AD%A6%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E5%87%BD%E6%95%B0y%3DAsin%28%CF%89x%2B%CF%86%29%E5%8F%8A%E5%87%BD%E6%95%B0y%3DAcos%28%CF%89x%2B%CF%86%29%E7%9A%84%E5%91%A8%E6%9C%9F%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[探究与发现 利用单位圆的性质研究正弦函数、余弦函数的性质](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E5%88%A9%E7%94%A8%E5%8D%95%E4%BD%8D%E5%9C%86%E7%9A%84%E6%80%A7%E8%B4%A8%E7%A0%94%E7%A9%B6%E6%AD%A3%E5%BC%A6%E5%87%BD%E6%95%B0%E3%80%81%E4%BD%99%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[信息技术应用 利用信息技术制作三角函数表](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E5%88%A9%E7%94%A8%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%88%B6%E4%BD%9C%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E8%A1%A8%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 振幅、周期、频率、相位](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%8C%AF%E5%B9%85%E3%80%81%E5%91%A8%E6%9C%9F%E3%80%81%E9%A2%91%E7%8E%87%E3%80%81%E7%9B%B8%E4%BD%8D%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[三角函数 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n","x":0,"y":-220,"width":700,"height":320},
+		{"id":"59284b8c7677a826","type":"text","text":"[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)","x":780,"y":-220,"width":380,"height":100},
+		{"id":"35fd6bc8190dd110","type":"text","text":"[[Mathmap/题型/按章节分类/人教A-必修第一册/第五章 三角函数/复习参考题5|复习参考题5]]","x":1220,"y":-220,"width":330,"height":60},
+		{"id":"fb081106c8a9f8e3","type":"text","text":"[5.1 任意角和弧度制](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92%E5%92%8C%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)","x":106,"y":340,"width":246,"height":64},
+		{"id":"e765da68918fc628","type":"text","text":"[[Mathmap/知识点/知识点-任意角的概念|任意角]]","mathmap_file":"Mathmap/知识点/知识点-任意角的概念.md","x":0,"y":494,"width":110,"height":56,"mathmap_atom_id":"K2a660e54adddd9"},
+		{"id":"04ed1bdd1f314ee6","type":"text","text":"[[Mathmap/知识点/知识点-终边相同的角|终边相同角]]","mathmap_file":"Mathmap/知识点/知识点-终边相同的角.md","x":160,"y":494,"width":138,"height":56,"mathmap_atom_id":"Kde8c851e26c583"},
+		{"id":"05b94a04b97e4d6e","type":"text","text":"[[Mathmap/知识点/知识点-弧度制与1弧度的角|弧度制]]","mathmap_file":"Mathmap/知识点/知识点-弧度制与1弧度的角.md","x":348,"y":494,"width":110,"height":56,"mathmap_atom_id":"Kf01c50e8a42f05"},
+		{"id":"4b34a773e7bd53fd","type":"text","text":"[5.2 三角函数的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)","x":615,"y":340,"width":246,"height":64},
+		{"id":"b99cdcddde0d11ce","type":"text","text":"[[Mathmap/知识点/知识点-三角函数的定义|定义]]","mathmap_file":"Mathmap/知识点/知识点-三角函数的定义.md","x":518,"y":494,"width":110,"height":56,"mathmap_atom_id":"K4fef0976bab5be"},
+		{"id":"ed0cd1b5331ae432","type":"text","text":"[[Mathmap/知识点/知识点-诱导公式一|公式一]]","mathmap_file":"Mathmap/知识点/知识点-诱导公式一.md","x":678,"y":494,"width":110,"height":56,"mathmap_atom_id":"K36023b4ca68112"},
+		{"id":"e563369045f24677","type":"text","text":"[[Mathmap/知识点/知识点-同角三角函数的基本关系|同角关系]]","mathmap_file":"Mathmap/知识点/知识点-同角三角函数的基本关系.md","x":838,"y":494,"width":120,"height":56,"mathmap_atom_id":"Kcb7258df295d92"},
+		{"id":"e4a04ecba85e9b12","type":"text","text":"[5.3 诱导公式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F.canvas)","x":1061,"y":340,"width":240,"height":64},
+		{"id":"56638e8172e3bdd9","type":"text","text":"[[Mathmap/知识点/知识点-诱导公式二至公式四|公式二至四]]","mathmap_file":"Mathmap/知识点/知识点-诱导公式二至公式四.md","x":1018,"y":494,"width":138,"height":56,"mathmap_atom_id":"Kbe30b283c2f5f4"},
+		{"id":"1b7babe5ab443177","type":"text","text":"[[Mathmap/知识点/知识点-诱导公式六与诱导公式体系|公式五至六]]","mathmap_file":"Mathmap/知识点/知识点-诱导公式六与诱导公式体系.md","x":1206,"y":494,"width":138,"height":56,"mathmap_atom_id":"K0e6daf8d1094af"},
+		{"id":"58486c5d63e443f6","type":"text","text":"[5.4 三角函数的图象与性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)","x":1449,"y":340,"width":280,"height":64},
+		{"id":"b52bde95eb88dd15","type":"text","text":"[[Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象|正余弦图象]]","mathmap_file":"Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象.md","x":1404,"y":494,"width":55,"height":152,"mathmap_atom_id":"K6d60e790f1cac6"},
+		{"id":"268274284933bd6c","type":"text","text":"[[Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性|周期与奇偶]]","mathmap_file":"Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md","x":1509,"y":494,"width":55,"height":152,"mathmap_atom_id":"K43713c67f6b8df"},
+		{"id":"e5f586b133616c95","type":"text","text":"[[Mathmap/知识点/知识点-正弦函数、余弦函数的单调性|单调与最值]]","mathmap_file":"Mathmap/知识点/知识点-正弦函数、余弦函数的单调性.md","x":1614,"y":494,"width":55,"height":152,"mathmap_atom_id":"K1601fff7cf4fc6"},
+		{"id":"19fe6cf794212bfe","type":"text","text":"[[Mathmap/知识点/知识点-正切函数的单调性与值域|正切性质]]","mathmap_file":"Mathmap/知识点/知识点-正切函数的单调性与值域.md","x":1719,"y":494,"width":55,"height":124,"mathmap_atom_id":"Ka69454566700e5"},
+		{"id":"210ff27f2d790a73","type":"text","text":"[5.5 三角恒等变换](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)","x":1939,"y":340,"width":240,"height":64},
+		{"id":"c082e76b6c918d15","type":"text","text":"[[Mathmap/知识点/知识点-两角差的余弦公式|差角余弦公式]]","mathmap_file":"Mathmap/知识点/知识点-两角差的余弦公式.md","x":1874,"y":494,"width":55,"height":180,"mathmap_atom_id":"K520663986f1dca"},
+		{"id":"d765b205a3537039","type":"text","text":"[[Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系|和差角公式]]","mathmap_file":"Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系.md","x":1979,"y":494,"width":55,"height":152,"mathmap_atom_id":"K5a3cd172caccae"},
+		{"id":"6134a49a99f1cd6e","type":"text","text":"[[Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式|倍角公式]]","mathmap_file":"Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式.md","x":2084,"y":494,"width":55,"height":124,"mathmap_atom_id":"K2c827233ff324a"},
+		{"id":"2faf6027ed50e87a","type":"text","text":"[[Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用|恒等变换]]","mathmap_file":"Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用.md","x":2189,"y":494,"width":55,"height":124,"mathmap_atom_id":"K7e34994c93c770"},
+		{"id":"3655d6ee0566f0cb","type":"text","text":"[5.6 函数 y=Asin(ωx+φ)](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29.canvas)","x":2309,"y":340,"width":280,"height":64},
+		{"id":"37d689ae5c67a1ef","type":"text","text":"[[Mathmap/知识点/知识点-匀速圆周运动的三角函数模型|圆周模型]]","mathmap_file":"Mathmap/知识点/知识点-匀速圆周运动的三角函数模型.md","x":2304,"y":494,"width":120,"height":56,"mathmap_atom_id":"Kd070253b7032d2"},
+		{"id":"1dd3f6a189925062","type":"text","text":"[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|图象变换]]","mathmap_file":"Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md","x":2474,"y":494,"width":120,"height":56,"mathmap_atom_id":"Kcbc992d5d4cd24"},
+		{"id":"3934de87a4cbdfcd","type":"text","text":"[5.7 三角函数的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8.canvas)","x":2685,"y":340,"width":246,"height":64},
+		{"id":"39c8967b8e5a15ce","type":"text","text":"[[Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量|简谐与电流]]","mathmap_file":"Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量.md","x":2654,"y":494,"width":138,"height":56,"mathmap_atom_id":"K5c7a8b389d52f1"},
+		{"id":"2e334c458e6ff77d","type":"text","text":"[[Mathmap/知识点/知识点-用三角函数模型解决实际周期问题的一般步骤|周期应用]]","mathmap_file":"Mathmap/知识点/知识点-用三角函数模型解决实际周期问题的一般步骤.md","x":2842,"y":494,"width":120,"height":56,"mathmap_atom_id":"K908c28eeb89b0e"},
+		{"id":"6f774b1df6b4fb40","type":"text","text":"### 任意角三角函数与图象性质","x":757,"y":170,"width":260,"height":64},
+		{"id":"cb829b9e054855a6","type":"text","text":"### 三角恒等变换与周期应用","x":2295,"y":170,"width":246,"height":64}
 	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "二层",
-		"scope_key": "二层:第五章 三角函数",
-		"source_id": "rja-required-1"
-	}
+	"edges":[
+		{"id":"40a1fb6e894ea13f","fromNode":"fb081106c8a9f8e3","fromSide":"bottom","toNode":"e765da68918fc628","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"80fbb3c42acad699","fromNode":"fb081106c8a9f8e3","fromSide":"bottom","toNode":"04ed1bdd1f314ee6","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"3c8202817e853f75","fromNode":"fb081106c8a9f8e3","fromSide":"bottom","toNode":"05b94a04b97e4d6e","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"c726c583a0b8808d","fromNode":"4b34a773e7bd53fd","fromSide":"bottom","toNode":"b99cdcddde0d11ce","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"48772ed3c5dcd401","fromNode":"4b34a773e7bd53fd","fromSide":"bottom","toNode":"ed0cd1b5331ae432","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"1661c6a383da065e","fromNode":"4b34a773e7bd53fd","fromSide":"bottom","toNode":"e563369045f24677","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"0b6d0ef99ef99bf8","fromNode":"e4a04ecba85e9b12","fromSide":"bottom","toNode":"56638e8172e3bdd9","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"1718c24e3c58fae0","fromNode":"e4a04ecba85e9b12","fromSide":"bottom","toNode":"1b7babe5ab443177","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"db7d06da729ed9b7","fromNode":"58486c5d63e443f6","fromSide":"bottom","toNode":"b52bde95eb88dd15","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"ddaa64dd83a7d45d","fromNode":"58486c5d63e443f6","fromSide":"bottom","toNode":"268274284933bd6c","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"594ea2300b356127","fromNode":"58486c5d63e443f6","fromSide":"bottom","toNode":"e5f586b133616c95","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"809b6bd6210ee5d1","fromNode":"58486c5d63e443f6","fromSide":"bottom","toNode":"19fe6cf794212bfe","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"34cc392a599cece2","fromNode":"210ff27f2d790a73","fromSide":"bottom","toNode":"c082e76b6c918d15","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"287a14f9bb916062","fromNode":"210ff27f2d790a73","fromSide":"bottom","toNode":"d765b205a3537039","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"40b50b3b00503205","fromNode":"210ff27f2d790a73","fromSide":"bottom","toNode":"6134a49a99f1cd6e","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"0b70aee2a840c357","fromNode":"210ff27f2d790a73","fromSide":"bottom","toNode":"2faf6027ed50e87a","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"5b038ff31636cc1d","fromNode":"3655d6ee0566f0cb","fromSide":"bottom","toNode":"37d689ae5c67a1ef","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"26c734b90de3969b","fromNode":"3655d6ee0566f0cb","fromSide":"bottom","toNode":"1dd3f6a189925062","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"af2ca33120bb7e6a","fromNode":"3934de87a4cbdfcd","fromSide":"bottom","toNode":"39c8967b8e5a15ce","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"90fe3b92ad7fb26d","fromNode":"3934de87a4cbdfcd","fromSide":"bottom","toNode":"2e334c458e6ff77d","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"54495d3e763076b4","fromNode":"6f774b1df6b4fb40","fromSide":"bottom","toNode":"fb081106c8a9f8e3","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"336ba08730a968b9","fromNode":"6f774b1df6b4fb40","fromSide":"bottom","toNode":"4b34a773e7bd53fd","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"3f69b20b0495b6f0","fromNode":"6f774b1df6b4fb40","fromSide":"bottom","toNode":"e4a04ecba85e9b12","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"b12928af9061b5f0","fromNode":"6f774b1df6b4fb40","fromSide":"bottom","toNode":"58486c5d63e443f6","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"ab39614a0be7088b","fromNode":"cb829b9e054855a6","fromSide":"bottom","toNode":"210ff27f2d790a73","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"2289dedad9b2dc5a","fromNode":"cb829b9e054855a6","fromSide":"bottom","toNode":"3655d6ee0566f0cb","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"49b2e913eb16acb2","fromNode":"cb829b9e054855a6","fromSide":"bottom","toNode":"3934de87a4cbdfcd","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"1d2f5bbcae2bb6b3","fromNode":"6f774b1df6b4fb40","fromSide":"right","toNode":"cb829b9e054855a6","toSide":"left","fromEnd":"none","toEnd":"none"},
+		{"id":"ff911f61ce1a16eb","fromNode":"fb081106c8a9f8e3","fromSide":"right","toNode":"4b34a773e7bd53fd","toSide":"left","fromEnd":"none","toEnd":"arrow"},
+		{"id":"f038f7348f26da04","fromNode":"4b34a773e7bd53fd","fromSide":"right","toNode":"e4a04ecba85e9b12","toSide":"left","fromEnd":"none","toEnd":"arrow"},
+		{"id":"753d38b54bd735d8","fromNode":"4b34a773e7bd53fd","fromSide":"bottom","toNode":"58486c5d63e443f6","toSide":"bottom","fromEnd":"none","toEnd":"arrow"},
+		{"id":"01109e5f3575a693","fromNode":"58486c5d63e443f6","fromSide":"right","toNode":"210ff27f2d790a73","toSide":"left","fromEnd":"none","toEnd":"arrow"},
+		{"id":"c5f0cf9ae66dcc2b","fromNode":"210ff27f2d790a73","fromSide":"right","toNode":"3655d6ee0566f0cb","toSide":"left","fromEnd":"none","toEnd":"arrow"},
+		{"id":"b46a00071ccc7246","fromNode":"3655d6ee0566f0cb","fromSide":"right","toNode":"3934de87a4cbdfcd","toSide":"left","fromEnd":"none","toEnd":"arrow"}
+	],
+	"mathmap":{"contract":"knowledge-canvas/v1","level":"二层","scope_key":"二层:第五章 三角函数","source_id":"rja-required-1"}
 }

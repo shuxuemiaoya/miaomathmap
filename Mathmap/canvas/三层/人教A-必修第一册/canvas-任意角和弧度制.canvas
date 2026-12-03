@@ -3,7 +3,7 @@
 		{
 			"id": "93fdff6b2856ea89",
 			"type": "text",
-			"text": "# 5.1 任意角和弧度制\n\n人教A-必修第一册",
+			"text": "# 5.1 任意角和弧度制\n[课时详图：5.1.1 任意角](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92.canvas)\n[课时详图：5.1.2 弧度制](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
@@ -31,8 +31,8 @@
 			"id": "79cbaa03b6b58269",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E4%B8%8E%E8%A7%92%E7%9A%84%E8%8C%83%E5%9B%B4%E6%8E%A8%E5%B9%BF.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 380,
 			"width": 320,
 			"height": 120
 		},
@@ -41,19 +41,30 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-任意角的概念|知识点-任意角的概念]]\n![[Mathmap/概念或公式/重点/重点-任意角的概念|重点-任意角的概念]]",
 			"mathmap_file": "Mathmap/知识点/知识点-任意角的概念.md",
-			"x": 260,
-			"y": 200,
+			"x": 350,
+			"y": 210,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K2a660e54adddd9"
+		},
+		{
+			"id": "a9a1dabfd272bdcf",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-角度制与弧长半径比值|知识点-角度制与弧长半径比值]]\n![[Mathmap/概念或公式/重点/重点-角度制与弧长半径比值|重点-角度制与弧长半径比值]]",
+			"mathmap_file": "Mathmap/知识点/知识点-角度制与弧长半径比值.md",
+			"x": 350,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kf174f4e129bd47"
 		},
 		{
 			"id": "8694fba154481606",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-任意角的加法与减法|知识点-任意角的加法与减法]]\n![[Mathmap/概念或公式/重点/重点-任意角的加法与减法|重点-任意角的加法与减法]]",
 			"mathmap_file": "Mathmap/知识点/知识点-任意角的加法与减法.md",
-			"x": 600,
-			"y": 200,
+			"x": 930,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K9067de25960148"
@@ -63,52 +74,41 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-象限角与轴线角|知识点-象限角与轴线角]]\n![[Mathmap/概念或公式/重点/重点-象限角与轴线角|重点-象限角与轴线角]]",
 			"mathmap_file": "Mathmap/知识点/知识点-象限角与轴线角.md",
-			"x": 940,
-			"y": 200,
+			"x": 930,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K35210e9f1fa13c"
-		},
-		{
-			"id": "8ffcbf22e52f4567",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-终边相同的角|知识点-终边相同的角]]\n![[Mathmap/概念或公式/重点/重点-终边相同的角|重点-终边相同的角]]",
-			"mathmap_file": "Mathmap/知识点/知识点-终边相同的角.md",
-			"x": 1280,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "Kde8c851e26c583"
-		},
-		{
-			"id": "a9a1dabfd272bdcf",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-角度制与弧长半径比值|知识点-角度制与弧长半径比值]]\n![[Mathmap/概念或公式/重点/重点-角度制与弧长半径比值|重点-角度制与弧长半径比值]]",
-			"mathmap_file": "Mathmap/知识点/知识点-角度制与弧长半径比值.md",
-			"x": 1620,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "Kf174f4e129bd47"
 		},
 		{
 			"id": "4fe4101ce1e4a6d4",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-弧度制与1弧度的角|知识点-弧度制与1弧度的角]]\n![[Mathmap/概念或公式/重点/重点-弧度制与1弧度的角|重点-弧度制与1弧度的角]]",
 			"mathmap_file": "Mathmap/知识点/知识点-弧度制与1弧度的角.md",
-			"x": 1960,
-			"y": 200,
+			"x": 930,
+			"y": 600,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kf01c50e8a42f05"
+		},
+		{
+			"id": "8ffcbf22e52f4567",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-终边相同的角|知识点-终边相同的角]]\n![[Mathmap/概念或公式/重点/重点-终边相同的角|重点-终边相同的角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-终边相同的角.md",
+			"x": 1510,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kde8c851e26c583"
 		},
 		{
 			"id": "d05597a15e7503b6",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-角度与弧度的换算|知识点-角度与弧度的换算]]\n![[Mathmap/概念或公式/重点/重点-角度与弧度的换算|重点-角度与弧度的换算]]",
 			"mathmap_file": "Mathmap/知识点/知识点-角度与弧度的换算.md",
-			"x": 2300,
-			"y": 200,
+			"x": 1510,
+			"y": 470,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kce9a700d643cc1"
@@ -118,29 +118,11 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-弧度制下角与实数的一一对应及扇形公式|知识点-弧度制下角与实数的一一对应及扇形公式]]\n![[Mathmap/概念或公式/重点/重点-弧度制下角与实数的一一对应及扇形公式|重点-弧度制下角与实数的一一对应及扇形公式]]",
 			"mathmap_file": "Mathmap/知识点/知识点-弧度制下角与实数的一一对应及扇形公式.md",
-			"x": 2640,
-			"y": 200,
+			"x": 2090,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K8511cdbe6669b4"
-		},
-		{
-			"id": "91fa80dde844935f",
-			"type": "text",
-			"text": "[课时详图：5.1.1 任意角](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "1101d6179d21454a",
-			"type": "text",
-			"text": "[课时详图：5.1.2 弧度制](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)",
-			"x": 360,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -149,8 +131,14 @@
 			"fromNode": "79cbaa03b6b58269",
 			"fromSide": "right",
 			"toNode": "2ac3d5d8cab3e276",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
+		},
+		{
+			"id": "2a5187f0692bcf42",
+			"fromNode": "79cbaa03b6b58269",
+			"fromSide": "right",
+			"toNode": "a9a1dabfd272bdcf",
+			"toSide": "left"
 		},
 		{
 			"id": "adffd6b1e83ec2ee",
@@ -158,7 +146,7 @@
 			"fromSide": "right",
 			"toNode": "8694fba154481606",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "角的运算"
 		},
 		{
 			"id": "5fdaf4982c5ef2e3",
@@ -166,7 +154,7 @@
 			"fromSide": "right",
 			"toNode": "23f15b193dd6bdd8",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "坐标系定位"
 		},
 		{
 			"id": "9993866728bcb72e",
@@ -174,7 +162,7 @@
 			"fromSide": "right",
 			"toNode": "8ffcbf22e52f4567",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "周期集合"
 		},
 		{
 			"id": "aaf984ff4ac66b1f",
@@ -182,7 +170,7 @@
 			"fromSide": "right",
 			"toNode": "4fe4101ce1e4a6d4",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "推广度量"
 		},
 		{
 			"id": "972226d6b2c920a5",
@@ -190,7 +178,7 @@
 			"fromSide": "right",
 			"toNode": "4fe4101ce1e4a6d4",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "比值定量"
 		},
 		{
 			"id": "050bfa7dab9ccc5a",
@@ -198,7 +186,7 @@
 			"fromSide": "right",
 			"toNode": "d05597a15e7503b6",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "单位换算"
 		},
 		{
 			"id": "3c0799be644872ac",
@@ -206,7 +194,7 @@
 			"fromSide": "right",
 			"toNode": "e62c389471229c10",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "一一对应"
 		}
 	],
 	"mathmap": {

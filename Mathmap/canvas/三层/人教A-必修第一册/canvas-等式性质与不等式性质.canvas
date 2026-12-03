@@ -3,7 +3,7 @@
 		{
 			"id": "9878090ff522bc18",
 			"type": "text",
-			"text": "# 2.1 等式性质与不等式性质\n\n人教A-必修第一册",
+			"text": "# 2.1 等式性质与不等式性质\n[课时详图：不等关系与作差比较法](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%8D%E7%AD%89%E5%85%B3%E7%B3%BB%E4%B8%8E%E4%BD%9C%E5%B7%AE%E6%AF%94%E8%BE%83%E6%B3%95.canvas)\n[课时详图：等式性质与不等式性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
@@ -31,8 +31,8 @@
 			"id": "bb97ef923e501e66",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%8E%B0%E5%AE%9E%E4%B8%96%E7%95%8C%E4%B8%AD%E7%9A%84%E7%9B%B8%E7%AD%89%E5%85%B3%E7%B3%BB%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%85%B3%E7%B3%BB.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 250,
 			"width": 320,
 			"height": 120
 		},
@@ -41,8 +41,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-用不等式表示不等关系|知识点-用不等式表示不等关系]]\n![[Mathmap/概念或公式/重点/重点-用不等式表示不等关系|重点-用不等式表示不等关系]]",
 			"mathmap_file": "Mathmap/知识点/知识点-用不等式表示不等关系.md",
-			"x": 260,
-			"y": 200,
+			"x": 350,
+			"y": 210,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K6288e9f10fe3f3"
@@ -52,62 +52,44 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-两个实数大小关系的基本事实与作差比较法|知识点-两个实数大小关系的基本事实与作差比较法]]\n![[Mathmap/概念或公式/重点/重点-两个实数大小关系的基本事实与作差比较法|重点-两个实数大小关系的基本事实与作差比较法]]",
 			"mathmap_file": "Mathmap/知识点/知识点-两个实数大小关系的基本事实与作差比较法.md",
-			"x": 600,
-			"y": 200,
+			"x": 930,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kfa62a7c5c7e683"
-		},
-		{
-			"id": "eb102c90cc7f1344",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-重要不等式的几何直观与代数证明|知识点-重要不等式的几何直观与代数证明]]\n![[Mathmap/概念或公式/重点/重点-重要不等式的几何直观与代数证明|重点-重要不等式的几何直观与代数证明]]",
-			"mathmap_file": "Mathmap/知识点/知识点-重要不等式的几何直观与代数证明.md",
-			"x": 940,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "K5f1e9198e5d2c7"
 		},
 		{
 			"id": "428273a2cbd605bd",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-等式的基本性质|知识点-等式的基本性质]]\n![[Mathmap/概念或公式/重点/重点-等式的基本性质|重点-等式的基本性质]]",
 			"mathmap_file": "Mathmap/知识点/知识点-等式的基本性质.md",
-			"x": 1280,
-			"y": 200,
+			"x": 930,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K886c923efee11f"
+		},
+		{
+			"id": "eb102c90cc7f1344",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-重要不等式的几何直观与代数证明|知识点-重要不等式的几何直观与代数证明]]\n![[Mathmap/概念或公式/重点/重点-重要不等式的几何直观与代数证明|重点-重要不等式的几何直观与代数证明]]",
+			"mathmap_file": "Mathmap/知识点/知识点-重要不等式的几何直观与代数证明.md",
+			"x": 1510,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K5f1e9198e5d2c7"
 		},
 		{
 			"id": "a0719be8fc5f0e98",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-不等式的基本性质|知识点-不等式的基本性质]]\n![[Mathmap/概念或公式/重点/重点-不等式的基本性质|重点-不等式的基本性质]]",
 			"mathmap_file": "Mathmap/知识点/知识点-不等式的基本性质.md",
-			"x": 1620,
-			"y": 200,
+			"x": 1510,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Ka727d4063e9936"
-		},
-		{
-			"id": "dbe042f4e59dad7a",
-			"type": "text",
-			"text": "[课时详图：不等关系与作差比较法](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%8D%E7%AD%89%E5%85%B3%E7%B3%BB%E4%B8%8E%E4%BD%9C%E5%B7%AE%E6%AF%94%E8%BE%83%E6%B3%95.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "8a1259c873632972",
-			"type": "text",
-			"text": "[课时详图：等式性质与不等式性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8.canvas)",
-			"x": 360,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -116,8 +98,7 @@
 			"fromNode": "bb97ef923e501e66",
 			"fromSide": "right",
 			"toNode": "aae4c5c7022b0595",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
 		},
 		{
 			"id": "9035d2705686703e",
@@ -125,7 +106,7 @@
 			"fromSide": "right",
 			"toNode": "33adcbecd526110c",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "引出比较方法"
 		},
 		{
 			"id": "d56f704ad535060d",
@@ -133,7 +114,7 @@
 			"fromSide": "right",
 			"toNode": "eb102c90cc7f1344",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "作差证明"
 		},
 		{
 			"id": "6c94e998401ed9bd",
@@ -141,7 +122,7 @@
 			"fromSide": "right",
 			"toNode": "a0719be8fc5f0e98",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "推理论证"
 		},
 		{
 			"id": "269a7d030875e12f",
@@ -149,7 +130,7 @@
 			"fromSide": "right",
 			"toNode": "a0719be8fc5f0e98",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "类比启发"
 		}
 	],
 	"mathmap": {

@@ -32,7 +32,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-等式的基本性质|知识点-等式的基本性质]]\n![[Mathmap/概念或公式/重点/重点-等式的基本性质|重点-等式的基本性质]]",
 			"x": 450,
-			"y": 200,
+			"y": 140,
 			"width": 330,
 			"height": 200
 		},
@@ -40,8 +40,17 @@
 			"id": "3c09c3b58b3743ac",
 			"type": "text",
 			"text": "[[Mathmap/问题袋/思考-梳理等式的基本性质及其研究方法|思考-梳理等式的基本性质及其研究方法]]",
-			"x": -36,
-			"y": 200,
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d42984fb9482b8e7",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-运算中的不变性就是性质|小提示-运算中的不变性就是性质]]",
+			"x": 1030,
+			"y": 210,
 			"width": 250,
 			"height": 60
 		},
@@ -50,7 +59,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-不等式的基本性质|知识点-不等式的基本性质]]\n![[Mathmap/概念或公式/重点/重点-不等式的基本性质|重点-不等式的基本性质]]",
 			"x": 450,
-			"y": 460,
+			"y": 400,
 			"width": 330,
 			"height": 200
 		},
@@ -58,8 +67,8 @@
 			"id": "ef5d70c13c829628",
 			"type": "text",
 			"text": "[[Mathmap/问题袋/探究-类比等式性质猜想并证明不等式的基本性质|探究-类比等式性质猜想并证明不等式的基本性质]]",
-			"x": -36,
-			"y": 460,
+			"x": -50,
+			"y": 470,
 			"width": 250,
 			"height": 60
 		},
@@ -67,8 +76,8 @@
 			"id": "a20c67b403cc3f9e",
 			"type": "text",
 			"text": "[[Mathmap/问题袋/思考-用文字语言表述不等式的性质|思考-用文字语言表述不等式的性质]]",
-			"x": 845,
-			"y": 405,
+			"x": 1030,
+			"y": 350,
 			"width": 250,
 			"height": 60
 		},
@@ -76,8 +85,17 @@
 			"id": "c5ea54256e924c9c",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000088|Q070000000088]]",
-			"x": 845,
-			"y": 515,
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "259d05f6cce8ac48",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-不等式两边同乘或同除时必须关注乘数符号|小提示-不等式两边同乘或同除时必须关注乘数符号]]",
+			"x": 1030,
+			"y": 590,
 			"width": 250,
 			"height": 60
 		}
@@ -88,6 +106,13 @@
 			"fromNode": "3c09c3b58b3743ac",
 			"fromSide": "right",
 			"toNode": "c3bde31b8371297b",
+			"toSide": "left"
+		},
+		{
+			"id": "70e71c7ee0ae0edb",
+			"fromNode": "c3bde31b8371297b",
+			"fromSide": "right",
+			"toNode": "d42984fb9482b8e7",
 			"toSide": "left"
 		},
 		{
@@ -110,6 +135,20 @@
 			"fromSide": "right",
 			"toNode": "c5ea54256e924c9c",
 			"toSide": "left"
+		},
+		{
+			"id": "02b6b7afd3360f6d",
+			"fromNode": "3dffc396fd543c8e",
+			"fromSide": "right",
+			"toNode": "259d05f6cce8ac48",
+			"toSide": "left"
+		},
+		{
+			"id": "76e4cc95ad001d22",
+			"fromNode": "c3bde31b8371297b",
+			"fromSide": "bottom",
+			"toNode": "3dffc396fd543c8e",
+			"toSide": "top"
 		}
 	],
 	"mathmap": {

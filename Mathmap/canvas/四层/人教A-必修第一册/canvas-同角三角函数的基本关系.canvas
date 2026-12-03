@@ -32,7 +32,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-同角三角函数的基本关系|知识点-同角三角函数的基本关系]]\n![[Mathmap/概念或公式/重点/重点-同角三角函数的基本关系|重点-同角三角函数的基本关系]]",
 			"x": 450,
-			"y": 200,
+			"y": 140,
 			"width": 330,
 			"height": 200
 		},
@@ -40,8 +40,8 @@
 			"id": "85c3e111ed5180cd",
 			"type": "text",
 			"text": "[[Mathmap/问题袋/探究-同角三角函数之间的内在关系|探究-同角三角函数之间的内在关系]]",
-			"x": -36,
-			"y": 200,
+			"x": -50,
+			"y": 210,
 			"width": 250,
 			"height": 60
 		},
@@ -49,8 +49,8 @@
 			"id": "db5aa33e994753ba",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000419|Q070000000419]]",
-			"x": 845,
-			"y": 145,
+			"x": 1030,
+			"y": 90,
 			"width": 250,
 			"height": 60
 		},
@@ -58,8 +58,17 @@
 			"id": "f4d4901a8dea4fcf",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000420|Q070000000420]]",
-			"x": 845,
-			"y": 255,
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dfc1c1fb43ca6dfc",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-轴线角同样满足同角平方关系|小提示-轴线角同样满足同角平方关系]]",
+			"x": 1030,
+			"y": 330,
 			"width": 250,
 			"height": 60
 		}
@@ -84,6 +93,13 @@
 			"fromNode": "8f480fe91b36aaf5",
 			"fromSide": "right",
 			"toNode": "f4d4901a8dea4fcf",
+			"toSide": "left"
+		},
+		{
+			"id": "235d199944ca7ec4",
+			"fromNode": "8f480fe91b36aaf5",
+			"fromSide": "right",
+			"toNode": "dfc1c1fb43ca6dfc",
 			"toSide": "left"
 		}
 	],

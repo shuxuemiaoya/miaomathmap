@@ -1,16 +1,16 @@
 {
 	"nodes": [
 		{
-			"id": "c7c676406eddee9d",
+			"id": "20459d1e273bb104",
 			"type": "text",
-			"text": "# 第二章 一元二次函数、方程和不等式\n\n人教A-必修第一册",
+			"text": "# 第二章 一元二次函数、方程和不等式\n[2.1 等式性质与不等式性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8.canvas)\n[2.2 基本不等式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)\n[2.3 二次函数与一元二次方程、不等式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E4%B8%8E%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)\n[一元二次函数、方程和不等式 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E3%80%81%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
 			"x": 0,
 			"y": -220,
 			"width": 700,
-			"height": 120
+			"height": 184
 		},
 		{
-			"id": "8cfca1ef43942a71",
+			"id": "ce52973e9ebf8685",
 			"type": "text",
 			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
 			"x": 780,
@@ -19,43 +19,326 @@
 			"height": 100
 		},
 		{
-			"id": "a4a87b0e34ff0f53",
+			"id": "8f25c8cf6b6867bc",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第一册/第二章 一元二次函数、方程和不等式/复习参考题2|复习参考题2]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "99221613a45b418a",
 			"type": "text",
 			"text": "[2.1 等式性质与不等式性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8.canvas)",
-			"x": 0,
-			"y": 80,
-			"width": 340,
-			"height": 84
+			"x": 135,
+			"y": 300,
+			"width": 280,
+			"height": 64
 		},
 		{
-			"id": "34f1db81f7cfd9cb",
+			"id": "9e0f1aadf7e9e8ac",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-等式的基本性质|等式的性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-等式的基本性质.md",
+			"x": 0,
+			"y": 454,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "K886c923efee11f"
+		},
+		{
+			"id": "5f01c5dfc4f9ecb0",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两个实数大小关系的基本事实与作差比较法|实数大小比较]]",
+			"mathmap_file": "Mathmap/知识点/知识点-两个实数大小关系的基本事实与作差比较法.md",
+			"x": 188,
+			"y": 454,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "Kfa62a7c5c7e683"
+		},
+		{
+			"id": "e9f257abe0a71cb2",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-不等式的基本性质|不等式的性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-不等式的基本性质.md",
+			"x": 394,
+			"y": 454,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "Ka727d4063e9936"
+		},
+		{
+			"id": "598fd7adc55e028f",
 			"type": "text",
 			"text": "[2.2 基本不等式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
-			"x": 400,
-			"y": 80,
-			"width": 340,
-			"height": 84
+			"x": 729,
+			"y": 300,
+			"width": 240,
+			"height": 64
 		},
 		{
-			"id": "6f90672d05cd32d5",
+			"id": "c6abe5dfee8211e1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数|基本不等式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数.md",
+			"x": 610,
+			"y": 454,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "K92b62899a70031"
+		},
+		{
+			"id": "846b826b1ef8a5d3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-基本不等式的几何解释|几何解释]]",
+			"mathmap_file": "Mathmap/知识点/知识点-基本不等式的几何解释.md",
+			"x": 798,
+			"y": 454,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "Kf23d7bf763e5f8"
+		},
+		{
+			"id": "7f99f8e5c2db8422",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用基本不等式解决实际最值问题|最值应用]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用基本不等式解决实际最值问题.md",
+			"x": 968,
+			"y": 454,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "K1cad5332ea922d"
+		},
+		{
+			"id": "94147fbeb2bf4f43",
 			"type": "text",
 			"text": "[2.3 二次函数与一元二次方程、不等式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E4%B8%8E%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E3%80%81%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
-			"x": 800,
-			"y": 80,
-			"width": 340,
-			"height": 84
+			"x": 1316,
+			"y": 300,
+			"width": 280,
+			"height": 64
 		},
 		{
-			"id": "f5a199c39d7c32f2",
+			"id": "c32ad4426d9909ca",
 			"type": "text",
-			"text": "[一元二次函数、方程和不等式 小结](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E3%80%81%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F%20%E5%B0%8F%E7%BB%93.canvas)",
-			"x": 0,
-			"y": 220,
-			"width": 340,
-			"height": 84
+			"text": "[[Mathmap/知识点/知识点-一元二次不等式的概念与一般形式|一元二次不等式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-一元二次不等式的概念与一般形式.md",
+			"x": 1188,
+			"y": 454,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "Kd975b8b9d167ba"
+		},
+		{
+			"id": "a94e268bb130fd8a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二次函数的零点与三个二次的对应关系|三个二次关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-二次函数的零点与三个二次的对应关系.md",
+			"x": 1398,
+			"y": 454,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "K0db9371faf8b16"
+		},
+		{
+			"id": "3fcf6d38e3aabc85",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-一元二次不等式的求解步骤与框图|求解步骤]]",
+			"mathmap_file": "Mathmap/知识点/知识点-一元二次不等式的求解步骤与框图.md",
+			"x": 1604,
+			"y": 454,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "K1ba2f6e1ca5f04"
+		},
+		{
+			"id": "5de773d1e2a3d85d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-一元二次不等式实际建模与定价问题回解|实际应用]]",
+			"mathmap_file": "Mathmap/知识点/知识点-一元二次不等式实际建模与定价问题回解.md",
+			"x": 1604,
+			"y": 584,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "Ka2143bf822de22"
+		},
+		{
+			"id": "c1960cf1542aee2f",
+			"type": "text",
+			"text": "### 相等关系与不等关系",
+			"x": 439,
+			"y": 130,
+			"width": 210,
+			"height": 64
+		},
+		{
+			"id": "302ab29eab8d407f",
+			"type": "text",
+			"text": "### 二次函数与一元二次方程、不等式",
+			"x": 1326,
+			"y": 130,
+			"width": 260,
+			"height": 64
 		}
 	],
-	"edges": [],
+	"edges": [
+		{
+			"id": "2a3de8021d5bae19",
+			"fromNode": "99221613a45b418a",
+			"fromSide": "bottom",
+			"toNode": "9e0f1aadf7e9e8ac",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "657b7a1a70f9341d",
+			"fromNode": "99221613a45b418a",
+			"fromSide": "bottom",
+			"toNode": "5f01c5dfc4f9ecb0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "37bddec79f274248",
+			"fromNode": "99221613a45b418a",
+			"fromSide": "bottom",
+			"toNode": "e9f257abe0a71cb2",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e0149af9fc90e241",
+			"fromNode": "598fd7adc55e028f",
+			"fromSide": "bottom",
+			"toNode": "c6abe5dfee8211e1",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "f33edca53922fdda",
+			"fromNode": "598fd7adc55e028f",
+			"fromSide": "bottom",
+			"toNode": "846b826b1ef8a5d3",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "dc458333dd0623b4",
+			"fromNode": "598fd7adc55e028f",
+			"fromSide": "bottom",
+			"toNode": "7f99f8e5c2db8422",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "f7a7d6bc0db06a3e",
+			"fromNode": "94147fbeb2bf4f43",
+			"fromSide": "bottom",
+			"toNode": "c32ad4426d9909ca",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "23fb7d6a215055db",
+			"fromNode": "94147fbeb2bf4f43",
+			"fromSide": "bottom",
+			"toNode": "a94e268bb130fd8a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d46b049895cf0ae4",
+			"fromNode": "94147fbeb2bf4f43",
+			"fromSide": "bottom",
+			"toNode": "3fcf6d38e3aabc85",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "07d94beeb6b98bf3",
+			"fromNode": "3fcf6d38e3aabc85",
+			"fromSide": "bottom",
+			"toNode": "5de773d1e2a3d85d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "802f9bca46d163f1",
+			"fromNode": "c1960cf1542aee2f",
+			"fromSide": "bottom",
+			"toNode": "99221613a45b418a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "266baa2122039fd0",
+			"fromNode": "c1960cf1542aee2f",
+			"fromSide": "bottom",
+			"toNode": "598fd7adc55e028f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0731d204a3b31183",
+			"fromNode": "302ab29eab8d407f",
+			"fromSide": "bottom",
+			"toNode": "94147fbeb2bf4f43",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0648aeb11efa076b",
+			"fromNode": "c1960cf1542aee2f",
+			"fromSide": "right",
+			"toNode": "302ab29eab8d407f",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "918a77d8ca632e75",
+			"fromNode": "9e0f1aadf7e9e8ac",
+			"fromSide": "bottom",
+			"toNode": "e9f257abe0a71cb2",
+			"toSide": "bottom",
+			"fromEnd": "arrow",
+			"toEnd": "arrow",
+			"label": "类比"
+		},
+		{
+			"id": "c718ee16d3601a09",
+			"fromNode": "e9f257abe0a71cb2",
+			"fromSide": "right",
+			"toNode": "c6abe5dfee8211e1",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "a3313e77c2112542",
+			"fromNode": "e9f257abe0a71cb2",
+			"fromSide": "bottom",
+			"toNode": "c32ad4426d9909ca",
+			"toSide": "bottom",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		}
+	],
 	"mathmap": {
 		"contract": "knowledge-canvas/v1",
 		"level": "二层",

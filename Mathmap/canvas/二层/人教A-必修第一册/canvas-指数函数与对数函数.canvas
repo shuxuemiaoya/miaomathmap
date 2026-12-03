@@ -1,137 +1,58 @@
 {
-	"nodes": [
-		{
-			"id": "af27073c5a95ec53",
-			"type": "text",
-			"text": "# 第四章 指数函数与对数函数\n\n人教A-必修第一册",
-			"x": 0,
-			"y": -220,
-			"width": 700,
-			"height": 120
-		},
-		{
-			"id": "57960c792cded8ce",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
-			"x": 780,
-			"y": -220,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "09bf0448bf34c8f7",
-			"type": "text",
-			"text": "[4.1 指数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0.canvas)",
-			"x": 0,
-			"y": 80,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "bdf6388d8552822b",
-			"type": "text",
-			"text": "[4.2 指数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
-			"x": 400,
-			"y": 80,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "292faa182a0cff0d",
-			"type": "text",
-			"text": "[4.3 对数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0.canvas)",
-			"x": 800,
-			"y": 80,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "b9e26c379fdefbaf",
-			"type": "text",
-			"text": "[4.4 对数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
-			"x": 0,
-			"y": 220,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "2897cac11eb8e33e",
-			"type": "text",
-			"text": "[4.5 函数的应用（二）](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
-			"x": 400,
-			"y": 220,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "a1c72c93e7926464",
-			"type": "text",
-			"text": "[阅读与思考 放射性物质的衰减](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%94%BE%E5%B0%84%E6%80%A7%E7%89%A9%E8%B4%A8%E7%9A%84%E8%A1%B0%E5%87%8F.canvas)",
-			"x": 800,
-			"y": 220,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "89521cdc32ffcf8e",
-			"type": "text",
-			"text": "[信息技术应用 探究指数函数的性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E6%8E%A2%E7%A9%B6%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
-			"x": 0,
-			"y": 360,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "cefc04409bf6f909",
-			"type": "text",
-			"text": "[阅读与思考 对数的发明](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%AF%B9%E6%95%B0%E7%9A%84%E5%8F%91%E6%98%8E.canvas)",
-			"x": 400,
-			"y": 360,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "b5d51f7c232b19b0",
-			"type": "text",
-			"text": "[探究与发现 互为反函数的两个函数图象间的关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E4%BA%92%E4%B8%BA%E5%8F%8D%E5%87%BD%E6%95%B0%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%87%BD%E6%95%B0%E5%9B%BE%E8%B1%A1%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB.canvas)",
-			"x": 800,
-			"y": 360,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "f2f3ab69a0fcf638",
-			"type": "text",
-			"text": "[阅读与思考 中外历史上的方程求解](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E4%B8%AD%E5%A4%96%E5%8E%86%E5%8F%B2%E4%B8%8A%E7%9A%84%E6%96%B9%E7%A8%8B%E6%B1%82%E8%A7%A3.canvas)",
-			"x": 0,
-			"y": 500,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "2ad07a029f51a39a",
-			"type": "text",
-			"text": "[文献阅读与数学写作 对数概念的形成与发展](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%86%99%E4%BD%9C%20%E5%AF%B9%E6%95%B0%E6%A6%82%E5%BF%B5%E7%9A%84%E5%BD%A2%E6%88%90%E4%B8%8E%E5%8F%91%E5%B1%95.canvas)",
-			"x": 400,
-			"y": 500,
-			"width": 340,
-			"height": 84
-		},
-		{
-			"id": "e8df2131697d3d5a",
-			"type": "text",
-			"text": "[指数函数与对数函数 小结](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%20%E5%B0%8F%E7%BB%93.canvas)",
-			"x": 800,
-			"y": 500,
-			"width": 340,
-			"height": 84
-		}
+	"nodes":[
+		{"id":"185d5c963ed35994","type":"text","text":"# 第四章 指数函数与对数函数\n[4.1 指数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0.canvas)\n[4.2 指数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)\n[4.3 对数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0.canvas)\n[4.4 对数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)\n[4.5 函数的应用（二）](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[阅读与思考 放射性物质的衰减](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%94%BE%E5%B0%84%E6%80%A7%E7%89%A9%E8%B4%A8%E7%9A%84%E8%A1%B0%E5%87%8F%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[信息技术应用 探究指数函数的性质](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E6%8E%A2%E7%A9%B6%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 对数的发明](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%AF%B9%E6%95%B0%E7%9A%84%E5%8F%91%E6%98%8E%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[探究与发现 互为反函数的两个函数图象间的关系](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E4%BA%92%E4%B8%BA%E5%8F%8D%E5%87%BD%E6%95%B0%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%87%BD%E6%95%B0%E5%9B%BE%E8%B1%A1%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 中外历史上的方程求解](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E4%B8%AD%E5%A4%96%E5%8E%86%E5%8F%B2%E4%B8%8A%E7%9A%84%E6%96%B9%E7%A8%8B%E6%B1%82%E8%A7%A3%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[文献阅读与数学写作 对数概念的形成与发展](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%86%99%E4%BD%9C%20%E5%AF%B9%E6%95%B0%E6%A6%82%E5%BF%B5%E7%9A%84%E5%BD%A2%E6%88%90%E4%B8%8E%E5%8F%91%E5%B1%95%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[指数函数与对数函数 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n","x":0,"y":-220,"width":700,"height":320},
+		{"id":"54e0481f87ed03ec","type":"text","text":"[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)","x":780,"y":-220,"width":380,"height":100},
+		{"id":"f5a3a62f5bdfb97a","type":"text","text":"[[Mathmap/题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/复习参考题4|复习参考题4]]","x":1220,"y":-220,"width":330,"height":60},
+		{"id":"e6c14c83798e2d50","type":"text","text":"[4.1 指数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0.canvas)","x":137,"y":340,"width":240,"height":64},
+		{"id":"7e1c36aaa8a0b3ae","type":"text","text":"[[Mathmap/知识点/知识点-n次方根与根式的概念|n次方根]]","mathmap_file":"Mathmap/知识点/知识点-n次方根与根式的概念.md","x":0,"y":494,"width":120,"height":56,"mathmap_atom_id":"Kad5162c876a3d3"},
+		{"id":"85288bc3a98c8597","type":"text","text":"[[Mathmap/知识点/知识点-分数指数幂的意义|有理数指数幂]]","mathmap_file":"Mathmap/知识点/知识点-分数指数幂的意义.md","x":170,"y":494,"width":156,"height":56,"mathmap_atom_id":"K4a2211b94f5bda"},
+		{"id":"54aa316b9fe77d28","type":"text","text":"[[Mathmap/知识点/知识点-实数指数幂的运算性质|实数指数幂]]","mathmap_file":"Mathmap/知识点/知识点-实数指数幂的运算性质.md","x":376,"y":494,"width":138,"height":56,"mathmap_atom_id":"K139bfa036fe210"},
+		{"id":"9b7df9f45688dd4b","type":"text","text":"[4.2 指数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)","x":603,"y":340,"width":240,"height":64},
+		{"id":"38597d7793f72c5a","type":"text","text":"[[Mathmap/知识点/知识点-指数函数的概念|定义]]","mathmap_file":"Mathmap/知识点/知识点-指数函数的概念.md","x":574,"y":494,"width":110,"height":56,"mathmap_atom_id":"K2c5a7ba090005c"},
+		{"id":"eebce111bc4e1993","type":"text","text":"[[Mathmap/知识点/知识点-指数函数的图象和性质|图象、性质]]","mathmap_file":"Mathmap/知识点/知识点-指数函数的图象和性质.md","x":734,"y":494,"width":138,"height":56,"mathmap_atom_id":"Kb85a0080dad142"},
+		{"id":"29448474bcf925f7","type":"text","text":"[4.3 对数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0.canvas)","x":1082,"y":340,"width":240,"height":64},
+		{"id":"52c1a9fad4018a19","type":"text","text":"[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|对数概念]]","mathmap_file":"Mathmap/知识点/知识点-对数的概念与常用、自然对数.md","x":972,"y":494,"width":120,"height":56,"mathmap_atom_id":"K88904de2a9cb01"},
+		{"id":"dce0f4a8bdf52a23","type":"text","text":"[[Mathmap/知识点/知识点-对数的运算性质|运算性质]]","mathmap_file":"Mathmap/知识点/知识点-对数的运算性质.md","x":1142,"y":494,"width":120,"height":56,"mathmap_atom_id":"K5686249951d7bf"},
+		{"id":"6dd8d5279ffd920e","type":"text","text":"[[Mathmap/知识点/知识点-对数换底公式|换底公式]]","mathmap_file":"Mathmap/知识点/知识点-对数换底公式.md","x":1312,"y":494,"width":120,"height":56,"mathmap_atom_id":"Ke928b8d523c4f6"},
+		{"id":"5be734a8a890399b","type":"text","text":"[4.4 对数函数](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)","x":1606,"y":340,"width":240,"height":64},
+		{"id":"58254547e7990747","type":"text","text":"[[Mathmap/知识点/知识点-对数函数的概念|定义]]","mathmap_file":"Mathmap/知识点/知识点-对数函数的概念.md","x":1492,"y":494,"width":110,"height":56,"mathmap_atom_id":"K1dd990a1c37238"},
+		{"id":"067afb5a23ad4d81","type":"text","text":"[[Mathmap/知识点/知识点-对数函数的图象和性质|图象、性质]]","mathmap_file":"Mathmap/知识点/知识点-对数函数的图象和性质.md","x":1652,"y":494,"width":138,"height":56,"mathmap_atom_id":"K05aa8003719b01"},
+		{"id":"c2196a805b99864d","type":"text","text":"[[Mathmap/知识点/知识点-指数函数与一次函数的增长差异|增长差异]]","mathmap_file":"Mathmap/知识点/知识点-指数函数与一次函数的增长差异.md","x":1840,"y":494,"width":120,"height":56,"mathmap_atom_id":"Kd77e3e044f6fb8"},
+		{"id":"ffbba9d78edbae25","type":"text","text":"[4.5 函数的应用（二）](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)","x":2153,"y":340,"width":264,"height":64},
+		{"id":"822f422df2b64240","type":"text","text":"[[Mathmap/知识点/知识点-函数的零点与方程解的关系|函数零点]]","mathmap_file":"Mathmap/知识点/知识点-函数的零点与方程解的关系.md","x":2060,"y":494,"width":120,"height":56,"mathmap_atom_id":"Kb61475614b6109"},
+		{"id":"bef2df52ab5febdd","type":"text","text":"[[Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度|二分法]]","mathmap_file":"Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度.md","x":2230,"y":494,"width":110,"height":56,"mathmap_atom_id":"K003ee740535f66"},
+		{"id":"61a2771fab2128e0","type":"text","text":"[[Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程|模型应用]]","mathmap_file":"Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程.md","x":2390,"y":494,"width":120,"height":56,"mathmap_atom_id":"K0d026cbb9985d6"},
+		{"id":"fa37398658614f5d","type":"text","text":"### 指数与指数函数","x":346,"y":170,"width":180,"height":64},
+		{"id":"50903c562d6f0f57","type":"text","text":"### 对数与对数函数","x":1376,"y":170,"width":180,"height":64},
+		{"id":"c4269f4562ea76dd","type":"text","text":"### 函数的应用","x":2195,"y":170,"width":180,"height":64}
 	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "二层",
-		"scope_key": "二层:第四章 指数函数与对数函数",
-		"source_id": "rja-required-1"
-	}
+	"edges":[
+		{"id":"662c6c00df622546","fromNode":"e6c14c83798e2d50","fromSide":"bottom","toNode":"7e1c36aaa8a0b3ae","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"c7ee3eb0eac57140","fromNode":"e6c14c83798e2d50","fromSide":"bottom","toNode":"85288bc3a98c8597","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"899e814e7ad9d841","fromNode":"e6c14c83798e2d50","fromSide":"bottom","toNode":"54aa316b9fe77d28","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"81e546fdbd56a390","fromNode":"9b7df9f45688dd4b","fromSide":"bottom","toNode":"38597d7793f72c5a","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"d416151cfc33966b","fromNode":"9b7df9f45688dd4b","fromSide":"bottom","toNode":"eebce111bc4e1993","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"ce99f77fd7993418","fromNode":"29448474bcf925f7","fromSide":"bottom","toNode":"52c1a9fad4018a19","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"0acfe89eb1c57075","fromNode":"29448474bcf925f7","fromSide":"bottom","toNode":"dce0f4a8bdf52a23","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"b5142c45c21450aa","fromNode":"29448474bcf925f7","fromSide":"bottom","toNode":"6dd8d5279ffd920e","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"cec01c32af99a852","fromNode":"5be734a8a890399b","fromSide":"bottom","toNode":"58254547e7990747","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"5421214ddefdea16","fromNode":"5be734a8a890399b","fromSide":"bottom","toNode":"067afb5a23ad4d81","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"166ab01c4d4cdc90","fromNode":"5be734a8a890399b","fromSide":"bottom","toNode":"c2196a805b99864d","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"76f8675e081a5882","fromNode":"ffbba9d78edbae25","fromSide":"bottom","toNode":"822f422df2b64240","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"2f67bb76f7c6cb9c","fromNode":"ffbba9d78edbae25","fromSide":"bottom","toNode":"bef2df52ab5febdd","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"51bbce5a45cd6117","fromNode":"ffbba9d78edbae25","fromSide":"bottom","toNode":"61a2771fab2128e0","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"f5efddf620f35f08","fromNode":"fa37398658614f5d","fromSide":"bottom","toNode":"e6c14c83798e2d50","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"d8b15ad9cd95a9a4","fromNode":"fa37398658614f5d","fromSide":"bottom","toNode":"9b7df9f45688dd4b","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"c1f2a4962cfa099a","fromNode":"50903c562d6f0f57","fromSide":"bottom","toNode":"29448474bcf925f7","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"7d5d0445ac257777","fromNode":"50903c562d6f0f57","fromSide":"bottom","toNode":"5be734a8a890399b","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"5fbf1025d7a455b2","fromNode":"c4269f4562ea76dd","fromSide":"bottom","toNode":"ffbba9d78edbae25","toSide":"top","fromEnd":"none","toEnd":"none"},
+		{"id":"332d7b42f790633f","fromNode":"fa37398658614f5d","fromSide":"right","toNode":"50903c562d6f0f57","toSide":"left","fromEnd":"none","toEnd":"none"},
+		{"id":"5d3605c2047e4104","fromNode":"50903c562d6f0f57","fromSide":"right","toNode":"c4269f4562ea76dd","toSide":"left","fromEnd":"none","toEnd":"none"},
+		{"id":"bf8a6232215ea31e","fromNode":"e6c14c83798e2d50","fromSide":"right","toNode":"9b7df9f45688dd4b","toSide":"left","fromEnd":"none","toEnd":"arrow"},
+		{"id":"db6c6157cce414a8","fromNode":"29448474bcf925f7","fromSide":"right","toNode":"5be734a8a890399b","toSide":"left","fromEnd":"none","toEnd":"arrow"},
+		{"id":"0af9dfd721d4705d","fromNode":"38597d7793f72c5a","fromSide":"bottom","toNode":"58254547e7990747","toSide":"bottom","fromEnd":"arrow","toEnd":"arrow","label":"互为反函数"},
+		{"id":"11c49a54237820e0","fromNode":"9b7df9f45688dd4b","fromSide":"bottom","toNode":"ffbba9d78edbae25","toSide":"bottom","fromEnd":"none","toEnd":"arrow"},
+		{"id":"93928db47f6b444b","fromNode":"5be734a8a890399b","fromSide":"bottom","toNode":"ffbba9d78edbae25","toSide":"bottom","fromEnd":"none","toEnd":"arrow"}
+	],
+	"mathmap":{"contract":"knowledge-canvas/v1","level":"二层","scope_key":"二层:第四章 指数函数与对数函数","source_id":"rja-required-1"}
 }

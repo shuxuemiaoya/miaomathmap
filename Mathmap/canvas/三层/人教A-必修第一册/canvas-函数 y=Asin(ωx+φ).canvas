@@ -3,7 +3,7 @@
 		{
 			"id": "9b0d866e191d4d02",
 			"type": "text",
-			"text": "# 5.6 函数 y=Asin(ωx+φ)\n\n人教A-必修第一册",
+			"text": "# 5.6 函数 y=Asin(ωx+φ)\n[课时详图：匀速圆周运动的数学模型](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8C%80%E9%80%9F%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E7%9A%84%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B.canvas)\n[课时详图：函数 y=Asin(ωx+φ) 的图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29%20%E7%9A%84%E5%9B%BE%E8%B1%A1.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
@@ -31,8 +31,8 @@
 			"id": "f2cc5711e55097f3",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%80%E8%88%AC%E5%8C%80%E9%80%9F%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E7%9A%84%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B%E5%BC%95%E5%85%A5.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 240,
 			"width": 320,
 			"height": 120
 		},
@@ -41,7 +41,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-匀速圆周运动的三角函数模型|知识点-匀速圆周运动的三角函数模型]]\n![[Mathmap/概念或公式/重点/重点-匀速圆周运动的三角函数模型|重点-匀速圆周运动的三角函数模型]]",
 			"mathmap_file": "Mathmap/知识点/知识点-匀速圆周运动的三角函数模型.md",
-			"x": 260,
+			"x": 350,
 			"y": 200,
 			"width": 330,
 			"height": 200,
@@ -52,7 +52,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]\n![[Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
 			"mathmap_file": "Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
-			"x": 600,
+			"x": 930,
 			"y": 200,
 			"width": 330,
 			"height": 200,
@@ -63,7 +63,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]\n![[Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
 			"mathmap_file": "Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
-			"x": 940,
+			"x": 1510,
 			"y": 200,
 			"width": 330,
 			"height": 200,
@@ -74,7 +74,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]\n![[Mathmap/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
 			"mathmap_file": "Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
-			"x": 1280,
+			"x": 2090,
 			"y": 200,
 			"width": 330,
 			"height": 200,
@@ -85,29 +85,11 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]\n![[Mathmap/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
 			"mathmap_file": "Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
-			"x": 1620,
+			"x": 2670,
 			"y": 200,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kcbc992d5d4cd24"
-		},
-		{
-			"id": "630e4cdd96786c4b",
-			"type": "text",
-			"text": "[课时详图：匀速圆周运动的数学模型](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8C%80%E9%80%9F%E5%9C%86%E5%91%A8%E8%BF%90%E5%8A%A8%E7%9A%84%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "c271ade40dfff56e",
-			"type": "text",
-			"text": "[课时详图：函数 y=Asin(ωx+φ) 的图象](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29%20%E7%9A%84%E5%9B%BE%E8%B1%A1.canvas)",
-			"x": 360,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -116,8 +98,7 @@
 			"fromNode": "f2cc5711e55097f3",
 			"fromSide": "right",
 			"toNode": "80a1fe56f60c1238",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
 		},
 		{
 			"id": "ac865cc65ca9e6d7",
@@ -125,7 +106,7 @@
 			"fromSide": "right",
 			"toNode": "81adc01d43752aea",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "初相平移"
 		},
 		{
 			"id": "ff3659a052aa1cb9",
@@ -133,7 +114,7 @@
 			"fromSide": "right",
 			"toNode": "3469438244759240",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "周期伸缩"
 		},
 		{
 			"id": "f84dd3efa3ba22ec",
@@ -141,23 +122,7 @@
 			"fromSide": "right",
 			"toNode": "5097fdccd3b438da",
 			"toSide": "left",
-			"label": "先修推导"
-		},
-		{
-			"id": "eac41c572b4f055a",
-			"fromNode": "81adc01d43752aea",
-			"fromSide": "right",
-			"toNode": "08ce09ec540ab17f",
-			"toSide": "left",
-			"label": "先修推导"
-		},
-		{
-			"id": "4594685104a1529d",
-			"fromNode": "3469438244759240",
-			"fromSide": "right",
-			"toNode": "08ce09ec540ab17f",
-			"toSide": "left",
-			"label": "先修推导"
+			"label": "振幅伸缩"
 		},
 		{
 			"id": "32d4fefe156f7acd",
@@ -165,7 +130,7 @@
 			"fromSide": "right",
 			"toNode": "08ce09ec540ab17f",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "综合变换"
 		}
 	],
 	"mathmap": {

@@ -3,7 +3,7 @@
 		{
 			"id": "a4886a7cd2362512",
 			"type": "text",
-			"text": "# 3.4 函数的应用（一）\n\n人教A-必修第一册",
+			"text": "# 3.4 函数的应用（一）\n[课时详图：函数的应用（一）](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
@@ -28,27 +28,35 @@
 			"height": 60
 		},
 		{
-			"id": "85a0a26f311ea672",
+			"id": "4a79c94256d489b8",
 			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-利用函数模型解决实际问题|知识点-利用函数模型解决实际问题]]\n![[Mathmap/概念或公式/重点/重点-利用函数模型解决实际问题|重点-利用函数模型解决实际问题]]",
-			"mathmap_file": "Mathmap/知识点/知识点-利用函数模型解决实际问题.md",
-			"x": 260,
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%80%E6%AC%A1%E4%BA%8C%E6%AC%A1%E5%B9%82%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E5%BA%94%E7%94%A8%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "941ae1c0bf80de9c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-分段函数|知识点-分段函数]]\n![[Mathmap/概念或公式/重点/重点-分段函数|重点-分段函数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-分段函数.md",
+			"x": 350,
 			"y": 200,
 			"width": 330,
 			"height": 200,
-			"mathmap_atom_id": "K21354cac493f5b"
-		},
-		{
-			"id": "75fc3ae7ea1ef176",
-			"type": "text",
-			"text": "[课时详图：函数的应用（一）](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
+			"mathmap_atom_id": "K452660a1cd6ce9"
 		}
 	],
-	"edges": [],
+	"edges": [
+		{
+			"id": "5afeaf892e7c1219",
+			"fromNode": "4a79c94256d489b8",
+			"fromSide": "right",
+			"toNode": "941ae1c0bf80de9c",
+			"toSide": "left"
+		}
+	],
 	"mathmap": {
 		"contract": "knowledge-canvas/v1",
 		"level": "三层",

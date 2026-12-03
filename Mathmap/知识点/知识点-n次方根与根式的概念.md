@@ -6,7 +6,7 @@ knowledge_number: 64
 learning_objective: "理解n次方根与根式的定义、奇偶次方根的符号表示，以及等式(\\sqrt[n]{a})^n=a的意义。"
 约定与规定: ["[[Mathmap/约定与规定/约定-负数无偶次方根与0的n次方根规定.md]]"]
 被引用: ["[[Mathmap/知识串联/人教A-必修第一册/第四章 指数函数与对数函数/4.1 指数/4.1.1 n次方根与分数指数幂.md]]", "[[Mathmap/知识点/知识点-分数指数幂的意义.md]]", "[[Mathmap/知识点/知识点-根式的化简性质.md]]", "[[Mathmap/概念或公式/重点/重点-n次方根与根式的概念.md]]", "[[Mathmap/问题袋/情境引入-分数指数幂意义的引出.md]]", "[[Mathmap/约定与规定/约定-负数无偶次方根与0的n次方根规定.md]]"]
-被画布引用: ["[[Mathmap/canvas/三层/人教A-必修第一册/canvas-指数.canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-n次方根与分数指数幂.canvas]]"]
+被画布引用: ["[[Mathmap/canvas/二层/人教A-必修第一册/canvas-指数函数与对数函数.canvas]]", "[[Mathmap/canvas/三层/人教A-必修第一册/canvas-指数.canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-n次方根与分数指数幂.canvas]]"]
 ---
 
 我们知道：

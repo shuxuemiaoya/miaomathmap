@@ -3,11 +3,11 @@
 		{
 			"id": "efc0e30797bd2707",
 			"type": "text",
-			"text": "# 4.5 函数的应用（二）\n\n人教A-必修第一册",
+			"text": "# 4.5 函数的应用（二）\n[课时详图：函数的零点与方程的解](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E9%9B%B6%E7%82%B9%E4%B8%8E%E6%96%B9%E7%A8%8B%E7%9A%84%E8%A7%A3.canvas)\n[课时详图：用二分法求方程的近似解](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E4%BA%8C%E5%88%86%E6%B3%95%E6%B1%82%E6%96%B9%E7%A8%8B%E7%9A%84%E8%BF%91%E4%BC%BC%E8%A7%A3.canvas)\n[课时详图：应用已知函数模型解决实际问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BA%94%E7%94%A8%E5%B7%B2%E7%9F%A5%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)\n[课时详图：建立与选择函数模型解决实际问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BB%BA%E7%AB%8B%E4%B8%8E%E9%80%89%E6%8B%A9%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
-			"height": 130
+			"height": 178
 		},
 		{
 			"id": "b6032184114014e8",
@@ -31,8 +31,8 @@
 			"id": "3b748a32493a2b80",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%87%BD%E6%95%B0%E5%BA%94%E7%94%A8%E4%B8%8E%E6%96%B9%E7%A8%8B%E8%BF%91%E4%BC%BC%E8%A7%A3%E5%BC%95%E5%85%A5.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 250,
 			"width": 320,
 			"height": 120
 		},
@@ -41,30 +41,52 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-函数的零点与方程解的关系|知识点-函数的零点与方程解的关系]]\n![[Mathmap/概念或公式/重点/重点-函数的零点与方程解的关系|重点-函数的零点与方程解的关系]]",
 			"mathmap_file": "Mathmap/知识点/知识点-函数的零点与方程解的关系.md",
-			"x": 260,
-			"y": 200,
+			"x": 350,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kb61475614b6109"
+		},
+		{
+			"id": "c03305a9b8947ef5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-应用已知函数模型与模型的适用条件|知识点-应用已知函数模型与模型的适用条件]]\n![[Mathmap/概念或公式/重点/重点-应用已知函数模型与模型的适用条件|重点-应用已知函数模型与模型的适用条件]]",
+			"mathmap_file": "Mathmap/知识点/知识点-应用已知函数模型与模型的适用条件.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K14f08f0399013e"
 		},
 		{
 			"id": "d405f6591170735d",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-函数零点存在定理|知识点-函数零点存在定理]]\n![[Mathmap/概念或公式/重点/重点-函数零点存在定理|重点-函数零点存在定理]]",
 			"mathmap_file": "Mathmap/知识点/知识点-函数零点存在定理.md",
-			"x": 600,
-			"y": 200,
+			"x": 930,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Kc78f4f499ebd07"
+		},
+		{
+			"id": "4ef14228dee30072",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程|知识点-用函数建立数学模型解决实际问题的基本过程]]\n![[Mathmap/概念或公式/重点/重点-用函数建立数学模型解决实际问题的基本过程|重点-用函数建立数学模型解决实际问题的基本过程]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程.md",
+			"x": 930,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K0d026cbb9985d6"
 		},
 		{
 			"id": "97558e5669c31905",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-二分法的思想与概念|知识点-二分法的思想与概念]]\n![[Mathmap/概念或公式/重点/重点-二分法的思想与概念|重点-二分法的思想与概念]]",
 			"mathmap_file": "Mathmap/知识点/知识点-二分法的思想与概念.md",
-			"x": 940,
-			"y": 200,
+			"x": 1510,
+			"y": 210,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K1c23041b430720"
@@ -74,8 +96,8 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度|知识点-用二分法求方程近似解的一般步骤与精确度]]\n![[Mathmap/概念或公式/重点/重点-用二分法求方程近似解的一般步骤与精确度|重点-用二分法求方程近似解的一般步骤与精确度]]",
 			"mathmap_file": "Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度.md",
-			"x": 1280,
-			"y": 200,
+			"x": 2090,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K003ee740535f66"
@@ -85,69 +107,11 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-二分法求方程近似解的程序框图与算法实现|知识点-二分法求方程近似解的程序框图与算法实现]]\n![[Mathmap/概念或公式/重点/重点-二分法求方程近似解的程序框图与算法实现|重点-二分法求方程近似解的程序框图与算法实现]]",
 			"mathmap_file": "Mathmap/知识点/知识点-二分法求方程近似解的程序框图与算法实现.md",
-			"x": 1620,
-			"y": 200,
+			"x": 2090,
+			"y": 340,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K0a1fd794bfec07"
-		},
-		{
-			"id": "c03305a9b8947ef5",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-应用已知函数模型与模型的适用条件|知识点-应用已知函数模型与模型的适用条件]]\n![[Mathmap/概念或公式/重点/重点-应用已知函数模型与模型的适用条件|重点-应用已知函数模型与模型的适用条件]]",
-			"mathmap_file": "Mathmap/知识点/知识点-应用已知函数模型与模型的适用条件.md",
-			"x": 1960,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "K14f08f0399013e"
-		},
-		{
-			"id": "4ef14228dee30072",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程|知识点-用函数建立数学模型解决实际问题的基本过程]]\n![[Mathmap/概念或公式/重点/重点-用函数建立数学模型解决实际问题的基本过程|重点-用函数建立数学模型解决实际问题的基本过程]]",
-			"mathmap_file": "Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程.md",
-			"x": 2300,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "K0d026cbb9985d6"
-		},
-		{
-			"id": "0d977e76370479ff",
-			"type": "text",
-			"text": "[课时详图：函数的零点与方程的解](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E9%9B%B6%E7%82%B9%E4%B8%8E%E6%96%B9%E7%A8%8B%E7%9A%84%E8%A7%A3.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "272c16431c36aef7",
-			"type": "text",
-			"text": "[课时详图：用二分法求方程的近似解](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E4%BA%8C%E5%88%86%E6%B3%95%E6%B1%82%E6%96%B9%E7%A8%8B%E7%9A%84%E8%BF%91%E4%BC%BC%E8%A7%A3.canvas)",
-			"x": 360,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "7ede27224529be0c",
-			"type": "text",
-			"text": "[课时详图：应用已知函数模型解决实际问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BA%94%E7%94%A8%E5%B7%B2%E7%9F%A5%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
-			"x": 720,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "7f44a66332864d75",
-			"type": "text",
-			"text": "[课时详图：建立与选择函数模型解决实际问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%BB%BA%E7%AB%8B%E4%B8%8E%E9%80%89%E6%8B%A9%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
-			"x": 1080,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -156,8 +120,14 @@
 			"fromNode": "3b748a32493a2b80",
 			"fromSide": "right",
 			"toNode": "001592c6ac5f18e4",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
+		},
+		{
+			"id": "6417961657a5a748",
+			"fromNode": "3b748a32493a2b80",
+			"fromSide": "right",
+			"toNode": "c03305a9b8947ef5",
+			"toSide": "left"
 		},
 		{
 			"id": "0de582499b9f1eb0",
@@ -165,7 +135,7 @@
 			"fromSide": "right",
 			"toNode": "d405f6591170735d",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "零点判定"
 		},
 		{
 			"id": "3042f802c923a530",
@@ -173,7 +143,7 @@
 			"fromSide": "right",
 			"toNode": "97558e5669c31905",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "区间缩小"
 		},
 		{
 			"id": "148577e081cc00ed",
@@ -181,15 +151,15 @@
 			"fromSide": "right",
 			"toNode": "ce02e35e7fe29e5e",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "精确度控制"
 		},
 		{
 			"id": "d259c94837f224d4",
 			"fromNode": "ce02e35e7fe29e5e",
-			"fromSide": "right",
+			"fromSide": "bottom",
 			"toNode": "3a28296dd1ae9f86",
-			"toSide": "left",
-			"label": "先修推导"
+			"toSide": "top",
+			"label": "算法框图"
 		},
 		{
 			"id": "758de97f55909460",
@@ -197,7 +167,7 @@
 			"fromSide": "right",
 			"toNode": "4ef14228dee30072",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "建模升华"
 		}
 	],
 	"mathmap": {

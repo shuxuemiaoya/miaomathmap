@@ -32,7 +32,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]\n![[Mathmap/概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
 			"x": 450,
-			"y": 200,
+			"y": 140,
 			"width": 330,
 			"height": 200
 		},
@@ -40,8 +40,17 @@
 			"id": "97ea746a18dd4742",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000411|Q070000000411]]",
-			"x": 845,
-			"y": 200,
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "40d5e8b04ed6f05d",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-各象限三角函数值符号的记忆口诀|小提示-各象限三角函数值符号的记忆口诀]]",
+			"x": 1030,
+			"y": 270,
 			"width": 250,
 			"height": 60
 		},
@@ -50,7 +59,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-诱导公式一|知识点-诱导公式一]]\n![[Mathmap/概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
 			"x": 450,
-			"y": 460,
+			"y": 400,
 			"width": 330,
 			"height": 200
 		},
@@ -58,8 +67,8 @@
 			"id": "ae4beffdfd2f66e7",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000412|Q070000000412]]",
-			"x": 845,
-			"y": 405,
+			"x": 1030,
+			"y": 410,
 			"width": 250,
 			"height": 60
 		},
@@ -67,8 +76,17 @@
 			"id": "4694cb53a3c5c390",
 			"type": "text",
 			"text": "[[Mathmap/习题/Q070000000413|Q070000000413]]",
-			"x": 845,
-			"y": 515,
+			"x": 1030,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "401dfc9db40a7aa8",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-使用计算工具求三角函数值的度量制提醒|小提示-使用计算工具求三角函数值的度量制提醒]]",
+			"x": 1530,
+			"y": 530,
 			"width": 250,
 			"height": 60
 		}
@@ -79,6 +97,13 @@
 			"fromNode": "084dc1e9c70b98e0",
 			"fromSide": "right",
 			"toNode": "97ea746a18dd4742",
+			"toSide": "left"
+		},
+		{
+			"id": "d27d5d9cfb856d3a",
+			"fromNode": "084dc1e9c70b98e0",
+			"fromSide": "right",
+			"toNode": "40d5e8b04ed6f05d",
 			"toSide": "left"
 		},
 		{
@@ -93,6 +118,13 @@
 			"fromNode": "780f6b88d0cb4240",
 			"fromSide": "right",
 			"toNode": "4694cb53a3c5c390",
+			"toSide": "left"
+		},
+		{
+			"id": "a3b77f904e6c4223",
+			"fromNode": "4694cb53a3c5c390",
+			"fromSide": "right",
+			"toNode": "401dfc9db40a7aa8",
 			"toSide": "left"
 		}
 	],

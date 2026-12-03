@@ -3,7 +3,7 @@
 		{
 			"id": "64bcff0d9491a32c",
 			"type": "text",
-			"text": "# 3.3 幂函数\n\n人教A-必修第一册",
+			"text": "# 3.3 幂函数\n[课时详图：幂函数](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%82%E5%87%BD%E6%95%B0.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
@@ -31,8 +31,8 @@
 			"id": "e1ee904b57fdf082",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E8%A7%82%E5%AF%9F-%E7%94%B1%E4%BA%94%E4%B8%AA%E5%85%B7%E4%BD%93%E5%AE%9E%E4%BE%8B%E8%A7%82%E5%AF%9F%E5%B9%82%E5%87%BD%E6%95%B0%E8%A7%A3%E6%9E%90%E5%BC%8F%E7%9A%84%E5%85%B1%E5%90%8C%E7%89%B9%E5%BE%81.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 240,
 			"width": 320,
 			"height": 120
 		},
@@ -41,7 +41,7 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-幂函数的概念|知识点-幂函数的概念]]\n![[Mathmap/概念或公式/重点/重点-幂函数的概念|重点-幂函数的概念]]",
 			"mathmap_file": "Mathmap/知识点/知识点-幂函数的概念.md",
-			"x": 260,
+			"x": 350,
 			"y": 200,
 			"width": 330,
 			"height": 200,
@@ -52,20 +52,11 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-五个典型幂函数的图象与性质|知识点-五个典型幂函数的图象与性质]]\n![[Mathmap/概念或公式/重点/重点-五个典型幂函数的图象与性质|重点-五个典型幂函数的图象与性质]]",
 			"mathmap_file": "Mathmap/知识点/知识点-五个典型幂函数的图象与性质.md",
-			"x": 600,
+			"x": 930,
 			"y": 200,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K17b3590f9eee62"
-		},
-		{
-			"id": "a1d008a6a5bf849c",
-			"type": "text",
-			"text": "[课时详图：幂函数](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%82%E5%87%BD%E6%95%B0.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -74,8 +65,7 @@
 			"fromNode": "e1ee904b57fdf082",
 			"fromSide": "right",
 			"toNode": "f35c71a69fe45902",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
 		},
 		{
 			"id": "e8f16cc5fdcf714e",
@@ -83,7 +73,7 @@
 			"fromSide": "right",
 			"toNode": "66f2d9f47d8322cf",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "由式及图"
 		}
 	],
 	"mathmap": {

@@ -3,11 +3,11 @@
 		{
 			"id": "b193248616ed8c9a",
 			"type": "text",
-			"text": "# 4.4 对数函数\n\n人教A-必修第一册",
+			"text": "# 4.4 对数函数\n[课时详图：对数函数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[课时详图：对数函数的图象和性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E5%92%8C%E6%80%A7%E8%B4%A8.canvas)\n[课时详图：不同函数增长的差异](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%8D%E5%90%8C%E5%87%BD%E6%95%B0%E5%A2%9E%E9%95%BF%E7%9A%84%E5%B7%AE%E5%BC%82.canvas)",
 			"x": 0,
 			"y": -240,
 			"width": 700,
-			"height": 130
+			"height": 152
 		},
 		{
 			"id": "0d20b5436dfa88b3",
@@ -31,8 +31,8 @@
 			"id": "012aac50b562a5d7",
 			"type": "text",
 			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%A0%94%E7%A9%B6%E8%A7%86%E8%A7%92%E5%BC%95%E5%85%A5.md)",
-			"x": -180,
-			"y": 200,
+			"x": -220,
+			"y": 282,
 			"width": 320,
 			"height": 120
 		},
@@ -41,30 +41,52 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-对数函数的概念|知识点-对数函数的概念]]\n![[Mathmap/概念或公式/重点/重点-对数函数的概念|重点-对数函数的概念]]",
 			"mathmap_file": "Mathmap/知识点/知识点-对数函数的概念.md",
-			"x": 260,
-			"y": 200,
+			"x": 350,
+			"y": 80,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K1dd990a1c37238"
+		},
+		{
+			"id": "4f81ebdf541551cd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-指数函数与一次函数的增长差异|知识点-指数函数与一次函数的增长差异]]\n![[Mathmap/概念或公式/重点/重点-指数函数与一次函数的增长差异|重点-指数函数与一次函数的增长差异]]\n![[Mathmap/概念或公式/公式/公式-指数函数与一次函数的增长比较关系|公式-指数函数与一次函数的增长比较关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-指数函数与一次函数的增长差异.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "Kd77e3e044f6fb8"
 		},
 		{
 			"id": "51599bd439b73be5",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-用描点法画对数函数的图象|知识点-用描点法画对数函数的图象]]\n![[Mathmap/概念或公式/重点/重点-用描点法画对数函数的图象|重点-用描点法画对数函数的图象]]",
 			"mathmap_file": "Mathmap/知识点/知识点-用描点法画对数函数的图象.md",
-			"x": 600,
-			"y": 200,
+			"x": 930,
+			"y": 112,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K350fee739b1241"
+		},
+		{
+			"id": "0c560010365c1e28",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-反函数的概念与指对数互为反函数|知识点-反函数的概念与指对数互为反函数]]\n![[Mathmap/概念或公式/重点/重点-反函数的概念与指对数互为反函数|重点-反函数的概念与指对数互为反函数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-反函数的概念与指对数互为反函数.md",
+			"x": 930,
+			"y": 372,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ke351fee17989c9"
 		},
 		{
 			"id": "facfdc1d8283a7a2",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-底数互为倒数的对数函数图象对称性|知识点-底数互为倒数的对数函数图象对称性]]\n![[Mathmap/概念或公式/重点/重点-底数互为倒数的对数函数图象对称性|重点-底数互为倒数的对数函数图象对称性]]",
 			"mathmap_file": "Mathmap/知识点/知识点-底数互为倒数的对数函数图象对称性.md",
-			"x": 940,
-			"y": 200,
+			"x": 1510,
+			"y": 242,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Keba25b635c8fc1"
@@ -74,71 +96,22 @@
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-对数函数的图象和性质|知识点-对数函数的图象和性质]]\n![[Mathmap/概念或公式/重点/重点-对数函数的图象和性质|重点-对数函数的图象和性质]]",
 			"mathmap_file": "Mathmap/知识点/知识点-对数函数的图象和性质.md",
-			"x": 1280,
-			"y": 200,
+			"x": 2090,
+			"y": 112,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "K05aa8003719b01"
-		},
-		{
-			"id": "0c560010365c1e28",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-反函数的概念与指对数互为反函数|知识点-反函数的概念与指对数互为反函数]]\n![[Mathmap/概念或公式/重点/重点-反函数的概念与指对数互为反函数|重点-反函数的概念与指对数互为反函数]]",
-			"mathmap_file": "Mathmap/知识点/知识点-反函数的概念与指对数互为反函数.md",
-			"x": 1620,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "Ke351fee17989c9"
-		},
-		{
-			"id": "4f81ebdf541551cd",
-			"type": "text",
-			"text": "[[Mathmap/知识点/知识点-指数函数与一次函数的增长差异|知识点-指数函数与一次函数的增长差异]]\n![[Mathmap/概念或公式/重点/重点-指数函数与一次函数的增长差异|重点-指数函数与一次函数的增长差异]]\n![[Mathmap/概念或公式/公式/公式-指数函数与一次函数的增长比较关系|公式-指数函数与一次函数的增长比较关系]]",
-			"mathmap_file": "Mathmap/知识点/知识点-指数函数与一次函数的增长差异.md",
-			"x": 1960,
-			"y": 200,
-			"width": 330,
-			"height": 265,
-			"mathmap_atom_id": "Kd77e3e044f6fb8"
 		},
 		{
 			"id": "dd16d74710e997db",
 			"type": "text",
 			"text": "[[Mathmap/知识点/知识点-对数函数与一次函数的增长差异|知识点-对数函数与一次函数的增长差异]]\n![[Mathmap/概念或公式/重点/重点-对数函数与一次函数的增长差异|重点-对数函数与一次函数的增长差异]]",
 			"mathmap_file": "Mathmap/知识点/知识点-对数函数与一次函数的增长差异.md",
-			"x": 2300,
-			"y": 200,
+			"x": 2090,
+			"y": 372,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "Ka4270ed2f8b2ba"
-		},
-		{
-			"id": "7bb88f00f749988d",
-			"type": "text",
-			"text": "[课时详图：对数函数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
-			"x": 0,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "0df76b150ebdda25",
-			"type": "text",
-			"text": "[课时详图：对数函数的图象和性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E5%92%8C%E6%80%A7%E8%B4%A8.canvas)",
-			"x": 360,
-			"y": 20,
-			"width": 320,
-			"height": 64
-		},
-		{
-			"id": "b0b79483efdb32ad",
-			"type": "text",
-			"text": "[课时详图：不同函数增长的差异](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%8D%E5%90%8C%E5%87%BD%E6%95%B0%E5%A2%9E%E9%95%BF%E7%9A%84%E5%B7%AE%E5%BC%82.canvas)",
-			"x": 720,
-			"y": 20,
-			"width": 320,
-			"height": 64
 		}
 	],
 	"edges": [
@@ -147,8 +120,14 @@
 			"fromNode": "012aac50b562a5d7",
 			"fromSide": "right",
 			"toNode": "cf07409be3f7eb45",
-			"toSide": "left",
-			"label": "引出"
+			"toSide": "left"
+		},
+		{
+			"id": "5276efff4b08953d",
+			"fromNode": "012aac50b562a5d7",
+			"fromSide": "right",
+			"toNode": "4f81ebdf541551cd",
+			"toSide": "left"
 		},
 		{
 			"id": "0a14dfad762aec09",
@@ -156,23 +135,7 @@
 			"fromSide": "right",
 			"toNode": "51599bd439b73be5",
 			"toSide": "left",
-			"label": "先修推导"
-		},
-		{
-			"id": "bfa2cfc1d7fa053a",
-			"fromNode": "51599bd439b73be5",
-			"fromSide": "right",
-			"toNode": "facfdc1d8283a7a2",
-			"toSide": "left",
-			"label": "先修推导"
-		},
-		{
-			"id": "50fe90b5bf1786ac",
-			"fromNode": "facfdc1d8283a7a2",
-			"fromSide": "right",
-			"toNode": "8cb8128e4fe5352f",
-			"toSide": "left",
-			"label": "先修推导"
+			"label": "画图研究"
 		},
 		{
 			"id": "5a2b50424dd0abd2",
@@ -180,15 +143,31 @@
 			"fromSide": "right",
 			"toNode": "0c560010365c1e28",
 			"toSide": "left",
-			"label": "先修推导"
+			"label": "互为反函数"
+		},
+		{
+			"id": "bfa2cfc1d7fa053a",
+			"fromNode": "51599bd439b73be5",
+			"fromSide": "right",
+			"toNode": "facfdc1d8283a7a2",
+			"toSide": "left",
+			"label": "图象对称"
+		},
+		{
+			"id": "50fe90b5bf1786ac",
+			"fromNode": "facfdc1d8283a7a2",
+			"fromSide": "right",
+			"toNode": "8cb8128e4fe5352f",
+			"toSide": "left",
+			"label": "归纳性质"
 		},
 		{
 			"id": "79e078f0ac238fb8",
 			"fromNode": "8cb8128e4fe5352f",
-			"fromSide": "right",
+			"fromSide": "bottom",
 			"toNode": "dd16d74710e997db",
-			"toSide": "left",
-			"label": "先修推导"
+			"toSide": "top",
+			"label": "增长对比"
 		}
 	],
 	"mathmap": {
