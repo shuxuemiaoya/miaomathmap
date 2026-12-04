@@ -1,0 +1,233 @@
+{
+	"nodes": [
+		{
+			"id": "bf996af9578f99d8",
+			"type": "text",
+			"text": "# 7.1.2 复数的几何意义",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "03033b90272d9dca",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "77fb56581f20d59b",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第七章 复数/7.1.2 复数的几何意义练习|7.1.2 复数的几何意义练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bf601c866b4f8b95",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复平面与复数和点的一一对应|知识点-复平面与复数和点的一一对应]]\n![[Mathmap/概念或公式/重点/重点-复平面与复数和点的一一对应|重点-复平面与复数和点的一一对应]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "ce0ca1c877d8b122",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-复数的几何意义引出|问题-复数的几何意义引出]]",
+			"x": -50,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0550d85dde78d496",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-由有序实数对联想复数的几何表示方法|思考-由有序实数对联想复数的几何表示方法]]",
+			"x": -50,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e6512dfb68459f07",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-实轴与虚轴上点对应的复数特征|小提示-实轴与虚轴上点对应的复数特征]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "70ae2604e3748b03",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的向量表示|知识点-复数的向量表示]]\n![[Mathmap/概念或公式/重点/重点-复数的向量表示|重点-复数的向量表示]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "9ab3dee890e27d3e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用平面向量表示复数|思考-用平面向量表示复数]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "71006b5058711f80",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-复数几何表示的由来与阿尔冈图|小提示-复数几何表示的由来与阿尔冈图]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b9bc193a3ba15e83",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的模|知识点-复数的模]]\n![[Mathmap/概念或公式/重点/重点-复数的模|重点-复数的模]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2b0e80edccb519ba",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000794|Q070000000794]]",
+			"x": 1030,
+			"y": 670,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3540b3a70451d10d",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-实部相等虚部相反两复数对应点的关系|问题-实部相等虚部相反两复数对应点的关系]]",
+			"x": 1030,
+			"y": 790,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9b8aef1361f64f26",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-共轭复数|知识点-共轭复数]]\n![[Mathmap/概念或公式/重点/重点-共轭复数|重点-共轭复数]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "c5da0a947ba0f379",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-共轭复数在复平面内对应点的对称关系|思考-共轭复数在复平面内对应点的对称关系]]",
+			"x": 1030,
+			"y": 930,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "66957baa91a65015",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000795|Q070000000795]]",
+			"x": 1030,
+			"y": 1050,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "771ed2728fde62ec",
+			"fromNode": "ce0ca1c877d8b122",
+			"fromSide": "right",
+			"toNode": "bf601c866b4f8b95",
+			"toSide": "left"
+		},
+		{
+			"id": "dd07202914d62e8d",
+			"fromNode": "0550d85dde78d496",
+			"fromSide": "right",
+			"toNode": "bf601c866b4f8b95",
+			"toSide": "left"
+		},
+		{
+			"id": "2c1da2b94bb42e95",
+			"fromNode": "bf601c866b4f8b95",
+			"fromSide": "right",
+			"toNode": "e6512dfb68459f07",
+			"toSide": "left"
+		},
+		{
+			"id": "a25f353aa03b5e57",
+			"fromNode": "9ab3dee890e27d3e",
+			"fromSide": "right",
+			"toNode": "70ae2604e3748b03",
+			"toSide": "left"
+		},
+		{
+			"id": "216e6f98418acb2f",
+			"fromNode": "70ae2604e3748b03",
+			"fromSide": "right",
+			"toNode": "71006b5058711f80",
+			"toSide": "left"
+		},
+		{
+			"id": "b704e167ac28b01d",
+			"fromNode": "b9bc193a3ba15e83",
+			"fromSide": "right",
+			"toNode": "2b0e80edccb519ba",
+			"toSide": "left"
+		},
+		{
+			"id": "fb82e1e538b3bbad",
+			"fromNode": "b9bc193a3ba15e83",
+			"fromSide": "right",
+			"toNode": "3540b3a70451d10d",
+			"toSide": "left"
+		},
+		{
+			"id": "1748928ec120e322",
+			"fromNode": "9b8aef1361f64f26",
+			"fromSide": "right",
+			"toNode": "c5da0a947ba0f379",
+			"toSide": "left"
+		},
+		{
+			"id": "e42092e04ddbdc0a",
+			"fromNode": "9b8aef1361f64f26",
+			"fromSide": "right",
+			"toNode": "66957baa91a65015",
+			"toSide": "left"
+		},
+		{
+			"id": "bc558d79f089cfba",
+			"fromNode": "bf601c866b4f8b95",
+			"fromSide": "bottom",
+			"toNode": "70ae2604e3748b03",
+			"toSide": "top"
+		},
+		{
+			"id": "bd11deb866e0f825",
+			"fromNode": "70ae2604e3748b03",
+			"fromSide": "bottom",
+			"toNode": "b9bc193a3ba15e83",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-7.1.2",
+		"source_id": "rja-required-2"
+	}
+}

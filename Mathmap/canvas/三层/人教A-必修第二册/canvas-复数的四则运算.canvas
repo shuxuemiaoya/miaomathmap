@@ -1,0 +1,192 @@
+{
+	"nodes": [
+		{
+			"id": "1db0b38053a535de",
+			"type": "text",
+			"text": "# 7.2 复数的四则运算\n[课时详图：7.2.1 复数的加、减运算及其几何意义](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E5%8A%A0%E3%80%81%E5%87%8F%E8%BF%90%E7%AE%97%E5%8F%8A%E5%85%B6%E5%87%A0%E4%BD%95%E6%84%8F%E4%B9%89.canvas)\n[课时详图：7.2.2 复数的乘、除运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E4%B9%98%E3%80%81%E9%99%A4%E8%BF%90%E7%AE%97.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "353dee0649817f9e",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1ebd42c251724a97",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第七章 复数/习题7.2|习题7.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "b840d560549ee531",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%BC%95%E5%85%A5%E5%A4%8D%E6%95%B0%E9%9B%86%E4%B8%AD%E7%9A%84%E5%9B%9B%E5%88%99%E8%BF%90%E7%AE%97%E9%97%AE%E9%A2%98.md)",
+			"x": -220,
+			"y": 640,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "38b4c94011dcf2a5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的加法法则|知识点-复数的加法法则]]\n![[Mathmap/概念或公式/重点/重点-复数的加法法则|重点-复数的加法法则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数的加法法则.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kb1b0d61102c774"
+		},
+		{
+			"id": "4322e148d16d0d2d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数加法的几何意义|知识点-复数加法的几何意义]]\n![[Mathmap/概念或公式/重点/重点-复数加法的几何意义|重点-复数加法的几何意义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数加法的几何意义.md",
+			"x": 350,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K31e771d4bdda5b"
+		},
+		{
+			"id": "fa8e4036342590b1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的乘法法则|知识点-复数的乘法法则]]\n![[Mathmap/概念或公式/重点/重点-复数的乘法法则|重点-复数的乘法法则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数的乘法法则.md",
+			"x": 350,
+			"y": 860,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K74d0d0a1118abd"
+		},
+		{
+			"id": "02333ca8f2e24782",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数加法的运算律|知识点-复数加法的运算律]]\n![[Mathmap/概念或公式/重点/重点-复数加法的运算律|重点-复数加法的运算律]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数加法的运算律.md",
+			"x": 930,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K086b2da955d497"
+		},
+		{
+			"id": "76dfaf8d6583e724",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的减法法则|知识点-复数的减法法则]]\n![[Mathmap/概念或公式/重点/重点-复数的减法法则|重点-复数的减法法则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数的减法法则.md",
+			"x": 930,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K860bf50fd891c9"
+		},
+		{
+			"id": "46127b3944b15b82",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数乘法的运算律|知识点-复数乘法的运算律]]\n![[Mathmap/概念或公式/重点/重点-复数乘法的运算律|重点-复数乘法的运算律]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数乘法的运算律.md",
+			"x": 930,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K90f69e047c2cdc"
+		},
+		{
+			"id": "9ba4dc3e74b983c1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的除法法则与分母实数化|知识点-复数的除法法则与分母实数化]]\n![[Mathmap/概念或公式/重点/重点-复数的除法法则与分母实数化|重点-复数的除法法则与分母实数化]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数的除法法则与分母实数化.md",
+			"x": 930,
+			"y": 860,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K4fc0ae4897ccc0"
+		},
+		{
+			"id": "94a74a5503afe479",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数范围内实系数一元二次方程的求根公式|知识点-复数范围内实系数一元二次方程的求根公式]]\n![[Mathmap/概念或公式/重点/重点-复数范围内实系数一元二次方程的求根公式|重点-复数范围内实系数一元二次方程的求根公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数范围内实系数一元二次方程的求根公式.md",
+			"x": 930,
+			"y": 1120,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kbdee225d4e0b2a"
+		}
+	],
+	"edges": [
+		{
+			"id": "b2416435904794d4",
+			"fromNode": "b840d560549ee531",
+			"fromSide": "right",
+			"toNode": "38b4c94011dcf2a5",
+			"toSide": "left"
+		},
+		{
+			"id": "c3a4346183a92b3b",
+			"fromNode": "b840d560549ee531",
+			"fromSide": "right",
+			"toNode": "4322e148d16d0d2d",
+			"toSide": "left"
+		},
+		{
+			"id": "757b7bdd95d2a687",
+			"fromNode": "b840d560549ee531",
+			"fromSide": "right",
+			"toNode": "fa8e4036342590b1",
+			"toSide": "left"
+		},
+		{
+			"id": "8f3d25886b55ed80",
+			"fromNode": "38b4c94011dcf2a5",
+			"fromSide": "right",
+			"toNode": "02333ca8f2e24782",
+			"toSide": "left"
+		},
+		{
+			"id": "127fc082b17bb53e",
+			"fromNode": "38b4c94011dcf2a5",
+			"fromSide": "right",
+			"toNode": "76dfaf8d6583e724",
+			"toSide": "left"
+		},
+		{
+			"id": "842f8ab7607671b8",
+			"fromNode": "fa8e4036342590b1",
+			"fromSide": "right",
+			"toNode": "46127b3944b15b82",
+			"toSide": "left"
+		},
+		{
+			"id": "abf86264f42d19f0",
+			"fromNode": "fa8e4036342590b1",
+			"fromSide": "right",
+			"toNode": "9ba4dc3e74b983c1",
+			"toSide": "left"
+		},
+		{
+			"id": "4e04d93969f7a082",
+			"fromNode": "fa8e4036342590b1",
+			"fromSide": "right",
+			"toNode": "94a74a5503afe479",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:7.2 复数的四则运算",
+		"source_id": "rja-required-2"
+	}
+}

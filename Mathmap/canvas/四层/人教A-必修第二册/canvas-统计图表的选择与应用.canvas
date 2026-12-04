@@ -1,0 +1,80 @@
+{
+	"nodes": [
+		{
+			"id": "70e9657ce918f012",
+			"type": "text",
+			"text": "# 统计图表的选择与应用",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "778af36ace552e5e",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E6%A0%B7%E6%9C%AC%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "13deee059fcd3fc0",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第九章 统计/统计图表的选择与应用练习|统计图表的选择与应用练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2ff3df14135e7a82",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-常见统计图表的特点与适用数据类型|知识点-常见统计图表的特点与适用数据类型]]\n![[Mathmap/概念或公式/重点/重点-常见统计图表的特点与适用数据类型|重点-常见统计图表的特点与适用数据类型]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2c12ac978e934272",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001076|Q070000001076]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fd563d5068efedba",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-由局部月份空气质量能否推断全年改善|问题-由局部月份空气质量能否推断全年改善]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "991725cf334d99c7",
+			"fromNode": "2ff3df14135e7a82",
+			"fromSide": "right",
+			"toNode": "2c12ac978e934272",
+			"toSide": "left"
+		},
+		{
+			"id": "6efc5d722204bde5",
+			"fromNode": "2ff3df14135e7a82",
+			"fromSide": "right",
+			"toNode": "fd563d5068efedba",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-9.2.1-2",
+		"source_id": "rja-required-2"
+	}
+}

@@ -1,0 +1,76 @@
+{
+	"nodes": [
+		{
+			"id": "8d6384075397ce58",
+			"type": "text",
+			"text": "# 9.3 统计案例 公司员工的肥胖情况调查分析\n[课时详图：公司员工的肥胖情况调查分析](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%85%AC%E5%8F%B8%E5%91%98%E5%B7%A5%E7%9A%84%E8%82%A5%E8%83%96%E6%83%85%E5%86%B5%E8%B0%83%E6%9F%A5%E5%88%86%E6%9E%90.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5965a49e2b157c5c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d525ff39198415b3",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E9%97%AE%E9%A2%98-%E6%92%B0%E5%86%99%E5%85%AC%E5%8F%B8%E5%91%98%E5%B7%A5%E8%82%A5%E8%83%96%E6%83%85%E5%86%B5%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "c2de4677e9a35d30",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-BMI指标与公司员工肥胖数据|知识点-BMI指标与公司员工肥胖数据]]\n![[Mathmap/概念或公式/重点/重点-BMI指标与公司员工肥胖数据|重点-BMI指标与公司员工肥胖数据]]\n![[Mathmap/概念或公式/公式/公式-身体质量指数BMI计算公式|公式-身体质量指数BMI计算公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-BMI指标与公司员工肥胖数据.md",
+			"x": 350,
+			"y": 168,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "K2283dd6952070f"
+		},
+		{
+			"id": "acfbd8d6ee603836",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-统计分析报告的主要组成部分|知识点-统计分析报告的主要组成部分]]\n![[Mathmap/概念或公式/重点/重点-统计分析报告的主要组成部分|重点-统计分析报告的主要组成部分]]",
+			"mathmap_file": "Mathmap/知识点/知识点-统计分析报告的主要组成部分.md",
+			"x": 930,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K1327c98ead1fcc"
+		}
+	],
+	"edges": [
+		{
+			"id": "f9e9c28dd9e18119",
+			"fromNode": "d525ff39198415b3",
+			"fromSide": "right",
+			"toNode": "acfbd8d6ee603836",
+			"toSide": "left"
+		},
+		{
+			"id": "ee1569a8590c8928",
+			"fromNode": "c2de4677e9a35d30",
+			"fromSide": "right",
+			"toNode": "acfbd8d6ee603836",
+			"toSide": "left",
+			"label": "数据支撑报告"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:9.3 统计案例 公司员工的肥胖情况调查分析",
+		"source_id": "rja-required-2"
+	}
+}

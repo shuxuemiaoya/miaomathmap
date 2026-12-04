@@ -1,0 +1,96 @@
+{
+	"nodes": [
+		{
+			"id": "dd4533187f1d9566",
+			"type": "text",
+			"text": "# 获取数据的途径",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8ec04e68d66c4b17",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b84d5968d687d83f",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第九章 统计/获取数据的途径练习|获取数据的途径练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5f91dc4b12dcec4f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-获取数据的四种基本途径|知识点-获取数据的四种基本途径]]\n![[Mathmap/概念或公式/重点/重点-获取数据的四种基本途径|重点-获取数据的四种基本途径]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "1ef89b8c933d1bb3",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-收集统计数据的多种途径|情境引入-收集统计数据的多种途径]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "311278c8efb00d12",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-其他常见抽样方法与抽样质量关键|小提示-其他常见抽样方法与抽样质量关键]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "adf9e65478374753",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-互联网获取二手数据的清洗要求|小提示-互联网获取二手数据的清洗要求]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "0f9c68029b481fb2",
+			"fromNode": "1ef89b8c933d1bb3",
+			"fromSide": "right",
+			"toNode": "5f91dc4b12dcec4f",
+			"toSide": "left"
+		},
+		{
+			"id": "b99aa2ea223e799f",
+			"fromNode": "5f91dc4b12dcec4f",
+			"fromSide": "right",
+			"toNode": "311278c8efb00d12",
+			"toSide": "left"
+		},
+		{
+			"id": "4c62bae02254d568",
+			"fromNode": "5f91dc4b12dcec4f",
+			"fromSide": "right",
+			"toNode": "adf9e65478374753",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-9.1.4",
+		"source_id": "rja-required-2"
+	}
+}

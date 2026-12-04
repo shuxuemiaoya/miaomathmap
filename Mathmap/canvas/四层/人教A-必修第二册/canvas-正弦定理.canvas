@@ -1,0 +1,219 @@
+{
+	"nodes": [
+		{
+			"id": "ff50335b36ef811b",
+			"type": "text",
+			"text": "# 6.4.3.2 正弦定理",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c5fca89fe41c0531",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "091ae365c2729c78",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/6.4.3.2 正弦定理练习|6.4.3.2 正弦定理练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7b832116bdce1c3f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直角三角形中的边角正弦关系推导|知识点-直角三角形中的边角正弦关系推导]]\n![[Mathmap/概念或公式/重点/重点-直角三角形中的边角正弦关系推导|重点-直角三角形中的边角正弦关系推导]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "c26b2fedd18c8bb4",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-已知两角和一边直接解三角形的公式探究|探究-已知两角和一边直接解三角形的公式探究]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a1a3be6155c737c3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用向量数量积探究正弦关系的思路|知识点-用向量数量积探究正弦关系的思路]]\n![[Mathmap/概念或公式/重点/重点-用向量数量积探究正弦关系的思路|重点-用向量数量积探究正弦关系的思路]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "52aca0a3da1e7785",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-正弦关系式在锐角和钝角三角形中是否成立|问题-正弦关系式在锐角和钝角三角形中是否成立]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d5c022d61674c9f2",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正弦定理的向量法证明|知识点-正弦定理的向量法证明]]\n![[Mathmap/概念或公式/重点/重点-正弦定理的向量法证明|重点-正弦定理的向量法证明]]\n![[Mathmap/概念或公式/公式/公式-正弦定理公式|公式-正弦定理公式]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "d291872d37c24cf2",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-如何将向量数量积中的角的余弦转化为正弦|思考-如何将向量数量积中的角的余弦转化为正弦]]",
+			"x": -50,
+			"y": 762,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cf88019179072c54",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-正弦定理|知识点-正弦定理]]\n![[Mathmap/概念或公式/重点/重点-正弦定理|重点-正弦定理]]",
+			"x": 450,
+			"y": 985,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "8ebd6c6f2c696c83",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-探索正弦定理与余弦定理的其他证明方法|问题-探索正弦定理与余弦定理的其他证明方法]]",
+			"x": 1030,
+			"y": 875,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e5232b26a06c542f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000737|Q070000000737]]",
+			"x": 1030,
+			"y": 995,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1d16a54b2abe60e7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000738|Q070000000738]]",
+			"x": 1030,
+			"y": 1115,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "444b6e0a3e23f9c5",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-正弦定理公式的统一性与对称性|小提示-正弦定理公式的统一性与对称性]]",
+			"x": 1030,
+			"y": 1235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "04476f023a8cae55",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-利用余弦定理与正弦定理求角时的解的个数规律|知识点-利用余弦定理与正弦定理求角时的解的个数规律]]\n![[Mathmap/概念或公式/重点/重点-利用余弦定理与正弦定理求角时的解的个数规律|重点-利用余弦定理与正弦定理求角时的解的个数规律]]",
+			"x": 450,
+			"y": 1355,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "fa8057f20ad0014d",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-为什么已知两边及一边对角时角 C 有两个值|问题-为什么已知两边及一边对角时角 C 有两个值]]",
+			"x": -50,
+			"y": 1425,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "f16cc260527b8632",
+			"fromNode": "c26b2fedd18c8bb4",
+			"fromSide": "right",
+			"toNode": "7b832116bdce1c3f",
+			"toSide": "left"
+		},
+		{
+			"id": "2de5adab88d4519a",
+			"fromNode": "52aca0a3da1e7785",
+			"fromSide": "right",
+			"toNode": "a1a3be6155c737c3",
+			"toSide": "left"
+		},
+		{
+			"id": "11bdb6cc2ddc22f6",
+			"fromNode": "d291872d37c24cf2",
+			"fromSide": "right",
+			"toNode": "d5c022d61674c9f2",
+			"toSide": "left"
+		},
+		{
+			"id": "80bdd2b7b9fa1731",
+			"fromNode": "cf88019179072c54",
+			"fromSide": "right",
+			"toNode": "8ebd6c6f2c696c83",
+			"toSide": "left"
+		},
+		{
+			"id": "c8c693e8dcca69b2",
+			"fromNode": "cf88019179072c54",
+			"fromSide": "right",
+			"toNode": "e5232b26a06c542f",
+			"toSide": "left"
+		},
+		{
+			"id": "6feabfd41f75162e",
+			"fromNode": "cf88019179072c54",
+			"fromSide": "right",
+			"toNode": "1d16a54b2abe60e7",
+			"toSide": "left"
+		},
+		{
+			"id": "a6be914d76085a7d",
+			"fromNode": "cf88019179072c54",
+			"fromSide": "right",
+			"toNode": "444b6e0a3e23f9c5",
+			"toSide": "left"
+		},
+		{
+			"id": "d3906e5c58d202c3",
+			"fromNode": "fa8057f20ad0014d",
+			"fromSide": "right",
+			"toNode": "04476f023a8cae55",
+			"toSide": "left"
+		},
+		{
+			"id": "9d677aba9e3aef00",
+			"fromNode": "cf88019179072c54",
+			"fromSide": "bottom",
+			"toNode": "04476f023a8cae55",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.4.3.2",
+		"source_id": "rja-required-2"
+	}
+}

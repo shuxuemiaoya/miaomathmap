@@ -1,0 +1,194 @@
+{
+	"nodes": [
+		{
+			"id": "def1de2eefb834e5",
+			"type": "text",
+			"text": "# 10.1.1 有限样本空间与随机事件",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "054db606d7f74b60",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c7386e890d5cf2ff",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第十章 概率/10.1.1 有限样本空间与随机事件练习|10.1.1 有限样本空间与随机事件练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ec8ca4726944fdde",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-随机试验及其特点|知识点-随机试验及其特点]]\n![[Mathmap/概念或公式/重点/重点-随机试验及其特点|重点-随机试验及其特点]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "f1484a37df29ae8c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-回顾初中概率初步与本节研究主线|情境引入-回顾初中概率初步与本节研究主线]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "53cd1ca6e026e7e6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-样本点与有限样本空间|知识点-样本点与有限样本空间]]\n![[Mathmap/概念或公式/重点/重点-样本点与有限样本空间|重点-样本点与有限样本空间]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "342461534e98da27",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-体育彩票摇奖试验的可能结果|思考-体育彩票摇奖试验的可能结果]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "98fcad492e5e1ee0",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001116|Q070000001116]]",
+			"x": 1030,
+			"y": 290,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2d328e51bb555b41",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001117|Q070000001117]]",
+			"x": 1030,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6276829107c45901",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001118|Q070000001118]]",
+			"x": 1030,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0265808eefb32fe9",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-米泽斯引进样本空间概念|小提示-米泽斯引进样本空间概念]]",
+			"x": 1030,
+			"y": 650,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c1deabe489be3b99",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-随机事件、基本事件、必然事件与不可能事件|知识点-随机事件、基本事件、必然事件与不可能事件]]\n![[Mathmap/概念或公式/重点/重点-随机事件、基本事件、必然事件与不可能事件|重点-随机事件、基本事件、必然事件与不可能事件]]",
+			"x": 450,
+			"y": 770,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "3d84161ea194179c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用样本空间的子集表示随机事件|思考-用样本空间的子集表示随机事件]]",
+			"x": -50,
+			"y": 840,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f8aac94629116cbd",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001119|Q070000001119]]",
+			"x": 1030,
+			"y": 840,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "c9defe6953611743",
+			"fromNode": "f1484a37df29ae8c",
+			"fromSide": "right",
+			"toNode": "ec8ca4726944fdde",
+			"toSide": "left"
+		},
+		{
+			"id": "f59fd9fc728c2ed7",
+			"fromNode": "342461534e98da27",
+			"fromSide": "right",
+			"toNode": "53cd1ca6e026e7e6",
+			"toSide": "left"
+		},
+		{
+			"id": "61bce3eb29317891",
+			"fromNode": "53cd1ca6e026e7e6",
+			"fromSide": "right",
+			"toNode": "98fcad492e5e1ee0",
+			"toSide": "left"
+		},
+		{
+			"id": "b7242108064b1886",
+			"fromNode": "53cd1ca6e026e7e6",
+			"fromSide": "right",
+			"toNode": "2d328e51bb555b41",
+			"toSide": "left"
+		},
+		{
+			"id": "a969fa9f3408090b",
+			"fromNode": "53cd1ca6e026e7e6",
+			"fromSide": "right",
+			"toNode": "6276829107c45901",
+			"toSide": "left"
+		},
+		{
+			"id": "db5b9326a2b0b283",
+			"fromNode": "53cd1ca6e026e7e6",
+			"fromSide": "right",
+			"toNode": "0265808eefb32fe9",
+			"toSide": "left"
+		},
+		{
+			"id": "bf85b04fbb1d6347",
+			"fromNode": "3d84161ea194179c",
+			"fromSide": "right",
+			"toNode": "c1deabe489be3b99",
+			"toSide": "left"
+		},
+		{
+			"id": "7dd04584dd70ce84",
+			"fromNode": "c1deabe489be3b99",
+			"fromSide": "right",
+			"toNode": "f8aac94629116cbd",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-10.1.1",
+		"source_id": "rja-required-2"
+	}
+}

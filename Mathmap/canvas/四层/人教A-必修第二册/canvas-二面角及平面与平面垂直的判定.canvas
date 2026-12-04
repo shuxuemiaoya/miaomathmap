@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "dc28986236783883",
+			"type": "text",
+			"text": "# 二面角及平面与平面垂直的判定",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "58288b58329f3a4d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2665af9d388f64a6",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/二面角及平面与平面垂直的判定练习|二面角及平面与平面垂直的判定练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "94cf4cfcf81cca87",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二面角的概念与表示方法|知识点-二面角的概念与表示方法]]\n![[Mathmap/概念或公式/重点/重点-二面角的概念与表示方法|重点-二面角的概念与表示方法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "7dd002a59fa29d33",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-平面与平面垂直及二面角概念的引入|情境引入-平面与平面垂直及二面角概念的引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "187571d7518ed925",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二面角的平面角及其度量范围|知识点-二面角的平面角及其度量范围]]\n![[Mathmap/概念或公式/重点/重点-二面角的平面角及其度量范围|重点-二面角的平面角及其度量范围]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "621c000bd6844069",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用门打开的角度类比刻画二面角的大小|思考-用门打开的角度类比刻画二面角的大小]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c3f8bfa660ca04a3",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-二面角的平面角大小与棱上顶点位置无关|小提示-二面角的平面角大小与棱上顶点位置无关]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1d2ec022b389ce65",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面垂直的定义与画法|知识点-平面与平面垂直的定义与画法]]\n![[Mathmap/概念或公式/重点/重点-平面与平面垂直的定义与画法|重点-平面与平面垂直的定义与画法]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "68b1c756d115ba52",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-教室墙面与地面构成的二面角|观察-教室墙面与地面构成的二面角]]",
+			"x": -50,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7fc832dc8fc468d5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面垂直的判定定理|知识点-平面与平面垂直的判定定理]]\n![[Mathmap/概念或公式/重点/重点-平面与平面垂直的判定定理|重点-平面与平面垂直的判定定理]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "a34a6fa23bece053",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-平面与平面垂直判定的研究引入|情境引入-平面与平面垂直判定的研究引入]]",
+			"x": -50,
+			"y": 930,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b16f4a94196f225f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-用铅锤检测墙面与地面垂直的原理|观察-用铅锤检测墙面与地面垂直的原理]]",
+			"x": -50,
+			"y": 1050,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "beacbc1b8ef67f9c",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000998|Q070000000998]]",
+			"x": 1030,
+			"y": 930,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "936afaf8bccee84c",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000999|Q070000000999]]",
+			"x": 1030,
+			"y": 1050,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "b91ef0654b7db481",
+			"fromNode": "7dd002a59fa29d33",
+			"fromSide": "right",
+			"toNode": "94cf4cfcf81cca87",
+			"toSide": "left"
+		},
+		{
+			"id": "c2b76073a95e5b04",
+			"fromNode": "621c000bd6844069",
+			"fromSide": "right",
+			"toNode": "187571d7518ed925",
+			"toSide": "left"
+		},
+		{
+			"id": "f721b87978a85306",
+			"fromNode": "187571d7518ed925",
+			"fromSide": "right",
+			"toNode": "c3f8bfa660ca04a3",
+			"toSide": "left"
+		},
+		{
+			"id": "eddb8ae04c5ddff2",
+			"fromNode": "68b1c756d115ba52",
+			"fromSide": "right",
+			"toNode": "1d2ec022b389ce65",
+			"toSide": "left"
+		},
+		{
+			"id": "397379edda18991e",
+			"fromNode": "a34a6fa23bece053",
+			"fromSide": "right",
+			"toNode": "7fc832dc8fc468d5",
+			"toSide": "left"
+		},
+		{
+			"id": "a8878bb921e1f29b",
+			"fromNode": "b16f4a94196f225f",
+			"fromSide": "right",
+			"toNode": "7fc832dc8fc468d5",
+			"toSide": "left"
+		},
+		{
+			"id": "0f5e5c856d313580",
+			"fromNode": "7fc832dc8fc468d5",
+			"fromSide": "right",
+			"toNode": "beacbc1b8ef67f9c",
+			"toSide": "left"
+		},
+		{
+			"id": "f931a9e472f565ec",
+			"fromNode": "7fc832dc8fc468d5",
+			"fromSide": "right",
+			"toNode": "936afaf8bccee84c",
+			"toSide": "left"
+		},
+		{
+			"id": "88e1569469cb106a",
+			"fromNode": "94cf4cfcf81cca87",
+			"fromSide": "bottom",
+			"toNode": "187571d7518ed925",
+			"toSide": "top"
+		},
+		{
+			"id": "eb57732c01aa494f",
+			"fromNode": "187571d7518ed925",
+			"fromSide": "bottom",
+			"toNode": "1d2ec022b389ce65",
+			"toSide": "top"
+		},
+		{
+			"id": "39d91421b5ad3186",
+			"fromNode": "1d2ec022b389ce65",
+			"fromSide": "bottom",
+			"toNode": "7fc832dc8fc468d5",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-8.6.3-1",
+		"source_id": "rja-required-2"
+	}
+}

@@ -1,0 +1,144 @@
+{
+	"nodes": [
+		{
+			"id": "e67b40848f6adb6a",
+			"type": "text",
+			"text": "# 向量的减法运算",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "05a41ba82af10ab1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4671dbd6a1e67ed3",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/向量的减法运算练习|向量的减法运算练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0601ee715c4e6e6a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-相反向量与向量减法的定义|知识点-相反向量与向量减法的定义]]\n![[Mathmap/概念或公式/重点/重点-相反向量与向量减法的定义|重点-相反向量与向量减法的定义]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "7a76aafeadac319a",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-类比数的减法引出向量减法|思考-类比数的减法引出向量减法]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7f24531e57a0d9c5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量减法的几何意义与作图法|知识点-向量减法的几何意义与作图法]]\n![[Mathmap/概念或公式/重点/重点-向量减法的几何意义与作图法|重点-向量减法的几何意义与作图法]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d8253c64e6995fa4",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-向量减法的几何意义是什么|探究-向量减法的几何意义是什么]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c90702201e4d1833",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-反向向量差与共线向量减法作图|思考-反向向量差与共线向量减法作图]]",
+			"x": 1030,
+			"y": 350,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fde4dabab4a1f87c",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000630|Q070000000630]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d8410f77258b2d58",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000631|Q070000000631]]",
+			"x": 1030,
+			"y": 590,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "76cba465827d5585",
+			"fromNode": "7a76aafeadac319a",
+			"fromSide": "right",
+			"toNode": "0601ee715c4e6e6a",
+			"toSide": "left"
+		},
+		{
+			"id": "f1b7a0e995f74633",
+			"fromNode": "d8253c64e6995fa4",
+			"fromSide": "right",
+			"toNode": "7f24531e57a0d9c5",
+			"toSide": "left"
+		},
+		{
+			"id": "b1d10616308e6952",
+			"fromNode": "7f24531e57a0d9c5",
+			"fromSide": "right",
+			"toNode": "c90702201e4d1833",
+			"toSide": "left"
+		},
+		{
+			"id": "a6e23e124f326c8d",
+			"fromNode": "7f24531e57a0d9c5",
+			"fromSide": "right",
+			"toNode": "fde4dabab4a1f87c",
+			"toSide": "left"
+		},
+		{
+			"id": "f731b0027c761e2c",
+			"fromNode": "7f24531e57a0d9c5",
+			"fromSide": "right",
+			"toNode": "d8410f77258b2d58",
+			"toSide": "left"
+		},
+		{
+			"id": "e8c38a170eea8399",
+			"fromNode": "0601ee715c4e6e6a",
+			"fromSide": "bottom",
+			"toNode": "7f24531e57a0d9c5",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.2.2",
+		"source_id": "rja-required-2"
+	}
+}

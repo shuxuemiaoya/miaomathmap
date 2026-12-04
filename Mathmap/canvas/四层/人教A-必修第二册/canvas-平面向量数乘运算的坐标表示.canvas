@@ -1,0 +1,240 @@
+{
+	"nodes": [
+		{
+			"id": "3fe778cf1f5a9886",
+			"type": "text",
+			"text": "# 平面向量数乘运算的坐标表示",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "59507491697198c1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86%E5%8F%8A%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "dfa9346d91f81207",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/平面向量数乘运算的坐标表示练习|平面向量数乘运算的坐标表示练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dd8178ffc0b986a4",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量数乘运算的坐标表示|知识点-平面向量数乘运算的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量数乘运算的坐标表示|重点-平面向量数乘运算的坐标表示]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "db50db751888b3bb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-思考实数与向量积的坐标表示|思考-思考实数与向量积的坐标表示]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2d759340e05e42d7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000691|Q070000000691]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "412886823c1831c9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量共线的坐标表示|知识点-平面向量共线的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量共线的坐标表示|重点-平面向量共线的坐标表示]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "a43037504732819c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-探究用坐标表示两个向量共线的条件|探究-探究用坐标表示两个向量共线的条件]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "644c222dbc918af1",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000692|Q070000000692]]",
+			"x": 1030,
+			"y": 290,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dc6ca7aa00eba9c0",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000693|Q070000000693]]",
+			"x": 1030,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e34d449531fddb68",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-用向量坐标证明三点共线须说明公共点|小提示-用向量坐标证明三点共线须说明公共点]]",
+			"x": 1530,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6dea070cd1e667e1",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000694|Q070000000694]]",
+			"x": 1030,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c713c88d00b6c750",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-线段三等分点问题需分类讨论两种情形|小提示-线段三等分点问题需分类讨论两种情形]]",
+			"x": 1530,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "191fca93521dc3a4",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-两向量共线坐标公式交叉相乘差为零的记忆与避坑|小提示-两向量共线坐标公式交叉相乘差为零的记忆与避坑]]",
+			"x": 1030,
+			"y": 650,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "79c0b16d94a97abf",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-线段的中点坐标公式|知识点-线段的中点坐标公式]]\n![[Mathmap/概念或公式/重点/重点-线段的中点坐标公式|重点-线段的中点坐标公式]]",
+			"x": 450,
+			"y": 770,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "9c778cbc662a0eb9",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-探究直线上定比分点的坐标表示|探究-探究直线上定比分点的坐标表示]]",
+			"x": 1030,
+			"y": 840,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "826cc719d113f47e",
+			"fromNode": "db50db751888b3bb",
+			"fromSide": "right",
+			"toNode": "dd8178ffc0b986a4",
+			"toSide": "left"
+		},
+		{
+			"id": "7869e74aaa652595",
+			"fromNode": "dd8178ffc0b986a4",
+			"fromSide": "right",
+			"toNode": "2d759340e05e42d7",
+			"toSide": "left"
+		},
+		{
+			"id": "03e33cfe3d9da817",
+			"fromNode": "a43037504732819c",
+			"fromSide": "right",
+			"toNode": "412886823c1831c9",
+			"toSide": "left"
+		},
+		{
+			"id": "2948d8d99db78bd7",
+			"fromNode": "412886823c1831c9",
+			"fromSide": "right",
+			"toNode": "644c222dbc918af1",
+			"toSide": "left"
+		},
+		{
+			"id": "ad3042cf6d1a42da",
+			"fromNode": "412886823c1831c9",
+			"fromSide": "right",
+			"toNode": "dc6ca7aa00eba9c0",
+			"toSide": "left"
+		},
+		{
+			"id": "c79952bc75738332",
+			"fromNode": "dc6ca7aa00eba9c0",
+			"fromSide": "right",
+			"toNode": "e34d449531fddb68",
+			"toSide": "left"
+		},
+		{
+			"id": "0d046bfe70701715",
+			"fromNode": "412886823c1831c9",
+			"fromSide": "right",
+			"toNode": "6dea070cd1e667e1",
+			"toSide": "left"
+		},
+		{
+			"id": "019a48674d1e1bba",
+			"fromNode": "6dea070cd1e667e1",
+			"fromSide": "right",
+			"toNode": "c713c88d00b6c750",
+			"toSide": "left"
+		},
+		{
+			"id": "6b7424633b17e47c",
+			"fromNode": "412886823c1831c9",
+			"fromSide": "right",
+			"toNode": "191fca93521dc3a4",
+			"toSide": "left"
+		},
+		{
+			"id": "46385bad6fb82a33",
+			"fromNode": "79c0b16d94a97abf",
+			"fromSide": "right",
+			"toNode": "9c778cbc662a0eb9",
+			"toSide": "left"
+		},
+		{
+			"id": "009d2190a2c4e3f5",
+			"fromNode": "dd8178ffc0b986a4",
+			"fromSide": "bottom",
+			"toNode": "412886823c1831c9",
+			"toSide": "top"
+		},
+		{
+			"id": "b2472fbeb97af324",
+			"fromNode": "dd8178ffc0b986a4",
+			"fromSide": "bottom",
+			"toNode": "79c0b16d94a97abf",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.3.4",
+		"source_id": "rja-required-2"
+	}
+}

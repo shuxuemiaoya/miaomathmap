@@ -1,0 +1,192 @@
+{
+	"nodes": [
+		{
+			"id": "fa94537bf920ebed",
+			"type": "text",
+			"text": "# 多面体与棱柱、棱锥、棱台",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b202ef75b46b62c1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "19d40cdf93cddb76",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/多面体与棱柱、棱锥、棱台练习|多面体与棱柱、棱锥、棱台练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ba66e176d7567e3c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-多面体与旋转体|知识点-多面体与旋转体]]\n![[Mathmap/概念或公式/重点/重点-多面体与旋转体|重点-多面体与旋转体]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d8dd0384c68a4e66",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-基本立体图形的引入与空间几何体|情境引入-基本立体图形的引入与空间几何体]]",
+			"x": -50,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "acf85cd01fcbba05",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-观察现实物体的形状与抽象几何体|观察-观察现实物体的形状与抽象几何体]]",
+			"x": -50,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3dd35c9eafb122aa",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱柱的结构特征与分类|知识点-棱柱的结构特征与分类]]\n![[Mathmap/概念或公式/重点/重点-棱柱的结构特征与分类|重点-棱柱的结构特征与分类]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d2581f9314793cc9",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-观察长方体的面与位置关系|观察-观察长方体的面与位置关系]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8f99e23afeb41f33",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-长方体面与侧棱关系的生活类比|小提示-长方体面与侧棱关系的生活类比]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9f7a0af5387355bd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱锥的结构特征与正棱锥|知识点-棱锥的结构特征与正棱锥]]\n![[Mathmap/概念或公式/重点/重点-棱锥的结构特征与正棱锥|重点-棱锥的结构特征与正棱锥]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "554a91fa0def8162",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱台的结构特征与表示|知识点-棱台的结构特征与表示]]\n![[Mathmap/概念或公式/重点/重点-棱台的结构特征与表示|重点-棱台的结构特征与表示]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d8f6ca13110090cf",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000870|Q070000000870]]",
+			"x": 1030,
+			"y": 930,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f038355429aa3e06",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-仿照棱锥辨析棱台的侧面、侧棱与顶点|小提示-仿照棱锥辨析棱台的侧面、侧棱与顶点]]",
+			"x": 1030,
+			"y": 1050,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "ef2af2fe93e25b66",
+			"fromNode": "d8dd0384c68a4e66",
+			"fromSide": "right",
+			"toNode": "ba66e176d7567e3c",
+			"toSide": "left"
+		},
+		{
+			"id": "e969754dbd70bef7",
+			"fromNode": "acf85cd01fcbba05",
+			"fromSide": "right",
+			"toNode": "ba66e176d7567e3c",
+			"toSide": "left"
+		},
+		{
+			"id": "b8af95ce1747a953",
+			"fromNode": "d2581f9314793cc9",
+			"fromSide": "right",
+			"toNode": "3dd35c9eafb122aa",
+			"toSide": "left"
+		},
+		{
+			"id": "628cd35b73f17a76",
+			"fromNode": "3dd35c9eafb122aa",
+			"fromSide": "right",
+			"toNode": "8f99e23afeb41f33",
+			"toSide": "left"
+		},
+		{
+			"id": "7ef809d384868abe",
+			"fromNode": "554a91fa0def8162",
+			"fromSide": "right",
+			"toNode": "d8f6ca13110090cf",
+			"toSide": "left"
+		},
+		{
+			"id": "2d50e1a8e82f35a2",
+			"fromNode": "554a91fa0def8162",
+			"fromSide": "right",
+			"toNode": "f038355429aa3e06",
+			"toSide": "left"
+		},
+		{
+			"id": "3ecfef634c9f91d0",
+			"fromNode": "ba66e176d7567e3c",
+			"fromSide": "bottom",
+			"toNode": "3dd35c9eafb122aa",
+			"toSide": "top"
+		},
+		{
+			"id": "20fca9cacabd4f1b",
+			"fromNode": "ba66e176d7567e3c",
+			"fromSide": "bottom",
+			"toNode": "9f7a0af5387355bd",
+			"toSide": "top"
+		},
+		{
+			"id": "853cf05cb4878760",
+			"fromNode": "9f7a0af5387355bd",
+			"fromSide": "bottom",
+			"toNode": "554a91fa0def8162",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-8.1.1",
+		"source_id": "rja-required-2"
+	}
+}

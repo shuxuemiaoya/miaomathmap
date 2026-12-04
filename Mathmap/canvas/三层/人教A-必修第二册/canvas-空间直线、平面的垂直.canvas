@@ -1,0 +1,353 @@
+{
+	"nodes": [
+		{
+			"id": "715e5cd604e6d1ca",
+			"type": "text",
+			"text": "# 8.6 空间直线、平面的垂直\n[课时详图：直线与直线垂直](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E7%9B%B4%E7%BA%BF%E5%9E%82%E7%9B%B4.canvas)\n[课时详图：直线与平面垂直的定义与判定](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%9E%82%E7%9B%B4%E7%9A%84%E5%AE%9A%E4%B9%89%E4%B8%8E%E5%88%A4%E5%AE%9A.canvas)\n[课时详图：直线与平面垂直的性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%9E%82%E7%9B%B4%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)\n[课时详图：二面角及平面与平面垂直的判定](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%BA%8C%E9%9D%A2%E8%A7%92%E5%8F%8A%E5%B9%B3%E9%9D%A2%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%9E%82%E7%9B%B4%E7%9A%84%E5%88%A4%E5%AE%9A.canvas)\n[课时详图：平面与平面垂直的性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%9E%82%E7%9B%B4%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 204
+		},
+		{
+			"id": "3c1411799556b57f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "20871350ac8c44cb",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/习题8.6|习题8.6]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "ffa8169edc802290",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4%E5%85%B3%E7%B3%BB%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 640,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "fd53c815f854a17b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-异面直线所成的角与空间直线垂直|知识点-异面直线所成的角与空间直线垂直]]\n![[Mathmap/概念或公式/重点/重点-异面直线所成的角与空间直线垂直|重点-异面直线所成的角与空间直线垂直]]",
+			"mathmap_file": "Mathmap/知识点/知识点-异面直线所成的角与空间直线垂直.md",
+			"x": 350,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K412530f1393d2b"
+		},
+		{
+			"id": "d725a3a15c792530",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二面角的概念与表示方法|知识点-二面角的概念与表示方法]]\n![[Mathmap/概念或公式/重点/重点-二面角的概念与表示方法|重点-二面角的概念与表示方法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-二面角的概念与表示方法.md",
+			"x": 350,
+			"y": 730,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kab5bed428f23bf"
+		},
+		{
+			"id": "c0a877314565b2a0",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-求异面直线所成角的取点方法|知识点-求异面直线所成角的取点方法]]\n![[Mathmap/概念或公式/重点/重点-求异面直线所成角的取点方法|重点-求异面直线所成角的取点方法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-求异面直线所成角的取点方法.md",
+			"x": 930,
+			"y": 308,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K9d680e2ca3481d"
+		},
+		{
+			"id": "95828bf0519d3c08",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的定义与画法|知识点-直线与平面垂直的定义与画法]]\n![[Mathmap/概念或公式/重点/重点-直线与平面垂直的定义与画法|重点-直线与平面垂直的定义与画法]]\n![[Mathmap/概念或公式/公式/公式-直线与平面垂直的符号表示|公式-直线与平面垂直的符号表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的定义与画法.md",
+			"x": 930,
+			"y": 568,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "Kf1086015d66031"
+		},
+		{
+			"id": "80c0617213e4734d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二面角的平面角及其度量范围|知识点-二面角的平面角及其度量范围]]\n![[Mathmap/概念或公式/重点/重点-二面角的平面角及其度量范围|重点-二面角的平面角及其度量范围]]",
+			"mathmap_file": "Mathmap/知识点/知识点-二面角的平面角及其度量范围.md",
+			"x": 930,
+			"y": 893,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ke87c25c7e49e53"
+		},
+		{
+			"id": "6bf105cf24a57b3c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-过一点作平面垂线的唯一性与点到平面的距离|知识点-过一点作平面垂线的唯一性与点到平面的距离]]\n![[Mathmap/概念或公式/重点/重点-过一点作平面垂线的唯一性与点到平面的距离|重点-过一点作平面垂线的唯一性与点到平面的距离]]",
+			"mathmap_file": "Mathmap/知识点/知识点-过一点作平面垂线的唯一性与点到平面的距离.md",
+			"x": 1510,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ked36cd03aecad9"
+		},
+		{
+			"id": "5013ae0d2b821506",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的判定定理|知识点-直线与平面垂直的判定定理]]\n![[Mathmap/概念或公式/重点/重点-直线与平面垂直的判定定理|重点-直线与平面垂直的判定定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的判定定理.md",
+			"x": 1510,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kce73f0c4649058"
+		},
+		{
+			"id": "ede89b58fda8518d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面所成的角|知识点-直线与平面所成的角]]\n![[Mathmap/概念或公式/重点/重点-直线与平面所成的角|重点-直线与平面所成的角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面所成的角.md",
+			"x": 1510,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K56fbd1f53f20f7"
+		},
+		{
+			"id": "1753d0d000da1ee9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的性质定理|知识点-直线与平面垂直的性质定理]]\n![[Mathmap/概念或公式/重点/重点-直线与平面垂直的性质定理|重点-直线与平面垂直的性质定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的性质定理.md",
+			"x": 1510,
+			"y": 860,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kfb11e390896de3"
+		},
+		{
+			"id": "507c3fdb361abb0f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面垂直的定义与画法|知识点-平面与平面垂直的定义与画法]]\n![[Mathmap/概念或公式/重点/重点-平面与平面垂直的定义与画法|重点-平面与平面垂直的定义与画法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面与平面垂直的定义与画法.md",
+			"x": 1510,
+			"y": 1120,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kf448170898077b"
+		},
+		{
+			"id": "8f7a4baab7585954",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线到平面的距离与平行平面间的距离|知识点-直线到平面的距离与平行平面间的距离]]\n![[Mathmap/概念或公式/重点/重点-直线到平面的距离与平行平面间的距离|重点-直线到平面的距离与平行平面间的距离]]\n![[Mathmap/概念或公式/公式/公式-棱台的体积公式|公式-棱台的体积公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线到平面的距离与平行平面间的距离.md",
+			"x": 2090,
+			"y": 308,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "K6c5fd03e9007af"
+		},
+		{
+			"id": "e80e41e79d8da81a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面垂直的判定定理|知识点-平面与平面垂直的判定定理]]\n![[Mathmap/概念或公式/重点/重点-平面与平面垂直的判定定理|重点-平面与平面垂直的判定定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面与平面垂直的判定定理.md",
+			"x": 2090,
+			"y": 633,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K3923cd4b1dcc90"
+		},
+		{
+			"id": "642fc530393a916a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面垂直的性质定理|知识点-平面与平面垂直的性质定理]]\n![[Mathmap/概念或公式/重点/重点-平面与平面垂直的性质定理|重点-平面与平面垂直的性质定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面与平面垂直的性质定理.md",
+			"x": 2090,
+			"y": 893,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K6c7fdc6dad9ade"
+		},
+		{
+			"id": "1bdbe478f3d43b5f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-两平面垂直时过一点作另一平面垂线的包含关系|知识点-两平面垂直时过一点作另一平面垂线的包含关系]]\n![[Mathmap/概念或公式/重点/重点-两平面垂直时过一点作另一平面垂线的包含关系|重点-两平面垂直时过一点作另一平面垂线的包含关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-两平面垂直时过一点作另一平面垂线的包含关系.md",
+			"x": 2670,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K0925a4c7a83f1d"
+		},
+		{
+			"id": "e105b292a426ac83",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间垂直关系的相互转化|知识点-空间垂直关系的相互转化]]\n![[Mathmap/概念或公式/重点/重点-空间垂直关系的相互转化|重点-空间垂直关系的相互转化]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间垂直关系的相互转化.md",
+			"x": 2670,
+			"y": 730,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K8cbc0cf2bce3dd"
+		}
+	],
+	"edges": [
+		{
+			"id": "69948924df83134c",
+			"fromNode": "ffa8169edc802290",
+			"fromSide": "right",
+			"toNode": "fd53c815f854a17b",
+			"toSide": "left"
+		},
+		{
+			"id": "15ca2a8764690531",
+			"fromNode": "ffa8169edc802290",
+			"fromSide": "right",
+			"toNode": "d725a3a15c792530",
+			"toSide": "left"
+		},
+		{
+			"id": "120900d5c4a270f7",
+			"fromNode": "fd53c815f854a17b",
+			"fromSide": "right",
+			"toNode": "c0a877314565b2a0",
+			"toSide": "left"
+		},
+		{
+			"id": "28ecfb317a8e2abd",
+			"fromNode": "fd53c815f854a17b",
+			"fromSide": "right",
+			"toNode": "95828bf0519d3c08",
+			"toSide": "left"
+		},
+		{
+			"id": "be80e6f42030d78b",
+			"fromNode": "95828bf0519d3c08",
+			"fromSide": "right",
+			"toNode": "6bf105cf24a57b3c",
+			"toSide": "left"
+		},
+		{
+			"id": "8ad8da643aa11ebd",
+			"fromNode": "95828bf0519d3c08",
+			"fromSide": "right",
+			"toNode": "5013ae0d2b821506",
+			"toSide": "left"
+		},
+		{
+			"id": "952bdce75c224846",
+			"fromNode": "95828bf0519d3c08",
+			"fromSide": "right",
+			"toNode": "ede89b58fda8518d",
+			"toSide": "left"
+		},
+		{
+			"id": "e7f4be5a748932bb",
+			"fromNode": "95828bf0519d3c08",
+			"fromSide": "right",
+			"toNode": "1753d0d000da1ee9",
+			"toSide": "left"
+		},
+		{
+			"id": "c94ff7e2fcbe4794",
+			"fromNode": "6bf105cf24a57b3c",
+			"fromSide": "right",
+			"toNode": "8f7a4baab7585954",
+			"toSide": "left"
+		},
+		{
+			"id": "fd9132e3339d73fb",
+			"fromNode": "1753d0d000da1ee9",
+			"fromSide": "right",
+			"toNode": "8f7a4baab7585954",
+			"toSide": "left"
+		},
+		{
+			"id": "0d15442f61896502",
+			"fromNode": "d725a3a15c792530",
+			"fromSide": "right",
+			"toNode": "80c0617213e4734d",
+			"toSide": "left"
+		},
+		{
+			"id": "8bbff2a45c00f218",
+			"fromNode": "80c0617213e4734d",
+			"fromSide": "right",
+			"toNode": "507c3fdb361abb0f",
+			"toSide": "left"
+		},
+		{
+			"id": "371bdf9f21c72420",
+			"fromNode": "507c3fdb361abb0f",
+			"fromSide": "right",
+			"toNode": "e80e41e79d8da81a",
+			"toSide": "left"
+		},
+		{
+			"id": "41c6e68120a6d547",
+			"fromNode": "95828bf0519d3c08",
+			"fromSide": "right",
+			"toNode": "e80e41e79d8da81a",
+			"toSide": "left"
+		},
+		{
+			"id": "ed289081b5da4614",
+			"fromNode": "507c3fdb361abb0f",
+			"fromSide": "right",
+			"toNode": "642fc530393a916a",
+			"toSide": "left"
+		},
+		{
+			"id": "e83ec97f46386586",
+			"fromNode": "5013ae0d2b821506",
+			"fromSide": "right",
+			"toNode": "642fc530393a916a",
+			"toSide": "left"
+		},
+		{
+			"id": "bf907e5410eca94d",
+			"fromNode": "642fc530393a916a",
+			"fromSide": "right",
+			"toNode": "1bdbe478f3d43b5f",
+			"toSide": "left"
+		},
+		{
+			"id": "7f22dfb8e59a79e4",
+			"fromNode": "5013ae0d2b821506",
+			"fromSide": "right",
+			"toNode": "e105b292a426ac83",
+			"toSide": "left"
+		},
+		{
+			"id": "794b25691b4a7208",
+			"fromNode": "e80e41e79d8da81a",
+			"fromSide": "right",
+			"toNode": "e105b292a426ac83",
+			"toSide": "left"
+		},
+		{
+			"id": "b49a44e7292afa58",
+			"fromNode": "642fc530393a916a",
+			"fromSide": "right",
+			"toNode": "e105b292a426ac83",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:8.6 空间直线、平面的垂直",
+		"source_id": "rja-required-2"
+	}
+}

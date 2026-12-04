@@ -1,0 +1,144 @@
+{
+	"nodes": [
+		{
+			"id": "6942f78c409ed5b4",
+			"type": "text",
+			"text": "# 向量的数乘及其线性运算",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "69c78e27ddf5aa01",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2f8afc1d461f2aa8",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/向量的数乘及其线性运算练习|向量的数乘及其线性运算练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dc1248f7a502d65f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数乘的定义|知识点-向量数乘的定义]]\n![[Mathmap/概念或公式/重点/重点-向量数乘的定义|重点-向量数乘的定义]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "ca49446014bb2ec6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-同向与反向向量连加的长度与方向|探究-同向与反向向量连加的长度与方向]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "da0be23000ba76ae",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-数乘视角下的零向量与相反向量|小提示-数乘视角下的零向量与相反向量]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "42a061acd3cdaf61",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数乘的运算律与线性运算|知识点-向量数乘的运算律与线性运算]]\n![[Mathmap/概念或公式/重点/重点-向量数乘的运算律与线性运算|重点-向量数乘的运算律与线性运算]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "29f0fcde119c4ad3",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-非零向量伸长后的数乘表示与关系|思考-非零向量伸长后的数乘表示与关系]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e014b3b81f712f0f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000635|Q070000000635]]",
+			"x": 1030,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cdb181385590ee11",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000636|Q070000000636]]",
+			"x": 1030,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "35219dd4ccbc78f0",
+			"fromNode": "ca49446014bb2ec6",
+			"fromSide": "right",
+			"toNode": "dc1248f7a502d65f",
+			"toSide": "left"
+		},
+		{
+			"id": "f86c0a8f912107e9",
+			"fromNode": "dc1248f7a502d65f",
+			"fromSide": "right",
+			"toNode": "da0be23000ba76ae",
+			"toSide": "left"
+		},
+		{
+			"id": "d4513588a580b3ba",
+			"fromNode": "29f0fcde119c4ad3",
+			"fromSide": "right",
+			"toNode": "42a061acd3cdaf61",
+			"toSide": "left"
+		},
+		{
+			"id": "f1d4ae9b146461a3",
+			"fromNode": "42a061acd3cdaf61",
+			"fromSide": "right",
+			"toNode": "e014b3b81f712f0f",
+			"toSide": "left"
+		},
+		{
+			"id": "c0902082924a2a20",
+			"fromNode": "42a061acd3cdaf61",
+			"fromSide": "right",
+			"toNode": "cdb181385590ee11",
+			"toSide": "left"
+		},
+		{
+			"id": "0932a193ea906673",
+			"fromNode": "dc1248f7a502d65f",
+			"fromSide": "bottom",
+			"toNode": "42a061acd3cdaf61",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.2.3.1",
+		"source_id": "rja-required-2"
+	}
+}

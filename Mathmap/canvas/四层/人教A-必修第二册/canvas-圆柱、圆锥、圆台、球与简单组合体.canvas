@@ -1,0 +1,192 @@
+{
+	"nodes": [
+		{
+			"id": "b6e68354dccf6331",
+			"type": "text",
+			"text": "# 圆柱、圆锥、圆台、球与简单组合体",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e2e74ddbbf0d3801",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "04c7c74f0f2ffd75",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/圆柱、圆锥、圆台、球与简单组合体练习|圆柱、圆锥、圆台、球与简单组合体练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "27e4c85a66e9dc17",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆柱的结构特征与表示|知识点-圆柱的结构特征与表示]]\n![[Mathmap/概念或公式/重点/重点-圆柱的结构特征与表示|重点-圆柱的结构特征与表示]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "7ccfe9b41192485e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆锥的结构特征与表示|知识点-圆锥的结构特征与表示]]\n![[Mathmap/概念或公式/重点/重点-圆锥的结构特征与表示|重点-圆锥的结构特征与表示]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "f293ab66952ae894",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-仿照圆柱辨析圆锥的轴、底面、侧面与母线|小提示-仿照圆柱辨析圆锥的轴、底面、侧面与母线]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "271d91d8d9b5ce55",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆台的结构特征与表示|知识点-圆台的结构特征与表示]]\n![[Mathmap/概念或公式/重点/重点-圆台的结构特征与表示|重点-圆台的结构特征与表示]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "faf96e4767689389",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-圆台的旋转形成方式|探究-圆台的旋转形成方式]]",
+			"x": 1030,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "22574f47ee35fe10",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-球与常见简单几何体的分类|知识点-球与常见简单几何体的分类]]\n![[Mathmap/概念或公式/重点/重点-球与常见简单几何体的分类|重点-球与常见简单几何体的分类]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "f302ad9e421ccc2c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-柱锥台结构联系与相互转化|探究-柱锥台结构联系与相互转化]]",
+			"x": 1030,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2d76accf95e7ae9c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-简单组合体的结构与构成形式|知识点-简单组合体的结构与构成形式]]\n![[Mathmap/概念或公式/重点/重点-简单组合体的结构与构成形式|重点-简单组合体的结构与构成形式]]",
+			"x": 450,
+			"y": 1180,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "990e036cc0f8372b",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-辨析简单组合体的构成|问题-辨析简单组合体的构成]]",
+			"x": 1030,
+			"y": 1190,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "37038b03d454dacd",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000875|Q070000000875]]",
+			"x": 1030,
+			"y": 1310,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "859ea816b30f14b3",
+			"fromNode": "7ccfe9b41192485e",
+			"fromSide": "right",
+			"toNode": "f293ab66952ae894",
+			"toSide": "left"
+		},
+		{
+			"id": "74a07b10baa86c2d",
+			"fromNode": "271d91d8d9b5ce55",
+			"fromSide": "right",
+			"toNode": "faf96e4767689389",
+			"toSide": "left"
+		},
+		{
+			"id": "af049869d470f408",
+			"fromNode": "22574f47ee35fe10",
+			"fromSide": "right",
+			"toNode": "f302ad9e421ccc2c",
+			"toSide": "left"
+		},
+		{
+			"id": "69419136dc1d88e9",
+			"fromNode": "2d76accf95e7ae9c",
+			"fromSide": "right",
+			"toNode": "990e036cc0f8372b",
+			"toSide": "left"
+		},
+		{
+			"id": "419fb9e04276f29c",
+			"fromNode": "2d76accf95e7ae9c",
+			"fromSide": "right",
+			"toNode": "37038b03d454dacd",
+			"toSide": "left"
+		},
+		{
+			"id": "f67101e37c7f3244",
+			"fromNode": "27e4c85a66e9dc17",
+			"fromSide": "bottom",
+			"toNode": "7ccfe9b41192485e",
+			"toSide": "top"
+		},
+		{
+			"id": "854af7055325e274",
+			"fromNode": "7ccfe9b41192485e",
+			"fromSide": "bottom",
+			"toNode": "271d91d8d9b5ce55",
+			"toSide": "top"
+		},
+		{
+			"id": "08f26e7639598291",
+			"fromNode": "271d91d8d9b5ce55",
+			"fromSide": "bottom",
+			"toNode": "22574f47ee35fe10",
+			"toSide": "top"
+		},
+		{
+			"id": "a7ae2661113a54b0",
+			"fromNode": "22574f47ee35fe10",
+			"fromSide": "bottom",
+			"toNode": "2d76accf95e7ae9c",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-8.1.2",
+		"source_id": "rja-required-2"
+	}
+}

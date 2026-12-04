@@ -1,0 +1,339 @@
+{
+	"nodes": [
+		{
+			"id": "c9bdbd6143248452",
+			"type": "text",
+			"text": "# 第九章 统计\n[9.1 随机抽样](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)\n[9.2 用样本估计总体](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E6%A0%B7%E6%9C%AC%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93.canvas)\n[9.3 统计案例 公司员工的肥胖情况调查分析](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1%E6%A1%88%E4%BE%8B%20%E5%85%AC%E5%8F%B8%E5%91%98%E5%B7%A5%E7%9A%84%E8%82%A5%E8%83%96%E6%83%85%E5%86%B5%E8%B0%83%E6%9F%A5%E5%88%86%E6%9E%90.canvas)\n[阅读与思考 如何得到敏感性问题的诚实反应](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E7%BB%9F%E8%AE%A1/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%A6%82%E4%BD%95%E5%BE%97%E5%88%B0%E6%95%8F%E6%84%9F%E6%80%A7%E9%97%AE%E9%A2%98%E7%9A%84%E8%AF%9A%E5%AE%9E%E5%8F%8D%E5%BA%94%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[信息技术应用 统计软件的应用](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E7%BB%9F%E8%AE%A1/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 统计学在军事中的应用——二战时德国坦克总量的估计问题](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E7%BB%9F%E8%AE%A1/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E7%BB%9F%E8%AE%A1%E5%AD%A6%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E4%BA%8C%E6%88%98%E6%97%B6%E5%BE%B7%E5%9B%BD%E5%9D%A6%E5%85%8B%E6%80%BB%E9%87%8F%E7%9A%84%E4%BC%B0%E8%AE%A1%E9%97%AE%E9%A2%98%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 大数据](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E7%BB%9F%E8%AE%A1/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%A4%A7%E6%95%B0%E6%8D%AE%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[统计 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E7%BB%9F%E8%AE%A1/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 280
+		},
+		{
+			"id": "5e8a613af9f8695b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "5d2394152f194712",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第九章 统计/复习参考题9|复习参考题9]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "c719520eaf412461",
+			"type": "text",
+			"text": "[9.1 随机抽样](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)",
+			"x": 208,
+			"y": 300,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "4d0980de86131c21",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-全面调查与抽样调查|全面调查]]",
+			"mathmap_file": "Mathmap/知识点/知识点-全面调查与抽样调查.md",
+			"x": 0,
+			"y": 454,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "K59107a98f84447"
+		},
+		{
+			"id": "c0a15614088d15d2",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-简单随机抽样|简单随机抽样]]",
+			"mathmap_file": "Mathmap/知识点/知识点-简单随机抽样.md",
+			"x": 170,
+			"y": 454,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "K9dab55be0593cc"
+		},
+		{
+			"id": "c98aac827b89adef",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-抽签法|抽签法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-抽签法.md",
+			"x": 376,
+			"y": 454,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "K0a9e1cb883a1fa"
+		},
+		{
+			"id": "adcf0d3a78ae9a5b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-随机数法|随机数法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-随机数法.md",
+			"x": 536,
+			"y": 454,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "Ka07f6f33a91472"
+		},
+		{
+			"id": "46fbf869e26b5ef0",
+			"type": "text",
+			"text": "[9.2 用样本估计总体](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E6%A0%B7%E6%9C%AC%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93.canvas)",
+			"x": 967,
+			"y": 300,
+			"width": 246,
+			"height": 64
+		},
+		{
+			"id": "5f1e031b1fe6d6ec",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-频率分布表的制作步骤|频率分布表]]",
+			"mathmap_file": "Mathmap/知识点/知识点-频率分布表的制作步骤.md",
+			"x": 756,
+			"y": 454,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "K9dbe3748a73d92"
+		},
+		{
+			"id": "b4a17e9b94487f8c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-组数与组距对频率分布直方图的影响|组数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-组数与组距对频率分布直方图的影响.md",
+			"x": 944,
+			"y": 454,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "K976fe55b0d2b02"
+		},
+		{
+			"id": "bf956d4eab87887a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性|平均数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性.md",
+			"x": 1104,
+			"y": 454,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "Kb197ca9d7d3b50"
+		},
+		{
+			"id": "2de471f062b7bb57",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系|单峰频率分布直方]]",
+			"mathmap_file": "Mathmap/知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系.md",
+			"x": 1264,
+			"y": 454,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K1ed03814ffb9ee"
+		},
+		{
+			"id": "483607c4d68b9f83",
+			"type": "text",
+			"text": "[9.3 统计案例 公司员工的肥胖情况调查分析](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1%E6%A1%88%E4%BE%8B%20%E5%85%AC%E5%8F%B8%E5%91%98%E5%B7%A5%E7%9A%84%E8%82%A5%E8%83%96%E6%83%85%E5%86%B5%E8%B0%83%E6%9F%A5%E5%88%86%E6%9E%90.canvas)",
+			"x": 1516,
+			"y": 300,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "30fd678d2e1bebc1",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-BMI指标与公司员工肥胖数据|BMI指标]]",
+			"mathmap_file": "Mathmap/知识点/知识点-BMI指标与公司员工肥胖数据.md",
+			"x": 1484,
+			"y": 454,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "K2283dd6952070f"
+		},
+		{
+			"id": "5dc504cedb8b66c5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-统计分析报告的主要组成部分|统计分析报告]]",
+			"mathmap_file": "Mathmap/知识点/知识点-统计分析报告的主要组成部分.md",
+			"x": 1672,
+			"y": 454,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "K1327c98ead1fcc"
+		},
+		{
+			"id": "8623b91c66810b1a",
+			"type": "text",
+			"text": "### 抽样获取数据",
+			"x": 238,
+			"y": 130,
+			"width": 180,
+			"height": 64
+		},
+		{
+			"id": "67f181ea407d6513",
+			"type": "text",
+			"text": "### 用样本估计总体与案例",
+			"x": 1178,
+			"y": 130,
+			"width": 228,
+			"height": 64
+		}
+	],
+	"edges": [
+		{
+			"id": "919312f3fb75911f",
+			"fromNode": "c719520eaf412461",
+			"fromSide": "bottom",
+			"toNode": "4d0980de86131c21",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "92bc727b3a055b74",
+			"fromNode": "c719520eaf412461",
+			"fromSide": "bottom",
+			"toNode": "c0a15614088d15d2",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ff90b062a3dce098",
+			"fromNode": "c719520eaf412461",
+			"fromSide": "bottom",
+			"toNode": "c98aac827b89adef",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0249da8837e64c5b",
+			"fromNode": "c719520eaf412461",
+			"fromSide": "bottom",
+			"toNode": "adcf0d3a78ae9a5b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d6ff966b46513dfb",
+			"fromNode": "46fbf869e26b5ef0",
+			"fromSide": "bottom",
+			"toNode": "5f1e031b1fe6d6ec",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8e1b0bf4cf9c288b",
+			"fromNode": "46fbf869e26b5ef0",
+			"fromSide": "bottom",
+			"toNode": "b4a17e9b94487f8c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "9c0c7c7ecdf7d19f",
+			"fromNode": "46fbf869e26b5ef0",
+			"fromSide": "bottom",
+			"toNode": "bf956d4eab87887a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "9cf35ec02010ce44",
+			"fromNode": "46fbf869e26b5ef0",
+			"fromSide": "bottom",
+			"toNode": "2de471f062b7bb57",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0861855174c4e934",
+			"fromNode": "483607c4d68b9f83",
+			"fromSide": "bottom",
+			"toNode": "30fd678d2e1bebc1",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0c7220e899261812",
+			"fromNode": "483607c4d68b9f83",
+			"fromSide": "bottom",
+			"toNode": "5dc504cedb8b66c5",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e04bbc463d08bd62",
+			"fromNode": "8623b91c66810b1a",
+			"fromSide": "bottom",
+			"toNode": "c719520eaf412461",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "85e5f1e54e03189d",
+			"fromNode": "67f181ea407d6513",
+			"fromSide": "bottom",
+			"toNode": "46fbf869e26b5ef0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2226a3031eb76c2d",
+			"fromNode": "67f181ea407d6513",
+			"fromSide": "bottom",
+			"toNode": "483607c4d68b9f83",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "28f908b35de08d39",
+			"fromNode": "8623b91c66810b1a",
+			"fromSide": "right",
+			"toNode": "67f181ea407d6513",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "04bfe39ea25e5fd2",
+			"fromNode": "c719520eaf412461",
+			"fromSide": "right",
+			"toNode": "46fbf869e26b5ef0",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "arrow",
+			"label": "样本估计总体"
+		},
+		{
+			"id": "29021b5c12a66919",
+			"fromNode": "46fbf869e26b5ef0",
+			"fromSide": "right",
+			"toNode": "483607c4d68b9f83",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第九章 统计",
+		"source_id": "rja-required-2"
+	}
+}

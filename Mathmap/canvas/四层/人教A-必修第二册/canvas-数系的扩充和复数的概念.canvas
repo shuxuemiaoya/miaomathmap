@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "3b9d9b9aee27a97a",
+			"type": "text",
+			"text": "# 7.1.1 数系的扩充和复数的概念",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "17bf63dca44babd3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3cea341114eeb4a2",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第七章 复数/7.1.1 数系的扩充和复数的概念练习|7.1.1 数系的扩充和复数的概念练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fe1f174b74017248",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-数系的扩充与虚数单位|知识点-数系的扩充与虚数单位]]\n![[Mathmap/概念或公式/重点/重点-数系的扩充与虚数单位|重点-数系的扩充与虚数单位]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "06ea1119742679c6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-由一元二次方程根的问题引出复数概念|情境引入-由一元二次方程根的问题引出复数概念]]",
+			"x": -50,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cded4998020402f6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/想一想-负实数开平方归结为方程x²+1=0的原因|想一想-负实数开平方归结为方程x²+1=0的原因]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5d4cd580e1c73a55",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-扩充实数集使方程x²+1=0有解|探究-扩充实数集使方程x²+1=0有解]]",
+			"x": -50,
+			"y": 330,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4b49c10ee2c1a56e",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-虚数单位i的由来与记法|小提示-虚数单位i的由来与记法]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "514512a6e5ef8418",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的概念、复数集与实部虚部|知识点-复数的概念、复数集与实部虚部]]\n![[Mathmap/概念或公式/重点/重点-复数的概念、复数集与实部虚部|重点-复数的概念、复数集与实部虚部]]",
+			"x": 450,
+			"y": 450,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "fbc5fc1e01b94474",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-实数系扩充后新数系的构成|思考-实数系扩充后新数系的构成]]",
+			"x": -50,
+			"y": 520,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c187afefe6d49263",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数相等与复数的分类条件|知识点-复数相等与复数的分类条件]]\n![[Mathmap/概念或公式/重点/重点-复数相等与复数的分类条件|重点-复数相等与复数的分类条件]]",
+			"x": 450,
+			"y": 710,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "35df07c8b089e8a4",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的分类体系与数集包含关系|知识点-复数的分类体系与数集包含关系]]\n![[Mathmap/概念或公式/重点/重点-复数的分类体系与数集包含关系|重点-复数的分类体系与数集包含关系]]",
+			"x": 450,
+			"y": 970,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "e93933892ebe1542",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-复数集C与实数集R之间的关系|思考-复数集C与实数集R之间的关系]]",
+			"x": -50,
+			"y": 1040,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ceed48d9878251c0",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000790|Q070000000790]]",
+			"x": 1030,
+			"y": 980,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2cee3b037e735167",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-实数集与复数集的真子集关系及分类要点|小提示-实数集与复数集的真子集关系及分类要点]]",
+			"x": 1030,
+			"y": 1100,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "329d78cc62eb7b31",
+			"fromNode": "06ea1119742679c6",
+			"fromSide": "right",
+			"toNode": "fe1f174b74017248",
+			"toSide": "left"
+		},
+		{
+			"id": "91892c4a899e9b39",
+			"fromNode": "cded4998020402f6",
+			"fromSide": "right",
+			"toNode": "fe1f174b74017248",
+			"toSide": "left"
+		},
+		{
+			"id": "988557ab93197d9f",
+			"fromNode": "5d4cd580e1c73a55",
+			"fromSide": "right",
+			"toNode": "fe1f174b74017248",
+			"toSide": "left"
+		},
+		{
+			"id": "8ebd2da97264d0ab",
+			"fromNode": "fe1f174b74017248",
+			"fromSide": "right",
+			"toNode": "4b49c10ee2c1a56e",
+			"toSide": "left"
+		},
+		{
+			"id": "7cbe3b2ab06faa94",
+			"fromNode": "fbc5fc1e01b94474",
+			"fromSide": "right",
+			"toNode": "514512a6e5ef8418",
+			"toSide": "left"
+		},
+		{
+			"id": "414ccf27d25157bd",
+			"fromNode": "e93933892ebe1542",
+			"fromSide": "right",
+			"toNode": "35df07c8b089e8a4",
+			"toSide": "left"
+		},
+		{
+			"id": "20ab0bc86ea056fc",
+			"fromNode": "35df07c8b089e8a4",
+			"fromSide": "right",
+			"toNode": "ceed48d9878251c0",
+			"toSide": "left"
+		},
+		{
+			"id": "adeb709d33c3d27e",
+			"fromNode": "35df07c8b089e8a4",
+			"fromSide": "right",
+			"toNode": "2cee3b037e735167",
+			"toSide": "left"
+		},
+		{
+			"id": "952c14c862081bae",
+			"fromNode": "fe1f174b74017248",
+			"fromSide": "bottom",
+			"toNode": "514512a6e5ef8418",
+			"toSide": "top"
+		},
+		{
+			"id": "546f82404a8b5b29",
+			"fromNode": "514512a6e5ef8418",
+			"fromSide": "bottom",
+			"toNode": "c187afefe6d49263",
+			"toSide": "top"
+		},
+		{
+			"id": "d1908554dc04b20f",
+			"fromNode": "c187afefe6d49263",
+			"fromSide": "bottom",
+			"toNode": "35df07c8b089e8a4",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-7.1.1",
+		"source_id": "rja-required-2"
+	}
+}

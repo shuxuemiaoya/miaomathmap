@@ -1,0 +1,288 @@
+{
+	"nodes": [
+		{
+			"id": "591c1956892c1527",
+			"type": "text",
+			"text": "# 直线与平面垂直的定义与判定",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "49754df152fe71d0",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "7b5c7d429f034e9d",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/直线与平面垂直的定义与判定练习|直线与平面垂直的定义与判定练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a5ddbba1f199d274",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的定义与画法|知识点-直线与平面垂直的定义与画法]]\n![[Mathmap/概念或公式/重点/重点-直线与平面垂直的定义与画法|重点-直线与平面垂直的定义与画法]]\n![[Mathmap/概念或公式/公式/公式-直线与平面垂直的符号表示|公式-直线与平面垂直的符号表示]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "e43f7c22423711ef",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-生活中直线与平面垂直的感性认识|情境引入-生活中直线与平面垂直的感性认识]]",
+			"x": -50,
+			"y": 182,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "35b847d4c0b695ff",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-旗杆与地面影子所在直线的垂直关系|观察-旗杆与地面影子所在直线的垂直关系]]",
+			"x": -50,
+			"y": 302,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1a2689a1892faad7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-过一点作平面垂线的唯一性与点到平面的距离|知识点-过一点作平面垂线的唯一性与点到平面的距离]]\n![[Mathmap/概念或公式/重点/重点-过一点作平面垂线的唯一性与点到平面的距离|重点-过一点作平面垂线的唯一性与点到平面的距离]]",
+			"x": 450,
+			"y": 465,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "6e2d29b8671fa373",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-空间过一点作已知平面垂线的唯一性|思考-空间过一点作已知平面垂线的唯一性]]",
+			"x": -50,
+			"y": 535,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "38d553db2d82572e",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-棱锥的高与点到平面的距离|小提示-棱锥的高与点到平面的距离]]",
+			"x": 1030,
+			"y": 535,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6292b6967beb080b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的判定定理|知识点-直线与平面垂直的判定定理]]\n![[Mathmap/概念或公式/重点/重点-直线与平面垂直的判定定理|重点-直线与平面垂直的判定定理]]",
+			"x": 450,
+			"y": 725,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "60f984fc9994e7f0",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-探究直线与平面垂直的判定方法|情境引入-探究直线与平面垂直的判定方法]]",
+			"x": -50,
+			"y": 735,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6c85ed7ab97da169",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-折纸探究直线与平面垂直的判定条件|探究-折纸探究直线与平面垂直的判定条件]]",
+			"x": -50,
+			"y": 855,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fffcefb36fae3e6f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-线面垂直判定定理中两相交直线条件辨析|思考-线面垂直判定定理中两相交直线条件辨析]]",
+			"x": 1030,
+			"y": 615,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "af039b3e662aadb0",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000986|Q070000000986]]",
+			"x": 1030,
+			"y": 735,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8782fecb2174a8ae",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-用线面垂直定义证明平行线垂直同一平面|思考-用线面垂直定义证明平行线垂直同一平面]]",
+			"x": 1030,
+			"y": 855,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "97c0a2af80861a32",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-线面垂直判定定理体现的转化思想|小提示-线面垂直判定定理体现的转化思想]]",
+			"x": 1030,
+			"y": 975,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b7ce4223d94c08de",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面所成的角|知识点-直线与平面所成的角]]\n![[Mathmap/概念或公式/重点/重点-直线与平面所成的角|重点-直线与平面所成的角]]",
+			"x": 450,
+			"y": 1095,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "20da8547190e0dba",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000987|Q070000000987]]",
+			"x": 1030,
+			"y": 1105,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "abe363ef699bd2bf",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-线面角是斜线与平面内直线所成角的最小角|小提示-线面角是斜线与平面内直线所成角的最小角]]",
+			"x": 1030,
+			"y": 1225,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "1c823078a7ab09d0",
+			"fromNode": "e43f7c22423711ef",
+			"fromSide": "right",
+			"toNode": "a5ddbba1f199d274",
+			"toSide": "left"
+		},
+		{
+			"id": "257ac693b46c4b37",
+			"fromNode": "35b847d4c0b695ff",
+			"fromSide": "right",
+			"toNode": "a5ddbba1f199d274",
+			"toSide": "left"
+		},
+		{
+			"id": "3c47687ad12e6127",
+			"fromNode": "6e2d29b8671fa373",
+			"fromSide": "right",
+			"toNode": "1a2689a1892faad7",
+			"toSide": "left"
+		},
+		{
+			"id": "37df3df4c399fe94",
+			"fromNode": "1a2689a1892faad7",
+			"fromSide": "right",
+			"toNode": "38d553db2d82572e",
+			"toSide": "left"
+		},
+		{
+			"id": "26031f79afa0a1bd",
+			"fromNode": "60f984fc9994e7f0",
+			"fromSide": "right",
+			"toNode": "6292b6967beb080b",
+			"toSide": "left"
+		},
+		{
+			"id": "01bf8219793aeb01",
+			"fromNode": "6c85ed7ab97da169",
+			"fromSide": "right",
+			"toNode": "6292b6967beb080b",
+			"toSide": "left"
+		},
+		{
+			"id": "f53c52a797f4e939",
+			"fromNode": "6292b6967beb080b",
+			"fromSide": "right",
+			"toNode": "fffcefb36fae3e6f",
+			"toSide": "left"
+		},
+		{
+			"id": "3288e563fc54c5d7",
+			"fromNode": "6292b6967beb080b",
+			"fromSide": "right",
+			"toNode": "af039b3e662aadb0",
+			"toSide": "left"
+		},
+		{
+			"id": "911420eb8665ca57",
+			"fromNode": "6292b6967beb080b",
+			"fromSide": "right",
+			"toNode": "8782fecb2174a8ae",
+			"toSide": "left"
+		},
+		{
+			"id": "ba8ed82a478c4579",
+			"fromNode": "6292b6967beb080b",
+			"fromSide": "right",
+			"toNode": "97c0a2af80861a32",
+			"toSide": "left"
+		},
+		{
+			"id": "8db24976972fd0dd",
+			"fromNode": "b7ce4223d94c08de",
+			"fromSide": "right",
+			"toNode": "20da8547190e0dba",
+			"toSide": "left"
+		},
+		{
+			"id": "af88852abb7359da",
+			"fromNode": "b7ce4223d94c08de",
+			"fromSide": "right",
+			"toNode": "abe363ef699bd2bf",
+			"toSide": "left"
+		},
+		{
+			"id": "257bb76ea891f099",
+			"fromNode": "a5ddbba1f199d274",
+			"fromSide": "bottom",
+			"toNode": "1a2689a1892faad7",
+			"toSide": "top"
+		},
+		{
+			"id": "e44f9b4fc83c5888",
+			"fromNode": "a5ddbba1f199d274",
+			"fromSide": "bottom",
+			"toNode": "6292b6967beb080b",
+			"toSide": "top"
+		},
+		{
+			"id": "9a32243370a6525b",
+			"fromNode": "a5ddbba1f199d274",
+			"fromSide": "bottom",
+			"toNode": "b7ce4223d94c08de",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-8.6.2-1",
+		"source_id": "rja-required-2"
+	}
+}

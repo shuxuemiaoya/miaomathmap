@@ -1,0 +1,192 @@
+{
+	"nodes": [
+		{
+			"id": "437879f75ac7a4b5",
+			"type": "text",
+			"text": "# 向量的数量积与投影向量",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9c43362dfe23aff7",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6ebc5cb0934ae02b",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/向量的数量积与投影向量练习|向量的数量积与投影向量练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1b8a4868da076d3e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量的夹角与数量积的定义|知识点-向量的夹角与数量积的定义]]\n![[Mathmap/概念或公式/重点/重点-向量的夹角与数量积的定义|重点-向量的夹角与数量积的定义]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "c94bc08ec10980f5",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-类比数的乘法引出向量数量积|情境引入-类比数的乘法引出向量数量积]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3860138be53dcfac",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000645|Q070000000645]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6a759b663507d89f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000646|Q070000000646]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1270ba4861e3daea",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-投影与投影向量的概念|知识点-投影与投影向量的概念]]\n![[Mathmap/概念或公式/重点/重点-投影与投影向量的概念|重点-投影与投影向量的概念]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "61aa899e9133f5a4",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-投影向量的表达式推导|知识点-投影向量的表达式推导]]\n![[Mathmap/概念或公式/重点/重点-投影向量的表达式推导|重点-投影向量的表达式推导]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "0fe37e1ea0b9bb0b",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-投影向量与单位向量及夹角的关系|探究-投影向量与单位向量及夹角的关系]]",
+			"x": -50,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bd2773aa7433c53f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数量积的重要性质|知识点-向量数量积的重要性质]]\n![[Mathmap/概念或公式/重点/重点-向量数量积的重要性质|重点-向量数量积的重要性质]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "400f8a9a80ee4c7e",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-向量平行或垂直时数量积的特殊性|探究-向量平行或垂直时数量积的特殊性]]",
+			"x": -50,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7891a818e6ecb342",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-两向量数量积为零不一定有零向量|小提示-两向量数量积为零不一定有零向量]]",
+			"x": 1030,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "3d12f516b46dd8cb",
+			"fromNode": "c94bc08ec10980f5",
+			"fromSide": "right",
+			"toNode": "1b8a4868da076d3e",
+			"toSide": "left"
+		},
+		{
+			"id": "0b57246b2eb15c71",
+			"fromNode": "1b8a4868da076d3e",
+			"fromSide": "right",
+			"toNode": "3860138be53dcfac",
+			"toSide": "left"
+		},
+		{
+			"id": "cea68d5e0e9a6300",
+			"fromNode": "1b8a4868da076d3e",
+			"fromSide": "right",
+			"toNode": "6a759b663507d89f",
+			"toSide": "left"
+		},
+		{
+			"id": "c1b1c41e870d9c29",
+			"fromNode": "0fe37e1ea0b9bb0b",
+			"fromSide": "right",
+			"toNode": "61aa899e9133f5a4",
+			"toSide": "left"
+		},
+		{
+			"id": "5aac692db5b29ad1",
+			"fromNode": "400f8a9a80ee4c7e",
+			"fromSide": "right",
+			"toNode": "bd2773aa7433c53f",
+			"toSide": "left"
+		},
+		{
+			"id": "540e5c03148d12fc",
+			"fromNode": "bd2773aa7433c53f",
+			"fromSide": "right",
+			"toNode": "7891a818e6ecb342",
+			"toSide": "left"
+		},
+		{
+			"id": "0a6c6df2dae02175",
+			"fromNode": "1b8a4868da076d3e",
+			"fromSide": "bottom",
+			"toNode": "1270ba4861e3daea",
+			"toSide": "top"
+		},
+		{
+			"id": "b5d0883810cf96d4",
+			"fromNode": "1270ba4861e3daea",
+			"fromSide": "bottom",
+			"toNode": "61aa899e9133f5a4",
+			"toSide": "top"
+		},
+		{
+			"id": "f7fe6b21a00e7826",
+			"fromNode": "61aa899e9133f5a4",
+			"fromSide": "bottom",
+			"toNode": "bd2773aa7433c53f",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.2.4.1",
+		"source_id": "rja-required-2"
+	}
+}

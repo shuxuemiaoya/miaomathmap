@@ -1,0 +1,112 @@
+{
+	"nodes": [
+		{
+			"id": "f8628811e701ea0c",
+			"type": "text",
+			"text": "# 用向量法研究三角形的性质",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5ba4b51fe574147b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E5%90%91%E9%87%8F%E6%B3%95%E7%A0%94%E7%A9%B6%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "cea4107b09da6c3d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用向量法证明勾股定理|知识点-用向量法证明勾股定理]]\n![[Mathmap/概念或公式/重点/重点-用向量法证明勾股定理|重点-用向量法证明勾股定理]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "9143631facc454f6",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-向量运算与几何图形性质联系的数学探究引入|情境引入-向量运算与几何图形性质联系的数学探究引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6df2d60d68c7bb9f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用向量法研究三角形重心的性质|知识点-用向量法研究三角形重心的性质]]\n![[Mathmap/概念或公式/重点/重点-用向量法研究三角形重心的性质|重点-用向量法研究三角形重心的性质]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "7aae6d22ddd961a7",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-用向量法研究三角形性质的探究任务|探究-用向量法研究三角形性质的探究任务]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c3dc4ab634809733",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-数学探究活动要求与研究报告参考形式|探究-数学探究活动要求与研究报告参考形式]]",
+			"x": 1030,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "13cc879758c174ac",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-证明三角形重心性质时基底的多样性选择|小提示-证明三角形重心性质时基底的多样性选择]]",
+			"x": 1030,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "ac22ec1b726032ff",
+			"fromNode": "9143631facc454f6",
+			"fromSide": "right",
+			"toNode": "cea4107b09da6c3d",
+			"toSide": "left"
+		},
+		{
+			"id": "372ade764739d41d",
+			"fromNode": "7aae6d22ddd961a7",
+			"fromSide": "right",
+			"toNode": "6df2d60d68c7bb9f",
+			"toSide": "left"
+		},
+		{
+			"id": "05a94e437957a642",
+			"fromNode": "6df2d60d68c7bb9f",
+			"fromSide": "right",
+			"toNode": "c3dc4ab634809733",
+			"toSide": "left"
+		},
+		{
+			"id": "24225b28c5e4a8a8",
+			"fromNode": "6df2d60d68c7bb9f",
+			"fromSide": "right",
+			"toNode": "13cc879758c174ac",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-inquiry-1",
+		"source_id": "rja-required-2"
+	}
+}

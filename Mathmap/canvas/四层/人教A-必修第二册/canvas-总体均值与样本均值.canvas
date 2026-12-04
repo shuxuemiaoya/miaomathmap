@@ -1,0 +1,144 @@
+{
+	"nodes": [
+		{
+			"id": "d264dfbbd3dcea51",
+			"type": "text",
+			"text": "# 总体均值与样本均值",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "6df1ead5bcbf0210",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "541e4491ac4dbec4",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第九章 统计/总体均值与样本均值练习|总体均值与样本均值练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3cc78931993f3365",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-总体均值与样本均值|知识点-总体均值与样本均值]]\n![[Mathmap/概念或公式/重点/重点-总体均值与样本均值|重点-总体均值与样本均值]]\n![[Mathmap/概念或公式/公式/公式-求和符号表达式|公式-求和符号表达式]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "e45be90b7496443e",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-利用科学计算器求平均数|小提示-利用科学计算器求平均数]]",
+			"x": 1030,
+			"y": 242,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ff184696aabb7e98",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-样本均值的随机性与简单随机抽样的估计效果|知识点-样本均值的随机性与简单随机抽样的估计效果]]\n![[Mathmap/概念或公式/重点/重点-样本均值的随机性与简单随机抽样的估计效果|重点-样本均值的随机性与简单随机抽样的估计效果]]",
+			"x": 450,
+			"y": 465,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "da52e75b0a7377cb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-考察简单随机抽样的估计效果|探究-考察简单随机抽样的估计效果]]",
+			"x": -50,
+			"y": 535,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7b4fc3afeef40566",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用样本比例估计总体比例及简单随机抽样的局限性|知识点-用样本比例估计总体比例及简单随机抽样的局限性]]\n![[Mathmap/概念或公式/重点/重点-用样本比例估计总体比例及简单随机抽样的局限性|重点-用样本比例估计总体比例及简单随机抽样的局限性]]",
+			"x": 450,
+			"y": 725,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "12b17fb18fee1ecf",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-用简单随机抽样估计总体中某类个体的比例|问题-用简单随机抽样估计总体中某类个体的比例]]",
+			"x": -50,
+			"y": 795,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c002c24f14ea760c",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-简单随机抽样的适用性与局限性|小提示-简单随机抽样的适用性与局限性]]",
+			"x": 1030,
+			"y": 795,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "5ebfa739f8a0a318",
+			"fromNode": "3cc78931993f3365",
+			"fromSide": "right",
+			"toNode": "e45be90b7496443e",
+			"toSide": "left"
+		},
+		{
+			"id": "548ae692034cb08f",
+			"fromNode": "da52e75b0a7377cb",
+			"fromSide": "right",
+			"toNode": "ff184696aabb7e98",
+			"toSide": "left"
+		},
+		{
+			"id": "549fca358b253e99",
+			"fromNode": "12b17fb18fee1ecf",
+			"fromSide": "right",
+			"toNode": "7b4fc3afeef40566",
+			"toSide": "left"
+		},
+		{
+			"id": "dee9ab32fe1855b8",
+			"fromNode": "7b4fc3afeef40566",
+			"fromSide": "right",
+			"toNode": "c002c24f14ea760c",
+			"toSide": "left"
+		},
+		{
+			"id": "40c4687187477fad",
+			"fromNode": "3cc78931993f3365",
+			"fromSide": "bottom",
+			"toNode": "ff184696aabb7e98",
+			"toSide": "top"
+		},
+		{
+			"id": "fc1f4d0bd364188d",
+			"fromNode": "3cc78931993f3365",
+			"fromSide": "bottom",
+			"toNode": "7b4fc3afeef40566",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-9.1.2",
+		"source_id": "rja-required-2"
+	}
+}

@@ -1,0 +1,87 @@
+{
+	"nodes": [
+		{
+			"id": "9f018ac97273b705",
+			"type": "text",
+			"text": "# 向量的几何表示",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "09d8bc02ba716b2d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b6e0ed31baf3ae35",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-有向线段与向量的几何表示|知识点-有向线段与向量的几何表示]]\n![[Mathmap/概念或公式/重点/重点-有向线段与向量的几何表示|重点-有向线段与向量的几何表示]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "88221b0db6042788",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-向量的几何表示引入|情境引入-向量的几何表示引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c5bbf4caf6800f30",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量的模、零向量与单位向量|知识点-向量的模、零向量与单位向量]]\n![[Mathmap/概念或公式/重点/重点-向量的模、零向量与单位向量|重点-向量的模、零向量与单位向量]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d41540f25cff73a4",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000613|Q070000000613]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "32a50c22125308ae",
+			"fromNode": "88221b0db6042788",
+			"fromSide": "right",
+			"toNode": "b6e0ed31baf3ae35",
+			"toSide": "left"
+		},
+		{
+			"id": "1519d2432b8264eb",
+			"fromNode": "c5bbf4caf6800f30",
+			"fromSide": "right",
+			"toNode": "d41540f25cff73a4",
+			"toSide": "left"
+		},
+		{
+			"id": "ae791a50c5800c30",
+			"fromNode": "b6e0ed31baf3ae35",
+			"fromSide": "bottom",
+			"toNode": "c5bbf4caf6800f30",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.1.2",
+		"source_id": "rja-required-2"
+	}
+}

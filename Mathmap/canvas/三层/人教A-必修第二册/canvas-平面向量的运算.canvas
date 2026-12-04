@@ -1,0 +1,325 @@
+{
+	"nodes": [
+		{
+			"id": "021ecf4afa0bc1bb",
+			"type": "text",
+			"text": "# 6.2 平面向量的运算\n[课时详图：向量的加法运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%90%91%E9%87%8F%E7%9A%84%E5%8A%A0%E6%B3%95%E8%BF%90%E7%AE%97.canvas)\n[课时详图：向量的减法运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%90%91%E9%87%8F%E7%9A%84%E5%87%8F%E6%B3%95%E8%BF%90%E7%AE%97.canvas)\n[课时详图：向量的数乘及其线性运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%90%91%E9%87%8F%E7%9A%84%E6%95%B0%E4%B9%98%E5%8F%8A%E5%85%B6%E7%BA%BF%E6%80%A7%E8%BF%90%E7%AE%97.canvas)\n[课时详图：向量共线定理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%90%91%E9%87%8F%E5%85%B1%E7%BA%BF%E5%AE%9A%E7%90%86.canvas)\n[课时详图：向量的数量积与投影向量](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%90%91%E9%87%8F%E7%9A%84%E6%95%B0%E9%87%8F%E7%A7%AF%E4%B8%8E%E6%8A%95%E5%BD%B1%E5%90%91%E9%87%8F.canvas)\n[课时详图：向量数量积的运算律](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%90%91%E9%87%8F%E6%95%B0%E9%87%8F%E7%A7%AF%E7%9A%84%E8%BF%90%E7%AE%97%E5%BE%8B.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 230
+		},
+		{
+			"id": "9a1bc2a77d9b0b3f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ccfe29c347ea34f8",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/习题6.2|习题6.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "b2e9255e81286be0",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E8%BF%90%E7%AE%97%E7%9A%84%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 380,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "f6916bb248755b5f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量的加法与三角形法则|知识点-向量的加法与三角形法则]]\n![[Mathmap/概念或公式/重点/重点-向量的加法与三角形法则|重点-向量的加法与三角形法则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量的加法与三角形法则.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K3b47a84b72de76"
+		},
+		{
+			"id": "bff90cfd9f5007f9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量加法的平行四边形法则|知识点-向量加法的平行四边形法则]]\n![[Mathmap/概念或公式/重点/重点-向量加法的平行四边形法则|重点-向量加法的平行四边形法则]]\n![[Mathmap/概念或公式/公式/公式-向量加法的平行四边形法则表达式|公式-向量加法的平行四边形法则表达式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量加法的平行四边形法则.md",
+			"x": 930,
+			"y": 178,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "Kccd197ad58716a"
+		},
+		{
+			"id": "1384f1e7c25623b6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量加法的三角不等式|知识点-向量加法的三角不等式]]\n![[Mathmap/概念或公式/重点/重点-向量加法的三角不等式|重点-向量加法的三角不等式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量加法的三角不等式.md",
+			"x": 930,
+			"y": 503,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Keac40755d4e2c7"
+		},
+		{
+			"id": "bf3cda8fe0475ba6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-零向量加法的规定|知识点-零向量加法的规定]]\n![[Mathmap/概念或公式/重点/重点-零向量加法的规定|重点-零向量加法的规定]]",
+			"mathmap_file": "Mathmap/知识点/知识点-零向量加法的规定.md",
+			"x": 1510,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kba1fcc698b4f46"
+		},
+		{
+			"id": "e34289bf9f08be4e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量加法的交换律与结合律|知识点-向量加法的交换律与结合律]]\n![[Mathmap/概念或公式/重点/重点-向量加法的交换律与结合律|重点-向量加法的交换律与结合律]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量加法的交换律与结合律.md",
+			"x": 1510,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K31cc22b8dfa20f"
+		},
+		{
+			"id": "b391c31a12da00bc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-相反向量与向量减法的定义|知识点-相反向量与向量减法的定义]]\n![[Mathmap/概念或公式/重点/重点-相反向量与向量减法的定义|重点-相反向量与向量减法的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-相反向量与向量减法的定义.md",
+			"x": 2090,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K3f35ea683dd33d"
+		},
+		{
+			"id": "69d310d12d7c657c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数乘的定义|知识点-向量数乘的定义]]\n![[Mathmap/概念或公式/重点/重点-向量数乘的定义|重点-向量数乘的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量数乘的定义.md",
+			"x": 2090,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ka7c4f40ea3d35c"
+		},
+		{
+			"id": "de23fa2ded03aeab",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量减法的几何意义与作图法|知识点-向量减法的几何意义与作图法]]\n![[Mathmap/概念或公式/重点/重点-向量减法的几何意义与作图法|重点-向量减法的几何意义与作图法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量减法的几何意义与作图法.md",
+			"x": 2670,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K30e08a94bc9bb7"
+		},
+		{
+			"id": "a7742abbc37df53a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数乘的运算律与线性运算|知识点-向量数乘的运算律与线性运算]]\n![[Mathmap/概念或公式/重点/重点-向量数乘的运算律与线性运算|重点-向量数乘的运算律与线性运算]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量数乘的运算律与线性运算.md",
+			"x": 2670,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kfa968cd4074b44"
+		},
+		{
+			"id": "c5d283f9f80bce59",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量共线定理|知识点-向量共线定理]]\n![[Mathmap/概念或公式/重点/重点-向量共线定理|重点-向量共线定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量共线定理.md",
+			"x": 2670,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kc4a592144ede49"
+		},
+		{
+			"id": "5e642fd456ecb080",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量的夹角与数量积的定义|知识点-向量的夹角与数量积的定义]]\n![[Mathmap/概念或公式/重点/重点-向量的夹角与数量积的定义|重点-向量的夹角与数量积的定义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量的夹角与数量积的定义.md",
+			"x": 3250,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K0a2b4c0706205c"
+		},
+		{
+			"id": "08fb6c1d67ce1cfc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-投影与投影向量的概念|知识点-投影与投影向量的概念]]\n![[Mathmap/概念或公式/重点/重点-投影与投影向量的概念|重点-投影与投影向量的概念]]",
+			"mathmap_file": "Mathmap/知识点/知识点-投影与投影向量的概念.md",
+			"x": 3830,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K86544cf8477e6f"
+		},
+		{
+			"id": "33528196995496bd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-投影向量的表达式推导|知识点-投影向量的表达式推导]]\n![[Mathmap/概念或公式/重点/重点-投影向量的表达式推导|重点-投影向量的表达式推导]]",
+			"mathmap_file": "Mathmap/知识点/知识点-投影向量的表达式推导.md",
+			"x": 4410,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K8ca5d8551b86f5"
+		},
+		{
+			"id": "bb616080009bedd7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数量积的重要性质|知识点-向量数量积的重要性质]]\n![[Mathmap/概念或公式/重点/重点-向量数量积的重要性质|重点-向量数量积的重要性质]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量数量积的重要性质.md",
+			"x": 4990,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kf966b72deedfcc"
+		},
+		{
+			"id": "9c69ea95cbe5b22a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量数量积的运算律及其证明|知识点-向量数量积的运算律及其证明]]\n![[Mathmap/概念或公式/重点/重点-向量数量积的运算律及其证明|重点-向量数量积的运算律及其证明]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量数量积的运算律及其证明.md",
+			"x": 5570,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K3aeabce714447b"
+		}
+	],
+	"edges": [
+		{
+			"id": "7ca23cc752cb9c4c",
+			"fromNode": "b2e9255e81286be0",
+			"fromSide": "right",
+			"toNode": "f6916bb248755b5f",
+			"toSide": "left"
+		},
+		{
+			"id": "2f6c19b2e63eb3e8",
+			"fromNode": "f6916bb248755b5f",
+			"fromSide": "right",
+			"toNode": "bff90cfd9f5007f9",
+			"toSide": "left"
+		},
+		{
+			"id": "e7b6a011a633b6c5",
+			"fromNode": "bff90cfd9f5007f9",
+			"fromSide": "right",
+			"toNode": "bf3cda8fe0475ba6",
+			"toSide": "left"
+		},
+		{
+			"id": "f96a473af338289f",
+			"fromNode": "f6916bb248755b5f",
+			"fromSide": "right",
+			"toNode": "1384f1e7c25623b6",
+			"toSide": "left"
+		},
+		{
+			"id": "a11a091d0e72c850",
+			"fromNode": "bff90cfd9f5007f9",
+			"fromSide": "right",
+			"toNode": "e34289bf9f08be4e",
+			"toSide": "left"
+		},
+		{
+			"id": "9bcd3c84267b1049",
+			"fromNode": "bf3cda8fe0475ba6",
+			"fromSide": "right",
+			"toNode": "b391c31a12da00bc",
+			"toSide": "left"
+		},
+		{
+			"id": "0b6d35d685f9390b",
+			"fromNode": "b391c31a12da00bc",
+			"fromSide": "right",
+			"toNode": "de23fa2ded03aeab",
+			"toSide": "left"
+		},
+		{
+			"id": "0aa733cf3d7499c0",
+			"fromNode": "e34289bf9f08be4e",
+			"fromSide": "right",
+			"toNode": "69d310d12d7c657c",
+			"toSide": "left"
+		},
+		{
+			"id": "e32e56d3a6316a3c",
+			"fromNode": "69d310d12d7c657c",
+			"fromSide": "right",
+			"toNode": "a7742abbc37df53a",
+			"toSide": "left"
+		},
+		{
+			"id": "ef8d955ec91e9279",
+			"fromNode": "69d310d12d7c657c",
+			"fromSide": "right",
+			"toNode": "c5d283f9f80bce59",
+			"toSide": "left"
+		},
+		{
+			"id": "28470bbe4e0171a1",
+			"fromNode": "a7742abbc37df53a",
+			"fromSide": "right",
+			"toNode": "5e642fd456ecb080",
+			"toSide": "left"
+		},
+		{
+			"id": "d6198a2a8b12dfa0",
+			"fromNode": "5e642fd456ecb080",
+			"fromSide": "right",
+			"toNode": "08fb6c1d67ce1cfc",
+			"toSide": "left"
+		},
+		{
+			"id": "1d039d76d2798428",
+			"fromNode": "08fb6c1d67ce1cfc",
+			"fromSide": "right",
+			"toNode": "33528196995496bd",
+			"toSide": "left"
+		},
+		{
+			"id": "6418cbc0f3c56140",
+			"fromNode": "c5d283f9f80bce59",
+			"fromSide": "right",
+			"toNode": "33528196995496bd",
+			"toSide": "left"
+		},
+		{
+			"id": "d2ba48a353387fda",
+			"fromNode": "33528196995496bd",
+			"fromSide": "right",
+			"toNode": "bb616080009bedd7",
+			"toSide": "left"
+		},
+		{
+			"id": "9b62f7c11d233161",
+			"fromNode": "bb616080009bedd7",
+			"fromSide": "right",
+			"toNode": "9c69ea95cbe5b22a",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:6.2 平面向量的运算",
+		"source_id": "rja-required-2"
+	}
+}

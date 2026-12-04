@@ -1,0 +1,144 @@
+{
+	"nodes": [
+		{
+			"id": "e26e6f5c62a25533",
+			"type": "text",
+			"text": "# 10.3.2 随机模拟",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "a459fb8248efe75a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%A2%91%E7%8E%87%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4533e3b20be708d6",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第十章 概率/10.3.2 随机模拟练习|10.3.2 随机模拟练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fc2c28e57bbf633b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-随机模拟与蒙特卡洛方法|知识点-随机模拟与蒙特卡洛方法]]\n![[Mathmap/概念或公式/重点/重点-随机模拟与蒙特卡洛方法|重点-随机模拟与蒙特卡洛方法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "cba60501a97a387c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-替代大量重复试验的随机模拟需求|问题-替代大量重复试验的随机模拟需求]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "71b625140b717088",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-随机数与伪随机数|知识点-随机数与伪随机数]]\n![[Mathmap/概念或公式/重点/重点-随机数与伪随机数|重点-随机数与伪随机数]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "a2bbd70bff818f9a",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001174|Q070000001174]]",
+			"x": 1030,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2cba00ba3177618a",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-蒙特卡洛方法的起源与应用|小提示-蒙特卡洛方法的起源与应用]]",
+			"x": 1530,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f80604000790c66e",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001175|Q070000001175]]",
+			"x": 1030,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "312130595ab10793",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-随机模拟结果为频率近似值|小提示-随机模拟结果为频率近似值]]",
+			"x": 1530,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "6d55db583b471870",
+			"fromNode": "cba60501a97a387c",
+			"fromSide": "right",
+			"toNode": "fc2c28e57bbf633b",
+			"toSide": "left"
+		},
+		{
+			"id": "7eb9d0b9fb5b43f3",
+			"fromNode": "71b625140b717088",
+			"fromSide": "right",
+			"toNode": "a2bbd70bff818f9a",
+			"toSide": "left"
+		},
+		{
+			"id": "ff4127c6fe40ed3e",
+			"fromNode": "a2bbd70bff818f9a",
+			"fromSide": "right",
+			"toNode": "2cba00ba3177618a",
+			"toSide": "left"
+		},
+		{
+			"id": "9f1f7ed12b3e8a66",
+			"fromNode": "71b625140b717088",
+			"fromSide": "right",
+			"toNode": "f80604000790c66e",
+			"toSide": "left"
+		},
+		{
+			"id": "4ee758e82c33b4fb",
+			"fromNode": "f80604000790c66e",
+			"fromSide": "right",
+			"toNode": "312130595ab10793",
+			"toSide": "left"
+		},
+		{
+			"id": "2a34dab7a7de00a5",
+			"fromNode": "71b625140b717088",
+			"fromSide": "bottom",
+			"toNode": "fc2c28e57bbf633b",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-10.3.2",
+		"source_id": "rja-required-2"
+	}
+}

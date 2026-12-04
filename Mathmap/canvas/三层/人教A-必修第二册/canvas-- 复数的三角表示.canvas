@@ -1,0 +1,156 @@
+{
+	"nodes": [
+		{
+			"id": "ef10a021b142ff77",
+			"type": "text",
+			"text": "# 7.3- 复数的三角表示\n[课时详图：7.3.1 复数的三角表示式](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E4%B8%89%E8%A7%92%E8%A1%A8%E7%A4%BA%E5%BC%8F.canvas)\n[课时详图：7.3.2 复数乘、除运算的三角表示及其几何意义](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E4%B9%98%E3%80%81%E9%99%A4%E8%BF%90%E7%AE%97%E7%9A%84%E4%B8%89%E8%A7%92%E8%A1%A8%E7%A4%BA%E5%8F%8A%E5%85%B6%E5%87%A0%E4%BD%95%E6%84%8F%E4%B9%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "2ff1f184e14fb405",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ee6277bc3a078f5c",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第七章 复数/习题7.3|习题7.3]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "990d6b3acdd026e9",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%BC%95%E5%85%A5%E5%A4%8D%E6%95%B0%E7%9A%84%E4%B8%89%E8%A7%92%E8%A1%A8%E7%A4%BA.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "4e241c29cb1cbf90",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用向量的模与方向角表示复数|知识点-用向量的模与方向角表示复数]]\n![[Mathmap/概念或公式/重点/重点-用向量的模与方向角表示复数|重点-用向量的模与方向角表示复数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用向量的模与方向角表示复数.md",
+			"x": 350,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K7171603ceae2a7"
+		},
+		{
+			"id": "d91a14135c83234f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的三角表示式、辐角与辐角主值|知识点-复数的三角表示式、辐角与辐角主值]]\n![[Mathmap/概念或公式/重点/重点-复数的三角表示式、辐角与辐角主值|重点-复数的三角表示式、辐角与辐角主值]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数的三角表示式、辐角与辐角主值.md",
+			"x": 930,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K75b80be66ba757"
+		},
+		{
+			"id": "e36c35c831b531b3",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数三角形式相等的充要条件|知识点-复数三角形式相等的充要条件]]\n![[Mathmap/概念或公式/重点/重点-复数三角形式相等的充要条件|重点-复数三角形式相等的充要条件]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数三角形式相等的充要条件.md",
+			"x": 1510,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K8e8ad8066bbe2a"
+		},
+		{
+			"id": "df797bb8b9877d5d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数乘法的三角表示法则|知识点-复数乘法的三角表示法则]]\n![[Mathmap/概念或公式/重点/重点-复数乘法的三角表示法则|重点-复数乘法的三角表示法则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数乘法的三角表示法则.md",
+			"x": 1510,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K9a649efeaa3651"
+		},
+		{
+			"id": "6f6a83a35ee6fe12",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数乘法的几何意义|知识点-复数乘法的几何意义]]\n![[Mathmap/概念或公式/重点/重点-复数乘法的几何意义|重点-复数乘法的几何意义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数乘法的几何意义.md",
+			"x": 2090,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ke18652610f1352"
+		},
+		{
+			"id": "abf2823585caacaa",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数除法的三角表示法则|知识点-复数除法的三角表示法则]]\n![[Mathmap/概念或公式/重点/重点-复数除法的三角表示法则|重点-复数除法的三角表示法则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-复数除法的三角表示法则.md",
+			"x": 2090,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K1b095d41487888"
+		}
+	],
+	"edges": [
+		{
+			"id": "0737d0af82cb8d70",
+			"fromNode": "990d6b3acdd026e9",
+			"fromSide": "right",
+			"toNode": "4e241c29cb1cbf90",
+			"toSide": "left"
+		},
+		{
+			"id": "862d2ef661e31cd2",
+			"fromNode": "4e241c29cb1cbf90",
+			"fromSide": "right",
+			"toNode": "d91a14135c83234f",
+			"toSide": "left"
+		},
+		{
+			"id": "234d728e8397d076",
+			"fromNode": "d91a14135c83234f",
+			"fromSide": "right",
+			"toNode": "e36c35c831b531b3",
+			"toSide": "left"
+		},
+		{
+			"id": "170f520ae16c6802",
+			"fromNode": "d91a14135c83234f",
+			"fromSide": "right",
+			"toNode": "df797bb8b9877d5d",
+			"toSide": "left"
+		},
+		{
+			"id": "1a185e07458d3820",
+			"fromNode": "df797bb8b9877d5d",
+			"fromSide": "right",
+			"toNode": "6f6a83a35ee6fe12",
+			"toSide": "left"
+		},
+		{
+			"id": "cef8d66fc9a95189",
+			"fromNode": "df797bb8b9877d5d",
+			"fromSide": "right",
+			"toNode": "abf2823585caacaa",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:7.3- 复数的三角表示",
+		"source_id": "rja-required-2"
+	}
+}

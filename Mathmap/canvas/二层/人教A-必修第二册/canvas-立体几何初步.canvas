@@ -1,0 +1,682 @@
+{
+	"nodes": [
+		{
+			"id": "bd44c45c592834c6",
+			"type": "text",
+			"text": "# 第八章 立体几何初步\n[8.1 基本立体图形](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.canvas)\n[8.2 立体图形的直观图](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE.canvas)\n[8.3 简单几何体的表面积与体积](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AE%80%E5%8D%95%E5%87%A0%E4%BD%95%E4%BD%93%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF%E4%B8%8E%E4%BD%93%E7%A7%AF.canvas)\n[8.4 空间点、直线、平面之间的位置关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%82%B9%E3%80%81%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E4%B9%8B%E9%97%B4%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB.canvas)\n[8.5 空间直线、平面的平行](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C.canvas)\n[8.6 空间直线、平面的垂直](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)\n[阅读与思考 画法几何与蒙日](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95%E4%B8%8E%E8%92%99%E6%97%A5%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[探究与发现 祖暅原理与柱体、锥体的体积](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E7%A5%96%E6%9A%85%E5%8E%9F%E7%90%86%E4%B8%8E%E6%9F%B1%E4%BD%93%E3%80%81%E9%94%A5%E4%BD%93%E7%9A%84%E4%BD%93%E7%A7%AF%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 欧几里得《原本》与公理化方法](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E3%80%8A%E5%8E%9F%E6%9C%AC%E3%80%8B%E4%B8%8E%E5%85%AC%E7%90%86%E5%8C%96%E6%96%B9%E6%B3%95%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[文献阅读与数学写作- 几何学的发展](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%86%99%E4%BD%9C-%20%E5%87%A0%E4%BD%95%E5%AD%A6%E7%9A%84%E5%8F%91%E5%B1%95%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[立体几何初步 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 320
+		},
+		{
+			"id": "747f83803c178aa7",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "68cf0c8870354903",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/复习参考题8|复习参考题8]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "6217f1ea1d68a6d9",
+			"type": "text",
+			"text": "[8.1 基本立体图形](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.canvas)",
+			"x": 275,
+			"y": 340,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "cb71614833e43d8e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-多面体与旋转体|多面体与旋转体]]",
+			"mathmap_file": "Mathmap/知识点/知识点-多面体与旋转体.md",
+			"x": 0,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "Kec86dad3faf8c6"
+		},
+		{
+			"id": "41f450a200df8ff5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱柱的结构特征与分类|棱柱的结构特征]]",
+			"mathmap_file": "Mathmap/知识点/知识点-棱柱的结构特征与分类.md",
+			"x": 210,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K5d592346f2f7f1"
+		},
+		{
+			"id": "c6da76f528ac7884",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱锥的结构特征与正棱锥|棱锥的结构特征]]",
+			"mathmap_file": "Mathmap/知识点/知识点-棱锥的结构特征与正棱锥.md",
+			"x": 420,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K9a5184b8c030c2"
+		},
+		{
+			"id": "165c9caf97aed1bf",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆柱的结构特征与表示|圆柱的结构特征]]",
+			"mathmap_file": "Mathmap/知识点/知识点-圆柱的结构特征与表示.md",
+			"x": 630,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K9d115e3f9d1c5a"
+		},
+		{
+			"id": "d1e2bf471e7fc4a4",
+			"type": "text",
+			"text": "[8.2 立体图形的直观图](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE.canvas)",
+			"x": 1037,
+			"y": 340,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "0b416cdd947de624",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法|水平放置]]",
+			"mathmap_file": "Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法.md",
+			"x": 850,
+			"y": 494,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "Kaedede805d69f4"
+		},
+		{
+			"id": "fc6c918fe3d9a18b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-水平放置的圆的直观图画法|水平放置]]",
+			"mathmap_file": "Mathmap/知识点/知识点-水平放置的圆的直观图画法.md",
+			"x": 1020,
+			"y": 494,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "K094576cafcc032"
+		},
+		{
+			"id": "8e14c67b83395b6b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间几何体的斜二测画法|空间几何体]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间几何体的斜二测画法.md",
+			"x": 1190,
+			"y": 494,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "K09ad2027999b8c"
+		},
+		{
+			"id": "54b42b970e3a9cab",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆锥与球的直观图画法|圆锥]]",
+			"mathmap_file": "Mathmap/知识点/知识点-圆锥与球的直观图画法.md",
+			"x": 1378,
+			"y": 494,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "K62429819b1cad7"
+		},
+		{
+			"id": "a6a8b5c316e827d7",
+			"type": "text",
+			"text": "[8.3 简单几何体的表面积与体积](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AE%80%E5%8D%95%E5%87%A0%E4%BD%95%E4%BD%93%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF%E4%B8%8E%E4%BD%93%E7%A7%AF.canvas)",
+			"x": 1803,
+			"y": 340,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "03b9ad4e45947656",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱柱、棱锥、棱台的表面积|棱柱、棱锥、棱台]]",
+			"mathmap_file": "Mathmap/知识点/知识点-棱柱、棱锥、棱台的表面积.md",
+			"x": 1548,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K77eb5fa0e089bc"
+		},
+		{
+			"id": "87c252d559c89cb8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆柱、圆锥、圆台的表面积公式|圆柱、圆锥、圆台]]",
+			"mathmap_file": "Mathmap/知识点/知识点-圆柱、圆锥、圆台的表面积公式.md",
+			"x": 1758,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K26239dc0d9dc1d"
+		},
+		{
+			"id": "5838d7e21ab4de1a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-球的表面积公式|球的表面积公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-球的表面积公式.md",
+			"x": 1968,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K9fbeea1cdfc3a1"
+		},
+		{
+			"id": "45ab2168700c26c9",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-棱柱、棱锥、棱台的体积公式与高|棱柱、棱锥、棱台]]",
+			"mathmap_file": "Mathmap/知识点/知识点-棱柱、棱锥、棱台的体积公式与高.md",
+			"x": 2178,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K0737e4e7e599ff"
+		},
+		{
+			"id": "90f7934421afda98",
+			"type": "text",
+			"text": "[8.4 空间点、直线、平面之间的位置关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%82%B9%E3%80%81%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E4%B9%8B%E9%97%B4%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 2673,
+			"y": 340,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "c5960a442fdd31ef",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面的概念、画法与表示方法|平面的概念、画法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面的概念、画法与表示方法.md",
+			"x": 2438,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K00df279c9c05df"
+		},
+		{
+			"id": "aeca33d0230eca78",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-确定平面的三个推论|确定平面]]",
+			"mathmap_file": "Mathmap/知识点/知识点-确定平面的三个推论.md",
+			"x": 2648,
+			"y": 494,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "Ke0eebf63a5b9c8"
+		},
+		{
+			"id": "5ad31dce5d48cb53",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面的基本事实1与点线面集合表示|平面的基本事实1]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面的基本事实1与点线面集合表示.md",
+			"x": 2818,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "Kc9fd9e54391198"
+		},
+		{
+			"id": "e2b24dfdcf360174",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面的基本事实2与直线在平面内的判定|平面的基本事实2]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面的基本事实2与直线在平面内的判定.md",
+			"x": 3028,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "Kf3d9465d4eb58d"
+		},
+		{
+			"id": "092266a44790c1f3",
+			"type": "text",
+			"text": "[8.5 空间直线、平面的平行](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C.canvas)",
+			"x": 3463,
+			"y": 340,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "8379e4cb90bdfb1c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-基本事实4与平行线的传递性|基本事实4]]",
+			"mathmap_file": "Mathmap/知识点/知识点-基本事实4与平行线的传递性.md",
+			"x": 3248,
+			"y": 494,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "K4d526bfe572469"
+		},
+		{
+			"id": "cdde33d1a6680755",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间平行关系的相互转化|空间平行关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间平行关系的相互转化.md",
+			"x": 3436,
+			"y": 494,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "K2003f86fd1e4ab"
+		},
+		{
+			"id": "5ff0ce1534faff5a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间等角定理及其证明|空间等角定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间等角定理及其证明.md",
+			"x": 3642,
+			"y": 494,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "Ka16604fab55ed7"
+		},
+		{
+			"id": "6434b41e6250be57",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面平行的判定定理|直线]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面平行的判定定理.md",
+			"x": 3848,
+			"y": 494,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "K27b156d72697fa"
+		},
+		{
+			"id": "0acd9043786b96c3",
+			"type": "text",
+			"text": "[8.6 空间直线、平面的垂直](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)",
+			"x": 4246,
+			"y": 340,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "be671f49b7747c26",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-异面直线所成的角与空间直线垂直|异面直线所成的角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-异面直线所成的角与空间直线垂直.md",
+			"x": 4018,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K412530f1393d2b"
+		},
+		{
+			"id": "ef8fe4a7f3244c0f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-二面角的概念与表示方法|二面角的概念]]",
+			"mathmap_file": "Mathmap/知识点/知识点-二面角的概念与表示方法.md",
+			"x": 4228,
+			"y": 494,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "Kab5bed428f23bf"
+		},
+		{
+			"id": "0e226621201e0d81",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-求异面直线所成角的取点方法|求异面直线所成角]]",
+			"mathmap_file": "Mathmap/知识点/知识点-求异面直线所成角的取点方法.md",
+			"x": 4434,
+			"y": 494,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "K9d680e2ca3481d"
+		},
+		{
+			"id": "4850ddcd7bc2cbf6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的定义与画法|直线]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的定义与画法.md",
+			"x": 4644,
+			"y": 494,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "Kf1086015d66031"
+		},
+		{
+			"id": "5ba18612f847029f",
+			"type": "text",
+			"text": "### 空间几何体",
+			"x": 1079,
+			"y": 170,
+			"width": 180,
+			"height": 64
+		},
+		{
+			"id": "6e68473363c76051",
+			"type": "text",
+			"text": "### 空间点、直线、平面的位置关系",
+			"x": 3466,
+			"y": 170,
+			"width": 260,
+			"height": 64
+		}
+	],
+	"edges": [
+		{
+			"id": "faa4a13c0984c1fc",
+			"fromNode": "6217f1ea1d68a6d9",
+			"fromSide": "bottom",
+			"toNode": "cb71614833e43d8e",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "41b985a9322b53ac",
+			"fromNode": "6217f1ea1d68a6d9",
+			"fromSide": "bottom",
+			"toNode": "41f450a200df8ff5",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "bbea19fce63d2550",
+			"fromNode": "6217f1ea1d68a6d9",
+			"fromSide": "bottom",
+			"toNode": "c6da76f528ac7884",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2579994a61706e10",
+			"fromNode": "6217f1ea1d68a6d9",
+			"fromSide": "bottom",
+			"toNode": "165c9caf97aed1bf",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "fea462661adba897",
+			"fromNode": "d1e2bf471e7fc4a4",
+			"fromSide": "bottom",
+			"toNode": "0b416cdd947de624",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "6614875f2148029d",
+			"fromNode": "d1e2bf471e7fc4a4",
+			"fromSide": "bottom",
+			"toNode": "fc6c918fe3d9a18b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5e85609add2c4a95",
+			"fromNode": "d1e2bf471e7fc4a4",
+			"fromSide": "bottom",
+			"toNode": "8e14c67b83395b6b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0c74b687de0bd46f",
+			"fromNode": "d1e2bf471e7fc4a4",
+			"fromSide": "bottom",
+			"toNode": "54b42b970e3a9cab",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7978c7e274d6268c",
+			"fromNode": "a6a8b5c316e827d7",
+			"fromSide": "bottom",
+			"toNode": "03b9ad4e45947656",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1d667a192e9185fc",
+			"fromNode": "a6a8b5c316e827d7",
+			"fromSide": "bottom",
+			"toNode": "87c252d559c89cb8",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "af9cecff7e2c4d8d",
+			"fromNode": "a6a8b5c316e827d7",
+			"fromSide": "bottom",
+			"toNode": "5838d7e21ab4de1a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "554473cbe140a070",
+			"fromNode": "a6a8b5c316e827d7",
+			"fromSide": "bottom",
+			"toNode": "45ab2168700c26c9",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "612bce88cc855a01",
+			"fromNode": "90f7934421afda98",
+			"fromSide": "bottom",
+			"toNode": "c5960a442fdd31ef",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5791eba6f4082c99",
+			"fromNode": "90f7934421afda98",
+			"fromSide": "bottom",
+			"toNode": "aeca33d0230eca78",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "eb6a0f1a7e559304",
+			"fromNode": "90f7934421afda98",
+			"fromSide": "bottom",
+			"toNode": "5ad31dce5d48cb53",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ac9c2a9f115eb300",
+			"fromNode": "90f7934421afda98",
+			"fromSide": "bottom",
+			"toNode": "e2b24dfdcf360174",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5373f46ac028bb85",
+			"fromNode": "092266a44790c1f3",
+			"fromSide": "bottom",
+			"toNode": "8379e4cb90bdfb1c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "bb88b63228a21449",
+			"fromNode": "092266a44790c1f3",
+			"fromSide": "bottom",
+			"toNode": "cdde33d1a6680755",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "032ed79744604b1c",
+			"fromNode": "092266a44790c1f3",
+			"fromSide": "bottom",
+			"toNode": "5ff0ce1534faff5a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "a7b012837e4f2eda",
+			"fromNode": "092266a44790c1f3",
+			"fromSide": "bottom",
+			"toNode": "6434b41e6250be57",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5131994709e5cd9f",
+			"fromNode": "0acd9043786b96c3",
+			"fromSide": "bottom",
+			"toNode": "be671f49b7747c26",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "c2f895f8687dac9c",
+			"fromNode": "0acd9043786b96c3",
+			"fromSide": "bottom",
+			"toNode": "ef8fe4a7f3244c0f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e2097d3bb76d2c82",
+			"fromNode": "0acd9043786b96c3",
+			"fromSide": "bottom",
+			"toNode": "0e226621201e0d81",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "84119457761ebaa7",
+			"fromNode": "0acd9043786b96c3",
+			"fromSide": "bottom",
+			"toNode": "4850ddcd7bc2cbf6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8e3e14046ba508ca",
+			"fromNode": "5ba18612f847029f",
+			"fromSide": "bottom",
+			"toNode": "6217f1ea1d68a6d9",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "c8b38f96ef4cc0ee",
+			"fromNode": "5ba18612f847029f",
+			"fromSide": "bottom",
+			"toNode": "d1e2bf471e7fc4a4",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ac136a84ac3e78bf",
+			"fromNode": "5ba18612f847029f",
+			"fromSide": "bottom",
+			"toNode": "a6a8b5c316e827d7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ce95242dff4baae8",
+			"fromNode": "6e68473363c76051",
+			"fromSide": "bottom",
+			"toNode": "90f7934421afda98",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "3d08adde2c693ad0",
+			"fromNode": "6e68473363c76051",
+			"fromSide": "bottom",
+			"toNode": "092266a44790c1f3",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d15918259f480d7b",
+			"fromNode": "6e68473363c76051",
+			"fromSide": "bottom",
+			"toNode": "0acd9043786b96c3",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "354b80dfa5a08af6",
+			"fromNode": "5ba18612f847029f",
+			"fromSide": "right",
+			"toNode": "6e68473363c76051",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d2839efd7cb1839b",
+			"fromNode": "90f7934421afda98",
+			"fromSide": "right",
+			"toNode": "092266a44790c1f3",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "85dfb648a872683e",
+			"fromNode": "90f7934421afda98",
+			"fromSide": "right",
+			"toNode": "0acd9043786b96c3",
+			"toSide": "left",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "782a4c4c85fd197a",
+			"fromNode": "092266a44790c1f3",
+			"fromSide": "right",
+			"toNode": "0acd9043786b96c3",
+			"toSide": "left",
+			"fromEnd": "arrow",
+			"toEnd": "arrow",
+			"label": "相互转化"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第八章 立体几何初步",
+		"source_id": "rja-required-2"
+	}
+}

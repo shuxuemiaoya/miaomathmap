@@ -1,0 +1,292 @@
+{
+	"nodes": [
+		{
+			"id": "2252753298cf911f",
+			"type": "text",
+			"text": "# 6.3 平面向量基本定理及坐标表示\n[课时详图：平面向量基本定理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86.canvas)\n[课时详图：平面向量的正交分解及坐标表示](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E6%AD%A3%E4%BA%A4%E5%88%86%E8%A7%A3%E5%8F%8A%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)\n[课时详图：平面向量加、减运算的坐标表示](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%8A%A0%E3%80%81%E5%87%8F%E8%BF%90%E7%AE%97%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)\n[课时详图：平面向量数乘运算的坐标表示](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E6%95%B0%E4%B9%98%E8%BF%90%E7%AE%97%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)\n[课时详图：平面向量数量积的坐标表示](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E6%95%B0%E9%87%8F%E7%A7%AF%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 204
+		},
+		{
+			"id": "99b716ed0ab2cacd",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "107be65a70bd2d24",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/习题6.3|习题6.3]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "1aef2921b6d2e152",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E7%9B%B4%E7%BA%BF%E5%90%91%E9%87%8F%E8%A1%A8%E7%A4%BA%E5%BC%95%E5%85%A5%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86.md)",
+			"x": -220,
+			"y": 380,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "4eae8f67f7d563f0",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量基本定理与基底|知识点-平面向量基本定理与基底]]\n![[Mathmap/概念或公式/重点/重点-平面向量基本定理与基底|重点-平面向量基本定理与基底]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量基本定理与基底.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kdcabb9fd45cf00"
+		},
+		{
+			"id": "d104a6f0046cf073",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用向量数量积判断线段或直线垂直|知识点-用向量数量积判断线段或直线垂直]]\n![[Mathmap/概念或公式/重点/重点-用向量数量积判断线段或直线垂直|重点-用向量数量积判断线段或直线垂直]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用向量数量积判断线段或直线垂直.md",
+			"x": 930,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kad73c2376cae77"
+		},
+		{
+			"id": "d7028e06ee1c4df6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量的正交分解|知识点-平面向量的正交分解]]\n![[Mathmap/概念或公式/重点/重点-平面向量的正交分解|重点-平面向量的正交分解]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量的正交分解.md",
+			"x": 930,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K98efd73b28c1d2"
+		},
+		{
+			"id": "7f2b10c2b15cc668",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量的坐标表示|知识点-平面向量的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量的坐标表示|重点-平面向量的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量的坐标表示.md",
+			"x": 1510,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ka0a3dbfe8f94c9"
+		},
+		{
+			"id": "66fc72f2ce27fd56",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量加、减运算的坐标表示|知识点-平面向量加、减运算的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量加、减运算的坐标表示|重点-平面向量加、减运算的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量加、减运算的坐标表示.md",
+			"x": 2090,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kf9dbebb47a0a3c"
+		},
+		{
+			"id": "47835f0a7b36b235",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量数乘运算的坐标表示|知识点-平面向量数乘运算的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量数乘运算的坐标表示|重点-平面向量数乘运算的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量数乘运算的坐标表示.md",
+			"x": 2090,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K76655e1b47e6b3"
+		},
+		{
+			"id": "0d25f7a3b788f15d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量数量积的坐标表示|知识点-平面向量数量积的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量数量积的坐标表示|重点-平面向量数量积的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量数量积的坐标表示.md",
+			"x": 2090,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kb876ae28066f0b"
+		},
+		{
+			"id": "5ddfc3655679df55",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-有向线段表示的向量的坐标公式|知识点-有向线段表示的向量的坐标公式]]\n![[Mathmap/概念或公式/重点/重点-有向线段表示的向量的坐标公式|重点-有向线段表示的向量的坐标公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-有向线段表示的向量的坐标公式.md",
+			"x": 2670,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K73fdc5d6c7fd4f"
+		},
+		{
+			"id": "276c3283cc94b2a7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量共线的坐标表示|知识点-平面向量共线的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量共线的坐标表示|重点-平面向量共线的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量共线的坐标表示.md",
+			"x": 2670,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ka52c374616f401"
+		},
+		{
+			"id": "1e742f9fe9a048b7",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-线段的中点坐标公式|知识点-线段的中点坐标公式]]\n![[Mathmap/概念或公式/重点/重点-线段的中点坐标公式|重点-线段的中点坐标公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-线段的中点坐标公式.md",
+			"x": 3250,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K4b3ef870938b3a"
+		},
+		{
+			"id": "b603f21707dcec91",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量模、两点间距离及向量垂直的坐标表示|知识点-向量模、两点间距离及向量垂直的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-向量模、两点间距离及向量垂直的坐标表示|重点-向量模、两点间距离及向量垂直的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-向量模、两点间距离及向量垂直的坐标表示.md",
+			"x": 3250,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K21ca3596a77739"
+		},
+		{
+			"id": "11597082484cca50",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面向量夹角的坐标表示|知识点-平面向量夹角的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-平面向量夹角的坐标表示|重点-平面向量夹角的坐标表示]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面向量夹角的坐标表示.md",
+			"x": 3830,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K3ddc9fccdc9dbb"
+		}
+	],
+	"edges": [
+		{
+			"id": "798b3dad61a0b96c",
+			"fromNode": "1aef2921b6d2e152",
+			"fromSide": "right",
+			"toNode": "4eae8f67f7d563f0",
+			"toSide": "left"
+		},
+		{
+			"id": "52039cb1e472815a",
+			"fromNode": "4eae8f67f7d563f0",
+			"fromSide": "right",
+			"toNode": "d104a6f0046cf073",
+			"toSide": "left"
+		},
+		{
+			"id": "da19304c9bfa2de2",
+			"fromNode": "4eae8f67f7d563f0",
+			"fromSide": "right",
+			"toNode": "d7028e06ee1c4df6",
+			"toSide": "left"
+		},
+		{
+			"id": "c857cd794c51b4a8",
+			"fromNode": "d7028e06ee1c4df6",
+			"fromSide": "right",
+			"toNode": "7f2b10c2b15cc668",
+			"toSide": "left"
+		},
+		{
+			"id": "d781b4283a03996a",
+			"fromNode": "4eae8f67f7d563f0",
+			"fromSide": "right",
+			"toNode": "7f2b10c2b15cc668",
+			"toSide": "left"
+		},
+		{
+			"id": "bbdcd9cce961d2a0",
+			"fromNode": "7f2b10c2b15cc668",
+			"fromSide": "right",
+			"toNode": "66fc72f2ce27fd56",
+			"toSide": "left"
+		},
+		{
+			"id": "b799bf4e303440c1",
+			"fromNode": "66fc72f2ce27fd56",
+			"fromSide": "right",
+			"toNode": "5ddfc3655679df55",
+			"toSide": "left"
+		},
+		{
+			"id": "83bf7ca8a7b1ad1b",
+			"fromNode": "7f2b10c2b15cc668",
+			"fromSide": "right",
+			"toNode": "47835f0a7b36b235",
+			"toSide": "left"
+		},
+		{
+			"id": "82ff068799ee4f23",
+			"fromNode": "47835f0a7b36b235",
+			"fromSide": "right",
+			"toNode": "276c3283cc94b2a7",
+			"toSide": "left"
+		},
+		{
+			"id": "51d6218eaa6ff431",
+			"fromNode": "47835f0a7b36b235",
+			"fromSide": "right",
+			"toNode": "1e742f9fe9a048b7",
+			"toSide": "left"
+		},
+		{
+			"id": "ce6bb84c36b72930",
+			"fromNode": "5ddfc3655679df55",
+			"fromSide": "right",
+			"toNode": "1e742f9fe9a048b7",
+			"toSide": "left"
+		},
+		{
+			"id": "5707fdcadd409e0d",
+			"fromNode": "7f2b10c2b15cc668",
+			"fromSide": "right",
+			"toNode": "0d25f7a3b788f15d",
+			"toSide": "left"
+		},
+		{
+			"id": "84172d7e0a35f938",
+			"fromNode": "0d25f7a3b788f15d",
+			"fromSide": "right",
+			"toNode": "b603f21707dcec91",
+			"toSide": "left"
+		},
+		{
+			"id": "d9873bed21fed77d",
+			"fromNode": "5ddfc3655679df55",
+			"fromSide": "right",
+			"toNode": "b603f21707dcec91",
+			"toSide": "left"
+		},
+		{
+			"id": "dca17ba48a52a5a7",
+			"fromNode": "0d25f7a3b788f15d",
+			"fromSide": "right",
+			"toNode": "11597082484cca50",
+			"toSide": "left"
+		},
+		{
+			"id": "de266c8d7a2a4d34",
+			"fromNode": "b603f21707dcec91",
+			"fromSide": "right",
+			"toNode": "11597082484cca50",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:6.3 平面向量基本定理及坐标表示",
+		"source_id": "rja-required-2"
+	}
+}

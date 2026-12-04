@@ -1,0 +1,233 @@
+{
+	"nodes": [
+		{
+			"id": "9c8938a1b970d081",
+			"type": "text",
+			"text": "# 7.2.1 复数的加、减运算及其几何意义",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e3c2db28d7855163",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E5%9B%9B%E5%88%99%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3582f09eae86e3a9",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第七章 复数/7.2.1 复数的加、减运算及其几何意义练习|7.2.1 复数的加、减运算及其几何意义练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "13ae7e2b03ae9dfe",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的加法法则|知识点-复数的加法法则]]\n![[Mathmap/概念或公式/重点/重点-复数的加法法则|重点-复数的加法法则]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "015517a152596115",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-引入复数集中的四则运算问题|情境引入-引入复数集中的四则运算问题]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2d226f60f63dc3a5",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-复数相加与多项式相加的类比|小提示-复数相加与多项式相加的类比]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ef780c9a8af5f048",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数加法的运算律|知识点-复数加法的运算律]]\n![[Mathmap/概念或公式/重点/重点-复数加法的运算律|重点-复数加法的运算律]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "8b94400c21fc248c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-复数加法的交换律与结合律猜想|思考-复数加法的交换律与结合律猜想]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "955031ee701f2e77",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数加法的几何意义|知识点-复数加法的几何意义]]\n![[Mathmap/概念或公式/重点/重点-复数加法的几何意义|重点-复数加法的几何意义]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d32f20246a0c17bb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-由向量加法探索复数加法的几何意义|探究-由向量加法探索复数加法的几何意义]]",
+			"x": -50,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "cfc6e9d37230b1ab",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-复数的减法法则|知识点-复数的减法法则]]\n![[Mathmap/概念或公式/重点/重点-复数的减法法则|重点-复数的减法法则]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2be5041acadb9883",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-类比实数减法定义复数的减法|思考-类比实数减法定义复数的减法]]",
+			"x": -50,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "28656c0d38bdba68",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-类比复数加法得出复数减法的几何意义|探究-类比复数加法得出复数减法的几何意义]]",
+			"x": 1030,
+			"y": 810,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "785563e9cf67395f",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000810|Q070000000810]]",
+			"x": 1030,
+			"y": 930,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "675ac41c69e71d61",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000811|Q070000000811]]",
+			"x": 1030,
+			"y": 1050,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7cfabe716956212e",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-复数相减与多项式相减的类比|小提示-复数相减与多项式相减的类比]]",
+			"x": 1030,
+			"y": 1170,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "5762e3ae974b3638",
+			"fromNode": "015517a152596115",
+			"fromSide": "right",
+			"toNode": "13ae7e2b03ae9dfe",
+			"toSide": "left"
+		},
+		{
+			"id": "20e81b44002cc624",
+			"fromNode": "13ae7e2b03ae9dfe",
+			"fromSide": "right",
+			"toNode": "2d226f60f63dc3a5",
+			"toSide": "left"
+		},
+		{
+			"id": "b7ab80ebc8195cbf",
+			"fromNode": "8b94400c21fc248c",
+			"fromSide": "right",
+			"toNode": "ef780c9a8af5f048",
+			"toSide": "left"
+		},
+		{
+			"id": "3c361d8d4e78ee49",
+			"fromNode": "d32f20246a0c17bb",
+			"fromSide": "right",
+			"toNode": "955031ee701f2e77",
+			"toSide": "left"
+		},
+		{
+			"id": "06e1c3e5d770029f",
+			"fromNode": "2be5041acadb9883",
+			"fromSide": "right",
+			"toNode": "cfc6e9d37230b1ab",
+			"toSide": "left"
+		},
+		{
+			"id": "a1492911e2abfb45",
+			"fromNode": "cfc6e9d37230b1ab",
+			"fromSide": "right",
+			"toNode": "28656c0d38bdba68",
+			"toSide": "left"
+		},
+		{
+			"id": "1b14cefac9f525a0",
+			"fromNode": "cfc6e9d37230b1ab",
+			"fromSide": "right",
+			"toNode": "785563e9cf67395f",
+			"toSide": "left"
+		},
+		{
+			"id": "b7c93f77bc4c8671",
+			"fromNode": "cfc6e9d37230b1ab",
+			"fromSide": "right",
+			"toNode": "675ac41c69e71d61",
+			"toSide": "left"
+		},
+		{
+			"id": "fac25493657ae3b8",
+			"fromNode": "cfc6e9d37230b1ab",
+			"fromSide": "right",
+			"toNode": "7cfabe716956212e",
+			"toSide": "left"
+		},
+		{
+			"id": "a304e503604aecd5",
+			"fromNode": "13ae7e2b03ae9dfe",
+			"fromSide": "bottom",
+			"toNode": "ef780c9a8af5f048",
+			"toSide": "top"
+		},
+		{
+			"id": "14149e6a72dc7647",
+			"fromNode": "13ae7e2b03ae9dfe",
+			"fromSide": "bottom",
+			"toNode": "cfc6e9d37230b1ab",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-7.2.1",
+		"source_id": "rja-required-2"
+	}
+}

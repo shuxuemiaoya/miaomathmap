@@ -1,0 +1,144 @@
+{
+	"nodes": [
+		{
+			"id": "76dacb196392b996",
+			"type": "text",
+			"text": "# 水平放置的平面图形的直观图",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "d888d5ff5eadf0fc",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "401a82d6cd45564b",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/水平放置的平面图形的直观图练习|水平放置的平面图形的直观图练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3f2754ef9c4047e5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法|知识点-水平放置的平面图形的斜二测画法]]\n![[Mathmap/概念或公式/重点/重点-水平放置的平面图形的斜二测画法|重点-水平放置的平面图形的斜二测画法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "20cc456826d6eb7c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-立体图形的直观图引入|情境引入-立体图形的直观图引入]]",
+			"x": -50,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4fc3394e574bf56f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-观察矩形影子与农田直观形状|观察-观察矩形影子与农田直观形状]]",
+			"x": -50,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "77ead5adc013a975",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000890|Q070000000890]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "db3126e9eb9a7fcb",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-斜二测画法中x轴与y轴的作用|问题-斜二测画法中x轴与y轴的作用]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9d1beba7ec770a96",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-水平放置的圆的直观图画法|知识点-水平放置的圆的直观图画法]]\n![[Mathmap/概念或公式/重点/重点-水平放置的圆的直观图画法|重点-水平放置的圆的直观图画法]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "5bb39f5241629f8f",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-立体几何中水平圆常用正等测画法|小提示-立体几何中水平圆常用正等测画法]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "f97c119cbd6ef86f",
+			"fromNode": "20cc456826d6eb7c",
+			"fromSide": "right",
+			"toNode": "3f2754ef9c4047e5",
+			"toSide": "left"
+		},
+		{
+			"id": "15ad38854a2214ad",
+			"fromNode": "4fc3394e574bf56f",
+			"fromSide": "right",
+			"toNode": "3f2754ef9c4047e5",
+			"toSide": "left"
+		},
+		{
+			"id": "94a8d9068013b1ed",
+			"fromNode": "3f2754ef9c4047e5",
+			"fromSide": "right",
+			"toNode": "77ead5adc013a975",
+			"toSide": "left"
+		},
+		{
+			"id": "f3b9c99ceeafeda7",
+			"fromNode": "3f2754ef9c4047e5",
+			"fromSide": "right",
+			"toNode": "db3126e9eb9a7fcb",
+			"toSide": "left"
+		},
+		{
+			"id": "77915ee3b8fa5cd0",
+			"fromNode": "9d1beba7ec770a96",
+			"fromSide": "right",
+			"toNode": "5bb39f5241629f8f",
+			"toSide": "left"
+		},
+		{
+			"id": "59ed6dc9ac19b7ab",
+			"fromNode": "3f2754ef9c4047e5",
+			"fromSide": "bottom",
+			"toNode": "9d1beba7ec770a96",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-8.2.1",
+		"source_id": "rja-required-2"
+	}
+}

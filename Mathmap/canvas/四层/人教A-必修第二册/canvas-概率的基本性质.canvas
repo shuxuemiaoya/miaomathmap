@@ -1,0 +1,235 @@
+{
+	"nodes": [
+		{
+			"id": "87bbea4c0f142c83",
+			"type": "text",
+			"text": "# 10.1.4 概率的基本性质",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "606383eddd0041df",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "af5e6e5e435a0365",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第十章 概率/10.1.4 概率的基本性质练习|10.1.4 概率的基本性质练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "38bc975a11a28aac",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-概率的非负性与特殊事件的概率|知识点-概率的非负性与特殊事件的概率]]\n![[Mathmap/概念或公式/重点/重点-概率的非负性与特殊事件的概率|重点-概率的非负性与特殊事件的概率]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "78752b5814546734",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-从定义出发研究概率的基本性质|情境引入-从定义出发研究概率的基本性质]]",
+			"x": -50,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fa5b80663aa681e7",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-研究概率性质的切入角度|思考-研究概率性质的切入角度]]",
+			"x": -50,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "99459bb072027833",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-互斥事件的概率加法公式|知识点-互斥事件的概率加法公式]]\n![[Mathmap/概念或公式/重点/重点-互斥事件的概率加法公式|重点-互斥事件的概率加法公式]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "ebb5288256424dc7",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/问题-具有特殊关系的事件之间的概率关系|问题-具有特殊关系的事件之间的概率关系]]",
+			"x": -50,
+			"y": 410,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "87b3a9d9e43a12da",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-互斥事件和事件的概率关系|探究-互斥事件和事件的概率关系]]",
+			"x": -50,
+			"y": 530,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d93f456e3a8ee721",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-对立事件的概率与概率的单调性|知识点-对立事件的概率与概率的单调性]]\n![[Mathmap/概念或公式/重点/重点-对立事件的概率与概率的单调性|重点-对立事件的概率与概率的单调性]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "006e6f64effb4b58",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-互为对立事件的概率关系|探究-互为对立事件的概率关系]]",
+			"x": -50,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e8999a3951cd2792",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-正难则反：利用对立事件简化概率计算|小提示-正难则反：利用对立事件简化概率计算]]",
+			"x": 1030,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0a4146695f7b1bb0",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-概率的一般加法公式|知识点-概率的一般加法公式]]\n![[Mathmap/概念或公式/重点/重点-概率的一般加法公式|重点-概率的一般加法公式]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "35a65c4dfd6086d8",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-一般事件并的概率与各事件概率之和的关系|思考-一般事件并的概率与各事件概率之和的关系]]",
+			"x": -50,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6bcbb45524c798a7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001134|Q070000001134]]",
+			"x": 1030,
+			"y": 870,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "869b015994b05eaa",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000001135|Q070000001135]]",
+			"x": 1030,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2246c4fb17661511",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-互斥事件加法公式与一般加法公式的联系|小提示-互斥事件加法公式与一般加法公式的联系]]",
+			"x": 1030,
+			"y": 1110,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "6eab361a1eb378dc",
+			"fromNode": "78752b5814546734",
+			"fromSide": "right",
+			"toNode": "38bc975a11a28aac",
+			"toSide": "left"
+		},
+		{
+			"id": "571cb001046071f4",
+			"fromNode": "fa5b80663aa681e7",
+			"fromSide": "right",
+			"toNode": "38bc975a11a28aac",
+			"toSide": "left"
+		},
+		{
+			"id": "cfa85f1a823202ee",
+			"fromNode": "ebb5288256424dc7",
+			"fromSide": "right",
+			"toNode": "99459bb072027833",
+			"toSide": "left"
+		},
+		{
+			"id": "c9759e6ea9b19cff",
+			"fromNode": "87b3a9d9e43a12da",
+			"fromSide": "right",
+			"toNode": "99459bb072027833",
+			"toSide": "left"
+		},
+		{
+			"id": "cdb60cc6001dcc9c",
+			"fromNode": "006e6f64effb4b58",
+			"fromSide": "right",
+			"toNode": "d93f456e3a8ee721",
+			"toSide": "left"
+		},
+		{
+			"id": "e76806b427fd35f6",
+			"fromNode": "d93f456e3a8ee721",
+			"fromSide": "right",
+			"toNode": "e8999a3951cd2792",
+			"toSide": "left"
+		},
+		{
+			"id": "c03005b468afcccd",
+			"fromNode": "35a65c4dfd6086d8",
+			"fromSide": "right",
+			"toNode": "0a4146695f7b1bb0",
+			"toSide": "left"
+		},
+		{
+			"id": "0202ba5eee076d8d",
+			"fromNode": "0a4146695f7b1bb0",
+			"fromSide": "right",
+			"toNode": "6bcbb45524c798a7",
+			"toSide": "left"
+		},
+		{
+			"id": "170f9f17d41f9d4d",
+			"fromNode": "0a4146695f7b1bb0",
+			"fromSide": "right",
+			"toNode": "869b015994b05eaa",
+			"toSide": "left"
+		},
+		{
+			"id": "e2060cbdaa13f8ea",
+			"fromNode": "0a4146695f7b1bb0",
+			"fromSide": "right",
+			"toNode": "2246c4fb17661511",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-10.1.4",
+		"source_id": "rja-required-2"
+	}
+}

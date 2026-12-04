@@ -1,0 +1,336 @@
+{
+	"nodes": [
+		{
+			"id": "6ff1ed21d457b89d",
+			"type": "text",
+			"text": "# 9.2 用样本估计总体\n[课时详图：频率分布表与频率分布直方图](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%A2%91%E7%8E%87%E5%88%86%E5%B8%83%E8%A1%A8%E4%B8%8E%E9%A2%91%E7%8E%87%E5%88%86%E5%B8%83%E7%9B%B4%E6%96%B9%E5%9B%BE.canvas)\n[课时详图：统计图表的选择与应用](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1%E5%9B%BE%E8%A1%A8%E7%9A%84%E9%80%89%E6%8B%A9%E4%B8%8E%E5%BA%94%E7%94%A8.canvas)\n[课时详图：总体百分位数的估计](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%80%BB%E4%BD%93%E7%99%BE%E5%88%86%E4%BD%8D%E6%95%B0%E7%9A%84%E4%BC%B0%E8%AE%A1.canvas)\n[课时详图：总体集中趋势的估计](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%80%BB%E4%BD%93%E9%9B%86%E4%B8%AD%E8%B6%8B%E5%8A%BF%E7%9A%84%E4%BC%B0%E8%AE%A1.canvas)\n[课时详图：总体离散程度的估计](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%80%BB%E4%BD%93%E7%A6%BB%E6%95%A3%E7%A8%8B%E5%BA%A6%E7%9A%84%E4%BC%B0%E8%AE%A1.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 204
+		},
+		{
+			"id": "36b7591ee0a4ffde",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "554801772c051552",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第九章 统计/习题9.2|习题9.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "463ae569cf0fb9b5",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7%E6%95%B0%E6%8D%AE%E7%9A%84%E6%95%B4%E7%90%86%E4%B8%8E%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95.md)",
+			"x": -220,
+			"y": 802,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "d93df0c8d21f63af",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-频率分布表的制作步骤|知识点-频率分布表的制作步骤]]\n![[Mathmap/概念或公式/重点/重点-频率分布表的制作步骤|重点-频率分布表的制作步骤]]\n![[Mathmap/概念或公式/公式/公式-极差计算公式|公式-极差计算公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-频率分布表的制作步骤.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "K9dbe3748a73d92"
+		},
+		{
+			"id": "e2a16219066b407b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-组数与组距对频率分布直方图的影响|知识点-组数与组距对频率分布直方图的影响]]\n![[Mathmap/概念或公式/重点/重点-组数与组距对频率分布直方图的影响|重点-组数与组距对频率分布直方图的影响]]",
+			"mathmap_file": "Mathmap/知识点/知识点-组数与组距对频率分布直方图的影响.md",
+			"x": 350,
+			"y": 405,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K976fe55b0d2b02"
+		},
+		{
+			"id": "627edc6277cb1c20",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性|知识点-平均数与中位数的信息反映及对极端值的敏感性]]\n![[Mathmap/概念或公式/重点/重点-平均数与中位数的信息反映及对极端值的敏感性|重点-平均数与中位数的信息反映及对极端值的敏感性]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性.md",
+			"x": 350,
+			"y": 665,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kb197ca9d7d3b50"
+		},
+		{
+			"id": "b5d3771feb0113c8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系|知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系]]\n![[Mathmap/概念或公式/重点/重点-单峰频率分布直方图对称性与平均数、中位数的大小关系|重点-单峰频率分布直方图对称性与平均数、中位数的大小关系]]",
+			"mathmap_file": "Mathmap/知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系.md",
+			"x": 350,
+			"y": 925,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K1ed03814ffb9ee"
+		},
+		{
+			"id": "2125ffd1287c29b6",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-众数的特点与数值型、分类型数据集中趋势指标选择|知识点-众数的特点与数值型、分类型数据集中趋势指标选择]]\n![[Mathmap/概念或公式/重点/重点-众数的特点与数值型、分类型数据集中趋势指标选择|重点-众数的特点与数值型、分类型数据集中趋势指标选择]]",
+			"mathmap_file": "Mathmap/知识点/知识点-众数的特点与数值型、分类型数据集中趋势指标选择.md",
+			"x": 350,
+			"y": 1185,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kc7fd8ff376ac8d"
+		},
+		{
+			"id": "b73fe18c89a7ebbf",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-极差与数据离散程度的度量引入|知识点-极差与数据离散程度的度量引入]]\n![[Mathmap/概念或公式/重点/重点-极差与数据离散程度的度量引入|重点-极差与数据离散程度的度量引入]]",
+			"mathmap_file": "Mathmap/知识点/知识点-极差与数据离散程度的度量引入.md",
+			"x": 350,
+			"y": 1445,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K69245a44ed4e8f"
+		},
+		{
+			"id": "9036ff53aa99af54",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-频率分布直方图的绘制与面积含义|知识点-频率分布直方图的绘制与面积含义]]\n![[Mathmap/概念或公式/重点/重点-频率分布直方图的绘制与面积含义|重点-频率分布直方图的绘制与面积含义]]",
+			"mathmap_file": "Mathmap/知识点/知识点-频率分布直方图的绘制与面积含义.md",
+			"x": 930,
+			"y": 470,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K8241474bdfb798"
+		},
+		{
+			"id": "82d83e6f17ed1950",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-防止被集中趋势特征量误导|知识点-防止被集中趋势特征量误导]]\n![[Mathmap/概念或公式/重点/重点-防止被集中趋势特征量误导|重点-防止被集中趋势特征量误导]]",
+			"mathmap_file": "Mathmap/知识点/知识点-防止被集中趋势特征量误导.md",
+			"x": 930,
+			"y": 730,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K10e51f994f5719"
+		},
+		{
+			"id": "e85949311480f54d",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-方差与标准差的定义及计算变形|知识点-方差与标准差的定义及计算变形]]\n![[Mathmap/概念或公式/重点/重点-方差与标准差的定义及计算变形|重点-方差与标准差的定义及计算变形]]\n![[Mathmap/概念或公式/公式/公式-标准差计算公式|公式-标准差计算公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-方差与标准差的定义及计算变形.md",
+			"x": 930,
+			"y": 990,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "K60f0de860e4492"
+		},
+		{
+			"id": "1f64357c33d35fe5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用样本频率分布估计总体取值规律|知识点-用样本频率分布估计总体取值规律]]\n![[Mathmap/概念或公式/重点/重点-用样本频率分布估计总体取值规律|重点-用样本频率分布估计总体取值规律]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用样本频率分布估计总体取值规律.md",
+			"x": 1510,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kb53f5cfaa8fecd"
+		},
+		{
+			"id": "00467524b0dd3f1a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-常见统计图表的特点与适用数据类型|知识点-常见统计图表的特点与适用数据类型]]\n![[Mathmap/概念或公式/重点/重点-常见统计图表的特点与适用数据类型|重点-常见统计图表的特点与适用数据类型]]",
+			"mathmap_file": "Mathmap/知识点/知识点-常见统计图表的特点与适用数据类型.md",
+			"x": 1510,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K86f5d98fb758a3"
+		},
+		{
+			"id": "ab22c1dbc1ee19cc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数|知识点-用频率分布直方图估计样本平均数、中位数与众数]]\n![[Mathmap/概念或公式/重点/重点-用频率分布直方图估计样本平均数、中位数与众数|重点-用频率分布直方图估计样本平均数、中位数与众数]]\n![[Mathmap/概念或公式/公式/公式-频率分布直方图估计平均数公式|公式-频率分布直方图估计平均数公式]]",
+			"mathmap_file": "Mathmap/知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数.md",
+			"x": 1510,
+			"y": 860,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "Ka98ef3043936c8"
+		},
+		{
+			"id": "8bc997c0fcb98192",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-总体方差、样本方差与标准差的应用|知识点-总体方差、样本方差与标准差的应用]]\n![[Mathmap/概念或公式/重点/重点-总体方差、样本方差与标准差的应用|重点-总体方差、样本方差与标准差的应用]]",
+			"mathmap_file": "Mathmap/知识点/知识点-总体方差、样本方差与标准差的应用.md",
+			"x": 1510,
+			"y": 1185,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ka616b3bf4b5ed2"
+		},
+		{
+			"id": "8c51a40f3347feab",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-第80百分位数实例与阶梯水价决策|知识点-第80百分位数实例与阶梯水价决策]]\n![[Mathmap/概念或公式/重点/重点-第80百分位数实例与阶梯水价决策|重点-第80百分位数实例与阶梯水价决策]]",
+			"mathmap_file": "Mathmap/知识点/知识点-第80百分位数实例与阶梯水价决策.md",
+			"x": 2090,
+			"y": 632,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K6fcb7945a1518c"
+		},
+		{
+			"id": "b6416ec1085b98bc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平均数与标准差共同反映数据分布范围|知识点-平均数与标准差共同反映数据分布范围]]\n![[Mathmap/概念或公式/重点/重点-平均数与标准差共同反映数据分布范围|重点-平均数与标准差共同反映数据分布范围]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平均数与标准差共同反映数据分布范围.md",
+			"x": 2090,
+			"y": 892,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K3079a0e0691b78"
+		},
+		{
+			"id": "c02e075143bbf008",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-第p百分位数的定义、计算步骤与四分位数|知识点-第p百分位数的定义、计算步骤与四分位数]]\n![[Mathmap/概念或公式/重点/重点-第p百分位数的定义、计算步骤与四分位数|重点-第p百分位数的定义、计算步骤与四分位数]]",
+			"mathmap_file": "Mathmap/知识点/知识点-第p百分位数的定义、计算步骤与四分位数.md",
+			"x": 2670,
+			"y": 762,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K8eaeb4bd669973"
+		}
+	],
+	"edges": [
+		{
+			"id": "b46d85485993cd48",
+			"fromNode": "463ae569cf0fb9b5",
+			"fromSide": "right",
+			"toNode": "d93df0c8d21f63af",
+			"toSide": "left"
+		},
+		{
+			"id": "8a8abe0c5b9048b3",
+			"fromNode": "463ae569cf0fb9b5",
+			"fromSide": "right",
+			"toNode": "e2a16219066b407b",
+			"toSide": "left"
+		},
+		{
+			"id": "31f75e9202e9b674",
+			"fromNode": "463ae569cf0fb9b5",
+			"fromSide": "right",
+			"toNode": "627edc6277cb1c20",
+			"toSide": "left"
+		},
+		{
+			"id": "6d411f0895f5f444",
+			"fromNode": "463ae569cf0fb9b5",
+			"fromSide": "right",
+			"toNode": "b5d3771feb0113c8",
+			"toSide": "left"
+		},
+		{
+			"id": "6aa4888c662d69da",
+			"fromNode": "463ae569cf0fb9b5",
+			"fromSide": "right",
+			"toNode": "2125ffd1287c29b6",
+			"toSide": "left"
+		},
+		{
+			"id": "c71a2ef256294ddd",
+			"fromNode": "463ae569cf0fb9b5",
+			"fromSide": "right",
+			"toNode": "b73fe18c89a7ebbf",
+			"toSide": "left"
+		},
+		{
+			"id": "a166807a9588f7f4",
+			"fromNode": "d93df0c8d21f63af",
+			"fromSide": "right",
+			"toNode": "9036ff53aa99af54",
+			"toSide": "left"
+		},
+		{
+			"id": "bf2b262f8e16d3ab",
+			"fromNode": "9036ff53aa99af54",
+			"fromSide": "right",
+			"toNode": "1f64357c33d35fe5",
+			"toSide": "left"
+		},
+		{
+			"id": "f2bc7186a6bdde73",
+			"fromNode": "9036ff53aa99af54",
+			"fromSide": "right",
+			"toNode": "00467524b0dd3f1a",
+			"toSide": "left"
+		},
+		{
+			"id": "3de88494703af905",
+			"fromNode": "1f64357c33d35fe5",
+			"fromSide": "right",
+			"toNode": "8c51a40f3347feab",
+			"toSide": "left"
+		},
+		{
+			"id": "f734f149879a286f",
+			"fromNode": "8c51a40f3347feab",
+			"fromSide": "right",
+			"toNode": "c02e075143bbf008",
+			"toSide": "left"
+		},
+		{
+			"id": "969391f29f99b647",
+			"fromNode": "9036ff53aa99af54",
+			"fromSide": "right",
+			"toNode": "ab22c1dbc1ee19cc",
+			"toSide": "left"
+		},
+		{
+			"id": "2be4321f3021d2fb",
+			"fromNode": "2125ffd1287c29b6",
+			"fromSide": "right",
+			"toNode": "82d83e6f17ed1950",
+			"toSide": "left"
+		},
+		{
+			"id": "9a16de3ce066a61e",
+			"fromNode": "b73fe18c89a7ebbf",
+			"fromSide": "right",
+			"toNode": "e85949311480f54d",
+			"toSide": "left"
+		},
+		{
+			"id": "deb2f26c2e355743",
+			"fromNode": "e85949311480f54d",
+			"fromSide": "right",
+			"toNode": "8bc997c0fcb98192",
+			"toSide": "left"
+		},
+		{
+			"id": "25a62e80c35c590b",
+			"fromNode": "8bc997c0fcb98192",
+			"fromSide": "right",
+			"toNode": "b6416ec1085b98bc",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:9.2 用样本估计总体",
+		"source_id": "rja-required-2"
+	}
+}

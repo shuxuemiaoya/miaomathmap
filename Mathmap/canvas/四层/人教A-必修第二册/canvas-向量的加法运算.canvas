@@ -1,0 +1,256 @@
+{
+	"nodes": [
+		{
+			"id": "cbf3786096e8878c",
+			"type": "text",
+			"text": "# 向量的加法运算",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "00f93117c3ec1304",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3a84bdda91c30fcd",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/向量的加法运算练习|向量的加法运算练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dbaf355f8ec849bd",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量的加法与三角形法则|知识点-向量的加法与三角形法则]]\n![[Mathmap/概念或公式/重点/重点-向量的加法与三角形法则|重点-向量的加法与三角形法则]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "561a6a5132ee2ef3",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-平面向量运算的引入|情境引入-平面向量运算的引入]]",
+			"x": -50,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "74a1404475b857f2",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-从位移与力的合成引出向量加法|情境引入-从位移与力的合成引出向量加法]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f6e7359f1194a25f",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-质点两次位移的合成表示|思考-质点两次位移的合成表示]]",
+			"x": -50,
+			"y": 330,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a829f92fa2d4ef9e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量加法的平行四边形法则|知识点-向量加法的平行四边形法则]]\n![[Mathmap/概念或公式/重点/重点-向量加法的平行四边形法则|重点-向量加法的平行四边形法则]]\n![[Mathmap/概念或公式/公式/公式-向量加法的平行四边形法则表达式|公式-向量加法的平行四边形法则表达式]]",
+			"x": 450,
+			"y": 450,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "59c0a05cdd8ac254",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-物体受两个外力的合力作图|思考-物体受两个外力的合力作图]]",
+			"x": -50,
+			"y": 552,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3184113aae83988c",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-平行四边形法则与三角形法则的一致性|思考-平行四边形法则与三角形法则的一致性]]",
+			"x": 1030,
+			"y": 552,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "77ba4a9a9a79b81a",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-零向量加法的规定|知识点-零向量加法的规定]]\n![[Mathmap/概念或公式/重点/重点-零向量加法的规定|重点-零向量加法的规定]]",
+			"x": 450,
+			"y": 775,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "9e5bbfd3e743ebc7",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000623|Q070000000623]]",
+			"x": 1030,
+			"y": 845,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "14c6a244f7e43243",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量加法的三角不等式|知识点-向量加法的三角不等式]]\n![[Mathmap/概念或公式/重点/重点-向量加法的三角不等式|重点-向量加法的三角不等式]]",
+			"x": 450,
+			"y": 1035,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "79140bcec6ee98d1",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-共线向量加法与向量和的模不等关系|探究-共线向量加法与向量和的模不等关系]]",
+			"x": -50,
+			"y": 1105,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "595607513c4a1899",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-向量加法的交换律与结合律|知识点-向量加法的交换律与结合律]]\n![[Mathmap/概念或公式/重点/重点-向量加法的交换律与结合律|重点-向量加法的交换律与结合律]]",
+			"x": 450,
+			"y": 1295,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "3d640963895605d1",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-向量加法是否满足交换律和结合律|探究-向量加法是否满足交换律和结合律]]",
+			"x": -50,
+			"y": 1365,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3e7615c1db4b0b84",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000624|Q070000000624]]",
+			"x": 1030,
+			"y": 1365,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "a8fdcf8cda4edf46",
+			"fromNode": "561a6a5132ee2ef3",
+			"fromSide": "right",
+			"toNode": "dbaf355f8ec849bd",
+			"toSide": "left"
+		},
+		{
+			"id": "6f2ba5567335ada0",
+			"fromNode": "74a1404475b857f2",
+			"fromSide": "right",
+			"toNode": "dbaf355f8ec849bd",
+			"toSide": "left"
+		},
+		{
+			"id": "920d7d1951ddc98e",
+			"fromNode": "f6e7359f1194a25f",
+			"fromSide": "right",
+			"toNode": "dbaf355f8ec849bd",
+			"toSide": "left"
+		},
+		{
+			"id": "e6b73d6b704ea5ac",
+			"fromNode": "59c0a05cdd8ac254",
+			"fromSide": "right",
+			"toNode": "a829f92fa2d4ef9e",
+			"toSide": "left"
+		},
+		{
+			"id": "be5c56027e97c663",
+			"fromNode": "a829f92fa2d4ef9e",
+			"fromSide": "right",
+			"toNode": "3184113aae83988c",
+			"toSide": "left"
+		},
+		{
+			"id": "8084b5f3efab74fb",
+			"fromNode": "77ba4a9a9a79b81a",
+			"fromSide": "right",
+			"toNode": "9e5bbfd3e743ebc7",
+			"toSide": "left"
+		},
+		{
+			"id": "d9a68b5c8eebdcb9",
+			"fromNode": "79140bcec6ee98d1",
+			"fromSide": "right",
+			"toNode": "14c6a244f7e43243",
+			"toSide": "left"
+		},
+		{
+			"id": "de32b9f8d6694fd5",
+			"fromNode": "3d640963895605d1",
+			"fromSide": "right",
+			"toNode": "595607513c4a1899",
+			"toSide": "left"
+		},
+		{
+			"id": "8e5773d5bf64d2c2",
+			"fromNode": "595607513c4a1899",
+			"fromSide": "right",
+			"toNode": "3e7615c1db4b0b84",
+			"toSide": "left"
+		},
+		{
+			"id": "46357497a9eb8203",
+			"fromNode": "dbaf355f8ec849bd",
+			"fromSide": "bottom",
+			"toNode": "a829f92fa2d4ef9e",
+			"toSide": "top"
+		},
+		{
+			"id": "a82bd981848bcbee",
+			"fromNode": "a829f92fa2d4ef9e",
+			"fromSide": "bottom",
+			"toNode": "77ba4a9a9a79b81a",
+			"toSide": "top"
+		},
+		{
+			"id": "61616d3dc5fcdda4",
+			"fromNode": "dbaf355f8ec849bd",
+			"fromSide": "bottom",
+			"toNode": "14c6a244f7e43243",
+			"toSide": "top"
+		},
+		{
+			"id": "85afc11b410f4772",
+			"fromNode": "a829f92fa2d4ef9e",
+			"fromSide": "bottom",
+			"toNode": "595607513c4a1899",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-6.2.1",
+		"source_id": "rja-required-2"
+	}
+}

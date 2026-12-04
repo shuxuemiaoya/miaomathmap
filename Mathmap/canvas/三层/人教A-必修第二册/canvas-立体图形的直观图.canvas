@@ -1,0 +1,127 @@
+{
+	"nodes": [
+		{
+			"id": "de6db3267087e9b5",
+			"type": "text",
+			"text": "# 8.2 立体图形的直观图\n[课时详图：水平放置的平面图形的直观图](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%B0%B4%E5%B9%B3%E6%94%BE%E7%BD%AE%E7%9A%84%E5%B9%B3%E9%9D%A2%E5%9B%BE%E5%BD%A2%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE.canvas)\n[课时详图：空间几何体的直观图](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%87%A0%E4%BD%95%E4%BD%93%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4cd4d4a15ab7a94a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c3454f7ea931c18d",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/习题8.2|习题8.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "f747b4bf846f5d5a",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 282,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "45e0bac9993014fc",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法|知识点-水平放置的平面图形的斜二测画法]]\n![[Mathmap/概念或公式/重点/重点-水平放置的平面图形的斜二测画法|重点-水平放置的平面图形的斜二测画法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法.md",
+			"x": 350,
+			"y": 242,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kaedede805d69f4"
+		},
+		{
+			"id": "cfe56adf32a7d66c",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-水平放置的圆的直观图画法|知识点-水平放置的圆的直观图画法]]\n![[Mathmap/概念或公式/重点/重点-水平放置的圆的直观图画法|重点-水平放置的圆的直观图画法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-水平放置的圆的直观图画法.md",
+			"x": 930,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K094576cafcc032"
+		},
+		{
+			"id": "4dbe5fddeacf3031",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间几何体的斜二测画法|知识点-空间几何体的斜二测画法]]\n![[Mathmap/概念或公式/重点/重点-空间几何体的斜二测画法|重点-空间几何体的斜二测画法]]\n![[Mathmap/概念或公式/公式/公式-空间几何体斜二测画法 z 轴变换规则|公式-空间几何体斜二测画法 z 轴变换规则]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间几何体的斜二测画法.md",
+			"x": 930,
+			"y": 340,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "K09ad2027999b8c"
+		},
+		{
+			"id": "3fea99d8e1f92651",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-圆锥与球的直观图画法|知识点-圆锥与球的直观图画法]]\n![[Mathmap/概念或公式/重点/重点-圆锥与球的直观图画法|重点-圆锥与球的直观图画法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-圆锥与球的直观图画法.md",
+			"x": 1510,
+			"y": 242,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K62429819b1cad7"
+		}
+	],
+	"edges": [
+		{
+			"id": "e65838470f550798",
+			"fromNode": "f747b4bf846f5d5a",
+			"fromSide": "right",
+			"toNode": "45e0bac9993014fc",
+			"toSide": "left"
+		},
+		{
+			"id": "1be3c6a90902cdf8",
+			"fromNode": "45e0bac9993014fc",
+			"fromSide": "right",
+			"toNode": "cfe56adf32a7d66c",
+			"toSide": "left"
+		},
+		{
+			"id": "b855cdd5b9550333",
+			"fromNode": "45e0bac9993014fc",
+			"fromSide": "right",
+			"toNode": "4dbe5fddeacf3031",
+			"toSide": "left"
+		},
+		{
+			"id": "161ed797a5b78237",
+			"fromNode": "cfe56adf32a7d66c",
+			"fromSide": "right",
+			"toNode": "3fea99d8e1f92651",
+			"toSide": "left"
+		},
+		{
+			"id": "8d7271f3920e7287",
+			"fromNode": "4dbe5fddeacf3031",
+			"fromSide": "right",
+			"toNode": "3fea99d8e1f92651",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:8.2 立体图形的直观图",
+		"source_id": "rja-required-2"
+	}
+}

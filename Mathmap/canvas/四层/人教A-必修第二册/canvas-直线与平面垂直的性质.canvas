@@ -1,0 +1,192 @@
+{
+	"nodes": [
+		{
+			"id": "fd920646a5b37e9f",
+			"type": "text",
+			"text": "# 直线与平面垂直的性质",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4e09c3453cf62d15",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0445da75b56cb9fc",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/直线与平面垂直的性质练习|直线与平面垂直的性质练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b51362b363366e1f",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面垂直的性质定理|知识点-直线与平面垂直的性质定理]]\n![[Mathmap/概念或公式/重点/重点-直线与平面垂直的性质定理|重点-直线与平面垂直的性质定理]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "927f87da6730ad82",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-探究直线与平面垂直的性质|情境引入-探究直线与平面垂直的性质]]",
+			"x": -50,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8aac3142ab9480ba",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/观察-垂直于同一平面的两条直线的位置关系|观察-垂直于同一平面的两条直线的位置关系]]",
+			"x": -50,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "423de34193291a71",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-线面垂直条件下的更多推论探究|思考-线面垂直条件下的更多推论探究]]",
+			"x": 1030,
+			"y": 90,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "102ac966092eb943",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000992|Q070000000992]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6db349b6319f86ac",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-线面垂直性质定理证明中的反证法思想|小提示-线面垂直性质定理证明中的反证法思想]]",
+			"x": 1030,
+			"y": 330,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6b009b3833516e51",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线到平面的距离与平行平面间的距离|知识点-直线到平面的距离与平行平面间的距离]]\n![[Mathmap/概念或公式/重点/重点-直线到平面的距离与平行平面间的距离|重点-直线到平面的距离与平行平面间的距离]]\n![[Mathmap/概念或公式/公式/公式-棱台的体积公式|公式-棱台的体积公式]]",
+			"x": 450,
+			"y": 450,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "43c1cfc553e80c3b",
+			"type": "text",
+			"text": "[[Mathmap/习题/Q070000000993|Q070000000993]]",
+			"x": 1030,
+			"y": 492,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "16e89002820f1565",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-证明棱台上下底面相似的提示|小提示-证明棱台上下底面相似的提示]]",
+			"x": 1530,
+			"y": 492,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a36079807db19eee",
+			"type": "text",
+			"text": "[[Mathmap/小提示/小提示-棱柱和棱台的高与平行平面间的距离|小提示-棱柱和棱台的高与平行平面间的距离]]",
+			"x": 1030,
+			"y": 612,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "2805c6f04ebedaa2",
+			"fromNode": "927f87da6730ad82",
+			"fromSide": "right",
+			"toNode": "b51362b363366e1f",
+			"toSide": "left"
+		},
+		{
+			"id": "3211733cdc2b9d5b",
+			"fromNode": "8aac3142ab9480ba",
+			"fromSide": "right",
+			"toNode": "b51362b363366e1f",
+			"toSide": "left"
+		},
+		{
+			"id": "a71e207965cf4008",
+			"fromNode": "b51362b363366e1f",
+			"fromSide": "right",
+			"toNode": "423de34193291a71",
+			"toSide": "left"
+		},
+		{
+			"id": "382c22e61dbbcf3d",
+			"fromNode": "b51362b363366e1f",
+			"fromSide": "right",
+			"toNode": "102ac966092eb943",
+			"toSide": "left"
+		},
+		{
+			"id": "b32701c2ec54283d",
+			"fromNode": "b51362b363366e1f",
+			"fromSide": "right",
+			"toNode": "6db349b6319f86ac",
+			"toSide": "left"
+		},
+		{
+			"id": "b420202b4095ac22",
+			"fromNode": "6b009b3833516e51",
+			"fromSide": "right",
+			"toNode": "43c1cfc553e80c3b",
+			"toSide": "left"
+		},
+		{
+			"id": "b603a7d67c4e5e14",
+			"fromNode": "43c1cfc553e80c3b",
+			"fromSide": "right",
+			"toNode": "16e89002820f1565",
+			"toSide": "left"
+		},
+		{
+			"id": "2efbb4d5381493a0",
+			"fromNode": "6b009b3833516e51",
+			"fromSide": "right",
+			"toNode": "a36079807db19eee",
+			"toSide": "left"
+		},
+		{
+			"id": "45bab7d86a15e127",
+			"fromNode": "b51362b363366e1f",
+			"fromSide": "bottom",
+			"toNode": "6b009b3833516e51",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "lesson-8.6.2-2",
+		"source_id": "rja-required-2"
+	}
+}

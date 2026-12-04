@@ -1,0 +1,174 @@
+{
+	"nodes": [
+		{
+			"id": "2daed5295a039a34",
+			"type": "text",
+			"text": "# 8.5 空间直线、平面的平行\n[课时详图：8.5.1 直线与直线平行](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E7%9B%B4%E7%BA%BF%E5%B9%B3%E8%A1%8C.canvas)\n[课时详图：8.5.2 直线与平面平行](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%B9%B3%E8%A1%8C.canvas)\n[课时详图：8.5.3 平面与平面平行](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%B9%B3%E8%A1%8C.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 152
+		},
+		{
+			"id": "dac598ea4c985d6f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "11576a7458c683d6",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/习题8.5|习题8.5]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "6fb346c7e11f3322",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E5%B9%B3%E9%9D%A2%E5%87%A0%E4%BD%95%E7%A0%94%E7%A9%B6%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C%E5%85%B3%E7%B3%BB.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "a696d40b4e429592",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-基本事实4与平行线的传递性|知识点-基本事实4与平行线的传递性]]\n![[Mathmap/概念或公式/重点/重点-基本事实4与平行线的传递性|重点-基本事实4与平行线的传递性]]",
+			"mathmap_file": "Mathmap/知识点/知识点-基本事实4与平行线的传递性.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K4d526bfe572469"
+		},
+		{
+			"id": "daf4ec7418755cee",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间平行关系的相互转化|知识点-空间平行关系的相互转化]]\n![[Mathmap/概念或公式/重点/重点-空间平行关系的相互转化|重点-空间平行关系的相互转化]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间平行关系的相互转化.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K2003f86fd1e4ab"
+		},
+		{
+			"id": "2fa98c72ff57bb3b",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-空间等角定理及其证明|知识点-空间等角定理及其证明]]\n![[Mathmap/概念或公式/重点/重点-空间等角定理及其证明|重点-空间等角定理及其证明]]",
+			"mathmap_file": "Mathmap/知识点/知识点-空间等角定理及其证明.md",
+			"x": 930,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Ka16604fab55ed7"
+		},
+		{
+			"id": "4f1f8f3ba3dc46b0",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面平行的判定定理|知识点-直线与平面平行的判定定理]]\n![[Mathmap/概念或公式/重点/重点-直线与平面平行的判定定理|重点-直线与平面平行的判定定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面平行的判定定理.md",
+			"x": 930,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K27b156d72697fa"
+		},
+		{
+			"id": "a69849759c3eb44e",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-直线与平面平行的性质定理|知识点-直线与平面平行的性质定理]]\n![[Mathmap/概念或公式/重点/重点-直线与平面平行的性质定理|重点-直线与平面平行的性质定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-直线与平面平行的性质定理.md",
+			"x": 1510,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K9da18919c184a6"
+		},
+		{
+			"id": "ece986795a094fa8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面平行的判定定理|知识点-平面与平面平行的判定定理]]\n![[Mathmap/概念或公式/重点/重点-平面与平面平行的判定定理|重点-平面与平面平行的判定定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面与平面平行的判定定理.md",
+			"x": 1510,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "Kfa3414bd51a889"
+		},
+		{
+			"id": "11ef0c115b1d44d8",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-平面与平面平行的性质定理|知识点-平面与平面平行的性质定理]]\n![[Mathmap/概念或公式/重点/重点-平面与平面平行的性质定理|重点-平面与平面平行的性质定理]]",
+			"mathmap_file": "Mathmap/知识点/知识点-平面与平面平行的性质定理.md",
+			"x": 2090,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K46f01cf2faca20"
+		}
+	],
+	"edges": [
+		{
+			"id": "b8e582c338387cfe",
+			"fromNode": "6fb346c7e11f3322",
+			"fromSide": "right",
+			"toNode": "a696d40b4e429592",
+			"toSide": "left"
+		},
+		{
+			"id": "5743279e6e08186e",
+			"fromNode": "6fb346c7e11f3322",
+			"fromSide": "right",
+			"toNode": "daf4ec7418755cee",
+			"toSide": "left"
+		},
+		{
+			"id": "a35c6bfdd7f1566a",
+			"fromNode": "a696d40b4e429592",
+			"fromSide": "right",
+			"toNode": "2fa98c72ff57bb3b",
+			"toSide": "left"
+		},
+		{
+			"id": "ac9cd38fb146c8d5",
+			"fromNode": "a696d40b4e429592",
+			"fromSide": "right",
+			"toNode": "4f1f8f3ba3dc46b0",
+			"toSide": "left"
+		},
+		{
+			"id": "ae22c7cbb67a8e06",
+			"fromNode": "4f1f8f3ba3dc46b0",
+			"fromSide": "right",
+			"toNode": "a69849759c3eb44e",
+			"toSide": "left"
+		},
+		{
+			"id": "47a1c625b33cdae1",
+			"fromNode": "4f1f8f3ba3dc46b0",
+			"fromSide": "right",
+			"toNode": "ece986795a094fa8",
+			"toSide": "left"
+		},
+		{
+			"id": "a1dd2226b97fd79e",
+			"fromNode": "ece986795a094fa8",
+			"fromSide": "right",
+			"toNode": "11ef0c115b1d44d8",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:8.5 空间直线、平面的平行",
+		"source_id": "rja-required-2"
+	}
+}
