@@ -8,7 +8,7 @@ learning_objective: "理解转速 ω 变化引起到达同一点时间按 1/ω �
 约定与规定: ["[[Mathmap/约定与规定/约定-函数 y=Asin(ωx+φ) 中参数 A 与 ω 的正值约定.md]]"]
 小提示: ["[[Mathmap/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
 被引用: ["[[Mathmap/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]", "[[Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md]]", "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]", "[[Mathmap/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md]]", "[[Mathmap/问题袋/思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路.md]]", "[[Mathmap/问题袋/探究-参数 ω 对函数 y=sin(ωx+φ) 图象影响的实验探究.md]]", "[[Mathmap/约定与规定/约定-函数 y=Asin(ωx+φ) 中参数 A 与 ω 的正值约定.md]]", "[[Mathmap/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
-被画布引用: ["[[Mathmap/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]", "[[Mathmap/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 取 $\omega = 2$ 时，得到函数 $y = \sin \left(2x + \frac{\pi}{6}\right)$ 的图象.

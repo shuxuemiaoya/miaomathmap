@@ -1,0 +1,6660 @@
+{
+  "nodes": [
+    {
+      "id": "a422e3b4305fa462",
+      "type": "text",
+      "text": "# MiaoMathmap · 全库知识图谱融合总图\n覆盖 **2** 套教材体系 · **7** 大学科主题域 · **353** 个独立知识点（全量整合自 `知识串联/` 并参考 177 张单源 Canvas）\n单源全书入口：[人教A-必修第一册](%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas) · [人教A-必修第二册](%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+      "x": 0,
+      "y": -290,
+      "width": 1060,
+      "height": 175
+    },
+    {
+      "id": "93eb33e3a521ddb2",
+      "type": "text",
+      "text": "**图谱阅读指南**\n- 自左向右按数学学科逻辑划分为 7 大跨教材主题域（打破单册边界）\n- 灰色有向边：参考单源 L2–L4 Canvas 提取的域内知识点推导与教学关系\n- 绿色带标签边：经审定的跨章 / 跨册核心先修与方法依赖\n- 卡片采用轻量纯链接（无嵌套重点），点击即可直达 `Mathmap/知识点/` 正文",
+      "x": 1120,
+      "y": -290,
+      "width": 700,
+      "height": 175
+    },
+    {
+      "id": "86abe1243df94666",
+      "type": "text",
+      "text": "## 1. 预备知识 · 集合与常用逻辑用语（31）\n高中数学的通用集合语言、充分必要条件与量词逻辑基础\n参考章图：[集合与常用逻辑用语](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+      "x": 0,
+      "y": 0,
+      "width": 924,
+      "height": 128,
+      "color": "5"
+    },
+    {
+      "id": "0a85aba020b83d9b",
+      "type": "text",
+      "text": "### 1.1 集合的概念",
+      "x": 0,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "80f9eeaea20746ac",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-元素与集合的含义及元素特征|集合的含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-元素与集合的含义及元素特征.md",
+      "x": 0,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K95e5805cae7708"
+    },
+    {
+      "id": "24108bb85199a43e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-元素与集合的属于关系|元素与集合的属于关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-元素与集合的属于关系.md",
+      "x": 0,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf6067c4c65f7e8"
+    },
+    {
+      "id": "95c45e2496615d3e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-常用数集及其记法|常用数集及其记法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-常用数集及其记法.md",
+      "x": 0,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K045cea16a58229"
+    },
+    {
+      "id": "45984f931977805e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-集合的列举法表示|列举法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-集合的列举法表示.md",
+      "x": 0,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0633e7d65cc4ae"
+    },
+    {
+      "id": "5f04a74d57ab3ebc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-集合的描述法表示|描述法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-集合的描述法表示.md",
+      "x": 0,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K901ceac1b7ccf0"
+    },
+    {
+      "id": "9ca00bf1ab1a1ecb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有理数集的描述法表达式|有理数集的描述法表达式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有理数集的描述法表达式.md",
+      "x": 0,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K42035d42643a66"
+    },
+    {
+      "id": "96224bd6cb724b8b",
+      "type": "text",
+      "text": "### 1.2 集合间的基本关系",
+      "x": 0,
+      "y": 742,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "fc02026bab3d1f59",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-子集|包含]]",
+      "mathmap_file": "Mathmap/知识点/知识点-子集.md",
+      "x": 0,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1af61ded4ee0f9"
+    },
+    {
+      "id": "764a3b6fabd4081d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-Venn图|Venn图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-Venn图.md",
+      "x": 0,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7d71db241276b5"
+    },
+    {
+      "id": "f9ebc2b23c4a9b42",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-集合相等及其双向包含判定|相等]]",
+      "mathmap_file": "Mathmap/知识点/知识点-集合相等及其双向包含判定.md",
+      "x": 0,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke9a7dc13985d05"
+    },
+    {
+      "id": "379d4d1ba319192e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-真子集|真子集]]",
+      "mathmap_file": "Mathmap/知识点/知识点-真子集.md",
+      "x": 0,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K96f75f9170a006"
+    },
+    {
+      "id": "b3ae5df79585560f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空集及其规定|空集及其规定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空集及其规定.md",
+      "x": 0,
+      "y": 1152,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5c7bfaa0b78749"
+    },
+    {
+      "id": "b4948e339e96c829",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-集合包含关系的性质|集合包含关系的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-集合包含关系的性质.md",
+      "x": 0,
+      "y": 1236,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd13905949eb23d"
+    },
+    {
+      "id": "dbb78ee2aa99a03d",
+      "type": "text",
+      "text": "### 1.3 集合的基本运算",
+      "x": 330,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "10a5b2fa5b8ef44e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-全集的概念与研究范围|全集的概念与研究范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-全集的概念与研究范围.md",
+      "x": 330,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0b57ac2cea9d3e"
+    },
+    {
+      "id": "9082d4204912bdec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-补集的概念与表示|补集]]",
+      "mathmap_file": "Mathmap/知识点/知识点-补集的概念与表示.md",
+      "x": 330,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6fb60c5c28ffb5"
+    },
+    {
+      "id": "47d530a52a9ae9dc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-并集的概念与基本运算性质|并集]]",
+      "mathmap_file": "Mathmap/知识点/知识点-并集的概念与基本运算性质.md",
+      "x": 330,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K121b61a6d8689b"
+    },
+    {
+      "id": "45e359ab926544b0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-交集的概念与基本运算性质|交集]]",
+      "mathmap_file": "Mathmap/知识点/知识点-交集的概念与基本运算性质.md",
+      "x": 330,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K48fb147bce6c81"
+    },
+    {
+      "id": "db977393b154a625",
+      "type": "text",
+      "text": "### 1.4 充分条件与必要条件",
+      "x": 330,
+      "y": 574,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "034d22c61561c03e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-充分条件与必要条件的定义|充分条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-充分条件与必要条件的定义.md",
+      "x": 330,
+      "y": 648,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd8c46d81870962"
+    },
+    {
+      "id": "628fb005e1d8cd6d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-充分条件的不唯一性与判定定理|判定定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-充分条件的不唯一性与判定定理.md",
+      "x": 330,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1fe7f3cf756059"
+    },
+    {
+      "id": "616c2d07e0275f99",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-必要条件的不唯一性与性质定理|性质定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-必要条件的不唯一性与性质定理.md",
+      "x": 330,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc578cdf75428cc"
+    },
+    {
+      "id": "27df1d867ad496ae",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-逆命题与充要条件的定义|充要条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-逆命题与充要条件的定义.md",
+      "x": 330,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf0f8760ce6003e"
+    },
+    {
+      "id": "990673fec19c4d65",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-充要条件与概念的等价定义|数学定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-充要条件与概念的等价定义.md",
+      "x": 330,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K76c24b770015e2"
+    },
+    {
+      "id": "82fdc342b2d32b6b",
+      "type": "text",
+      "text": "### 1.5 全称量词与存在量词",
+      "x": 660,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "9c604811e87550e4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-量词的概念与作用|量词的概念与作用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-量词的概念与作用.md",
+      "x": 660,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4c50894dcfcfe1"
+    },
+    {
+      "id": "b8a8af60516fa958",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-全称量词与全称量词命题|全称量词]]",
+      "mathmap_file": "Mathmap/知识点/知识点-全称量词与全称量词命题.md",
+      "x": 660,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kaae1a6acf89946"
+    },
+    {
+      "id": "03c881bb6d8fb57e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-存在量词与存在量词命题|存在量词]]",
+      "mathmap_file": "Mathmap/知识点/知识点-存在量词与存在量词命题.md",
+      "x": 660,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1b83ed03e7bec5"
+    },
+    {
+      "id": "ff58cc0858c1e873",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-命题的否定及其真假关系|命题的否定及其真假关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-命题的否定及其真假关系.md",
+      "x": 660,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K62deb4f11088e6"
+    },
+    {
+      "id": "e8511c30322b2dc3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-全称量词命题的否定|全称量词命题的否定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-全称量词命题的否定.md",
+      "x": 660,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K65521e7db5780d"
+    },
+    {
+      "id": "36a6ca8e88f433e1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-存在量词命题的否定|存在量词命题的否定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-存在量词命题的否定.md",
+      "x": 660,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka81b0b84638046"
+    },
+    {
+      "id": "af4ccd98cdc0be7a",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 660,
+      "y": 742,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "e419e5f49f1e5855",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-集合与常用逻辑用语知识结构与研究路径|集合与常用逻辑用语知识结构与研究路径]]",
+      "mathmap_file": "Mathmap/知识点/知识点-集合与常用逻辑用语知识结构与研究路径.md",
+      "x": 660,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc7f4b736adc8af"
+    },
+    {
+      "id": "f85add2b2473093e",
+      "type": "text",
+      "text": "### 阅读与思考 几何命题与充分条件、必要条件（学习单元）",
+      "x": 660,
+      "y": 900,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "efea773bce75a002",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-几何图形的定义、判定定理与充分条件|几何图形的定义、判定定理与充分条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-几何图形的定义、判定定理与充分条件.md",
+      "x": 660,
+      "y": 974,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc8e4d3d12148da"
+    },
+    {
+      "id": "e97ea57ca3b08e83",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-几何图形的性质定理、必要条件与等价定义|几何图形的性质定理、必要条件与等价定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-几何图形的性质定理、必要条件与等价定义.md",
+      "x": 660,
+      "y": 1058,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd4f9497fc5c60a"
+    },
+    {
+      "id": "8bfe71b50397550e",
+      "type": "text",
+      "text": "### 阅读与思考 集合中元素的个数（学习单元）",
+      "x": 660,
+      "y": 1142,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "ab45d98aba325875",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有限集的基数与并集元素个数公式|有限集的基数与并集元素个数公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有限集的基数与并集元素个数公式.md",
+      "x": 660,
+      "y": 1216,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K99cdb2dcd80320"
+    },
+    {
+      "id": "8fd69a31d53546a9",
+      "type": "text",
+      "text": "## 2. 预备知识 · 等式、不等式与三个二次（14）\n作差比较、基本不等式、二次函数零点与一元二次不等式工具\n参考章图：[一元二次函数、方程和不等式](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E3%80%81%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F.canvas)",
+      "x": 1124,
+      "y": 0,
+      "width": 594,
+      "height": 128,
+      "color": "3"
+    },
+    {
+      "id": "0cf44fa0ee2f6b13",
+      "type": "text",
+      "text": "### 2.1 等式性质与不等式性质",
+      "x": 1124,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "0d5e50b8360befd4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用不等式表示不等关系|用不等式表示不等关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用不等式表示不等关系.md",
+      "x": 1124,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6288e9f10fe3f3"
+    },
+    {
+      "id": "ed0e0f44335184d5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两个实数大小关系的基本事实与作差比较法|实数大小比较]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两个实数大小关系的基本事实与作差比较法.md",
+      "x": 1124,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kfa62a7c5c7e683"
+    },
+    {
+      "id": "15224cf7de20ee05",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-重要不等式的几何直观与代数证明|重要不等式的几何直观与代数证明]]",
+      "mathmap_file": "Mathmap/知识点/知识点-重要不等式的几何直观与代数证明.md",
+      "x": 1124,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5f1e9198e5d2c7"
+    },
+    {
+      "id": "4f592d566722c544",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等式的基本性质|等式的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等式的基本性质.md",
+      "x": 1124,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K886c923efee11f"
+    },
+    {
+      "id": "592e81ac87b03f44",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-不等式的基本性质|不等式的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-不等式的基本性质.md",
+      "x": 1124,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka727d4063e9936"
+    },
+    {
+      "id": "118b11473550a69a",
+      "type": "text",
+      "text": "### 2.2 基本不等式",
+      "x": 1124,
+      "y": 658,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "cdaedf676228951c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数|基本不等式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-基本不等式与算术平均数、几何平均数.md",
+      "x": 1124,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K92b62899a70031"
+    },
+    {
+      "id": "c6b9dd7351971f2a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用分析法推导基本不等式|用分析法推导基本不等式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用分析法推导基本不等式.md",
+      "x": 1124,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9d3628653276d7"
+    },
+    {
+      "id": "c1ff2bd17260322c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-基本不等式的几何解释|几何解释]]",
+      "mathmap_file": "Mathmap/知识点/知识点-基本不等式的几何解释.md",
+      "x": 1124,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf23d7bf763e5f8"
+    },
+    {
+      "id": "896b29e21c898de1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用基本不等式解决实际最值问题|最值应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用基本不等式解决实际最值问题.md",
+      "x": 1124,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1cad5332ea922d"
+    },
+    {
+      "id": "0e58352f0f975c6f",
+      "type": "text",
+      "text": "### 2.3 二次函数与一元二次方程、不等式",
+      "x": 1124,
+      "y": 1068,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "fe345839b429ae99",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元二次不等式的概念与一般形式|一元二次不等式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元二次不等式的概念与一般形式.md",
+      "x": 1124,
+      "y": 1142,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd975b8b9d167ba"
+    },
+    {
+      "id": "3ad12867d809f33a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二次函数的零点与三个二次的对应关系|三个二次关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二次函数的零点与三个二次的对应关系.md",
+      "x": 1124,
+      "y": 1226,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0db9371faf8b16"
+    },
+    {
+      "id": "3a153cb399f15553",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元二次不等式的求解步骤与框图|求解步骤]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元二次不等式的求解步骤与框图.md",
+      "x": 1124,
+      "y": 1310,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1ba2f6e1ca5f04"
+    },
+    {
+      "id": "4a15e9fe804a2711",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元二次不等式实际建模与定价问题回解|实际应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元二次不等式实际建模与定价问题回解.md",
+      "x": 1124,
+      "y": 1394,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka2143bf822de22"
+    },
+    {
+      "id": "de86e5a9d937a099",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 1454,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "5270a76ca06fb345",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元二次函数、方程和不等式知识结构与思想方法|一元二次函数、方程和不等式知识结构与思想方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元二次函数、方程和不等式知识结构与思想方法.md",
+      "x": 1454,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kbe3be26ec36718"
+    },
+    {
+      "id": "ad31d9b3cf731235",
+      "type": "text",
+      "text": "## 3. 函数体系 · 概念性质、指对幂与函数建模（58）\n函数一般概念与单调奇偶性 → 幂指对基本初等函数 → 零点二分法与函数建模\n参考章图：[函数的概念与性质](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas) · [指数函数与对数函数](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas) · [数学建模 建立函数模型解决实际问题](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+      "x": 1918,
+      "y": 0,
+      "width": 1914,
+      "height": 128,
+      "color": "4"
+    },
+    {
+      "id": "28a5bc433412c608",
+      "type": "text",
+      "text": "### 数学建模 建立函数模型解决实际问题",
+      "x": 1918,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "90c0b2cb4282608f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数学建模活动的选题、实施要求与研究报告规范|数学建模活动]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数学建模活动的选题、实施要求与研究报告规范.md",
+      "x": 1918,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd5e26f0d916667"
+    },
+    {
+      "id": "66fa620753a5358e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-茶水冷却数据的收集与函数类型选择|茶水冷却数据]]",
+      "mathmap_file": "Mathmap/知识点/知识点-茶水冷却数据的收集与函数类型选择.md",
+      "x": 1918,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc5b989857ea0ad"
+    },
+    {
+      "id": "26d66f6550ebafea",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-茶水冷却函数模型的建立、检验与求解|茶水冷却函数模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-茶水冷却函数模型的建立、检验与求解.md",
+      "x": 1918,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd2d02aa68d2ef6"
+    },
+    {
+      "id": "b0dcc08ea338b280",
+      "type": "text",
+      "text": "### 3.1 函数的概念及其表示",
+      "x": 1918,
+      "y": 490,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "77f533388792ad58",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用集合语言刻画具体问题中的函数关系|用集合语言刻画具体问题中的函数关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用集合语言刻画具体问题中的函数关系.md",
+      "x": 1918,
+      "y": 564,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc7d9ca02397028"
+    },
+    {
+      "id": "285d7608ac67a628",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的概念、定义域与值域|函数概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的概念、定义域与值域.md",
+      "x": 1918,
+      "y": 648,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc0121f42dcd4b4"
+    },
+    {
+      "id": "23d0f9c39730c955",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的三种表示法|表示法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的三种表示法.md",
+      "x": 1918,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K60e9a4965ea335"
+    },
+    {
+      "id": "acdc6c4f46d9fc21",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分段函数|分段函数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分段函数.md",
+      "x": 1918,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K452660a1cd6ce9"
+    },
+    {
+      "id": "890a22036d7ef006",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-区间的概念与数轴表示|区间的概念与数轴表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-区间的概念与数轴表示.md",
+      "x": 1918,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K447bb92dc5313d"
+    },
+    {
+      "id": "c3ea88fe6ae2b671",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的构成要素与同一函数|同一函数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的构成要素与同一函数.md",
+      "x": 1918,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K458e7bbb6860fa"
+    },
+    {
+      "id": "6ac143d412a372de",
+      "type": "text",
+      "text": "### 3.2 函数的基本性质",
+      "x": 2248,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "505c7b9c24086e78",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二次函数单调性的图象直观与符号刻画|二次函数单调性的图象直观与符号刻画]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二次函数单调性的图象直观与符号刻画.md",
+      "x": 2248,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kcbc63fe49b52ea"
+    },
+    {
+      "id": "3c991fd026d8fb3c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数单调性与单调区间的定义|单调性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数单调性与单调区间的定义.md",
+      "x": 2248,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka4d9d8bdc66345"
+    },
+    {
+      "id": "65f590aa556e94b8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-偶函数的概念|偶函数的概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-偶函数的概念.md",
+      "x": 2248,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K25eef0e7c68a21"
+    },
+    {
+      "id": "25e77bf651a7aaf4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提|奇偶性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-奇函数的概念与奇偶性判断前提.md",
+      "x": 2248,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7403fbaf67bb39"
+    },
+    {
+      "id": "33bac57a82472b4b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的最大值与最小值|最大(小)值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的最大值与最小值.md",
+      "x": 2248,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd75b5121390b52"
+    },
+    {
+      "id": "85a4b26398a2e34c",
+      "type": "text",
+      "text": "### 3.3 幂函数",
+      "x": 2248,
+      "y": 658,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "11ce5e48022cceab",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-幂函数的概念|幂函数概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-幂函数的概念.md",
+      "x": 2248,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9b8eab317df7f1"
+    },
+    {
+      "id": "71cc3e58c7bd1b54",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-五个典型幂函数的图象与性质|图象与性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-五个典型幂函数的图象与性质.md",
+      "x": 2248,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K17b3590f9eee62"
+    },
+    {
+      "id": "9be6d619c2caa027",
+      "type": "text",
+      "text": "### 信息技术应用 用计算机绘制函数图象（学习单元）",
+      "x": 2248,
+      "y": 900,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "78c48d6efff6b3dc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用计算机软件绘制函数图象|用计算机软件绘制函数图象]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用计算机软件绘制函数图象.md",
+      "x": 2248,
+      "y": 974,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0a4d95ecac05f7"
+    },
+    {
+      "id": "54c01fbe18458239",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 2248,
+      "y": 1058,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "bbf0f7b84fc9fc9c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的概念与性质本章回顾|函数的概念与性质本章回顾]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的概念与性质本章回顾.md",
+      "x": 2248,
+      "y": 1132,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke6881de3976c6d"
+    },
+    {
+      "id": "7c8495ce3747cbdd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数函数与对数函数全章小结|指数函数与对数函数全章小结]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数函数与对数函数全章小结.md",
+      "x": 2248,
+      "y": 1216,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K963a6af13b42b6"
+    },
+    {
+      "id": "d54aa00b483d39ef",
+      "type": "text",
+      "text": "### 探究与发现 探究函数y=x+1-x的图象与性质（学习单元）",
+      "x": 2248,
+      "y": 1300,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "c32fa0c94d68334b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对勾函数的图象与性质|对勾函数的图象与性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对勾函数的图象与性质.md",
+      "x": 2248,
+      "y": 1374,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kffa7da670be8fb"
+    },
+    {
+      "id": "72efcd86dfe20df5",
+      "type": "text",
+      "text": "### 文献阅读与数学写作 函数的形成与发展（学习单元）",
+      "x": 2578,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "92672fc66b97adb3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的形成与发展文献阅读指导|函数的形成与发展文献阅读指导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的形成与发展文献阅读指导.md",
+      "x": 2578,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6c233c0ae9b461"
+    },
+    {
+      "id": "a2913f2e85a15069",
+      "type": "text",
+      "text": "### 阅读与思考 函数概念的发展历程（学习单元）",
+      "x": 2578,
+      "y": 322,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "21a8519aa042d9be",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数概念的发展历程|函数概念的发展历程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数概念的发展历程.md",
+      "x": 2578,
+      "y": 396,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kba66092d8e082f"
+    },
+    {
+      "id": "f67a8187df68a27f",
+      "type": "text",
+      "text": "### 4.1 指数",
+      "x": 2578,
+      "y": 480,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "dbbd5da7c7e702f7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-n次方根与根式的概念|n次方根]]",
+      "mathmap_file": "Mathmap/知识点/知识点-n次方根与根式的概念.md",
+      "x": 2578,
+      "y": 554,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kad5162c876a3d3"
+    },
+    {
+      "id": "a5a1669637b38383",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根式的化简性质|根式的化简性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根式的化简性质.md",
+      "x": 2578,
+      "y": 638,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K92281a2f06dde1"
+    },
+    {
+      "id": "5626225c4b07343e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数指数幂的意义|有理数指数幂]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数指数幂的意义.md",
+      "x": 2578,
+      "y": 722,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4a2211b94f5bda"
+    },
+    {
+      "id": "ffecd20b6b3d2387",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有理数指数幂的运算性质|有理数指数幂的运算性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有理数指数幂的运算性质.md",
+      "x": 2578,
+      "y": 806,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2404b886ff38ef"
+    },
+    {
+      "id": "c8f6a9c06824af88",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-无理数指数幂的意义|无理数指数幂的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-无理数指数幂的意义.md",
+      "x": 2578,
+      "y": 890,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K160a4588437dcd"
+    },
+    {
+      "id": "7f5f002a240f3738",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-实数指数幂的运算性质|实数指数幂]]",
+      "mathmap_file": "Mathmap/知识点/知识点-实数指数幂的运算性质.md",
+      "x": 2578,
+      "y": 974,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K139bfa036fe210"
+    },
+    {
+      "id": "a96ce73e6a56310a",
+      "type": "text",
+      "text": "### 4.2 指数函数",
+      "x": 2908,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "575cb98fa9606d8c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数增长现象与函数模型|指数增长现象与函数模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数增长现象与函数模型.md",
+      "x": 2908,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5a4d9dda420da7"
+    },
+    {
+      "id": "ddc378e0748f2c6a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数衰减现象与函数模型|指数衰减现象与函数模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数衰减现象与函数模型.md",
+      "x": 2908,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2f37919a4d699a"
+    },
+    {
+      "id": "a0f54928e7f5e2ca",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数函数的概念|定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数函数的概念.md",
+      "x": 2908,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2c5a7ba090005c"
+    },
+    {
+      "id": "4b50d9ebc02488e0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数增长模型与指数型函数|指数增长模型与指数型函数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数增长模型与指数型函数.md",
+      "x": 2908,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K732c640efaa550"
+    },
+    {
+      "id": "9f3190a015eb75ff",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-底数互为倒数的指数函数图象对称性|底数互为倒数的指数函数图象对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-底数互为倒数的指数函数图象对称性.md",
+      "x": 2908,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6f7fbb29de869e"
+    },
+    {
+      "id": "7a92e7f972e53a4f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数函数的图象和性质|图象、性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数函数的图象和性质.md",
+      "x": 2908,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb85a0080dad142"
+    },
+    {
+      "id": "ea4a2a10a96da4ab",
+      "type": "text",
+      "text": "### 4.3 对数",
+      "x": 2908,
+      "y": 742,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "503a9796efbab704",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数的概念与常用、自然对数|对数概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数的概念与常用、自然对数.md",
+      "x": 2908,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K88904de2a9cb01"
+    },
+    {
+      "id": "111e647b8f35cbaa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数与对数的互化及对数基本性质|指数与对数的互化及对数基本性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数与对数的互化及对数基本性质.md",
+      "x": 2908,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kdc5a2e23bc3bae"
+    },
+    {
+      "id": "c5ca5c5b9a63f8e2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数的运算性质|运算性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数的运算性质.md",
+      "x": 2908,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5686249951d7bf"
+    },
+    {
+      "id": "b2bfe3ebe9cce400",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数换底公式|换底公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数换底公式.md",
+      "x": 2908,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke928b8d523c4f6"
+    },
+    {
+      "id": "58742bf608e002a4",
+      "type": "text",
+      "text": "### 4.4 对数函数",
+      "x": 3238,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "8465bacd8cc84253",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-指数函数与一次函数的增长差异|增长差异]]",
+      "mathmap_file": "Mathmap/知识点/知识点-指数函数与一次函数的增长差异.md",
+      "x": 3238,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd77e3e044f6fb8"
+    },
+    {
+      "id": "173adb7c900872bc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数函数与一次函数的增长差异|对数函数与一次函数的增长差异]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数函数与一次函数的增长差异.md",
+      "x": 3238,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka4270ed2f8b2ba"
+    },
+    {
+      "id": "70b2b353dc8c5404",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用描点法画对数函数的图象|用描点法画对数函数的图象]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用描点法画对数函数的图象.md",
+      "x": 3238,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K350fee739b1241"
+    },
+    {
+      "id": "856a6096603c04aa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-底数互为倒数的对数函数图象对称性|底数互为倒数的对数函数图象对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-底数互为倒数的对数函数图象对称性.md",
+      "x": 3238,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Keba25b635c8fc1"
+    },
+    {
+      "id": "aed30bbe41be9895",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数函数的图象和性质|图象、性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数函数的图象和性质.md",
+      "x": 3238,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K05aa8003719b01"
+    },
+    {
+      "id": "92cef32603bc8c47",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-反函数的概念与指对数互为反函数|反函数的概念与指对数互为反函数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-反函数的概念与指对数互为反函数.md",
+      "x": 3238,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke351fee17989c9"
+    },
+    {
+      "id": "422d1584bb0fec58",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数函数的概念|定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数函数的概念.md",
+      "x": 3238,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1dd990a1c37238"
+    },
+    {
+      "id": "4928d35fcc5f209c",
+      "type": "text",
+      "text": "### 4.5 函数的应用（二）",
+      "x": 3238,
+      "y": 826,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "b9879b1a74b9c48a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的零点与方程解的关系|函数零点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的零点与方程解的关系.md",
+      "x": 3238,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb61475614b6109"
+    },
+    {
+      "id": "258c706004d154a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数零点存在定理|函数零点存在定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数零点存在定理.md",
+      "x": 3238,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc78f4f499ebd07"
+    },
+    {
+      "id": "778cf31b3d284b78",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-应用已知函数模型与模型的适用条件|应用已知函数模型与模型的适用条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-应用已知函数模型与模型的适用条件.md",
+      "x": 3238,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K14f08f0399013e"
+    },
+    {
+      "id": "e11d71da16a540ec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程|模型应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用函数建立数学模型解决实际问题的基本过程.md",
+      "x": 3238,
+      "y": 1152,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0d026cbb9985d6"
+    },
+    {
+      "id": "657d19d01d4f8a1e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二分法的思想与概念|二分法的思想与概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二分法的思想与概念.md",
+      "x": 3238,
+      "y": 1236,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1c23041b430720"
+    },
+    {
+      "id": "62375ff29570432c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度|二分法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用二分法求方程近似解的一般步骤与精确度.md",
+      "x": 3238,
+      "y": 1320,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K003ee740535f66"
+    },
+    {
+      "id": "74889b3c388950dc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二分法求方程近似解的程序框图与算法实现|二分法求方程近似解的程序框图与算法实现]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二分法求方程近似解的程序框图与算法实现.md",
+      "x": 3238,
+      "y": 1404,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0a1fd794bfec07"
+    },
+    {
+      "id": "58b6a9f247a11c5e",
+      "type": "text",
+      "text": "### 信息技术应用 探究指数函数的性质（学习单元）",
+      "x": 3568,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "ec8704adfd87f262",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-信息技术动态探究指数函数性质|信息技术动态探究指数函数性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-信息技术动态探究指数函数性质.md",
+      "x": 3568,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf1a9015f86ddae"
+    },
+    {
+      "id": "467483e1714ee7e0",
+      "type": "text",
+      "text": "### 探究与发现 互为反函数的两个函数图象间的关系（学习单元）",
+      "x": 3568,
+      "y": 322,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "17aa6e7639bcef2e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-互为反函数的两个函数图象间的关系|互为反函数的两个函数图象间的关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-互为反函数的两个函数图象间的关系.md",
+      "x": 3568,
+      "y": 396,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7d3bd5d483bb92"
+    },
+    {
+      "id": "b527e1b72024dfea",
+      "type": "text",
+      "text": "### 文献阅读与数学写作 对数概念的形成与发展（学习单元）",
+      "x": 3568,
+      "y": 480,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "c992c9bd3307c186",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数概念的形成与发展文献阅读与写作|对数概念的形成与发展文献阅读与写作]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数概念的形成与发展文献阅读与写作.md",
+      "x": 3568,
+      "y": 554,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K96c008980713d3"
+    },
+    {
+      "id": "b02d6147d9e1523c",
+      "type": "text",
+      "text": "### 阅读与思考 中外历史上的方程求解（学习单元）",
+      "x": 3568,
+      "y": 638,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "33c58dd066341983",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-中外历史上的方程求解|中外历史上的方程求解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-中外历史上的方程求解.md",
+      "x": 3568,
+      "y": 712,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb1d05658735cc0"
+    },
+    {
+      "id": "0bef1a70e630d28b",
+      "type": "text",
+      "text": "### 阅读与思考 对数的发明（学习单元）",
+      "x": 3568,
+      "y": 796,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "f3fb65c05ee75b53",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对数的发明史与思想方法|对数的发明史与思想方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对数的发明史与思想方法.md",
+      "x": 3568,
+      "y": 870,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka5fc93d8469d64"
+    },
+    {
+      "id": "b73247f5c4fb9fdb",
+      "type": "text",
+      "text": "### 阅读与思考 放射性物质的衰减（学习单元）",
+      "x": 3568,
+      "y": 954,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "f0c1498a40ebabd4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-放射性物质的衰减与半衰期|放射性物质的衰减与半衰期]]",
+      "mathmap_file": "Mathmap/知识点/知识点-放射性物质的衰减与半衰期.md",
+      "x": 3568,
+      "y": 1028,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K83604c6e86dfc1"
+    },
+    {
+      "id": "bd8f1d64a7f0b597",
+      "type": "text",
+      "text": "## 4. 三角函数与三角恒等变换（51）\n任意角弧度制 → 单位圆三角函数 → 诱导公式与图象性质 → 和差倍角恒等变换\n参考章图：[三角函数](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+      "x": 4032,
+      "y": 0,
+      "width": 1584,
+      "height": 128,
+      "color": "6"
+    },
+    {
+      "id": "2cdc32175e1dccb7",
+      "type": "text",
+      "text": "### 5.1 任意角和弧度制",
+      "x": 4032,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "24713c846e0472bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-任意角的概念|任意角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-任意角的概念.md",
+      "x": 4032,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2a660e54adddd9"
+    },
+    {
+      "id": "bb1d90a55062e282",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-任意角的加法与减法|任意角的加法与减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-任意角的加法与减法.md",
+      "x": 4032,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9067de25960148"
+    },
+    {
+      "id": "592493370189e548",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-象限角与轴线角|象限角与轴线角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-象限角与轴线角.md",
+      "x": 4032,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K35210e9f1fa13c"
+    },
+    {
+      "id": "e54201f784ea45bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-终边相同的角|终边相同角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-终边相同的角.md",
+      "x": 4032,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kde8c851e26c583"
+    },
+    {
+      "id": "618ec4c137925965",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-角度制与弧长半径比值|角度制与弧长半径比值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-角度制与弧长半径比值.md",
+      "x": 4032,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf174f4e129bd47"
+    },
+    {
+      "id": "bf2a0b868ea27dbf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-弧度制与1弧度的角|弧度制]]",
+      "mathmap_file": "Mathmap/知识点/知识点-弧度制与1弧度的角.md",
+      "x": 4032,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf01c50e8a42f05"
+    },
+    {
+      "id": "dbc0d90505a1e01b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-角度与弧度的换算|角度与弧度的换算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-角度与弧度的换算.md",
+      "x": 4032,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kce9a700d643cc1"
+    },
+    {
+      "id": "1ade686234e3bcd3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-弧度制下角与实数的一一对应及扇形公式|弧度制下角与实数的一一对应及扇形公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-弧度制下角与实数的一一对应及扇形公式.md",
+      "x": 4032,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8511cdbe6669b4"
+    },
+    {
+      "id": "c4fb5cb84fcc2c68",
+      "type": "text",
+      "text": "### 5.2 三角函数的概念",
+      "x": 4032,
+      "y": 910,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "b487a63ac72a1961",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号|三角函数的定义域与各象限值的符号]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角函数的定义域与各象限值的符号.md",
+      "x": 4032,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf12678a8995145"
+    },
+    {
+      "id": "a14049097e95f83e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-诱导公式一|公式一]]",
+      "mathmap_file": "Mathmap/知识点/知识点-诱导公式一.md",
+      "x": 4032,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K36023b4ca68112"
+    },
+    {
+      "id": "0b2b3beea8e9530f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角函数的定义|定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角函数的定义.md",
+      "x": 4032,
+      "y": 1152,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4fef0976bab5be"
+    },
+    {
+      "id": "f8431f7714f031b4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式|终边上任意一点的三角函数坐标公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-终边上任意一点的三角函数坐标公式.md",
+      "x": 4032,
+      "y": 1236,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K52d166a2c3dfd4"
+    },
+    {
+      "id": "cef083e345389779",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-同角三角函数的基本关系|同角关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-同角三角函数的基本关系.md",
+      "x": 4032,
+      "y": 1320,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kcb7258df295d92"
+    },
+    {
+      "id": "43cdf13d19f2bd8e",
+      "type": "text",
+      "text": "### 5.3 诱导公式",
+      "x": 4362,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "665f351be9d18104",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-诱导公式二至公式四|公式二至四]]",
+      "mathmap_file": "Mathmap/知识点/知识点-诱导公式二至公式四.md",
+      "x": 4362,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kbe30b283c2f5f4"
+    },
+    {
+      "id": "c548ada98b20127b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用公式一至四将任意角化为锐角的步骤|利用公式一至四将任意角化为锐角的步骤]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用公式一至四将任意角化为锐角的步骤.md",
+      "x": 4362,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kfe02714d460578"
+    },
+    {
+      "id": "c21447e7181f11bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-诱导公式五|诱导公式五]]",
+      "mathmap_file": "Mathmap/知识点/知识点-诱导公式五.md",
+      "x": 4362,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K95094414ec1bdf"
+    },
+    {
+      "id": "20bfb8623095d70f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-诱导公式六与诱导公式体系|公式五至六]]",
+      "mathmap_file": "Mathmap/知识点/知识点-诱导公式六与诱导公式体系.md",
+      "x": 4362,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0e6daf8d1094af"
+    },
+    {
+      "id": "eec1e9db0fdbb20a",
+      "type": "text",
+      "text": "### 5.4 三角函数的图象与性质",
+      "x": 4692,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "95897eefffea4c65",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正切函数的周期性与奇偶性|正切函数的周期性与奇偶性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正切函数的周期性与奇偶性.md",
+      "x": 4692,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8bbaacbaba883a"
+    },
+    {
+      "id": "b01625be70cf84c7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象|利用单位圆作正切函数在0至二分之π上的图象]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象.md",
+      "x": 4692,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6a1a8abfa5a765"
+    },
+    {
+      "id": "83bee60c224a6530",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正切曲线及其图象特征|正切曲线及其图象特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正切曲线及其图象特征.md",
+      "x": 4692,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf5f6beb9c4d21b"
+    },
+    {
+      "id": "3f29c3b79a7b7c7a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正切函数的单调性与值域|正切性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正切函数的单调性与值域.md",
+      "x": 4692,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka69454566700e5"
+    },
+    {
+      "id": "c5f24da3ae0b6d6a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的单调性|单调与最值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的单调性.md",
+      "x": 4692,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1601fff7cf4fc6"
+    },
+    {
+      "id": "4f2e7fcb8a07dd04",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的最大值与最小值|正弦函数、余弦函数的最大值与最小值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的最大值与最小值.md",
+      "x": 4692,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke947befcf3abd0"
+    },
+    {
+      "id": "bc664bfb274352ed",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性|周期与奇偶]]",
+      "mathmap_file": "Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md",
+      "x": 4692,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K43713c67f6b8df"
+    },
+    {
+      "id": "33ad138f43b8a10a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦函数、余弦函数的奇偶性|正弦函数、余弦函数的奇偶性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦函数、余弦函数的奇偶性.md",
+      "x": 4692,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kda4f58b6857b76"
+    },
+    {
+      "id": "3f3b4fbd3c886323",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象|正余弦图象]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象.md",
+      "x": 4692,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6d60e790f1cac6"
+    },
+    {
+      "id": "f9f3edaeda6c0786",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦曲线的形成与特征|正弦曲线的形成与特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦曲线的形成与特征.md",
+      "x": 4692,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb13a6052e04fc5"
+    },
+    {
+      "id": "462f71e39ac5d630",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦函数的五点画图法|正弦函数的五点画图法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦函数的五点画图法.md",
+      "x": 4692,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8e64e1fde6c669"
+    },
+    {
+      "id": "a89061aa817a9285",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-余弦函数的图象与余弦曲线|余弦函数的图象与余弦曲线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-余弦函数的图象与余弦曲线.md",
+      "x": 4692,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K114729697ab3d2"
+    },
+    {
+      "id": "88c61609dcd23fca",
+      "type": "text",
+      "text": "### 5.5 三角恒等变换",
+      "x": 5022,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "09c5d22ec8778019",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两角和的余弦公式|两角和的余弦公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两角和的余弦公式.md",
+      "x": 5022,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0fc4b734742ba8"
+    },
+    {
+      "id": "114b326122020a89",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两角和与差的正弦公式|两角和与差的正弦公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两角和与差的正弦公式.md",
+      "x": 5022,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb57c2917e78301"
+    },
+    {
+      "id": "08dd178c324e469d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系|和差角公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两角和与差的正切公式与和差角公式体系.md",
+      "x": 5022,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5a3cd172caccae"
+    },
+    {
+      "id": "9ed7634bfeb2d57d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两角差的余弦公式|差角余弦公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两角差的余弦公式.md",
+      "x": 5022,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K520663986f1dca"
+    },
+    {
+      "id": "72de7660496e1669",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式|倍角公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二倍角的正弦、余弦和正切公式.md",
+      "x": 5022,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2c827233ff324a"
+    },
+    {
+      "id": "ef5a531d41edf5ed",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-半角公式与三角恒等变换的角分析特点|半角公式与三角恒等变换的角分析特点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-半角公式与三角恒等变换的角分析特点.md",
+      "x": 5022,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kcbd11a6c544ae3"
+    },
+    {
+      "id": "33e0f9b6513f3dc4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-积化和差、和差化积中的换元与化归思想|积化和差、和差化积中的换元与化归思想]]",
+      "mathmap_file": "Mathmap/知识点/知识点-积化和差、和差化积中的换元与化归思想.md",
+      "x": 5022,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K39bc466751c8f9"
+    },
+    {
+      "id": "23c4a47179611ba6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用|恒等变换]]",
+      "mathmap_file": "Mathmap/知识点/知识点-辅助角变换与三角恒等变换的化归应用.md",
+      "x": 5022,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7e34994c93c770"
+    },
+    {
+      "id": "1202bfef52fd7158",
+      "type": "text",
+      "text": "### 5.6 函数 y=Asin(ωx+φ)",
+      "x": 5022,
+      "y": 910,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "7ef97bbd807f075e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
+      "mathmap_file": "Mathmap/知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
+      "x": 5022,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5e2e696d35ba10"
+    },
+    {
+      "id": "3681f4e7248379cc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
+      "mathmap_file": "Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
+      "x": 5022,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kda078bd5cb3329"
+    },
+    {
+      "id": "93560bedd12b2e19",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
+      "mathmap_file": "Mathmap/知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
+      "x": 5022,
+      "y": 1152,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3820a3c96c90da"
+    },
+    {
+      "id": "b328f6f618cc4aa0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|图象变换]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
+      "x": 5022,
+      "y": 1236,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kcbc992d5d4cd24"
+    },
+    {
+      "id": "e0471b4549fb1e37",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-匀速圆周运动的三角函数模型|圆周模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-匀速圆周运动的三角函数模型.md",
+      "x": 5022,
+      "y": 1320,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd070253b7032d2"
+    },
+    {
+      "id": "1025ba0641d56642",
+      "type": "text",
+      "text": "### 5.7 三角函数的应用",
+      "x": 5352,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "a0e0dd6342b15f80",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量|简谐与电流]]",
+      "mathmap_file": "Mathmap/知识点/知识点-简谐运动的三角函数模型与物理量.md",
+      "x": 5352,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5c7a8b389d52f1"
+    },
+    {
+      "id": "d71db4a6e00011a6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-交变电流的三角函数模型|交变电流的三角函数模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-交变电流的三角函数模型.md",
+      "x": 5352,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kbcb54d5fe55a02"
+    },
+    {
+      "id": "2e5404ec5ad960bd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用三角函数模型解决实际周期问题的一般步骤|周期应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用三角函数模型解决实际周期问题的一般步骤.md",
+      "x": 5352,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K908c28eeb89b0e"
+    },
+    {
+      "id": "74557febe9e159f3",
+      "type": "text",
+      "text": "### 信息技术应用 利用信息技术制作三角函数表（学习单元）",
+      "x": 5352,
+      "y": 490,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "d54274c7fdba76b0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用和角公式与信息技术制作三角函数表|利用和角公式与信息技术制作三角函数表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用和角公式与信息技术制作三角函数表.md",
+      "x": 5352,
+      "y": 564,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K33c9e5d7433ada"
+    },
+    {
+      "id": "ece2762d1a0fc6be",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 5352,
+      "y": 648,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "271435b2842d92c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角函数全章知识结构与核心思想回顾|三角函数全章知识结构与核心思想回顾]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角函数全章知识结构与核心思想回顾.md",
+      "x": 5352,
+      "y": 722,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4681722ec15af9"
+    },
+    {
+      "id": "315a2cb4862c30a6",
+      "type": "text",
+      "text": "### 探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期（学习单元）",
+      "x": 5352,
+      "y": 806,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "d4d724ef9ca9f638",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式|函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md",
+      "x": 5352,
+      "y": 880,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb0ca5822d42fec"
+    },
+    {
+      "id": "72a8d70ae65fa124",
+      "type": "text",
+      "text": "### 探究与发现 利用单位圆的性质研究正弦函数、余弦函数的性质（学习单元）",
+      "x": 5352,
+      "y": 964,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "b7d2080b1bd84c02",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用单位圆的性质研究正弦函数、余弦函数的性质|利用单位圆的性质研究正弦函数、余弦函数的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用单位圆的性质研究正弦函数、余弦函数的性质.md",
+      "x": 5352,
+      "y": 1038,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K266573919f1f1d"
+    },
+    {
+      "id": "b0b61434a9353a11",
+      "type": "text",
+      "text": "### 阅读与思考 三角学与天文学（学习单元）",
+      "x": 5352,
+      "y": 1122,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "0b0b3fe9af2f1750",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角学与天文学的发展历史|三角学与天文学的发展历史]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角学与天文学的发展历史.md",
+      "x": 5352,
+      "y": 1196,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3ed6f2e67d1a99"
+    },
+    {
+      "id": "e4ad3355e5f9a4fa",
+      "type": "text",
+      "text": "### 阅读与思考 振幅、周期、频率、相位（学习单元）",
+      "x": 5352,
+      "y": 1280,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "233558d5eb63e6fa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-人体周期运动与声音中的正弦函数模型|人体周期运动与声音中的正弦函数模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-人体周期运动与声音中的正弦函数模型.md",
+      "x": 5352,
+      "y": 1354,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K35ae54360857a3"
+    },
+    {
+      "id": "5f42ca170d27a3f9",
+      "type": "text",
+      "text": "## 5. 平面向量、解三角形与复数（81）\n平面向量线性与数量积运算、向量法解三角形与探究、数系扩充与复数三角表示\n参考章图：[复数](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0.canvas) · [平面向量及其应用](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas) · [数学探究 用向量法研究三角形的性质](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E6%8E%A2%E7%A9%B6%20%E7%94%A8%E5%90%91%E9%87%8F%E6%B3%95%E7%A0%94%E7%A9%B6%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 5816,
+      "y": 0,
+      "width": 2574,
+      "height": 128,
+      "color": "1"
+    },
+    {
+      "id": "df2aafe6dc4741ad",
+      "type": "text",
+      "text": "### 用向量法研究三角形的性质",
+      "x": 5816,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "6759db48412d410a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量法证明勾股定理|用向量法证明勾股]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量法证明勾股定理.md",
+      "x": 5816,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kaf1ae52f2f37fd"
+    },
+    {
+      "id": "95aae4972a0c54ed",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量法研究三角形重心的性质|用向量法研究三角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量法研究三角形重心的性质.md",
+      "x": 5816,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6bd8e7c02c2e7e"
+    },
+    {
+      "id": "7f011f8f16f19328",
+      "type": "text",
+      "text": "### 7.1 复数的概念",
+      "x": 5816,
+      "y": 406,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "2c634cf9d2e04e48",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数系的扩充与虚数单位|数系的扩充]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数系的扩充与虚数单位.md",
+      "x": 5816,
+      "y": 480,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd81722dffad84e"
+    },
+    {
+      "id": "5cf2b92aa567b541",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的概念、复数集与实部虚部|复数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的概念、复数集与实部虚部.md",
+      "x": 5816,
+      "y": 564,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd7b5170b6f7d33"
+    },
+    {
+      "id": "54e48fbfc54979cf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数相等与复数的分类条件|复数相等]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数相等与复数的分类条件.md",
+      "x": 5816,
+      "y": 648,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf9d9fabc6d254e"
+    },
+    {
+      "id": "f3975adaae94a79a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的分类体系与数集包含关系|复数的分类体系与数集包含关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的分类体系与数集包含关系.md",
+      "x": 5816,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5fff3d1b23d006"
+    },
+    {
+      "id": "6d2926aa5e260127",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复平面与复数和点的一一对应|复平面与复数和点的一一对应]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复平面与复数和点的一一对应.md",
+      "x": 5816,
+      "y": 816,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1940f195a66389"
+    },
+    {
+      "id": "d318d0d3b8891008",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的向量表示|复数的向量表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的向量表示.md",
+      "x": 5816,
+      "y": 900,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7ba53e3006b760"
+    },
+    {
+      "id": "78c4597beaa97dda",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的模|复数的模]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的模.md",
+      "x": 5816,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka98a143c1173d7"
+    },
+    {
+      "id": "298235c07445300e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-共轭复数|共轭复数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-共轭复数.md",
+      "x": 5816,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka0121765be6c9b"
+    },
+    {
+      "id": "e99b42d18dd568e2",
+      "type": "text",
+      "text": "### 7.2 复数的四则运算",
+      "x": 6146,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "ff8e370dacfb9f89",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的加法法则|复数的加法法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的加法法则.md",
+      "x": 6146,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb1b0d61102c774"
+    },
+    {
+      "id": "ec89a40e824fe560",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数加法的运算律|复数加法的运算律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数加法的运算律.md",
+      "x": 6146,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K086b2da955d497"
+    },
+    {
+      "id": "03cd31e8d534f129",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数加法的几何意义|复数加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数加法的几何意义.md",
+      "x": 6146,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K31e771d4bdda5b"
+    },
+    {
+      "id": "2fee223dd600a77a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的减法法则|复数的减法法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的减法法则.md",
+      "x": 6146,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K860bf50fd891c9"
+    },
+    {
+      "id": "3eb511bb216aca94",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的乘法法则|复数的乘法法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的乘法法则.md",
+      "x": 6146,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K74d0d0a1118abd"
+    },
+    {
+      "id": "35a8f1ea6aeaab7d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数乘法的运算律|复数乘法的运算律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数乘法的运算律.md",
+      "x": 6146,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K90f69e047c2cdc"
+    },
+    {
+      "id": "6add676e6d69911a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的除法法则与分母实数化|复数的除法法则与分母实数化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的除法法则与分母实数化.md",
+      "x": 6146,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4fc0ae4897ccc0"
+    },
+    {
+      "id": "e0466905cb8a4b49",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数范围内实系数一元二次方程的求根公式|复数范围内实系数一元二次方程的求根公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数范围内实系数一元二次方程的求根公式.md",
+      "x": 6146,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kbdee225d4e0b2a"
+    },
+    {
+      "id": "fbcaebec16282d00",
+      "type": "text",
+      "text": "### 7.3- 复数的三角表示",
+      "x": 6146,
+      "y": 910,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "eb675f0660aca56f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量的模与方向角表示复数|用向量的模]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量的模与方向角表示复数.md",
+      "x": 6146,
+      "y": 984,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7171603ceae2a7"
+    },
+    {
+      "id": "7404abd4b917eb00",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的三角表示式、辐角与辐角主值|复数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的三角表示式、辐角与辐角主值.md",
+      "x": 6146,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K75b80be66ba757"
+    },
+    {
+      "id": "bd532238c60f1503",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数三角形式相等的充要条件|复数三角形式相等]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数三角形式相等的充要条件.md",
+      "x": 6146,
+      "y": 1152,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8e8ad8066bbe2a"
+    },
+    {
+      "id": "a975d2b6b67717c5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数乘法的三角表示法则|复数乘法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数乘法的三角表示法则.md",
+      "x": 6146,
+      "y": 1236,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9a649efeaa3651"
+    },
+    {
+      "id": "d8f010f3957740e5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数乘法的几何意义|复数乘法的几何意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数乘法的几何意义.md",
+      "x": 6146,
+      "y": 1320,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke18652610f1352"
+    },
+    {
+      "id": "26e344c3ce6ac7c6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数除法的三角表示法则|复数除法的三角表示法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数除法的三角表示法则.md",
+      "x": 6146,
+      "y": 1404,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1b095d41487888"
+    },
+    {
+      "id": "7db696979f699237",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 6476,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "6e9f8feea6ba4cca",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数全章知识结构|复数全章知识结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数全章知识结构.md",
+      "x": 6476,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K91bbacc9375e1c"
+    },
+    {
+      "id": "a2bed93fe971d51c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数全章核心思想与联系回顾|复数全章核心思想与联系回顾]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数全章核心思想与联系回顾.md",
+      "x": 6476,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K594ad452d8222c"
+    },
+    {
+      "id": "5d1a6fe2c722824a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量及其应用知识结构与回顾|平面向量及其应用知识结构与回顾]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量及其应用知识结构与回顾.md",
+      "x": 6476,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4f97c19b405bb4"
+    },
+    {
+      "id": "03463e7e338f8c67",
+      "type": "text",
+      "text": "### 探究与发现 1的n次方根（学习单元）",
+      "x": 6476,
+      "y": 490,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "3df2e1373e2bd70d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复数的乘方与棣莫弗定理|复数的乘方与棣莫弗定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复数的乘方与棣莫弗定理.md",
+      "x": 6476,
+      "y": 564,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7e1e2ce690b0ae"
+    },
+    {
+      "id": "a700d3fd049f1cfa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1的3次方根的求解|1的3次方根的求解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1的3次方根的求解.md",
+      "x": 6476,
+      "y": 648,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb8b1c133557aae"
+    },
+    {
+      "id": "3ee46f30a128295e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1的3次方根的几何意义与性质|1的3次方根的几何意义与性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1的3次方根的几何意义与性质.md",
+      "x": 6476,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6e534f2067e9e2"
+    },
+    {
+      "id": "aecdee0445fbbb03",
+      "type": "text",
+      "text": "### 阅读与思考 代数基本定理（学习单元）",
+      "x": 6476,
+      "y": 816,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "cfdc8343e3dfc619",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-代数基本定理与一元n次方程的根|代数基本定理与一元n次方程的根]]",
+      "mathmap_file": "Mathmap/知识点/知识点-代数基本定理与一元n次方程的根.md",
+      "x": 6476,
+      "y": 890,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K015c04c16430c0"
+    },
+    {
+      "id": "de1bae2a7d630cb2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元多项式方程的根与系数关系|一元多项式方程的根与系数关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元多项式方程的根与系数关系.md",
+      "x": 6476,
+      "y": 974,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K21e9f48215cb7e"
+    },
+    {
+      "id": "55fc63288c7626f0",
+      "type": "text",
+      "text": "### 6.1 平面向量的概念",
+      "x": 6806,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "b9cbf3fd57991f28",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有向线段与向量的几何表示|有向线段]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有向线段与向量的几何表示.md",
+      "x": 6806,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9954330b9793ce"
+    },
+    {
+      "id": "5ee7384a93467cba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量的模、零向量与单位向量|向量的模、零向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量的模、零向量与单位向量.md",
+      "x": 6806,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1b0ab06399a67c"
+    },
+    {
+      "id": "242dc62a085cbc64",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量与数量的概念|向量与数量的概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量与数量的概念.md",
+      "x": 6806,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5578aa31dcaf95"
+    },
+    {
+      "id": "61d005a623eccd5d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平行向量及其规定|平行向量及其规定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平行向量及其规定.md",
+      "x": 6806,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka065cc37f8da03"
+    },
+    {
+      "id": "186bb96dbfa7a7e7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-相等向量|相等向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-相等向量.md",
+      "x": 6806,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K93d610095d6a46"
+    },
+    {
+      "id": "ff878d5da07ac812",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-共线向量|共线向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-共线向量.md",
+      "x": 6806,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kae5312bf0e9511"
+    },
+    {
+      "id": "b597c5b587ab7ef9",
+      "type": "text",
+      "text": "### 6.2 平面向量的运算",
+      "x": 7136,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "703d3c33e3ead439",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量共线定理|向量共线定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量共线定理.md",
+      "x": 7136,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc4a592144ede49"
+    },
+    {
+      "id": "d83b3574c6671f57",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量数量积的运算律及其证明|向量数量积的运算律及其证明]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量数量积的运算律及其证明.md",
+      "x": 7136,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3aeabce714447b"
+    },
+    {
+      "id": "fec2edacc1c06f68",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-相反向量与向量减法的定义|相反向量与向量减法的定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-相反向量与向量减法的定义.md",
+      "x": 7136,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3f35ea683dd33d"
+    },
+    {
+      "id": "3baad9b58809fbcb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量减法的几何意义与作图法|向量减法的几何意义与作图法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量减法的几何意义与作图法.md",
+      "x": 7136,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K30e08a94bc9bb7"
+    },
+    {
+      "id": "6058a3eb939b0cfb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量的加法与三角形法则|向量的加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量的加法与三角形法则.md",
+      "x": 7136,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3b47a84b72de76"
+    },
+    {
+      "id": "f749318386ead775",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量加法的平行四边形法则|向量加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量加法的平行四边形法则.md",
+      "x": 7136,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kccd197ad58716a"
+    },
+    {
+      "id": "7482b52150bf772e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-零向量加法的规定|零向量加法的规定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-零向量加法的规定.md",
+      "x": 7136,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kba1fcc698b4f46"
+    },
+    {
+      "id": "73dc478a91bcbacc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量加法的三角不等式|向量加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量加法的三角不等式.md",
+      "x": 7136,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Keac40755d4e2c7"
+    },
+    {
+      "id": "4db79745abbc936f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量加法的交换律与结合律|向量加法的交换律与结合律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量加法的交换律与结合律.md",
+      "x": 7136,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K31cc22b8dfa20f"
+    },
+    {
+      "id": "36200bab6b4dd911",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量数乘的定义|向量数乘的定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量数乘的定义.md",
+      "x": 7136,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka7c4f40ea3d35c"
+    },
+    {
+      "id": "2af6589b2eb260ca",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量数乘的运算律与线性运算|向量数乘的运算律与线性运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量数乘的运算律与线性运算.md",
+      "x": 7136,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kfa968cd4074b44"
+    },
+    {
+      "id": "bbaba7e14fdc88a8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量的夹角与数量积的定义|向量的夹角与数量积的定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量的夹角与数量积的定义.md",
+      "x": 7136,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0a2b4c0706205c"
+    },
+    {
+      "id": "ce7ae9f4f9aebee8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-投影与投影向量的概念|投影与投影向量的概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-投影与投影向量的概念.md",
+      "x": 7136,
+      "y": 1246,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K86544cf8477e6f"
+    },
+    {
+      "id": "0ebe4fe3bd1b86b1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-投影向量的表达式推导|投影向量的表达式推导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-投影向量的表达式推导.md",
+      "x": 7136,
+      "y": 1330,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8ca5d8551b86f5"
+    },
+    {
+      "id": "39391c5a62257361",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量数量积的重要性质|向量数量积的重要性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量数量积的重要性质.md",
+      "x": 7136,
+      "y": 1414,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf966b72deedfcc"
+    },
+    {
+      "id": "bae8ce34125b51e1",
+      "type": "text",
+      "text": "### 6.3 平面向量基本定理及坐标表示",
+      "x": 7466,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "0e39ee63d016b403",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量加、减运算的坐标表示|平面向量加、减运算的坐标表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量加、减运算的坐标表示.md",
+      "x": 7466,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf9dbebb47a0a3c"
+    },
+    {
+      "id": "8c4bf0c723fd5860",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有向线段表示的向量的坐标公式|有向线段表示的向量的坐标公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有向线段表示的向量的坐标公式.md",
+      "x": 7466,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K73fdc5d6c7fd4f"
+    },
+    {
+      "id": "6b4b56ed8f538b09",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量基本定理与基底|平面向量基本定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量基本定理与基底.md",
+      "x": 7466,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kdcabb9fd45cf00"
+    },
+    {
+      "id": "882dd6460d35d392",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量数量积判断线段或直线垂直|用向量数量积判断]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量数量积判断线段或直线垂直.md",
+      "x": 7466,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kad73c2376cae77"
+    },
+    {
+      "id": "41f948aae5f0b243",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量数乘运算的坐标表示|平面向量数乘运算的坐标表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量数乘运算的坐标表示.md",
+      "x": 7466,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K76655e1b47e6b3"
+    },
+    {
+      "id": "277fd19b35890639",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量共线的坐标表示|平面向量共线的坐标表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量共线的坐标表示.md",
+      "x": 7466,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka52c374616f401"
+    },
+    {
+      "id": "cc5ddfd497038179",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-线段的中点坐标公式|线段的中点坐标公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-线段的中点坐标公式.md",
+      "x": 7466,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4b3ef870938b3a"
+    },
+    {
+      "id": "0b65870352c707c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量数量积的坐标表示|平面向量数量积的坐标表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量数量积的坐标表示.md",
+      "x": 7466,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb876ae28066f0b"
+    },
+    {
+      "id": "3945cda178633400",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量模、两点间距离及向量垂直的坐标表示|向量模、两点间距离及向量垂直的坐标表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量模、两点间距离及向量垂直的坐标表示.md",
+      "x": 7466,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K21ca3596a77739"
+    },
+    {
+      "id": "01f851eaf7f0ceda",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量夹角的坐标表示|平面向量夹角的坐标表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量夹角的坐标表示.md",
+      "x": 7466,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3ddc9fccdc9dbb"
+    },
+    {
+      "id": "bd5fba9b7c5c0978",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量的正交分解|平面向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量的正交分解.md",
+      "x": 7466,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K98efd73b28c1d2"
+    },
+    {
+      "id": "585710a25637148a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面向量的坐标表示|平面向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面向量的坐标表示.md",
+      "x": 7466,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka0a3dbfe8f94c9"
+    },
+    {
+      "id": "b6a267089b06f93f",
+      "type": "text",
+      "text": "### 6.4 平面向量的应用",
+      "x": 7796,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "2790885335ea1ad0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量方法解决平面几何问题的三步曲|用向量方法解决平]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量方法解决平面几何问题的三步曲.md",
+      "x": 7796,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K227ff068643ac9"
+    },
+    {
+      "id": "7c6e9468c54a4001",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-共提重物中拉力大小随夹角变化的规律|共提重物中拉力大]]",
+      "mathmap_file": "Mathmap/知识点/知识点-共提重物中拉力大小随夹角变化的规律.md",
+      "x": 7796,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kd1784557f14bab"
+    },
+    {
+      "id": "11ba971ee8c354da",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-余弦定理的向量推导|余弦定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-余弦定理的向量推导.md",
+      "x": 7796,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K700247059a2da2"
+    },
+    {
+      "id": "c94040423e2c2c2e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-余弦定理|余弦定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-余弦定理.md",
+      "x": 7796,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kefadcd30f7f02f"
+    },
+    {
+      "id": "4073e6c8820a8cc2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-余弦定理的推论|余弦定理的推论]]",
+      "mathmap_file": "Mathmap/知识点/知识点-余弦定理的推论.md",
+      "x": 7796,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6cca704effc7c9"
+    },
+    {
+      "id": "e9fb225227658e10",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-余弦定理与勾股定理的关系|余弦定理与勾股定理的关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-余弦定理与勾股定理的关系.md",
+      "x": 7796,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7c7f3e51f7bafe"
+    },
+    {
+      "id": "bb7244ab73d559ce",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形的元素与解三角形的概念|三角形的元素与解三角形的概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形的元素与解三角形的概念.md",
+      "x": 7796,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K17da220cd9d6ff"
+    },
+    {
+      "id": "26ef3f47df75c52f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直角三角形中的边角正弦关系推导|直角三角形中的边角正弦关系推导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直角三角形中的边角正弦关系推导.md",
+      "x": 7796,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kcee24e672f7ba8"
+    },
+    {
+      "id": "a8c3ba4297517f70",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量数量积探究正弦关系的思路|用向量数量积探究正弦关系的思路]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量数量积探究正弦关系的思路.md",
+      "x": 7796,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kace7cac3b76339"
+    },
+    {
+      "id": "c063f97aa0ac93f5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦定理的向量法证明|正弦定理的向量法证明]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦定理的向量法证明.md",
+      "x": 7796,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kdca0352d0cdee8"
+    },
+    {
+      "id": "496615eaea6b5e81",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正弦定理|正弦定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正弦定理.md",
+      "x": 7796,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka1af46d234e741"
+    },
+    {
+      "id": "bf9229df1348f165",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用余弦定理与正弦定理求角时的解的个数规律|利用余弦定理与正弦定理求角时的解的个数规律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用余弦定理与正弦定理求角时的解的个数规律.md",
+      "x": 7796,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka6ea276c396297"
+    },
+    {
+      "id": "a5a7681eb20a4372",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-实际测量问题的工具与方案设计原则|实际测量问题的工具与方案设计原则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-实际测量问题的工具与方案设计原则.md",
+      "x": 7796,
+      "y": 1246,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3b07567e298dbf"
+    },
+    {
+      "id": "a98a94cc87a5916d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-基线的概念与测量精确度选取原则|基线的概念与测量精确度选取原则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-基线的概念与测量精确度选取原则.md",
+      "x": 7796,
+      "y": 1330,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc6a9221d46bcf5"
+    },
+    {
+      "id": "83627a9ca82d3f40",
+      "type": "text",
+      "text": "### 阅读与思考 向量及向量符号的由来（学习单元）",
+      "x": 8126,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "80e9544375292d84",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量及向量符号的发展历程|向量及向量符号的发展历程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量及向量符号的发展历程.md",
+      "x": 8126,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K210ca4a201027e"
+    },
+    {
+      "id": "c49b8b4e0e53a1ee",
+      "type": "text",
+      "text": "### 阅读与思考 海伦和秦九韶（学习单元）",
+      "x": 8126,
+      "y": 322,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "1aab453b70b07f5e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-海伦公式与秦九韶三斜求积公式|海伦公式与秦九韶三斜求积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-海伦公式与秦九韶三斜求积公式.md",
+      "x": 8126,
+      "y": 396,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kcbd458f3f5af26"
+    },
+    {
+      "id": "ea7899dc79d244fd",
+      "type": "text",
+      "text": "## 6. 立体几何初步（58）\n基本立体图形与表面积体积 → 点线面基本事实 → 空间平行与垂直关系\n参考章图：[立体几何初步](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5.canvas)",
+      "x": 8590,
+      "y": 0,
+      "width": 1914,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "8a8faf21a41c9f58",
+      "type": "text",
+      "text": "### 8.1 基本立体图形",
+      "x": 8590,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "0179a978166f40d6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱的结构特征与表示|圆柱的结构特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱的结构特征与表示.md",
+      "x": 8590,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9d115e3f9d1c5a"
+    },
+    {
+      "id": "f12b0e5d3f0ebc6c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆锥的结构特征与表示|圆锥的结构特征与表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆锥的结构特征与表示.md",
+      "x": 8590,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8fd1d729f6bd12"
+    },
+    {
+      "id": "9b658db458395487",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆台的结构特征与表示|圆台的结构特征与表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆台的结构特征与表示.md",
+      "x": 8590,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K858d142035b30b"
+    },
+    {
+      "id": "e611e325c8b39c7e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-球与常见简单几何体的分类|球与常见简单几何体的分类]]",
+      "mathmap_file": "Mathmap/知识点/知识点-球与常见简单几何体的分类.md",
+      "x": 8590,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K734a723cc675a4"
+    },
+    {
+      "id": "f5a1d0b8a8d6bd99",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-简单组合体的结构与构成形式|简单组合体的结构与构成形式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-简单组合体的结构与构成形式.md",
+      "x": 8590,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K549f17c47c4488"
+    },
+    {
+      "id": "bb48dcb761a52b72",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-多面体与旋转体|多面体与旋转体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-多面体与旋转体.md",
+      "x": 8590,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kec86dad3faf8c6"
+    },
+    {
+      "id": "38cd1bdc9e8a77cc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-棱柱的结构特征与分类|棱柱的结构特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-棱柱的结构特征与分类.md",
+      "x": 8590,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5d592346f2f7f1"
+    },
+    {
+      "id": "75c3fb79b15df61c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-棱锥的结构特征与正棱锥|棱锥的结构特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-棱锥的结构特征与正棱锥.md",
+      "x": 8590,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9a5184b8c030c2"
+    },
+    {
+      "id": "215be8f5be95dcc8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-棱台的结构特征与表示|棱台的结构特征与表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-棱台的结构特征与表示.md",
+      "x": 8590,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6a31a0d422e17b"
+    },
+    {
+      "id": "3936110a7781be3e",
+      "type": "text",
+      "text": "### 8.2 立体图形的直观图",
+      "x": 8590,
+      "y": 994,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "4b22ebfbf3535d13",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法|水平放置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-水平放置的平面图形的斜二测画法.md",
+      "x": 8590,
+      "y": 1068,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kaedede805d69f4"
+    },
+    {
+      "id": "2aff912d48b3d94f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-水平放置的圆的直观图画法|水平放置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-水平放置的圆的直观图画法.md",
+      "x": 8590,
+      "y": 1152,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K094576cafcc032"
+    },
+    {
+      "id": "a07f42914eb3ad1d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间几何体的斜二测画法|空间几何体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间几何体的斜二测画法.md",
+      "x": 8590,
+      "y": 1236,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K09ad2027999b8c"
+    },
+    {
+      "id": "d22694e426283241",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆锥与球的直观图画法|圆锥]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆锥与球的直观图画法.md",
+      "x": 8590,
+      "y": 1320,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K62429819b1cad7"
+    },
+    {
+      "id": "3edba93bb4e12c85",
+      "type": "text",
+      "text": "### 8.3 简单几何体的表面积与体积",
+      "x": 8920,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "091d2ef23fd5adf9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-棱柱、棱锥、棱台的表面积|棱柱、棱锥、棱台]]",
+      "mathmap_file": "Mathmap/知识点/知识点-棱柱、棱锥、棱台的表面积.md",
+      "x": 8920,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K77eb5fa0e089bc"
+    },
+    {
+      "id": "1545f05a52059d2f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-棱柱、棱锥、棱台的体积公式与高|棱柱、棱锥、棱台]]",
+      "mathmap_file": "Mathmap/知识点/知识点-棱柱、棱锥、棱台的体积公式与高.md",
+      "x": 8920,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0737e4e7e599ff"
+    },
+    {
+      "id": "c0669b9961d3efb9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱、圆锥、圆台的表面积公式|圆柱、圆锥、圆台]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱、圆锥、圆台的表面积公式.md",
+      "x": 8920,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K26239dc0d9dc1d"
+    },
+    {
+      "id": "0c73ca9948ae3efc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱、圆锥、圆台的体积公式|圆柱、圆锥、圆台的体积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱、圆锥、圆台的体积公式.md",
+      "x": 8920,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K156aa13b1181f8"
+    },
+    {
+      "id": "08a21163bf6fe2eb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-柱体、锥体、台体的统一体积公式|柱体、锥体、台体的统一体积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-柱体、锥体、台体的统一体积公式.md",
+      "x": 8920,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8b476eb3204035"
+    },
+    {
+      "id": "eda511a94c80395d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-球的表面积公式|球的表面积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-球的表面积公式.md",
+      "x": 8920,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9fbeea1cdfc3a1"
+    },
+    {
+      "id": "90dc55045436b61e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-球的体积公式及其推导|球的体积公式及其推导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-球的体积公式及其推导.md",
+      "x": 8920,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kdc327803064ab8"
+    },
+    {
+      "id": "eeac73b69015bd85",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-简单组合体的表面积与体积计算思路|简单组合体的表面积与体积计算思路]]",
+      "mathmap_file": "Mathmap/知识点/知识点-简单组合体的表面积与体积计算思路.md",
+      "x": 8920,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K987904123a08f3"
+    },
+    {
+      "id": "d62e88568c9910df",
+      "type": "text",
+      "text": "### 8.4 空间点、直线、平面之间的位置关系",
+      "x": 9250,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "ae5e7bb96f89d3be",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面的概念、画法与表示方法|平面的概念、画法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面的概念、画法与表示方法.md",
+      "x": 9250,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K00df279c9c05df"
+    },
+    {
+      "id": "90207929a319ee2d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面的基本事实1与点线面集合表示|平面的基本事实1]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面的基本事实1与点线面集合表示.md",
+      "x": 9250,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc9fd9e54391198"
+    },
+    {
+      "id": "bbd5da3a2bd3d625",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面的基本事实2与直线在平面内的判定|平面的基本事实2]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面的基本事实2与直线在平面内的判定.md",
+      "x": 9250,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf3d9465d4eb58d"
+    },
+    {
+      "id": "c3aac460c9573d9e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面的基本事实3与相交平面的画法|平面的基本事实3与相交平面的画法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面的基本事实3与相交平面的画法.md",
+      "x": 9250,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K59f1dec965f842"
+    },
+    {
+      "id": "d6bb31d23856d96a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定平面的三个推论|确定平面]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定平面的三个推论.md",
+      "x": 9250,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke0eebf63a5b9c8"
+    },
+    {
+      "id": "4e7e5038541ef159",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间中点与直线、平面的位置关系|空间中点与直线、平面的位置关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间中点与直线、平面的位置关系.md",
+      "x": 9250,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka17a20c76a15df"
+    },
+    {
+      "id": "e8032e40808e60d7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间中直线与直线的位置关系|空间中直线与直线的位置关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间中直线与直线的位置关系.md",
+      "x": 9250,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K546a3f5ceb384a"
+    },
+    {
+      "id": "e317f4af7b45c9d4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间中直线与平面的位置关系|空间中直线与平面的位置关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间中直线与平面的位置关系.md",
+      "x": 9250,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8aa5f02bc23874"
+    },
+    {
+      "id": "56a9caf589eda266",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间中平面与平面的位置关系|空间中平面与平面的位置关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间中平面与平面的位置关系.md",
+      "x": 9250,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka1be1fee5ee093"
+    },
+    {
+      "id": "b27dedfac4756189",
+      "type": "text",
+      "text": "### 8.5 空间直线、平面的平行",
+      "x": 9580,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "4049a0b2cc817ef2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-基本事实4与平行线的传递性|基本事实4]]",
+      "mathmap_file": "Mathmap/知识点/知识点-基本事实4与平行线的传递性.md",
+      "x": 9580,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4d526bfe572469"
+    },
+    {
+      "id": "400e0e32bce0b3a5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间等角定理及其证明|空间等角定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间等角定理及其证明.md",
+      "x": 9580,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka16604fab55ed7"
+    },
+    {
+      "id": "d1fad158eac97c30",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面平行的判定定理|直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面平行的判定定理.md",
+      "x": 9580,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K27b156d72697fa"
+    },
+    {
+      "id": "b6bc7c85e799fdf0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面平行的性质定理|直线与平面平行的性质定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面平行的性质定理.md",
+      "x": 9580,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9da18919c184a6"
+    },
+    {
+      "id": "91f40563fbe04747",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面与平面平行的判定定理|平面与平面平行的判定定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面与平面平行的判定定理.md",
+      "x": 9580,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kfa3414bd51a889"
+    },
+    {
+      "id": "a18707d366f2c1a8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面与平面平行的性质定理|平面与平面平行的性质定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面与平面平行的性质定理.md",
+      "x": 9580,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K46f01cf2faca20"
+    },
+    {
+      "id": "17015ef5727bd716",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间平行关系的相互转化|空间平行关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间平行关系的相互转化.md",
+      "x": 9580,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2003f86fd1e4ab"
+    },
+    {
+      "id": "1aca8676387ecbc2",
+      "type": "text",
+      "text": "### 8.6 空间直线、平面的垂直",
+      "x": 9910,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "68d38a17bdb87005",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二面角的概念与表示方法|二面角的概念]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二面角的概念与表示方法.md",
+      "x": 9910,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kab5bed428f23bf"
+    },
+    {
+      "id": "bb90680684a73d1b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二面角的平面角及其度量范围|二面角的平面角及其度量范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二面角的平面角及其度量范围.md",
+      "x": 9910,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ke87c25c7e49e53"
+    },
+    {
+      "id": "ca1efce7e01f1329",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面与平面垂直的定义与画法|平面与平面垂直的定义与画法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面与平面垂直的定义与画法.md",
+      "x": 9910,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf448170898077b"
+    },
+    {
+      "id": "c1e6387d4606f8a2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面与平面垂直的判定定理|平面与平面垂直的判定定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面与平面垂直的判定定理.md",
+      "x": 9910,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3923cd4b1dcc90"
+    },
+    {
+      "id": "b5e8ecb251e59e21",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面与平面垂直的性质定理|平面与平面垂直的性质定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面与平面垂直的性质定理.md",
+      "x": 9910,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6c7fdc6dad9ade"
+    },
+    {
+      "id": "7298ccbe4dc852c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两平面垂直时过一点作另一平面垂线的包含关系|两平面垂直时过一点作另一平面垂线的包含关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两平面垂直时过一点作另一平面垂线的包含关系.md",
+      "x": 9910,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0925a4c7a83f1d"
+    },
+    {
+      "id": "7dbd10abe3774ceb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间垂直关系的相互转化|空间垂直关系的相互转化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间垂直关系的相互转化.md",
+      "x": 9910,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8cbc0cf2bce3dd"
+    },
+    {
+      "id": "ce1d0a0218e48dd6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面垂直的定义与画法|直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的定义与画法.md",
+      "x": 9910,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf1086015d66031"
+    },
+    {
+      "id": "700c2553a05ce730",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-过一点作平面垂线的唯一性与点到平面的距离|过一点作平面垂线的唯一性与点到平面的距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-过一点作平面垂线的唯一性与点到平面的距离.md",
+      "x": 9910,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ked36cd03aecad9"
+    },
+    {
+      "id": "f3d9f333a5144808",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面垂直的判定定理|直线与平面垂直的判定定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的判定定理.md",
+      "x": 9910,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kce73f0c4649058"
+    },
+    {
+      "id": "38540c94d74e7ba7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面所成的角|直线与平面所成的角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面所成的角.md",
+      "x": 9910,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K56fbd1f53f20f7"
+    },
+    {
+      "id": "fe372d28d8822dd9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面垂直的性质定理|直线与平面垂直的性质定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面垂直的性质定理.md",
+      "x": 9910,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kfb11e390896de3"
+    },
+    {
+      "id": "eb30ab7e2ac686ef",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线到平面的距离与平行平面间的距离|直线到平面的距离与平行平面间的距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线到平面的距离与平行平面间的距离.md",
+      "x": 9910,
+      "y": 1246,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6c5fd03e9007af"
+    },
+    {
+      "id": "3854762a5aaff040",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-异面直线所成的角与空间直线垂直|异面直线所成的角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-异面直线所成的角与空间直线垂直.md",
+      "x": 9910,
+      "y": 1330,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K412530f1393d2b"
+    },
+    {
+      "id": "00d02ebb110a0ea3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求异面直线所成角的取点方法|求异面直线所成角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求异面直线所成角的取点方法.md",
+      "x": 9910,
+      "y": 1414,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9d680e2ca3481d"
+    },
+    {
+      "id": "2bd845e33233d51a",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 10240,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "eca7b6d05285d310",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-立体几何初步知识结构与思想方法回顾|立体几何初步知识结构与思想方法回顾]]",
+      "mathmap_file": "Mathmap/知识点/知识点-立体几何初步知识结构与思想方法回顾.md",
+      "x": 10240,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K47a2222688ab3b"
+    },
+    {
+      "id": "ad7cfb0eb2e90097",
+      "type": "text",
+      "text": "### 探究与发现 祖暅原理与柱体、锥体的体积（学习单元）",
+      "x": 10240,
+      "y": 322,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "1e3d09b44198fbd3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-祖暅原理|祖暅原理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-祖暅原理.md",
+      "x": 10240,
+      "y": 396,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka3d0448ea0d56d"
+    },
+    {
+      "id": "4ba6e04824fb8af4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用祖暅原理推导柱体与锥体的体积公式|用祖暅原理推导柱体与锥体的体积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用祖暅原理推导柱体与锥体的体积公式.md",
+      "x": 10240,
+      "y": 480,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3ec380a82e0667"
+    },
+    {
+      "id": "e2828037713bd270",
+      "type": "text",
+      "text": "### 文献阅读与数学写作- 几何学的发展（学习单元）",
+      "x": 10240,
+      "y": 564,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "cf555966ee528bc1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-几何学的发展文献阅读与数学写作指导|几何学的发展文献阅读与数学写作指导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-几何学的发展文献阅读与数学写作指导.md",
+      "x": 10240,
+      "y": 638,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0892b835e74fbe"
+    },
+    {
+      "id": "dbc0d13b9d7820dc",
+      "type": "text",
+      "text": "### 阅读与思考 欧几里得《原本》与公理化方法（学习单元）",
+      "x": 10240,
+      "y": 722,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "72ab538fbbb3a558",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-欧几里得《原本》与公理化方法|欧几里得《原本》与公理化方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-欧几里得《原本》与公理化方法.md",
+      "x": 10240,
+      "y": 796,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kec5e5762839662"
+    },
+    {
+      "id": "022c6d46e57524e5",
+      "type": "text",
+      "text": "### 阅读与思考 画法几何与蒙日（学习单元）",
+      "x": 10240,
+      "y": 880,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "d83752a733b222b1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-画法几何与蒙日|画法几何与蒙日]]",
+      "mathmap_file": "Mathmap/知识点/知识点-画法几何与蒙日.md",
+      "x": 10240,
+      "y": 954,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb45d52b8dc154b"
+    },
+    {
+      "id": "35bf1c130cc4e30d",
+      "type": "text",
+      "text": "## 7. 统计与概率（60）\n随机抽样与用样本估计总体 → 有限样本空间、事件运算、古典概型与相互独立性\n参考章图：[概率](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%A6%82%E7%8E%87.canvas) · [统计](%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1.canvas)",
+      "x": 10704,
+      "y": 0,
+      "width": 1584,
+      "height": 128,
+      "color": "5"
+    },
+    {
+      "id": "9f8ddcf0639cbf2d",
+      "type": "text",
+      "text": "### 9.1 随机抽样",
+      "x": 10704,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "a6195242eba509d0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-全面调查与抽样调查|全面调查]]",
+      "mathmap_file": "Mathmap/知识点/知识点-全面调查与抽样调查.md",
+      "x": 10704,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K59107a98f84447"
+    },
+    {
+      "id": "8c15795d8e40b04b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按差异特征分层抽样的基本思想|按差异特征分层抽样的基本思想]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按差异特征分层抽样的基本思想.md",
+      "x": 10704,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7edb8ed6d44607"
+    },
+    {
+      "id": "65e16915d57a44df",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分层随机抽样与比例分配|分层随机抽样与比例分配]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分层随机抽样与比例分配.md",
+      "x": 10704,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2da1e7bf2af86a"
+    },
+    {
+      "id": "63bffad47a4ad693",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分层随机抽样的总体均值与样本均值公式|分层随机抽样的总体均值与样本均值公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分层随机抽样的总体均值与样本均值公式.md",
+      "x": 10704,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc89437ee6a3e8a"
+    },
+    {
+      "id": "7f91f13caabcf171",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分层随机抽样的估计效果与优势|分层随机抽样的估计效果与优势]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分层随机抽样的估计效果与优势.md",
+      "x": 10704,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K81ca884237b11a"
+    },
+    {
+      "id": "0892765b4a3ee4d2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总体均值与样本均值|总体均值与样本均值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总体均值与样本均值.md",
+      "x": 10704,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0ce52f3c8461ec"
+    },
+    {
+      "id": "4fbc70e70074bd5c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-样本均值的随机性与简单随机抽样的估计效果|样本均值的随机性与简单随机抽样的估计效果]]",
+      "mathmap_file": "Mathmap/知识点/知识点-样本均值的随机性与简单随机抽样的估计效果.md",
+      "x": 10704,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6037deceb340a6"
+    },
+    {
+      "id": "73cb6187fc871648",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用样本比例估计总体比例及简单随机抽样的局限性|用样本比例估计总体比例及简单随机抽样的局限性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用样本比例估计总体比例及简单随机抽样的局限性.md",
+      "x": 10704,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K08d81fe2bba4f1"
+    },
+    {
+      "id": "727cbeee589d5e34",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-简单随机抽样|简单随机抽样]]",
+      "mathmap_file": "Mathmap/知识点/知识点-简单随机抽样.md",
+      "x": 10704,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9dab55be0593cc"
+    },
+    {
+      "id": "23afb541d0cb2c5d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抽签法|抽签法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抽签法.md",
+      "x": 10704,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K0a9e1cb883a1fa"
+    },
+    {
+      "id": "96da74c16a222f51",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-随机数法|随机数法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-随机数法.md",
+      "x": 10704,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka07f6f33a91472"
+    },
+    {
+      "id": "61908759c912517e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-简单随机抽样中样本量的选择|简单随机抽样中样本量的选择]]",
+      "mathmap_file": "Mathmap/知识点/知识点-简单随机抽样中样本量的选择.md",
+      "x": 10704,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K5046731cb24738"
+    },
+    {
+      "id": "9a28ca563c3a6520",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-获取数据的四种基本途径|获取数据的四种基本途径]]",
+      "mathmap_file": "Mathmap/知识点/知识点-获取数据的四种基本途径.md",
+      "x": 10704,
+      "y": 1246,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K33a55bebaa8c58"
+    },
+    {
+      "id": "2c206e40c603cbaa",
+      "type": "text",
+      "text": "### 9.2 用样本估计总体",
+      "x": 11034,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "67336d3d5f9a7d21",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第80百分位数实例与阶梯水价决策|第80百分位数实例与阶梯水价决策]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第80百分位数实例与阶梯水价决策.md",
+      "x": 11034,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6fcb7945a1518c"
+    },
+    {
+      "id": "d31693c6fe643094",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第p百分位数的定义、计算步骤与四分位数|第p百分位数的定义、计算步骤与四分位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第p百分位数的定义、计算步骤与四分位数.md",
+      "x": 11034,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8eaeb4bd669973"
+    },
+    {
+      "id": "3981f78514adafbe",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-极差与数据离散程度的度量引入|极差与数据离散程度的度量引入]]",
+      "mathmap_file": "Mathmap/知识点/知识点-极差与数据离散程度的度量引入.md",
+      "x": 11034,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K69245a44ed4e8f"
+    },
+    {
+      "id": "70dadea222b05db1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方差与标准差的定义及计算变形|方差与标准差的定义及计算变形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方差与标准差的定义及计算变形.md",
+      "x": 11034,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K60f0de860e4492"
+    },
+    {
+      "id": "064149e054e840d1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总体方差、样本方差与标准差的应用|总体方差、样本方差与标准差的应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总体方差、样本方差与标准差的应用.md",
+      "x": 11034,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka616b3bf4b5ed2"
+    },
+    {
+      "id": "99f998a7984f7591",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均数与标准差共同反映数据分布范围|平均数与标准差共同反映数据分布范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均数与标准差共同反映数据分布范围.md",
+      "x": 11034,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K3079a0e0691b78"
+    },
+    {
+      "id": "9d1771613e17488a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性|平均数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性.md",
+      "x": 11034,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb197ca9d7d3b50"
+    },
+    {
+      "id": "4d8ac9c4fa5f613e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系|单峰频率分布直方]]",
+      "mathmap_file": "Mathmap/知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系.md",
+      "x": 11034,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1ed03814ffb9ee"
+    },
+    {
+      "id": "6a9960a30a79017a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-众数的特点与数值型、分类型数据集中趋势指标选择|众数的特点与数值型、分类型数据集中趋势指标选择]]",
+      "mathmap_file": "Mathmap/知识点/知识点-众数的特点与数值型、分类型数据集中趋势指标选择.md",
+      "x": 11034,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kc7fd8ff376ac8d"
+    },
+    {
+      "id": "0b118b3616039ec1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数|用频率分布直方图估计样本平均数、中位数与众数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数.md",
+      "x": 11034,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka98ef3043936c8"
+    },
+    {
+      "id": "d9f96edb7a8cb2f3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-防止被集中趋势特征量误导|防止被集中趋势特征量误导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-防止被集中趋势特征量误导.md",
+      "x": 11034,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K10e51f994f5719"
+    },
+    {
+      "id": "c6b4caa526832c54",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-常见统计图表的特点与适用数据类型|常见统计图表的特点与适用数据类型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-常见统计图表的特点与适用数据类型.md",
+      "x": 11034,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K86f5d98fb758a3"
+    },
+    {
+      "id": "09136b02609624c0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-频率分布表的制作步骤|频率分布表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-频率分布表的制作步骤.md",
+      "x": 11034,
+      "y": 1246,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K9dbe3748a73d92"
+    },
+    {
+      "id": "c933c58e51ff7348",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-频率分布直方图的绘制与面积含义|频率分布直方图的绘制与面积含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-频率分布直方图的绘制与面积含义.md",
+      "x": 11034,
+      "y": 1330,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8241474bdfb798"
+    },
+    {
+      "id": "dd30c294365b886b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用样本频率分布估计总体取值规律|用样本频率分布估计总体取值规律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用样本频率分布估计总体取值规律.md",
+      "x": 11034,
+      "y": 1414,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb53f5cfaa8fecd"
+    },
+    {
+      "id": "a248f1ab83d210fc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-组数与组距对频率分布直方图的影响|组数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-组数与组距对频率分布直方图的影响.md",
+      "x": 11034,
+      "y": 1498,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K976fe55b0d2b02"
+    },
+    {
+      "id": "e0c953d64c8d16f8",
+      "type": "text",
+      "text": "### 9.3 统计案例 公司员工的肥胖情况调查分析",
+      "x": 11364,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "5b6e124c061e7941",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-BMI指标与公司员工肥胖数据|BMI指标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-BMI指标与公司员工肥胖数据.md",
+      "x": 11364,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2283dd6952070f"
+    },
+    {
+      "id": "f907e128f97a4229",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-统计分析报告的主要组成部分|统计分析报告]]",
+      "mathmap_file": "Mathmap/知识点/知识点-统计分析报告的主要组成部分.md",
+      "x": 11364,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1327c98ead1fcc"
+    },
+    {
+      "id": "8a0918ce072b8d78",
+      "type": "text",
+      "text": "### 信息技术应用 统计软件的应用（学习单元）",
+      "x": 11364,
+      "y": 406,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "7548646b18e5d6b6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-电子表格软件的简单统计功能|电子表格软件的简单统计功能]]",
+      "mathmap_file": "Mathmap/知识点/知识点-电子表格软件的简单统计功能.md",
+      "x": 11364,
+      "y": 480,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8b047af6d9a114"
+    },
+    {
+      "id": "cff69a27926767b3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-R软件的简单统计功能|R软件的简单统计功能]]",
+      "mathmap_file": "Mathmap/知识点/知识点-R软件的简单统计功能.md",
+      "x": 11364,
+      "y": 564,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7fd6a266ca442e"
+    },
+    {
+      "id": "fe303e3083816f04",
+      "type": "text",
+      "text": "### 小结（学习单元）",
+      "x": 11364,
+      "y": 648,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "9cd4164eb441ac08",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-统计知识结构与本章方法回顾|统计知识结构与本章方法回顾]]",
+      "mathmap_file": "Mathmap/知识点/知识点-统计知识结构与本章方法回顾.md",
+      "x": 11364,
+      "y": 722,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K548d1a3f8785d8"
+    },
+    {
+      "id": "7141f89a91809d37",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-概率全章知识结构与研究方法总结|概率全章知识结构与研究方法总结]]",
+      "mathmap_file": "Mathmap/知识点/知识点-概率全章知识结构与研究方法总结.md",
+      "x": 11364,
+      "y": 806,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K1b02e7169f4268"
+    },
+    {
+      "id": "228018c17dac2ae8",
+      "type": "text",
+      "text": "### 阅读与思考 大数据（学习单元）",
+      "x": 11364,
+      "y": 890,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "6844ab2418341a4d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-大数据的应用与时代特征|大数据的应用与时代特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-大数据的应用与时代特征.md",
+      "x": 11364,
+      "y": 964,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K947cd52d168bd5"
+    },
+    {
+      "id": "7b1a98359992c5d4",
+      "type": "text",
+      "text": "### 阅读与思考 如何得到敏感性问题的诚实反应（学习单元）",
+      "x": 11364,
+      "y": 1048,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "768ae8addf3d548e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-敏感性问题的随机化调查方法|敏感性问题的随机化调查方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-敏感性问题的随机化调查方法.md",
+      "x": 11364,
+      "y": 1122,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K2fe9a3e3690adf"
+    },
+    {
+      "id": "039f84db08dcf7c4",
+      "type": "text",
+      "text": "### 阅读与思考 统计学在军事中的应用——二战时德国坦克总量的估计问题（学习单元）",
+      "x": 11364,
+      "y": 1206,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "abc7eef7aabb3d1a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二战德国坦克总量的统计估计模型|二战德国坦克总量的统计估计模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二战德国坦克总量的统计估计模型.md",
+      "x": 11364,
+      "y": 1280,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kabe2cf8700cf00"
+    },
+    {
+      "id": "29e8340b3b6a11ca",
+      "type": "text",
+      "text": "### 10.1 随机事件与概率",
+      "x": 11694,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "e0841f5c874d35d8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-随机试验及其特点|随机试验及其特点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-随机试验及其特点.md",
+      "x": 11694,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K03eaee0a07dade"
+    },
+    {
+      "id": "ecd548940e7d8e16",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-样本点与有限样本空间|样本点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-样本点与有限样本空间.md",
+      "x": 11694,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K03297a1dd6b888"
+    },
+    {
+      "id": "6c7d9723e5bcba30",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-随机事件、基本事件、必然事件与不可能事件|随机事件、基本事]]",
+      "mathmap_file": "Mathmap/知识点/知识点-随机事件、基本事件、必然事件与不可能事件.md",
+      "x": 11694,
+      "y": 406,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K46b08c1c40874e"
+    },
+    {
+      "id": "5f965742ec73d8a5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-事件的包含关系与相等|事件的包含关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-事件的包含关系与相等.md",
+      "x": 11694,
+      "y": 490,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka189417da71bf2"
+    },
+    {
+      "id": "4faec11abd850102",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-事件的并事件与交事件|事件的并事件与交事件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-事件的并事件与交事件.md",
+      "x": 11694,
+      "y": 574,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7ad2ab3df4155a"
+    },
+    {
+      "id": "caf5210117d14575",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-互斥事件、对立事件与多事件运算|互斥事件、对立事件与多事件运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-互斥事件、对立事件与多事件运算.md",
+      "x": 11694,
+      "y": 658,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K410c36a321f662"
+    },
+    {
+      "id": "70858d4de52fb32a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-随机事件的概率|随机事件的概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-随机事件的概率.md",
+      "x": 11694,
+      "y": 742,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kebb8c38c1f9a3e"
+    },
+    {
+      "id": "d77d716f991b2886",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-古典概型的特征与定义|古典概型的特征与定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-古典概型的特征与定义.md",
+      "x": 11694,
+      "y": 826,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Ka2deeab0968f0d"
+    },
+    {
+      "id": "a78282ba8f73fafb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-古典概型的概率计算公式|古典概型的概率计算公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-古典概型的概率计算公式.md",
+      "x": 11694,
+      "y": 910,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6078361b85d63c"
+    },
+    {
+      "id": "55fff01e2e40e500",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-古典概型等可能性检验与求解一般思路|古典概型等可能性检验与求解一般思路]]",
+      "mathmap_file": "Mathmap/知识点/知识点-古典概型等可能性检验与求解一般思路.md",
+      "x": 11694,
+      "y": 994,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K8b005ece9d2024"
+    },
+    {
+      "id": "9b69df129e6720bc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响|抽样方法对样本空间、事件概率与样本代表性的影响]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响.md",
+      "x": 11694,
+      "y": 1078,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K51c312eb143633"
+    },
+    {
+      "id": "8db24c585c59d402",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-概率的非负性与特殊事件的概率|概率的非负性与特殊事件的概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-概率的非负性与特殊事件的概率.md",
+      "x": 11694,
+      "y": 1162,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K4fa10d2e724a3b"
+    },
+    {
+      "id": "ba60e23a08ec237e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-互斥事件的概率加法公式|互斥事件的概率加法公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-互斥事件的概率加法公式.md",
+      "x": 11694,
+      "y": 1246,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K735f05c98757b6"
+    },
+    {
+      "id": "8f16cea8939a825a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对立事件的概率与概率的单调性|对立事件的概率与概率的单调性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对立事件的概率与概率的单调性.md",
+      "x": 11694,
+      "y": 1330,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K75a20a754c4138"
+    },
+    {
+      "id": "73d4ef163c21a3a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-概率的一般加法公式|概率的一般加法公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-概率的一般加法公式.md",
+      "x": 11694,
+      "y": 1414,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb70344a3fceada"
+    },
+    {
+      "id": "42b0b0d7570fbce1",
+      "type": "text",
+      "text": "### 10.2 事件的相互独立性",
+      "x": 12024,
+      "y": 164,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "d6dea58643fa1db3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-事件的相互独立性|事件的相互独立性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-事件的相互独立性.md",
+      "x": 12024,
+      "y": 238,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K20ba74f9978644"
+    },
+    {
+      "id": "8b23583ef5bb82da",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-相互独立事件的对立事件性质|相互独立事件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-相互独立事件的对立事件性质.md",
+      "x": 12024,
+      "y": 322,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6417b151cea835"
+    },
+    {
+      "id": "6d199a4bebf3ce78",
+      "type": "text",
+      "text": "### 10.3 频率与概率",
+      "x": 12024,
+      "y": 406,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "1863fc90e982fc89",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-频率的稳定性与大数定律|频率的稳定性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-频率的稳定性与大数定律.md",
+      "x": 12024,
+      "y": 480,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kf046f75e4d8db4"
+    },
+    {
+      "id": "2f77199b6f1f3424",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-概率的统计解释与长期检验|概率的统计解释]]",
+      "mathmap_file": "Mathmap/知识点/知识点-概率的统计解释与长期检验.md",
+      "x": 12024,
+      "y": 564,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K704fd811f4a9cc"
+    },
+    {
+      "id": "f9c0d6dc0b3c9d1c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-随机模拟与蒙特卡洛方法|随机模拟]]",
+      "mathmap_file": "Mathmap/知识点/知识点-随机模拟与蒙特卡洛方法.md",
+      "x": 12024,
+      "y": 648,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "Kb198db5be640fc"
+    },
+    {
+      "id": "6ded605bacaf97bb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-随机数与伪随机数|随机数与伪随机数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-随机数与伪随机数.md",
+      "x": 12024,
+      "y": 732,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K6fe33d5fd38560"
+    },
+    {
+      "id": "282db823a454efed",
+      "type": "text",
+      "text": "### 阅读与思考 孟德尔遗传规律（学习单元）",
+      "x": 12024,
+      "y": 816,
+      "width": 264,
+      "height": 48
+    },
+    {
+      "id": "d49bc4bb923f23d8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-孟德尔遗传规律的概率模型|孟德尔遗传规律的概率模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-孟德尔遗传规律的概率模型.md",
+      "x": 12024,
+      "y": 890,
+      "width": 264,
+      "height": 58,
+      "mathmap_atom_id": "K7f0ab3b80141e3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "dfc67177c70fdf02",
+      "fromNode": "5b6e124c061e7941",
+      "fromSide": "bottom",
+      "toNode": "f907e128f97a4229",
+      "toSide": "top",
+      "label": "数据支撑报告"
+    },
+    {
+      "id": "c7c78d7158515ba2",
+      "fromNode": "dbbd5da7c7e702f7",
+      "fromSide": "bottom",
+      "toNode": "5626225c4b07343e",
+      "toSide": "top",
+      "label": "根式改幂"
+    },
+    {
+      "id": "782f3906039548c5",
+      "fromNode": "dbbd5da7c7e702f7",
+      "fromSide": "bottom",
+      "toNode": "a5a1669637b38383",
+      "toSide": "top",
+      "label": "根式化简"
+    },
+    {
+      "id": "e7d2644919384b30",
+      "fromNode": "fe345839b429ae99",
+      "fromSide": "bottom",
+      "toNode": "3ad12867d809f33a",
+      "toSide": "top",
+      "label": "函数观点"
+    },
+    {
+      "id": "900de11dba8a1994",
+      "fromNode": "3a153cb399f15553",
+      "fromSide": "bottom",
+      "toNode": "4a15e9fe804a2711",
+      "toSide": "top",
+      "label": "建模回解"
+    },
+    {
+      "id": "f8f1c3a6fdc015f1",
+      "fromNode": "0b2b3beea8e9530f",
+      "fromSide": "top",
+      "toNode": "b487a63ac72a1961",
+      "toSide": "bottom",
+      "label": "符号规律"
+    },
+    {
+      "id": "94f68a509f0130db",
+      "fromNode": "0b2b3beea8e9530f",
+      "fromSide": "bottom",
+      "toNode": "cef083e345389779",
+      "toSide": "top",
+      "label": "单位圆方程"
+    },
+    {
+      "id": "87891e6aa2014dd8",
+      "fromNode": "0b2b3beea8e9530f",
+      "fromSide": "bottom",
+      "toNode": "f8431f7714f031b4",
+      "toSide": "top",
+      "label": "相似推广"
+    },
+    {
+      "id": "9408bce16d5e37e6",
+      "fromNode": "0b2b3beea8e9530f",
+      "fromSide": "top",
+      "toNode": "a14049097e95f83e",
+      "toSide": "bottom",
+      "label": "终边相同"
+    },
+    {
+      "id": "0ddd16913fe22d8f",
+      "fromNode": "ed0e0f44335184d5",
+      "fromSide": "bottom",
+      "toNode": "592e81ac87b03f44",
+      "toSide": "top",
+      "label": "推理论证"
+    },
+    {
+      "id": "90afdcce8e93e73d",
+      "fromNode": "ed0e0f44335184d5",
+      "fromSide": "bottom",
+      "toNode": "15224cf7de20ee05",
+      "toSide": "top",
+      "label": "作差证明"
+    },
+    {
+      "id": "2d3820e8230371c3",
+      "fromNode": "08dd178c324e469d",
+      "fromSide": "bottom",
+      "toNode": "72de7660496e1669",
+      "toSide": "top",
+      "label": "令β=α"
+    },
+    {
+      "id": "9aacf166e7891136",
+      "fromNode": "114b326122020a89",
+      "fromSide": "bottom",
+      "toNode": "08dd178c324e469d",
+      "toSide": "top",
+      "label": "弦切相除"
+    },
+    {
+      "id": "45ee26895c0ca547",
+      "fromNode": "114b326122020a89",
+      "fromSide": "bottom",
+      "toNode": "33e0f9b6513f3dc4",
+      "toSide": "top",
+      "label": "换元和差"
+    },
+    {
+      "id": "dcfe7670e0f343f6",
+      "fromNode": "114b326122020a89",
+      "fromSide": "bottom",
+      "toNode": "23c4a47179611ba6",
+      "toSide": "top",
+      "label": "逆用合角"
+    },
+    {
+      "id": "2f44fc3d3e595fe7",
+      "fromNode": "09c5d22ec8778019",
+      "fromSide": "bottom",
+      "toNode": "114b326122020a89",
+      "toSide": "top",
+      "label": "诱导转化"
+    },
+    {
+      "id": "b4c079d1fc2e7330",
+      "fromNode": "9ed7634bfeb2d57d",
+      "fromSide": "top",
+      "toNode": "09c5d22ec8778019",
+      "toSide": "bottom",
+      "label": "负角替换"
+    },
+    {
+      "id": "4f55bf8ae4466ea1",
+      "fromNode": "72de7660496e1669",
+      "fromSide": "bottom",
+      "toNode": "ef5a531d41edf5ed",
+      "toSide": "top",
+      "label": "降幂开方"
+    },
+    {
+      "id": "67507318417dbdd2",
+      "fromNode": "657d19d01d4f8a1e",
+      "fromSide": "bottom",
+      "toNode": "62375ff29570432c",
+      "toSide": "top",
+      "label": "精确度控制"
+    },
+    {
+      "id": "dc493919902b30aa",
+      "fromNode": "505c7b9c24086e78",
+      "fromSide": "bottom",
+      "toNode": "3c991fd026d8fb3c",
+      "toSide": "top",
+      "label": "抽象定义"
+    },
+    {
+      "id": "63d6eb6b92766f3d",
+      "fromNode": "3ad12867d809f33a",
+      "fromSide": "bottom",
+      "toNode": "3a153cb399f15553",
+      "toSide": "top",
+      "label": "归纳程序"
+    },
+    {
+      "id": "148442a4fa8bf235",
+      "fromNode": "d71db4a6e00011a6",
+      "fromSide": "bottom",
+      "toNode": "2e5404ec5ad960bd",
+      "toSide": "top",
+      "label": "建模归纳"
+    },
+    {
+      "id": "926868420a62e96f",
+      "fromNode": "24713c846e0472bf",
+      "fromSide": "bottom",
+      "toNode": "bb1d90a55062e282",
+      "toSide": "top",
+      "label": "角的运算"
+    },
+    {
+      "id": "ef7305554abef758",
+      "fromNode": "24713c846e0472bf",
+      "fromSide": "bottom",
+      "toNode": "bf2a0b868ea27dbf",
+      "toSide": "top",
+      "label": "推广度量"
+    },
+    {
+      "id": "a9c150b696770d11",
+      "fromNode": "24713c846e0472bf",
+      "fromSide": "bottom",
+      "toNode": "592493370189e548",
+      "toSide": "top",
+      "label": "坐标系定位"
+    },
+    {
+      "id": "098dc8b2ff79a758",
+      "fromNode": "a89061aa817a9285",
+      "fromSide": "top",
+      "toNode": "33ad138f43b8a10a",
+      "toSide": "bottom",
+      "label": "图象对称"
+    },
+    {
+      "id": "478cfc2cdc5751bc",
+      "fromNode": "65f590aa556e94b8",
+      "fromSide": "bottom",
+      "toNode": "25e77bf651a7aaf4",
+      "toSide": "top",
+      "label": "对称拓展"
+    },
+    {
+      "id": "dacf73b4418dfcc5",
+      "fromNode": "3c991fd026d8fb3c",
+      "fromSide": "bottom",
+      "toNode": "33bac57a82472b4b",
+      "toSide": "top",
+      "label": "局部到最值"
+    },
+    {
+      "id": "240cebc56e4b2bb9",
+      "fromNode": "23d0f9c39730c955",
+      "fromSide": "bottom",
+      "toNode": "acdc6c4f46d9fc21",
+      "toSide": "top",
+      "label": "分段刻画"
+    },
+    {
+      "id": "dc6bf62ae04b3f14",
+      "fromNode": "285d7608ac67a628",
+      "fromSide": "bottom",
+      "toNode": "23d0f9c39730c955",
+      "toSide": "top",
+      "label": "对应表示"
+    },
+    {
+      "id": "5afae215e1f89f02",
+      "fromNode": "285d7608ac67a628",
+      "fromSide": "bottom",
+      "toNode": "890a22036d7ef006",
+      "toSide": "top",
+      "label": "集合简写"
+    },
+    {
+      "id": "84a213f6f6863136",
+      "fromNode": "b9879b1a74b9c48a",
+      "fromSide": "bottom",
+      "toNode": "258c706004d154a0",
+      "toSide": "top",
+      "label": "零点判定"
+    },
+    {
+      "id": "2364ca7eb7df5f12",
+      "fromNode": "258c706004d154a0",
+      "fromSide": "bottom",
+      "toNode": "657d19d01d4f8a1e",
+      "toSide": "top",
+      "label": "区间缩小"
+    },
+    {
+      "id": "143e820f04e435d5",
+      "fromNode": "5626225c4b07343e",
+      "fromSide": "bottom",
+      "toNode": "c8f6a9c06824af88",
+      "toSide": "top",
+      "label": "逼近拓展"
+    },
+    {
+      "id": "2705907f02ce0f93",
+      "fromNode": "5626225c4b07343e",
+      "fromSide": "bottom",
+      "toNode": "ffecd20b6b3d2387",
+      "toSide": "top",
+      "label": "推广性质"
+    },
+    {
+      "id": "0d75f14aaad1d303",
+      "fromNode": "b01625be70cf84c7",
+      "fromSide": "bottom",
+      "toNode": "83bee60c224a6530",
+      "toSide": "top",
+      "label": "奇性周期延拓"
+    },
+    {
+      "id": "643e34886cf7e085",
+      "fromNode": "3f3b4fbd3c886323",
+      "fromSide": "bottom",
+      "toNode": "f9f3edaeda6c0786",
+      "toSide": "top",
+      "label": "周期延拓"
+    },
+    {
+      "id": "cf74bb08e9d78648",
+      "fromNode": "e0471b4549fb1e37",
+      "fromSide": "top",
+      "toNode": "7ef97bbd807f075e",
+      "toSide": "bottom",
+      "label": "初相平移"
+    },
+    {
+      "id": "c1bba551142d5fb6",
+      "fromNode": "890a22036d7ef006",
+      "fromSide": "bottom",
+      "toNode": "c3ea88fe6ae2b671",
+      "toSide": "top",
+      "label": "判同标准"
+    },
+    {
+      "id": "7d199970ec8fcc43",
+      "fromNode": "93560bedd12b2e19",
+      "fromSide": "bottom",
+      "toNode": "b328f6f618cc4aa0",
+      "toSide": "top",
+      "label": "综合变换"
+    },
+    {
+      "id": "14b19b4e091da8b4",
+      "fromNode": "7ef97bbd807f075e",
+      "fromSide": "bottom",
+      "toNode": "3681f4e7248379cc",
+      "toSide": "top",
+      "label": "周期伸缩"
+    },
+    {
+      "id": "55e05cdee054a263",
+      "fromNode": "3681f4e7248379cc",
+      "fromSide": "bottom",
+      "toNode": "93560bedd12b2e19",
+      "toSide": "top",
+      "label": "振幅伸缩"
+    },
+    {
+      "id": "45172a6c7fe92c03",
+      "fromNode": "bc664bfb274352ed",
+      "fromSide": "top",
+      "toNode": "95897eefffea4c65",
+      "toSide": "bottom",
+      "label": "研究迁移"
+    },
+    {
+      "id": "ca7a6a3ef785ac30",
+      "fromNode": "bc664bfb274352ed",
+      "fromSide": "top",
+      "toNode": "c5f24da3ae0b6d6a",
+      "toSide": "bottom",
+      "label": "周期区间"
+    },
+    {
+      "id": "5d4fda6495e6a344",
+      "fromNode": "cdaedf676228951c",
+      "fromSide": "bottom",
+      "toNode": "c1ff2bd17260322c",
+      "toSide": "top",
+      "label": "几何直观"
+    },
+    {
+      "id": "2140a1ba2ccc11ba",
+      "fromNode": "cdaedf676228951c",
+      "fromSide": "bottom",
+      "toNode": "c6b9dd7351971f2a",
+      "toSide": "top",
+      "label": "代数证明"
+    },
+    {
+      "id": "218241eb66330a00",
+      "fromNode": "cdaedf676228951c",
+      "fromSide": "bottom",
+      "toNode": "896b29e21c898de1",
+      "toSide": "top",
+      "label": "最值应用"
+    },
+    {
+      "id": "221a6416562a1d31",
+      "fromNode": "c1ff2bd17260322c",
+      "fromSide": "bottom",
+      "toNode": "896b29e21c898de1",
+      "toSide": "top",
+      "label": "取等检验"
+    },
+    {
+      "id": "dfd1ec06ca76bc22",
+      "fromNode": "aed30bbe41be9895",
+      "fromSide": "top",
+      "toNode": "173adb7c900872bc",
+      "toSide": "bottom",
+      "label": "增长对比"
+    },
+    {
+      "id": "ba26df697a872849",
+      "fromNode": "422d1584bb0fec58",
+      "fromSide": "top",
+      "toNode": "92cef32603bc8c47",
+      "toSide": "bottom",
+      "label": "互为反函数"
+    },
+    {
+      "id": "899ceec0540e20df",
+      "fromNode": "422d1584bb0fec58",
+      "fromSide": "top",
+      "toNode": "70b2b353dc8c5404",
+      "toSide": "bottom",
+      "label": "画图研究"
+    },
+    {
+      "id": "014decaae0fe4bd7",
+      "fromNode": "503a9796efbab704",
+      "fromSide": "bottom",
+      "toNode": "111e647b8f35cbaa",
+      "toSide": "top",
+      "label": "指对互化"
+    },
+    {
+      "id": "f8548f81dbe8ab9d",
+      "fromNode": "c5ca5c5b9a63f8e2",
+      "fromSide": "bottom",
+      "toNode": "b2bfe3ebe9cce400",
+      "toSide": "top",
+      "label": "跨底转化"
+    },
+    {
+      "id": "3e9ec544a11dd60e",
+      "fromNode": "11ce5e48022cceab",
+      "fromSide": "bottom",
+      "toNode": "71cc3e58c7bd1b54",
+      "toSide": "top",
+      "label": "由式及图"
+    },
+    {
+      "id": "c5692e2e1fbfea42",
+      "fromNode": "778cf31b3d284b78",
+      "fromSide": "bottom",
+      "toNode": "e11d71da16a540ec",
+      "toSide": "top",
+      "label": "建模升华"
+    },
+    {
+      "id": "6eb8bf190b1dd1c1",
+      "fromNode": "856a6096603c04aa",
+      "fromSide": "bottom",
+      "toNode": "aed30bbe41be9895",
+      "toSide": "top",
+      "label": "归纳性质"
+    },
+    {
+      "id": "53bd4ec5fb43c277",
+      "fromNode": "9f3190a015eb75ff",
+      "fromSide": "bottom",
+      "toNode": "7a92e7f972e53a4f",
+      "toSide": "top",
+      "label": "分类归纳"
+    },
+    {
+      "id": "d87d267b961a15e2",
+      "fromNode": "bf2a0b868ea27dbf",
+      "fromSide": "bottom",
+      "toNode": "dbc0d90505a1e01b",
+      "toSide": "top",
+      "label": "单位换算"
+    },
+    {
+      "id": "69c0c247930e599c",
+      "fromNode": "111e647b8f35cbaa",
+      "fromSide": "bottom",
+      "toNode": "c5ca5c5b9a63f8e2",
+      "toSide": "top",
+      "label": "指数律转化"
+    },
+    {
+      "id": "147ff348b2452a97",
+      "fromNode": "a0f54928e7f5e2ca",
+      "fromSide": "bottom",
+      "toNode": "9f3190a015eb75ff",
+      "toSide": "top",
+      "label": "描点作图"
+    },
+    {
+      "id": "d17a23a581b2e48d",
+      "fromNode": "a0f54928e7f5e2ca",
+      "fromSide": "bottom",
+      "toNode": "4b50d9ebc02488e0",
+      "toSide": "top",
+      "label": "模型推广"
+    },
+    {
+      "id": "affd73d6633d112c",
+      "fromNode": "575cb98fa9606d8c",
+      "fromSide": "bottom",
+      "toNode": "a0f54928e7f5e2ca",
+      "toSide": "top",
+      "label": "抽象模型"
+    },
+    {
+      "id": "fd61906bfbc551fb",
+      "fromNode": "ddc378e0748f2c6a",
+      "fromSide": "bottom",
+      "toNode": "a0f54928e7f5e2ca",
+      "toSide": "top",
+      "label": "统一形式"
+    },
+    {
+      "id": "49036e50040fb5e8",
+      "fromNode": "c8f6a9c06824af88",
+      "fromSide": "bottom",
+      "toNode": "7f5f002a240f3738",
+      "toSide": "top",
+      "label": "实数完备"
+    },
+    {
+      "id": "e8af462cded87ec6",
+      "fromNode": "ffecd20b6b3d2387",
+      "fromSide": "bottom",
+      "toNode": "7f5f002a240f3738",
+      "toSide": "top",
+      "label": "统一运算"
+    },
+    {
+      "id": "15aad10afeb20dbd",
+      "fromNode": "95897eefffea4c65",
+      "fromSide": "bottom",
+      "toNode": "b01625be70cf84c7",
+      "toSide": "top",
+      "label": "单位圆正切线"
+    },
+    {
+      "id": "1f45770c22466826",
+      "fromNode": "83bee60c224a6530",
+      "fromSide": "bottom",
+      "toNode": "3f29c3b79a7b7c7a",
+      "toSide": "top",
+      "label": "渐近线与值域"
+    },
+    {
+      "id": "d8a0c31667ae6ab2",
+      "fromNode": "c5f24da3ae0b6d6a",
+      "fromSide": "bottom",
+      "toNode": "4f2e7fcb8a07dd04",
+      "toSide": "top",
+      "label": "单调求最值"
+    },
+    {
+      "id": "b5e6403a4dfe48b6",
+      "fromNode": "f9f3edaeda6c0786",
+      "fromSide": "bottom",
+      "toNode": "a89061aa817a9285",
+      "toSide": "top",
+      "label": "平移变换"
+    },
+    {
+      "id": "bc979a468162d332",
+      "fromNode": "f9f3edaeda6c0786",
+      "fromSide": "top",
+      "toNode": "bc664bfb274352ed",
+      "toSide": "bottom",
+      "label": "定量刻画"
+    },
+    {
+      "id": "f41c5a6dddea7c33",
+      "fromNode": "f9f3edaeda6c0786",
+      "fromSide": "bottom",
+      "toNode": "462f71e39ac5d630",
+      "toSide": "top",
+      "label": "简图五点"
+    },
+    {
+      "id": "7799cec96b0d8bf0",
+      "fromNode": "0d5e50b8360befd4",
+      "fromSide": "bottom",
+      "toNode": "ed0e0f44335184d5",
+      "toSide": "top",
+      "label": "引出比较方法"
+    },
+    {
+      "id": "3d054f10efdedee9",
+      "fromNode": "62375ff29570432c",
+      "fromSide": "bottom",
+      "toNode": "74889b3c388950dc",
+      "toSide": "top",
+      "label": "算法框图"
+    },
+    {
+      "id": "072e927a7fa42e22",
+      "fromNode": "70b2b353dc8c5404",
+      "fromSide": "bottom",
+      "toNode": "856a6096603c04aa",
+      "toSide": "top",
+      "label": "图象对称"
+    },
+    {
+      "id": "294340650eaf47d1",
+      "fromNode": "77f533388792ad58",
+      "fromSide": "bottom",
+      "toNode": "285d7608ac67a628",
+      "toSide": "top",
+      "label": "抽象概括"
+    },
+    {
+      "id": "2e1e89f7bb93da27",
+      "fromNode": "4f592d566722c544",
+      "fromSide": "bottom",
+      "toNode": "592e81ac87b03f44",
+      "toSide": "top",
+      "label": "类比启发"
+    },
+    {
+      "id": "7d8b3a5804699831",
+      "fromNode": "a0e0dd6342b15f80",
+      "fromSide": "bottom",
+      "toNode": "d71db4a6e00011a6",
+      "toSide": "top",
+      "label": "物理迁移"
+    },
+    {
+      "id": "7fd79c683ff3ee7b",
+      "fromNode": "26d66f6550ebafea",
+      "fromSide": "top",
+      "toNode": "90c0b2cb4282608f",
+      "toSide": "bottom",
+      "label": "课题规范"
+    },
+    {
+      "id": "f46c305d94180a76",
+      "fromNode": "66fa620753a5358e",
+      "fromSide": "bottom",
+      "toNode": "26d66f6550ebafea",
+      "toSide": "top",
+      "label": "建立求解"
+    },
+    {
+      "id": "d6b89d0880b8653f",
+      "fromNode": "dbc0d90505a1e01b",
+      "fromSide": "bottom",
+      "toNode": "1ade686234e3bcd3",
+      "toSide": "top",
+      "label": "一一对应"
+    },
+    {
+      "id": "01a6b5d65cd65eec",
+      "fromNode": "618ec4c137925965",
+      "fromSide": "bottom",
+      "toNode": "bf2a0b868ea27dbf",
+      "toSide": "top",
+      "label": "比值定量"
+    },
+    {
+      "id": "90c3f74d19a623ba",
+      "fromNode": "a14049097e95f83e",
+      "fromSide": "bottom",
+      "toNode": "cef083e345389779",
+      "toSide": "top",
+      "label": "同角恒等"
+    },
+    {
+      "id": "a1b6e34c5a5b8439",
+      "fromNode": "665f351be9d18104",
+      "fromSide": "bottom",
+      "toNode": "c548ada98b20127b",
+      "toSide": "top",
+      "label": "化归步骤"
+    },
+    {
+      "id": "4d32c3cdd8688dfd",
+      "fromNode": "665f351be9d18104",
+      "fromSide": "bottom",
+      "toNode": "c21447e7181f11bf",
+      "toSide": "top",
+      "label": "y=x对称"
+    },
+    {
+      "id": "feefae18faf2b596",
+      "fromNode": "c21447e7181f11bf",
+      "fromSide": "bottom",
+      "toNode": "20bfb8623095d70f",
+      "toSide": "top",
+      "label": "体系总结"
+    },
+    {
+      "id": "ef7a915ba61aedb6",
+      "fromNode": "592493370189e548",
+      "fromSide": "bottom",
+      "toNode": "e54201f784ea45bf",
+      "toSide": "top",
+      "label": "周期集合"
+    },
+    {
+      "id": "c2067d746dfc9e79",
+      "fromNode": "d6dea58643fa1db3",
+      "fromSide": "bottom",
+      "toNode": "8b23583ef5bb82da",
+      "toSide": "top"
+    },
+    {
+      "id": "45c21fd06d0d3522",
+      "fromNode": "bb90680684a73d1b",
+      "fromSide": "bottom",
+      "toNode": "ca1efce7e01f1329",
+      "toSide": "top"
+    },
+    {
+      "id": "971f7d1148b30af2",
+      "fromNode": "68d38a17bdb87005",
+      "fromSide": "bottom",
+      "toNode": "bb90680684a73d1b",
+      "toSide": "top"
+    },
+    {
+      "id": "632b9da49b0bb651",
+      "fromNode": "6a9960a30a79017a",
+      "fromSide": "bottom",
+      "toNode": "d9f96edb7a8cb2f3",
+      "toSide": "top"
+    },
+    {
+      "id": "ed3a35d3050f2097",
+      "fromNode": "c94040423e2c2c2e",
+      "fromSide": "bottom",
+      "toNode": "bf9229df1348f165",
+      "toSide": "top"
+    },
+    {
+      "id": "0774d3515c2e96e5",
+      "fromNode": "c94040423e2c2c2e",
+      "fromSide": "bottom",
+      "toNode": "a5a7681eb20a4372",
+      "toSide": "top"
+    },
+    {
+      "id": "ae3bb0edda1b3756",
+      "fromNode": "4073e6c8820a8cc2",
+      "fromSide": "bottom",
+      "toNode": "bb7244ab73d559ce",
+      "toSide": "top"
+    },
+    {
+      "id": "19496ea0dc528065",
+      "fromNode": "80f9eeaea20746ac",
+      "fromSide": "bottom",
+      "toNode": "24108bb85199a43e",
+      "toSide": "top"
+    },
+    {
+      "id": "885ee822ceea115d",
+      "fromNode": "80f9eeaea20746ac",
+      "fromSide": "bottom",
+      "toNode": "95c45e2496615d3e",
+      "toSide": "top"
+    },
+    {
+      "id": "641543dbeff37fc3",
+      "fromNode": "80f9eeaea20746ac",
+      "fromSide": "bottom",
+      "toNode": "45984f931977805e",
+      "toSide": "top"
+    },
+    {
+      "id": "8a8c36ffef8c6c8f",
+      "fromNode": "034d22c61561c03e",
+      "fromSide": "bottom",
+      "toNode": "628fb005e1d8cd6d",
+      "toSide": "top"
+    },
+    {
+      "id": "3b46c808c5cf8b9e",
+      "fromNode": "034d22c61561c03e",
+      "fromSide": "bottom",
+      "toNode": "616c2d07e0275f99",
+      "toSide": "top"
+    },
+    {
+      "id": "14e6abaf2fc221c2",
+      "fromNode": "034d22c61561c03e",
+      "fromSide": "bottom",
+      "toNode": "27df1d867ad496ae",
+      "toSide": "top"
+    },
+    {
+      "id": "38de016ae6f5344b",
+      "fromNode": "b8a8af60516fa958",
+      "fromSide": "bottom",
+      "toNode": "e8511c30322b2dc3",
+      "toSide": "top"
+    },
+    {
+      "id": "8162e9b5c7de08c7",
+      "fromNode": "b8a8af60516fa958",
+      "fromSide": "bottom",
+      "toNode": "36a6ca8e88f433e1",
+      "toSide": "top"
+    },
+    {
+      "id": "f9a93108817e7502",
+      "fromNode": "10a5b2fa5b8ef44e",
+      "fromSide": "bottom",
+      "toNode": "9082d4204912bdec",
+      "toSide": "top"
+    },
+    {
+      "id": "fef51c51c413667d",
+      "fromNode": "a6195242eba509d0",
+      "fromSide": "bottom",
+      "toNode": "727cbeee589d5e34",
+      "toSide": "top"
+    },
+    {
+      "id": "6165a92752e04d25",
+      "fromNode": "65e16915d57a44df",
+      "fromSide": "bottom",
+      "toNode": "63bffad47a4ad693",
+      "toSide": "top"
+    },
+    {
+      "id": "3722dddb66a2b2a2",
+      "fromNode": "65e16915d57a44df",
+      "fromSide": "bottom",
+      "toNode": "9a28ca563c3a6520",
+      "toSide": "top"
+    },
+    {
+      "id": "9c2947f1e6704375",
+      "fromNode": "63bffad47a4ad693",
+      "fromSide": "bottom",
+      "toNode": "7f91f13caabcf171",
+      "toSide": "top"
+    },
+    {
+      "id": "8074d0b941b01f91",
+      "fromNode": "242dc62a085cbc64",
+      "fromSide": "top",
+      "toNode": "b9cbf3fd57991f28",
+      "toSide": "bottom"
+    },
+    {
+      "id": "b4b361273e19a2cd",
+      "fromNode": "703d3c33e3ead439",
+      "fromSide": "bottom",
+      "toNode": "0ebe4fe3bd1b86b1",
+      "toSide": "top"
+    },
+    {
+      "id": "38e7958fa62db326",
+      "fromNode": "4db79745abbc936f",
+      "fromSide": "bottom",
+      "toNode": "36200bab6b4dd911",
+      "toSide": "top"
+    },
+    {
+      "id": "fdfc0ccba01b4605",
+      "fromNode": "f749318386ead775",
+      "fromSide": "bottom",
+      "toNode": "4db79745abbc936f",
+      "toSide": "top"
+    },
+    {
+      "id": "634f39c545325d7d",
+      "fromNode": "f749318386ead775",
+      "fromSide": "bottom",
+      "toNode": "7482b52150bf772e",
+      "toSide": "top"
+    },
+    {
+      "id": "a3ce9ce313fceb1f",
+      "fromNode": "36200bab6b4dd911",
+      "fromSide": "top",
+      "toNode": "703d3c33e3ead439",
+      "toSide": "bottom"
+    },
+    {
+      "id": "ee7adc17b0fd1ae5",
+      "fromNode": "36200bab6b4dd911",
+      "fromSide": "bottom",
+      "toNode": "2af6589b2eb260ca",
+      "toSide": "top"
+    },
+    {
+      "id": "155fca9982f0b8a3",
+      "fromNode": "2af6589b2eb260ca",
+      "fromSide": "bottom",
+      "toNode": "bbaba7e14fdc88a8",
+      "toSide": "top"
+    },
+    {
+      "id": "298debd07891d1ea",
+      "fromNode": "39391c5a62257361",
+      "fromSide": "top",
+      "toNode": "d83b3574c6671f57",
+      "toSide": "bottom"
+    },
+    {
+      "id": "74bc40235a28049a",
+      "fromNode": "3945cda178633400",
+      "fromSide": "bottom",
+      "toNode": "01f851eaf7f0ceda",
+      "toSide": "top"
+    },
+    {
+      "id": "bbb4d0509eb36fd4",
+      "fromNode": "6058a3eb939b0cfb",
+      "fromSide": "bottom",
+      "toNode": "73dc478a91bcbacc",
+      "toSide": "top"
+    },
+    {
+      "id": "5d58cd478baf9b86",
+      "fromNode": "6058a3eb939b0cfb",
+      "fromSide": "bottom",
+      "toNode": "f749318386ead775",
+      "toSide": "top"
+    },
+    {
+      "id": "410f5ae3a348855c",
+      "fromNode": "bbaba7e14fdc88a8",
+      "fromSide": "bottom",
+      "toNode": "ce7ae9f4f9aebee8",
+      "toSide": "top"
+    },
+    {
+      "id": "845664d9a93c6855",
+      "fromNode": "5ee7384a93467cba",
+      "fromSide": "bottom",
+      "toNode": "61d005a623eccd5d",
+      "toSide": "top"
+    },
+    {
+      "id": "9c5d2d445abe5ad7",
+      "fromNode": "5ee7384a93467cba",
+      "fromSide": "bottom",
+      "toNode": "186bb96dbfa7a7e7",
+      "toSide": "top"
+    },
+    {
+      "id": "eb443f4dc9a8f372",
+      "fromNode": "9b658db458395487",
+      "fromSide": "bottom",
+      "toNode": "e611e325c8b39c7e",
+      "toSide": "top"
+    },
+    {
+      "id": "6086fda102c8364b",
+      "fromNode": "0c73ca9948ae3efc",
+      "fromSide": "bottom",
+      "toNode": "08a21163bf6fe2eb",
+      "toSide": "top"
+    },
+    {
+      "id": "a7117a2311899577",
+      "fromNode": "c0669b9961d3efb9",
+      "fromSide": "bottom",
+      "toNode": "0c73ca9948ae3efc",
+      "toSide": "top"
+    },
+    {
+      "id": "f36e10b5b8d31b99",
+      "fromNode": "0179a978166f40d6",
+      "fromSide": "bottom",
+      "toNode": "f12b0e5d3f0ebc6c",
+      "toSide": "top"
+    },
+    {
+      "id": "064476a9bd93291d",
+      "fromNode": "f12b0e5d3f0ebc6c",
+      "fromSide": "bottom",
+      "toNode": "9b658db458395487",
+      "toSide": "top"
+    },
+    {
+      "id": "a81b82f56ded06e1",
+      "fromNode": "4049a0b2cc817ef2",
+      "fromSide": "bottom",
+      "toNode": "d1fad158eac97c30",
+      "toSide": "top"
+    },
+    {
+      "id": "ee5053fa70a2f55d",
+      "fromNode": "4049a0b2cc817ef2",
+      "fromSide": "bottom",
+      "toNode": "400e0e32bce0b3a5",
+      "toSide": "top"
+    },
+    {
+      "id": "682616fa86b9786c",
+      "fromNode": "6d2926aa5e260127",
+      "fromSide": "bottom",
+      "toNode": "d318d0d3b8891008",
+      "toSide": "top"
+    },
+    {
+      "id": "6e59886e473699b3",
+      "fromNode": "a975d2b6b67717c5",
+      "fromSide": "bottom",
+      "toNode": "d8f010f3957740e5",
+      "toSide": "top"
+    },
+    {
+      "id": "092115cc2f9f99e9",
+      "fromNode": "a975d2b6b67717c5",
+      "fromSide": "bottom",
+      "toNode": "26e344c3ce6ac7c6",
+      "toSide": "top"
+    },
+    {
+      "id": "4915fcf6c075656d",
+      "fromNode": "7404abd4b917eb00",
+      "fromSide": "bottom",
+      "toNode": "bd532238c60f1503",
+      "toSide": "top"
+    },
+    {
+      "id": "6aa088cd540491c0",
+      "fromNode": "7404abd4b917eb00",
+      "fromSide": "bottom",
+      "toNode": "a975d2b6b67717c5",
+      "toSide": "top"
+    },
+    {
+      "id": "b8bae7f454ea6a60",
+      "fromNode": "3eb511bb216aca94",
+      "fromSide": "bottom",
+      "toNode": "35a8f1ea6aeaab7d",
+      "toSide": "top"
+    },
+    {
+      "id": "3228c5055f5147cf",
+      "fromNode": "3eb511bb216aca94",
+      "fromSide": "bottom",
+      "toNode": "6add676e6d69911a",
+      "toSide": "top"
+    },
+    {
+      "id": "d1c43ff944146525",
+      "fromNode": "3eb511bb216aca94",
+      "fromSide": "bottom",
+      "toNode": "e0466905cb8a4b49",
+      "toSide": "top"
+    },
+    {
+      "id": "bfee91795b3d3b9f",
+      "fromNode": "ff8e370dacfb9f89",
+      "fromSide": "bottom",
+      "toNode": "ec89a40e824fe560",
+      "toSide": "top"
+    },
+    {
+      "id": "b89d43c6708df6bc",
+      "fromNode": "ff8e370dacfb9f89",
+      "fromSide": "bottom",
+      "toNode": "2fee223dd600a77a",
+      "toSide": "top"
+    },
+    {
+      "id": "b1c4f1a7b975f3b0",
+      "fromNode": "d318d0d3b8891008",
+      "fromSide": "bottom",
+      "toNode": "78c4597beaa97dda",
+      "toSide": "top"
+    },
+    {
+      "id": "8578eb468b05f50f",
+      "fromNode": "5cf2b92aa567b541",
+      "fromSide": "bottom",
+      "toNode": "298235c07445300e",
+      "toSide": "top"
+    },
+    {
+      "id": "8c54d595ff10b5e0",
+      "fromNode": "5cf2b92aa567b541",
+      "fromSide": "bottom",
+      "toNode": "54e48fbfc54979cf",
+      "toSide": "top"
+    },
+    {
+      "id": "80b7680ffdd27903",
+      "fromNode": "54e48fbfc54979cf",
+      "fromSide": "bottom",
+      "toNode": "6d2926aa5e260127",
+      "toSide": "top"
+    },
+    {
+      "id": "4327f9feccc0b777",
+      "fromNode": "54e48fbfc54979cf",
+      "fromSide": "bottom",
+      "toNode": "f3975adaae94a79a",
+      "toSide": "top"
+    },
+    {
+      "id": "69cff4c09104ddd0",
+      "fromNode": "bb48dcb761a52b72",
+      "fromSide": "top",
+      "toNode": "0179a978166f40d6",
+      "toSide": "bottom"
+    },
+    {
+      "id": "ba360491c3f096ab",
+      "fromNode": "bb48dcb761a52b72",
+      "fromSide": "bottom",
+      "toNode": "38cd1bdc9e8a77cc",
+      "toSide": "top"
+    },
+    {
+      "id": "e2e9bbc3687be86d",
+      "fromNode": "bb48dcb761a52b72",
+      "fromSide": "bottom",
+      "toNode": "75c3fb79b15df61c",
+      "toSide": "top"
+    },
+    {
+      "id": "0d90be06515169e4",
+      "fromNode": "fc02026bab3d1f59",
+      "fromSide": "bottom",
+      "toNode": "764a3b6fabd4081d",
+      "toSide": "top"
+    },
+    {
+      "id": "2146c4e3172dca72",
+      "fromNode": "fc02026bab3d1f59",
+      "fromSide": "bottom",
+      "toNode": "379d4d1ba319192e",
+      "toSide": "top"
+    },
+    {
+      "id": "715b8060c6cc787b",
+      "fromNode": "fc02026bab3d1f59",
+      "fromSide": "bottom",
+      "toNode": "b4948e339e96c829",
+      "toSide": "top"
+    },
+    {
+      "id": "171b3e430912038d",
+      "fromNode": "03c881bb6d8fb57e",
+      "fromSide": "bottom",
+      "toNode": "e8511c30322b2dc3",
+      "toSide": "top"
+    },
+    {
+      "id": "6f2c48495acc5ef4",
+      "fromNode": "03c881bb6d8fb57e",
+      "fromSide": "bottom",
+      "toNode": "36a6ca8e88f433e1",
+      "toSide": "top"
+    },
+    {
+      "id": "8c88ab1f8d9d7741",
+      "fromNode": "95c45e2496615d3e",
+      "fromSide": "bottom",
+      "toNode": "9ca00bf1ab1a1ecb",
+      "toSide": "top"
+    },
+    {
+      "id": "7b67ace18dc3da91",
+      "fromNode": "61d005a623eccd5d",
+      "fromSide": "bottom",
+      "toNode": "ff878d5da07ac812",
+      "toSide": "top"
+    },
+    {
+      "id": "6bc693f7df8aecb2",
+      "fromNode": "c1e6387d4606f8a2",
+      "fromSide": "bottom",
+      "toNode": "7dbd10abe3774ceb",
+      "toSide": "top"
+    },
+    {
+      "id": "af9a0daed1ccc632",
+      "fromNode": "ca1efce7e01f1329",
+      "fromSide": "bottom",
+      "toNode": "c1e6387d4606f8a2",
+      "toSide": "top"
+    },
+    {
+      "id": "d7ae44141b1e0b2f",
+      "fromNode": "ca1efce7e01f1329",
+      "fromSide": "bottom",
+      "toNode": "b5e8ecb251e59e21",
+      "toSide": "top"
+    },
+    {
+      "id": "b1d5557ef38e41a9",
+      "fromNode": "b5e8ecb251e59e21",
+      "fromSide": "bottom",
+      "toNode": "7298ccbe4dc852c4",
+      "toSide": "top"
+    },
+    {
+      "id": "8f401234954b63ee",
+      "fromNode": "b5e8ecb251e59e21",
+      "fromSide": "bottom",
+      "toNode": "7dbd10abe3774ceb",
+      "toSide": "top"
+    },
+    {
+      "id": "0493b9254dd68d15",
+      "fromNode": "91f40563fbe04747",
+      "fromSide": "bottom",
+      "toNode": "a18707d366f2c1a8",
+      "toSide": "top"
+    },
+    {
+      "id": "677617da09b9a8ae",
+      "fromNode": "0e39ee63d016b403",
+      "fromSide": "bottom",
+      "toNode": "8c4bf0c723fd5860",
+      "toSide": "top"
+    },
+    {
+      "id": "252452af031887e4",
+      "fromNode": "6b4b56ed8f538b09",
+      "fromSide": "bottom",
+      "toNode": "585710a25637148a",
+      "toSide": "top"
+    },
+    {
+      "id": "0d8ca3e26ae8d3fb",
+      "fromNode": "6b4b56ed8f538b09",
+      "fromSide": "bottom",
+      "toNode": "bd5fba9b7c5c0978",
+      "toSide": "top"
+    },
+    {
+      "id": "27319dd37ec55231",
+      "fromNode": "6b4b56ed8f538b09",
+      "fromSide": "bottom",
+      "toNode": "882dd6460d35d392",
+      "toSide": "top"
+    },
+    {
+      "id": "fbd7743418185a4a",
+      "fromNode": "41f948aae5f0b243",
+      "fromSide": "bottom",
+      "toNode": "277fd19b35890639",
+      "toSide": "top"
+    },
+    {
+      "id": "85bf36d7a5596a6e",
+      "fromNode": "41f948aae5f0b243",
+      "fromSide": "bottom",
+      "toNode": "cc5ddfd497038179",
+      "toSide": "top"
+    },
+    {
+      "id": "686b4b715d9ed099",
+      "fromNode": "0b65870352c707c4",
+      "fromSide": "bottom",
+      "toNode": "3945cda178633400",
+      "toSide": "top"
+    },
+    {
+      "id": "9209665b5e3fc0b0",
+      "fromNode": "0b65870352c707c4",
+      "fromSide": "bottom",
+      "toNode": "01f851eaf7f0ceda",
+      "toSide": "top"
+    },
+    {
+      "id": "852a7dc4d61ac142",
+      "fromNode": "585710a25637148a",
+      "fromSide": "top",
+      "toNode": "0e39ee63d016b403",
+      "toSide": "bottom"
+    },
+    {
+      "id": "05f6a13a7f119c96",
+      "fromNode": "585710a25637148a",
+      "fromSide": "top",
+      "toNode": "41f948aae5f0b243",
+      "toSide": "bottom"
+    },
+    {
+      "id": "84fdba25d99ca1b2",
+      "fromNode": "585710a25637148a",
+      "fromSide": "top",
+      "toNode": "0b65870352c707c4",
+      "toSide": "bottom"
+    },
+    {
+      "id": "ce0fbab19246dab6",
+      "fromNode": "bd5fba9b7c5c0978",
+      "fromSide": "bottom",
+      "toNode": "585710a25637148a",
+      "toSide": "top"
+    },
+    {
+      "id": "1030629f2207a03c",
+      "fromNode": "90207929a319ee2d",
+      "fromSide": "bottom",
+      "toNode": "bbd5da3a2bd3d625",
+      "toSide": "top"
+    },
+    {
+      "id": "fe5185536ad1699c",
+      "fromNode": "bbd5da3a2bd3d625",
+      "fromSide": "bottom",
+      "toNode": "c3aac460c9573d9e",
+      "toSide": "top"
+    },
+    {
+      "id": "2ea553dd8c541793",
+      "fromNode": "c3aac460c9573d9e",
+      "fromSide": "bottom",
+      "toNode": "4e7e5038541ef159",
+      "toSide": "top"
+    },
+    {
+      "id": "5429f7c2a07d01ce",
+      "fromNode": "ae5e7bb96f89d3be",
+      "fromSide": "bottom",
+      "toNode": "90207929a319ee2d",
+      "toSide": "top"
+    },
+    {
+      "id": "95895bcf15b5cc74",
+      "fromNode": "3854762a5aaff040",
+      "fromSide": "bottom",
+      "toNode": "00d02ebb110a0ea3",
+      "toSide": "top"
+    },
+    {
+      "id": "1c58fb30b401f40a",
+      "fromNode": "3854762a5aaff040",
+      "fromSide": "top",
+      "toNode": "ce1d0a0218e48dd6",
+      "toSide": "bottom"
+    },
+    {
+      "id": "bc34726a29a676d3",
+      "fromNode": "0892765b4a3ee4d2",
+      "fromSide": "top",
+      "toNode": "63bffad47a4ad693",
+      "toSide": "bottom"
+    },
+    {
+      "id": "cd1a8efb9148a9bd",
+      "fromNode": "0892765b4a3ee4d2",
+      "fromSide": "bottom",
+      "toNode": "4fbc70e70074bd5c",
+      "toSide": "top"
+    },
+    {
+      "id": "d318b0218d83cb12",
+      "fromNode": "0892765b4a3ee4d2",
+      "fromSide": "bottom",
+      "toNode": "73cb6187fc871648",
+      "toSide": "top"
+    },
+    {
+      "id": "97fe89a931058658",
+      "fromNode": "064149e054e840d1",
+      "fromSide": "bottom",
+      "toNode": "99f998a7984f7591",
+      "toSide": "top"
+    },
+    {
+      "id": "a85b0925e837dc32",
+      "fromNode": "ce7ae9f4f9aebee8",
+      "fromSide": "bottom",
+      "toNode": "0ebe4fe3bd1b86b1",
+      "toSide": "top"
+    },
+    {
+      "id": "e977d25736966571",
+      "fromNode": "0ebe4fe3bd1b86b1",
+      "fromSide": "bottom",
+      "toNode": "39391c5a62257361",
+      "toSide": "top"
+    },
+    {
+      "id": "ed7ba809ea0e0e71",
+      "fromNode": "8c15795d8e40b04b",
+      "fromSide": "bottom",
+      "toNode": "65e16915d57a44df",
+      "toSide": "top"
+    },
+    {
+      "id": "7e16adf3c1ad5de5",
+      "fromNode": "2c634cf9d2e04e48",
+      "fromSide": "bottom",
+      "toNode": "5cf2b92aa567b541",
+      "toSide": "top"
+    },
+    {
+      "id": "01a0fc457a813f59",
+      "fromNode": "70dadea222b05db1",
+      "fromSide": "bottom",
+      "toNode": "064149e054e840d1",
+      "toSide": "top"
+    },
+    {
+      "id": "f6aace6a6b4b6363",
+      "fromNode": "b9cbf3fd57991f28",
+      "fromSide": "bottom",
+      "toNode": "5ee7384a93467cba",
+      "toSide": "top"
+    },
+    {
+      "id": "1b2cef49a22fd241",
+      "fromNode": "8c4bf0c723fd5860",
+      "fromSide": "bottom",
+      "toNode": "3945cda178633400",
+      "toSide": "top"
+    },
+    {
+      "id": "32d8418700f58020",
+      "fromNode": "8c4bf0c723fd5860",
+      "fromSide": "bottom",
+      "toNode": "cc5ddfd497038179",
+      "toSide": "top"
+    },
+    {
+      "id": "bc3305d8cde44535",
+      "fromNode": "3981f78514adafbe",
+      "fromSide": "bottom",
+      "toNode": "70dadea222b05db1",
+      "toSide": "top"
+    },
+    {
+      "id": "a693aa9977f10c0f",
+      "fromNode": "08a21163bf6fe2eb",
+      "fromSide": "bottom",
+      "toNode": "eeac73b69015bd85",
+      "toSide": "top"
+    },
+    {
+      "id": "bbde1783174d332f",
+      "fromNode": "215be8f5be95dcc8",
+      "fromSide": "top",
+      "toNode": "e611e325c8b39c7e",
+      "toSide": "bottom"
+    },
+    {
+      "id": "b45ea93756112837",
+      "fromNode": "1545f05a52059d2f",
+      "fromSide": "bottom",
+      "toNode": "08a21163bf6fe2eb",
+      "toSide": "top"
+    },
+    {
+      "id": "98ba199eee6bb40e",
+      "fromNode": "091d2ef23fd5adf9",
+      "fromSide": "bottom",
+      "toNode": "1545f05a52059d2f",
+      "toSide": "top"
+    },
+    {
+      "id": "5f231a3dae3f422c",
+      "fromNode": "38cd1bdc9e8a77cc",
+      "fromSide": "top",
+      "toNode": "e611e325c8b39c7e",
+      "toSide": "bottom"
+    },
+    {
+      "id": "7f7eadb797095754",
+      "fromNode": "75c3fb79b15df61c",
+      "fromSide": "bottom",
+      "toNode": "215be8f5be95dcc8",
+      "toSide": "top"
+    },
+    {
+      "id": "716dea1ee6b26ea8",
+      "fromNode": "496615eaea6b5e81",
+      "fromSide": "bottom",
+      "toNode": "bf9229df1348f165",
+      "toSide": "top"
+    },
+    {
+      "id": "f36894517b4a7bd3",
+      "fromNode": "496615eaea6b5e81",
+      "fromSide": "bottom",
+      "toNode": "a5a7681eb20a4372",
+      "toSide": "top"
+    },
+    {
+      "id": "955dd0350e05e1e7",
+      "fromNode": "2aff912d48b3d94f",
+      "fromSide": "bottom",
+      "toNode": "d22694e426283241",
+      "toSide": "top"
+    },
+    {
+      "id": "ccca5328369a93c6",
+      "fromNode": "4b22ebfbf3535d13",
+      "fromSide": "bottom",
+      "toNode": "2aff912d48b3d94f",
+      "toSide": "top"
+    },
+    {
+      "id": "f2e31aacca6afcc3",
+      "fromNode": "4b22ebfbf3535d13",
+      "fromSide": "bottom",
+      "toNode": "a07f42914eb3ad1d",
+      "toSide": "top"
+    },
+    {
+      "id": "da6b7524ad51c0fd",
+      "fromNode": "e611e325c8b39c7e",
+      "fromSide": "bottom",
+      "toNode": "f5a1d0b8a8d6bd99",
+      "toSide": "top"
+    },
+    {
+      "id": "5007a12638bccc6b",
+      "fromNode": "90dc55045436b61e",
+      "fromSide": "bottom",
+      "toNode": "eeac73b69015bd85",
+      "toSide": "top"
+    },
+    {
+      "id": "cb31fa1d8033aee1",
+      "fromNode": "eda511a94c80395d",
+      "fromSide": "bottom",
+      "toNode": "90dc55045436b61e",
+      "toSide": "top"
+    },
+    {
+      "id": "2cf2c7e0d962eccd",
+      "fromNode": "eb675f0660aca56f",
+      "fromSide": "bottom",
+      "toNode": "7404abd4b917eb00",
+      "toSide": "top"
+    },
+    {
+      "id": "d397af415a33d937",
+      "fromNode": "dd30c294365b886b",
+      "fromSide": "top",
+      "toNode": "67336d3d5f9a7d21",
+      "toSide": "bottom"
+    },
+    {
+      "id": "933eaf32b916738d",
+      "fromNode": "f3d9f333a5144808",
+      "fromSide": "top",
+      "toNode": "b5e8ecb251e59e21",
+      "toSide": "bottom"
+    },
+    {
+      "id": "b7af1b4bc144999f",
+      "fromNode": "f3d9f333a5144808",
+      "fromSide": "top",
+      "toNode": "7dbd10abe3774ceb",
+      "toSide": "bottom"
+    },
+    {
+      "id": "745b217bfcd306bd",
+      "fromNode": "ce1d0a0218e48dd6",
+      "fromSide": "top",
+      "toNode": "c1e6387d4606f8a2",
+      "toSide": "bottom"
+    },
+    {
+      "id": "f0da468d81207347",
+      "fromNode": "ce1d0a0218e48dd6",
+      "fromSide": "bottom",
+      "toNode": "f3d9f333a5144808",
+      "toSide": "top"
+    },
+    {
+      "id": "fe5f344d687dbfa1",
+      "fromNode": "ce1d0a0218e48dd6",
+      "fromSide": "bottom",
+      "toNode": "fe372d28d8822dd9",
+      "toSide": "top"
+    },
+    {
+      "id": "94d786abd0a72928",
+      "fromNode": "fe372d28d8822dd9",
+      "fromSide": "bottom",
+      "toNode": "eb30ab7e2ac686ef",
+      "toSide": "top"
+    },
+    {
+      "id": "8d68c1816837d596",
+      "fromNode": "d1fad158eac97c30",
+      "fromSide": "bottom",
+      "toNode": "91f40563fbe04747",
+      "toSide": "top"
+    },
+    {
+      "id": "24a81c92cc136183",
+      "fromNode": "d1fad158eac97c30",
+      "fromSide": "bottom",
+      "toNode": "b6bc7c85e799fdf0",
+      "toSide": "top"
+    },
+    {
+      "id": "497f9ee40934648d",
+      "fromNode": "fec2edacc1c06f68",
+      "fromSide": "bottom",
+      "toNode": "3baad9b58809fbcb",
+      "toSide": "top"
+    },
+    {
+      "id": "e07f625fde04e4c0",
+      "fromNode": "186bb96dbfa7a7e7",
+      "fromSide": "bottom",
+      "toNode": "ff878d5da07ac812",
+      "toSide": "top"
+    },
+    {
+      "id": "39b8e95cf935df47",
+      "fromNode": "4e7e5038541ef159",
+      "fromSide": "bottom",
+      "toNode": "e8032e40808e60d7",
+      "toSide": "top"
+    },
+    {
+      "id": "ff2733c5387d267c",
+      "fromNode": "e317f4af7b45c9d4",
+      "fromSide": "bottom",
+      "toNode": "56a9caf589eda266",
+      "toSide": "top"
+    },
+    {
+      "id": "74c30f382cf6f6d0",
+      "fromNode": "e8032e40808e60d7",
+      "fromSide": "bottom",
+      "toNode": "e317f4af7b45c9d4",
+      "toSide": "top"
+    },
+    {
+      "id": "01e2c87d9cf47d66",
+      "fromNode": "a07f42914eb3ad1d",
+      "fromSide": "bottom",
+      "toNode": "d22694e426283241",
+      "toSide": "top"
+    },
+    {
+      "id": "e085daf9b7920ac0",
+      "fromNode": "67336d3d5f9a7d21",
+      "fromSide": "bottom",
+      "toNode": "d31693c6fe643094",
+      "toSide": "top"
+    },
+    {
+      "id": "d94a6a6f3204b55d",
+      "fromNode": "727cbeee589d5e34",
+      "fromSide": "top",
+      "toNode": "0892765b4a3ee4d2",
+      "toSide": "bottom"
+    },
+    {
+      "id": "f27fb90af358e4b9",
+      "fromNode": "727cbeee589d5e34",
+      "fromSide": "bottom",
+      "toNode": "23afb541d0cb2c5d",
+      "toSide": "top"
+    },
+    {
+      "id": "e3d86c1e950a09e5",
+      "fromNode": "727cbeee589d5e34",
+      "fromSide": "top",
+      "toNode": "8c15795d8e40b04b",
+      "toSide": "bottom"
+    },
+    {
+      "id": "98f8fc277b2c03d7",
+      "fromNode": "700c2553a05ce730",
+      "fromSide": "bottom",
+      "toNode": "eb30ab7e2ac686ef",
+      "toSide": "top"
+    },
+    {
+      "id": "fab29d25644cebe4",
+      "fromNode": "27df1d867ad496ae",
+      "fromSide": "bottom",
+      "toNode": "990673fec19c4d65",
+      "toSide": "top"
+    },
+    {
+      "id": "b9b4eef471f5e300",
+      "fromNode": "9c604811e87550e4",
+      "fromSide": "bottom",
+      "toNode": "b8a8af60516fa958",
+      "toSide": "top"
+    },
+    {
+      "id": "8430f92620b1d462",
+      "fromNode": "9c604811e87550e4",
+      "fromSide": "bottom",
+      "toNode": "03c881bb6d8fb57e",
+      "toSide": "top"
+    },
+    {
+      "id": "2ca13665e7744cfe",
+      "fromNode": "6ded605bacaf97bb",
+      "fromSide": "top",
+      "toNode": "f9c0d6dc0b3c9d1c",
+      "toSide": "bottom"
+    },
+    {
+      "id": "51c1f871a7985b64",
+      "fromNode": "5f04a74d57ab3ebc",
+      "fromSide": "bottom",
+      "toNode": "9ca00bf1ab1a1ecb",
+      "toSide": "top"
+    },
+    {
+      "id": "7bca6ebd9b3d11d1",
+      "fromNode": "7482b52150bf772e",
+      "fromSide": "top",
+      "toNode": "fec2edacc1c06f68",
+      "toSide": "bottom"
+    },
+    {
+      "id": "1530beb60b8e931e",
+      "fromNode": "c933c58e51ff7348",
+      "fromSide": "top",
+      "toNode": "c6b4caa526832c54",
+      "toSide": "bottom"
+    },
+    {
+      "id": "2d0cd5b5da32d141",
+      "fromNode": "c933c58e51ff7348",
+      "fromSide": "bottom",
+      "toNode": "dd30c294365b886b",
+      "toSide": "top"
+    },
+    {
+      "id": "6442ee5075decf08",
+      "fromNode": "c933c58e51ff7348",
+      "fromSide": "top",
+      "toNode": "0b118b3616039ec1",
+      "toSide": "bottom"
+    },
+    {
+      "id": "d2afe3b325595e68",
+      "fromNode": "09136b02609624c0",
+      "fromSide": "bottom",
+      "toNode": "c933c58e51ff7348",
+      "toSide": "top"
+    },
+    {
+      "id": "26c9f8104a426fc9",
+      "fromNode": "1863fc90e982fc89",
+      "fromSide": "bottom",
+      "toNode": "2f77199b6f1f3424",
+      "toSide": "top"
+    },
+    {
+      "id": "2c553eafef4aa7c7",
+      "fromNode": "1863fc90e982fc89",
+      "fromSide": "bottom",
+      "toNode": "f9c0d6dc0b3c9d1c",
+      "toSide": "top"
+    },
+    {
+      "id": "b26cb3016acf2f9d",
+      "fromNode": "7ef97bbd807f075e",
+      "fromSide": "bottom",
+      "toNode": "b328f6f618cc4aa0",
+      "toSide": "top"
+    },
+    {
+      "id": "1ab120d85dc5493b",
+      "fromNode": "3681f4e7248379cc",
+      "fromSide": "bottom",
+      "toNode": "b328f6f618cc4aa0",
+      "toSide": "top"
+    },
+    {
+      "id": "1deaa0ee4ac37a81",
+      "fromNode": "a0f54928e7f5e2ca",
+      "fromSide": "right",
+      "toNode": "422d1584bb0fec58",
+      "toSide": "left",
+      "label": "互为反函数"
+    },
+    {
+      "id": "6d65dd883db93b6f",
+      "fromNode": "592e81ac87b03f44",
+      "fromSide": "bottom",
+      "toNode": "fe345839b429ae99",
+      "toSide": "top"
+    },
+    {
+      "id": "4362f9f2491356f7",
+      "fromNode": "592e81ac87b03f44",
+      "fromSide": "bottom",
+      "toNode": "cdaedf676228951c",
+      "toSide": "top"
+    },
+    {
+      "id": "8dedde6b98d2593b",
+      "fromNode": "80f9eeaea20746ac",
+      "fromSide": "right",
+      "toNode": "285d7608ac67a628",
+      "toSide": "left",
+      "color": "4",
+      "label": "集合语言刻画对应关系"
+    },
+    {
+      "id": "8a44a18c22f57f1c",
+      "fromNode": "890a22036d7ef006",
+      "fromSide": "right",
+      "toNode": "3c991fd026d8fb3c",
+      "toSide": "left",
+      "color": "4",
+      "label": "区间刻画单调域"
+    },
+    {
+      "id": "cd1ba7931cbb7748",
+      "fromNode": "592e81ac87b03f44",
+      "fromSide": "right",
+      "toNode": "3c991fd026d8fb3c",
+      "toSide": "left",
+      "color": "4",
+      "label": "不等关系定义增减性"
+    },
+    {
+      "id": "9ab72b96d180f1ce",
+      "fromNode": "cdaedf676228951c",
+      "fromSide": "right",
+      "toNode": "33bac57a82472b4b",
+      "toSide": "left",
+      "color": "4",
+      "label": "不等式工具求最值"
+    },
+    {
+      "id": "033be7b00b7075c4",
+      "fromNode": "3ad12867d809f33a",
+      "fromSide": "right",
+      "toNode": "b9879b1a74b9c48a",
+      "toSide": "left",
+      "color": "4",
+      "label": "三个二次推广至一般函数零点"
+    },
+    {
+      "id": "5a3a95374816049b",
+      "fromNode": "285d7608ac67a628",
+      "fromSide": "right",
+      "toNode": "a0f54928e7f5e2ca",
+      "toSide": "left",
+      "color": "4",
+      "label": "一般函数到基本初等函数"
+    },
+    {
+      "id": "cdf57a12433594ec",
+      "fromNode": "285d7608ac67a628",
+      "fromSide": "right",
+      "toNode": "0b2b3beea8e9530f",
+      "toSide": "left",
+      "color": "4",
+      "label": "周期对应关系建模"
+    },
+    {
+      "id": "c011f92c5f7c5015",
+      "fromNode": "3c991fd026d8fb3c",
+      "fromSide": "right",
+      "toNode": "bc664bfb274352ed",
+      "toSide": "left",
+      "color": "4",
+      "label": "函数性质研究一般范式"
+    },
+    {
+      "id": "cfa8b4fd159dbc78",
+      "fromNode": "0b2b3beea8e9530f",
+      "fromSide": "right",
+      "toNode": "bbaba7e14fdc88a8",
+      "toSide": "left",
+      "color": "4",
+      "label": "余弦刻画向量夹角"
+    },
+    {
+      "id": "7e4f9b95218ba5df",
+      "fromNode": "0b2b3beea8e9530f",
+      "fromSide": "right",
+      "toNode": "7404abd4b917eb00",
+      "toSide": "left",
+      "color": "4",
+      "label": "单位圆构建复数三角形式"
+    },
+    {
+      "id": "2df2abc624a70665",
+      "fromNode": "9ed7634bfeb2d57d",
+      "fromSide": "right",
+      "toNode": "a975d2b6b67717c5",
+      "toSide": "left",
+      "color": "4",
+      "label": "和差角公式推导复数旋转乘法"
+    },
+    {
+      "id": "0f5883400e72b2a3",
+      "fromNode": "990673fec19c4d65",
+      "fromSide": "right",
+      "toNode": "bd532238c60f1503",
+      "toSide": "left",
+      "color": "4",
+      "label": "充要条件刻画等价判定"
+    },
+    {
+      "id": "1a570f14e078ea94",
+      "fromNode": "0b65870352c707c4",
+      "fromSide": "left",
+      "toNode": "6d2926aa5e260127",
+      "toSide": "right",
+      "color": "4",
+      "label": "平面直角坐标与复平面同构"
+    },
+    {
+      "id": "304d469957f65b98",
+      "fromNode": "882dd6460d35d392",
+      "fromSide": "right",
+      "toNode": "bb90680684a73d1b",
+      "toSide": "left",
+      "color": "4",
+      "label": "垂直与夹角思想向空间升维"
+    },
+    {
+      "id": "009940e379a2f7e7",
+      "fromNode": "80f9eeaea20746ac",
+      "fromSide": "right",
+      "toNode": "90207929a319ee2d",
+      "toSide": "left",
+      "color": "4",
+      "label": "集合语言表示点线面关系"
+    },
+    {
+      "id": "5cacacc0ddf13228",
+      "fromNode": "45e359ab926544b0",
+      "fromSide": "right",
+      "toNode": "4faec11abd850102",
+      "toSide": "left",
+      "color": "4",
+      "label": "集合运算类比事件运算"
+    },
+    {
+      "id": "bdfe721b7b8f37d6",
+      "fromNode": "9082d4204912bdec",
+      "fromSide": "right",
+      "toNode": "caf5210117d14575",
+      "toSide": "left",
+      "color": "4",
+      "label": "补集运算对应对立事件"
+    },
+    {
+      "id": "9e94d6ac8a73e0d8",
+      "fromNode": "dd30c294365b886b",
+      "fromSide": "right",
+      "toNode": "ecd548940e7d8e16",
+      "toSide": "left",
+      "color": "4",
+      "label": "频率稳定性衔接概率模型"
+    }
+  ],
+  "mathmap": {
+    "schema_version": "miaomathmap-fused/v1",
+    "level": "全局融合总图",
+    "owner": "mathmap-linker-agent",
+    "systems": [
+      "人教A-必修第一册",
+      "人教A-必修第二册"
+    ],
+    "domain_count": 7,
+    "kp_count": 353
+  }
+}

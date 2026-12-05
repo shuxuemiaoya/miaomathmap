@@ -6,7 +6,7 @@ knowledge_number: 330
 learning_objective: "掌握身体质量指数BMI的计算公式及中国成人胖瘦程度分级标准，并理解分层随机抽样获取员工BMI样本的背景。"
 约定与规定: ["[[Mathmap/约定与规定/约定-中国成人BMI胖瘦分级标准.md]]"]
 被引用: ["[[Mathmap/知识串联/人教A-必修第二册/第九章 统计/9.3 统计案例 公司员工的肥胖情况调查分析/公司员工的肥胖情况调查分析.md]]", "[[Mathmap/概念或公式/重点/重点-BMI指标与公司员工肥胖数据.md]]", "[[Mathmap/约定与规定/约定-中国成人BMI胖瘦分级标准.md]]"]
-被画布引用: ["[[Mathmap/canvas/二层/人教A-必修第二册/canvas-统计.canvas]]", "[[Mathmap/canvas/三层/人教A-必修第二册/canvas-统计案例 公司员工的肥胖情况调查分析.canvas]]", "[[Mathmap/canvas/四层/人教A-必修第二册/canvas-公司员工的肥胖情况调查分析.canvas]]"]
+被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]", "[[Mathmap/canvas/二层/人教A-必修第二册/canvas-统计.canvas]]", "[[Mathmap/canvas/三层/人教A-必修第二册/canvas-统计案例 公司员工的肥胖情况调查分析.canvas]]", "[[Mathmap/canvas/四层/人教A-必修第二册/canvas-公司员工的肥胖情况调查分析.canvas]]"]
 ---
 
 近年来，我国肥胖人群的规模急速增长，肥胖人群有很大的心血管安全隐患。目前，国际上常用[身体质量指数](../%E6%A6%82%E5%BF%B5%E6%88%96%E5%85%AC%E5%BC%8F/%E6%A6%82%E5%BF%B5/%E6%A6%82%E5%BF%B5-%E8%BA%AB%E4%BD%93%E8%B4%A8%E9%87%8F%E6%8C%87%E6%95%B0BMI.md)（Body Mass Index，缩写 BMI）来衡量人体胖瘦程度以及是否健康，其计算公式是

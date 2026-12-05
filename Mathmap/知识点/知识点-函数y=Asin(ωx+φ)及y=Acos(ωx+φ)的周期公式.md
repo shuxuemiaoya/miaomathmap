@@ -6,6 +6,7 @@ knowledge_number: 128
 learning_objective: "掌握利用换元法推导函数 y=Asin(ωx+φ) 及 y=Acos(ωx+φ)（A≠0,ω>0）的最小正周期公式 T=2π/ω。"
 先修知识: ["[[Mathmap/知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md]]"]
 被引用: ["[[Mathmap/知识串联/人教A-必修第一册/第五章 三角函数/探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期（学习单元）.md]]", "[[Mathmap/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md]]", "[[Mathmap/问题袋/思考-探究正弦余弦型函数周期与解析式系数的关系.md]]"]
+被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]"]
 ---
 
 从前面的例子中可以看出，函数

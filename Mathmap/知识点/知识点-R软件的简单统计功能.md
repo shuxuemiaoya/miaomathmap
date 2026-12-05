@@ -5,6 +5,7 @@ title: "R软件的简单统计功能"
 knowledge_number: 311
 learning_objective: "掌握用 R 软件生成均匀分布或整数随机数、用 sample() 函数实现放回与不放回随机抽样及计算常用统计量的基本命令。"
 被引用: ["[[Mathmap/知识串联/人教A-必修第二册/第九章 统计/信息技术应用 统计软件的应用（学习单元）.md]]", "[[Mathmap/概念或公式/重点/重点-R软件的简单统计功能.md]]"]
+被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]"]
 ---
 
 二、R软件的简单统计功能

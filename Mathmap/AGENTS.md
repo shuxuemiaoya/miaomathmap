@@ -7,10 +7,10 @@
 | 序号 | Agent | 源码目录 | 独占职责与核心契约 | Canvas 权限 |
 | :--- | :--- | :--- | :--- | :--- |
 | 0 | `mathmap-pipeline-orchestrator` | `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-pipeline-orchestrator` | 文档分流、状态机托管、Gate 1/2/3 独立质检（对标人教A选必一第二章标杆）、定向打回重做（最多 3 轮）、Tier 1/Tier 2 分级自治、Gate 3 通过后询问是否启用美化 | 禁止自建 |
-| 1 | `book-llmwiki-chunks-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/book-llmwiki-chunks-agent` | 正式教材/讲义纯切分：输出至来源命名目录 `<chunk_out>`（11 目录 + 根目录完整通读全书入口 `<完整书名>.md` + 统一前缀 `prefixed-bound-v2` + v2 纯净正文 + 十类缺陷门禁 + 密封 `chunking-report.json/.md`） | **严禁生成** |
+| 1 | `book-llmwiki-chunks-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/book-llmwiki-chunks-agent` | 单源正式教材/讲义语义切分 + **单源 L1–L4 Canvas 创建与审计**：输出至来源命名目录 `<chunk_out>`（11 目录 + 单源 `canvas/` + 根目录完整通读全书入口 `<完整书名>.md` + 统一前缀 `prefixed-bound-v2` + v2 纯净正文 + 十类缺陷门禁 + 密封 `chunking-report.json/.md`） | **单源 L1–L4 唯一创建者**（仅限正式教材） |
 | 2 | `question-type-graph-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/Question Type Graph` | 教辅/刷题库/真题切分与答案精确匹配，产出 `handoff-report.json/.md`（默认 `generate_canvas: false`） | **严禁生成** |
-| 3 | `mathmap-linker-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-linker-agent` | 零篡改入库融合（教材走 `import_book_chunks.py` + `preserve-chunks-verbatim/v1`；教辅走 `prepare_exercise_tree.py` + `import_book_graph.py`）、全局台账分配（KID/QID/AID/CID/HID/RID/TID）、跨源去重与 `article-reviews`/`concept-ownership` 落盘 | **严禁生成** |
-| 4 | `mathmap-curator-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-curator-agent` | 存量内容与边界修复（模块一）、**独家全层级 Canvas 引擎 L1–L4+ 与总图**（模块二）、断链审计与直接引用双向反向引用同步（模块三）、命名与静态 YAML 属性终检（模块四） | **唯一合法引擎**（仅限正式教材/知识体系） |
+| 3 | `mathmap-linker-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-linker-agent` | 零篡改入库融合（教材走 `import_book_chunks.py` + `preserve-chunks-verbatim/v1`；教辅走 `prepare_exercise_tree.py` + `import_book_graph.py`）、全局台账分配、跨源去重与 `article-reviews`/`concept-ownership` 落盘，以及 **`mathmap-canvas-fusion`（迁移单源 Canvas 至 `Mathmap/canvas/` + 融合全部知识串联知识点入 `Mathmap/canvas/miaomathmap.canvas`）** | **单源迁移 + 全局融合总图 `miaomathmap.canvas`** |
+| 4 | `mathmap-curator-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-curator-agent` | 纯三模块存量治理：存量内容与边界修复（模块一）、断链审计与直接引用双向反向引用同步（模块二，含 `被画布引用`）、命名与静态 YAML 属性终检（模块三，白名单保护 `canvas/miaomathmap.canvas`） | **不新建 Canvas**（仅只读审计与反链同步） |
 | 5 | `mathmap-beautifier-agent` | `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-beautifier-agent` | **可选（默认关闭 `beautifier_enabled: false`）** 原子笔记排版优化与三套主题美化（`minimal-callout`/`minimal-clean`/`rich-callout`），仅在 Gate 3 通过并获用户明确确认后运行 | **严禁生成** |
 
 ## 2. 十一内容目录 + `canvas/` 结构红线
@@ -19,7 +19,7 @@
   - 四组原子与对应组织层：`习题/`（含独立原子 `习题/解析/`）↔ `题型/`、`知识点/` ↔ `知识串联/`、`问题袋/` ↔ `问题归类/`、`概念或公式/`（含 `概念/`、`公式/`、`重点/`）↔ `公式总结/`；
   - 两个独立轻原子目录：`约定与规定/`（`R` 前缀，数学默认前提/补充规定/符号作图规范）、`小提示/`（`T` 前缀，教材边注/生活类比/方法提示/易错提醒/思考点拨）；
   - 上层展开导航：`组织层/`（每套教材/体系汇总为 `组织层/<体系名>.md`）。
-- **知识图谱层**：`canvas/`（`一层/`、`二层/`、`三层/`、`四层/` 及更深层 + `canvas/索引.md`，以及全库总图 `mathmap.canvas`）。
+- **知识图谱层**：`canvas/`（全库融合总图 `canvas/miaomathmap.canvas` + 单源 `一层/`、`二层/`、`三层/`、`四层/` 及更深层 + `canvas/索引.md`）。
 - **附件池**：每个原子容器按需自持 `attachments/<sha256前2位>/<完整sha256>.<ext>`，不预建空桶，不建顶层总附件池。
 - **隐藏状态与台账**：`.mathmap-linker/` 存放 `import-registry.json`、`knowledge-number-ledger.json`、`exercise-number-ledger.json`、`sources/`、`source-archives/`、`article-reviews/`、`concept-ownership/` 与 `backups/`。
 
@@ -31,7 +31,7 @@
    - `约定与规定/` → `约定-<纯净名称>.md`
    - `小提示/` → `小提示-<纯净名称>.md`
    - `问题袋/` → `<来源活动前缀>-<名称>.md`（严格按教材栏目：`情境引入-`、`思考-`、`探究-`、`观察-`、`问题-`、`思考·交流-`、`尝试·思考-`、`观察·思考-`、`回顾·反思-` 等，禁二次叠加双前缀）
-   - `canvas/` → `canvas-<内容名称>.canvas`（根总图保留 `mathmap.canvas`）
+   - `canvas/` → `canvas-<内容名称>.canvas`（全局融合总图 `canvas/miaomathmap.canvas` 与历史根总图 `mathmap.canvas` 保持原名）
    - `题型/` 与 `知识串联/` 保持来源树状目录与具体内容名，严禁强加类型前缀。
 2. **绑定式习题与解析编号**：
    - 题目：`习题/Q<3位学科码><9位题号>.md`（数学学科码 `070`）；

@@ -7,7 +7,7 @@ learning_objective: "理解单位圆起点旋转角 φ 与函数图象左右平�
 先修知识: ["[[Mathmap/知识点/知识点-匀速圆周运动的三角函数模型.md]]"]
 小提示: ["[[Mathmap/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
 被引用: ["[[Mathmap/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]", "[[Mathmap/知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md]]", "[[Mathmap/知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]", "[[Mathmap/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md]]", "[[Mathmap/问题袋/思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路.md]]", "[[Mathmap/问题袋/探究-参数 φ 对函数 y=sin(x+φ) 图象影响的实验探究.md]]", "[[Mathmap/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
-被画布引用: ["[[Mathmap/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]", "[[Mathmap/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[Mathmap/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 当起点位于 $Q_{1}$ 时， $\varphi = \frac{\pi}{6}$ ，可得函数 $y = \sin \left(x + \frac{\pi}{6}\right)$ 的图象.
