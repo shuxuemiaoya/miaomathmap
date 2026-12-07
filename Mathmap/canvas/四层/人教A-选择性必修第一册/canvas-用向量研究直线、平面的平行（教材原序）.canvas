@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "b4296ee033ba0c0b",
+      "type": "text",
+      "text": "# 用向量研究直线、平面的平行",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c43aeeafb97d77cb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "12d932fcc8015c38",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/用向量研究直线、平面的平行练习|用向量研究直线、平面的平行练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2755506de825ea6a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线平行的向量判定|知识点-空间直线平行的向量判定]]\n![[Mathmap/概念或公式/重点/重点-空间直线平行的向量判定|重点-空间直线平行的向量判定]]\n![[Mathmap/概念或公式/公式/公式-空间直线平行的向量判定|公式-空间直线平行的向量判定]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "11f4f262a312c655",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-利用方向向量和法向量研究平行|思考-利用方向向量和法向量研究平行]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bfcbad7680730209",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线与平面平行的向量判定|知识点-空间直线与平面平行的向量判定]]\n![[Mathmap/概念或公式/重点/重点-空间直线与平面平行的向量判定|重点-空间直线与平面平行的向量判定]]\n![[Mathmap/概念或公式/公式/公式-空间线面平行的向量判定|公式-空间线面平行的向量判定]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "2792c89d4ec8f8c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间平面平行的向量判定|知识点-空间平面平行的向量判定]]\n![[Mathmap/概念或公式/重点/重点-空间平面平行的向量判定|重点-空间平面平行的向量判定]]\n![[Mathmap/概念或公式/公式/公式-空间面面平行的向量判定|公式-空间面面平行的向量判定]]",
+      "x": 450,
+      "y": 790,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "6c0583e79090ac30",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001259|LQ070000000066]]",
+      "x": 1030,
+      "y": 832,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4cc4119c51a1e089",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001260|LQ070000000067]]",
+      "x": 1030,
+      "y": 952,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "76803ab51059ff66",
+      "fromNode": "11f4f262a312c655",
+      "fromSide": "right",
+      "toNode": "2755506de825ea6a",
+      "toSide": "left"
+    },
+    {
+      "id": "77f8609ab3bab2a5",
+      "fromNode": "2792c89d4ec8f8c4",
+      "fromSide": "right",
+      "toNode": "6c0583e79090ac30",
+      "toSide": "left"
+    },
+    {
+      "id": "f0f4c8c47ff5bec3",
+      "fromNode": "2792c89d4ec8f8c4",
+      "fromSide": "right",
+      "toNode": "4cc4119c51a1e089",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l1.4.1b",
+    "source_id": "rja-selective-1"
+  }
+}

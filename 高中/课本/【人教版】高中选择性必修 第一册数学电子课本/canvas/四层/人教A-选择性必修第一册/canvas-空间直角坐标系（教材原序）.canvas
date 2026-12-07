@@ -1,0 +1,171 @@
+{
+	"nodes": [
+		{
+			"id": "bbb468bb5d8cb66d",
+			"type": "text",
+			"text": "# 空间直角坐标系",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "da5eaba3091cd3b3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3fa3a95a22c8547b",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/空间直角坐标系练习|空间直角坐标系练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f3f2c9415d09d9e8",
+			"type": "text",
+			"text": "[[知识点/知识点-空间直角坐标系的构建|知识点-空间直角坐标系的构建]]\n![[概念或公式/重点/重点-空间直角坐标系的构建|重点-空间直角坐标系的构建]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2b15a3d3868bf557",
+			"type": "text",
+			"text": "[[问题袋/情境引入-从空间基底走向空间坐标|情境引入-从空间基底走向空间坐标]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1f371a9a097a3c4a",
+			"type": "text",
+			"text": "[[知识点/知识点-空间点的坐标|知识点-空间点的坐标]]\n![[概念或公式/重点/重点-空间点的坐标|重点-空间点的坐标]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "555499739ab0a836",
+			"type": "text",
+			"text": "[[问题袋/探究-空间中的点与向量如何用坐标表示|探究-空间中的点与向量如何用坐标表示]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a221debf656276c2",
+			"type": "text",
+			"text": "[[知识点/知识点-空间向量的坐标|知识点-空间向量的坐标]]\n![[概念或公式/重点/重点-空间向量的坐标|重点-空间向量的坐标]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "ad3425dfb3a0156b",
+			"type": "text",
+			"text": "[[小提示/小提示-点坐标与向量坐标须区分|小提示-点坐标与向量坐标须区分]]",
+			"x": 1030,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "30cfe4477fed1706",
+			"type": "text",
+			"text": "[[知识点/知识点-通过坐标轴投影确定空间坐标|知识点-通过坐标轴投影确定空间坐标]]\n![[概念或公式/重点/重点-通过坐标轴投影确定空间坐标|重点-通过坐标轴投影确定空间坐标]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "9437c54083c2e48b",
+			"type": "text",
+			"text": "[[问题袋/探究-借助几何直观确定空间坐标|探究-借助几何直观确定空间坐标]]",
+			"x": -50,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fd4485d225abb781",
+			"type": "text",
+			"text": "[[问题袋/思考-空间坐标投影求法的证明|思考-空间坐标投影求法的证明]]",
+			"x": 1030,
+			"y": 930,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "23001e823d14bcfa",
+			"type": "text",
+			"text": "[[习题/LQ070000000040|LQ070000000040]]",
+			"x": 1030,
+			"y": 1050,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "32ec88f0bb3979d1",
+			"fromNode": "2b15a3d3868bf557",
+			"fromSide": "right",
+			"toNode": "f3f2c9415d09d9e8",
+			"toSide": "left"
+		},
+		{
+			"id": "8c62a08ad0337ffc",
+			"fromNode": "555499739ab0a836",
+			"fromSide": "right",
+			"toNode": "1f371a9a097a3c4a",
+			"toSide": "left"
+		},
+		{
+			"id": "cb8fc92672c13fbd",
+			"fromNode": "a221debf656276c2",
+			"fromSide": "right",
+			"toNode": "ad3425dfb3a0156b",
+			"toSide": "left"
+		},
+		{
+			"id": "7e221a68394a95f2",
+			"fromNode": "9437c54083c2e48b",
+			"fromSide": "right",
+			"toNode": "30cfe4477fed1706",
+			"toSide": "left"
+		},
+		{
+			"id": "c91de785f274e351",
+			"fromNode": "30cfe4477fed1706",
+			"fromSide": "right",
+			"toNode": "fd4485d225abb781",
+			"toSide": "left"
+		},
+		{
+			"id": "3b2809b6dbdb0c5c",
+			"fromNode": "30cfe4477fed1706",
+			"fromSide": "right",
+			"toNode": "23001e823d14bcfa",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "l1.3.1",
+		"source_id": "rja-selective-1"
+	}
+}

@@ -60,5 +60,5 @@
 - [排版美化规范](排版美化规范.md) — 第 5 子 Agent（`mathmap-beautifier-agent`）可选三主题美化与不变量护栏
 - [Wiki 编纂与发布规范](Wiki编纂与发布规范.md) — 跨来源 Wiki 增量编译与发布契约
 - [知识点清单](知识点清单.md) — **四维正交五表 `知识串联/` 速查清单**（体系总览 / 正课课时 / 建模拓展小结 / 题型挂载关系 / 覆盖 KID 纯编码反查；不按章节拆表、不列原子层，供 `题型/` 精确链接进 `知识串联/`）
-- [工作记录](工作记录.md) — **仅记录已成功上传 GitHub 的更新明细与全库快照**（未上传 GitHub 的本地工作不记入；每次 `git push` 成功后由 `mathmap-pipeline-orchestrator/scripts/github_worklog.py sync` 更新）
+- [工作记录](工作记录.md) — **用户选择上传后，先记录本次工作内容及全库快照，再与成果一并提交、一次上传**（`mathmap-pipeline-orchestrator/scripts/github_worklog.py push`；选择上传同时授权记录，失败保留整批本地提交供重试，未确认时不添加本次记录）
 - [总索引](索引.md) — 已导入来源入口与全局导航

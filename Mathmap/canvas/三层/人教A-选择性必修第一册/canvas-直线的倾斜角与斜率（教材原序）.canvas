@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "14e89e50b4f97bc8",
+      "type": "text",
+      "text": "# 2.1 直线的倾斜角与斜率\n[课时详图：直线的倾斜角与斜率（教材原序）](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E5%80%BE%E6%96%9C%E8%A7%92%E4%B8%8E%E6%96%9C%E7%8E%87%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[课时详图：两条直线平行和垂直的判定](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%A4%E6%9D%A1%E7%9B%B4%E7%BA%BF%E5%B9%B3%E8%A1%8C%E5%92%8C%E5%9E%82%E7%9B%B4%E7%9A%84%E5%88%A4%E5%AE%9A%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "05e46e7ee48f50ee",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ca3db74fbe600a13",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/习题2.1（教材原序）|习题2.1（教材原序）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "5cc8cc489e9dca06",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA%E7%9B%B4%E7%BA%BF.md)",
+      "x": -220,
+      "y": 412,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "0824d7da7ecc5438",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的倾斜角及取值范围|知识点-直线的倾斜角及取值范围]]\n![[Mathmap/概念或公式/重点/重点-直线的倾斜角及取值范围|重点-直线的倾斜角及取值范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的倾斜角及取值范围.md",
+      "x": 350,
+      "y": 372,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_inclination"
+    },
+    {
+      "id": "45a5c2beb567c324",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倾斜角正切与两点坐标的关系|知识点-倾斜角正切与两点坐标的关系]]\n![[Mathmap/概念或公式/重点/重点-倾斜角正切与两点坐标的关系|重点-倾斜角正切与两点坐标的关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倾斜角正切与两点坐标的关系.md",
+      "x": 930,
+      "y": 372,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_tan_twopoints"
+    },
+    {
+      "id": "866300cfd19608a7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线斜率的定义与两点斜率公式|知识点-直线斜率的定义与两点斜率公式]]\n![[Mathmap/概念或公式/重点/重点-直线斜率的定义与两点斜率公式|重点-直线斜率的定义与两点斜率公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线斜率的定义与两点斜率公式.md",
+      "x": 1510,
+      "y": 372,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_slope"
+    },
+    {
+      "id": "88cd0dd90cc165d4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线方向向量与斜率|知识点-直线方向向量与斜率]]\n![[Mathmap/概念或公式/重点/重点-直线方向向量与斜率|重点-直线方向向量与斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线方向向量与斜率.md",
+      "x": 2090,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_slope_direction"
+    },
+    {
+      "id": "998bfa6692b739d8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线平行的斜率判定|知识点-两条直线平行的斜率判定]]\n![[Mathmap/概念或公式/重点/重点-两条直线平行的斜率判定|重点-两条直线平行的斜率判定]]\n![[Mathmap/概念或公式/公式/公式-两条直线平行的斜率判定|公式-两条直线平行的斜率判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条直线平行的斜率判定.md",
+      "x": 2090,
+      "y": 340,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK2_parallel"
+    },
+    {
+      "id": "af42482cac218868",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线垂直的斜率判定|知识点-两条直线垂直的斜率判定]]\n![[Mathmap/概念或公式/重点/重点-两条直线垂直的斜率判定|重点-两条直线垂直的斜率判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条直线垂直的斜率判定.md",
+      "x": 2090,
+      "y": 665,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_perpendicular"
+    }
+  ],
+  "edges": [
+    {
+      "id": "07c2bd331381ced5",
+      "fromNode": "5cc8cc489e9dca06",
+      "fromSide": "right",
+      "toNode": "0824d7da7ecc5438",
+      "toSide": "left"
+    },
+    {
+      "id": "16aebbe83f6be1ca",
+      "fromNode": "0824d7da7ecc5438",
+      "fromSide": "right",
+      "toNode": "45a5c2beb567c324",
+      "toSide": "left",
+      "label": "正切与坐标"
+    },
+    {
+      "id": "847177eacf410906",
+      "fromNode": "45a5c2beb567c324",
+      "fromSide": "right",
+      "toNode": "866300cfd19608a7",
+      "toSide": "left",
+      "label": "定义斜率"
+    },
+    {
+      "id": "29e6054e2cb42e84",
+      "fromNode": "866300cfd19608a7",
+      "fromSide": "right",
+      "toNode": "88cd0dd90cc165d4",
+      "toSide": "left",
+      "label": "方向表示"
+    },
+    {
+      "id": "4b3e2872a150dd6b",
+      "fromNode": "866300cfd19608a7",
+      "fromSide": "right",
+      "toNode": "998bfa6692b739d8",
+      "toSide": "left",
+      "label": "斜率相等"
+    },
+    {
+      "id": "af7b0375dbbecb0e",
+      "fromNode": "866300cfd19608a7",
+      "fromSide": "right",
+      "toNode": "af42482cac218868",
+      "toSide": "left",
+      "label": "斜率乘积"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "2.1 直线的倾斜角与斜率",
+    "source_id": "rja-selective-1"
+  }
+}

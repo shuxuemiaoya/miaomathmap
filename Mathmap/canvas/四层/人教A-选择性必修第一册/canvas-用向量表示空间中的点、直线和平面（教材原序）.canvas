@@ -1,0 +1,235 @@
+{
+  "nodes": [
+    {
+      "id": "842eac5d2b0846d1",
+      "type": "text",
+      "text": "# 用向量表示空间中的点、直线和平面",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "101737892c734eb1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b39af2bf12a44805",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/用向量表示空间中的点、直线和平面练习|用向量表示空间中的点、直线和平面练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c4c919214d6f23d1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间点的位置向量|知识点-空间点的位置向量]]\n![[Mathmap/概念或公式/重点/重点-空间点的位置向量|重点-空间点的位置向量]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "54a2fcb9f1551f99",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-空间向量与几何要素的对应|情境引入-空间向量与几何要素的对应]]",
+      "x": -50,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "49bd73523b0fed3f",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-用向量表示空间的基本图形|情境引入-用向量表示空间的基本图形]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e05fc3f127b47854",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-如何用向量表示一个点|思考-如何用向量表示一个点]]",
+      "x": -50,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "81b89f49e4172463",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线的向量表示式|知识点-空间直线的向量表示式]]\n![[Mathmap/概念或公式/重点/重点-空间直线的向量表示式|重点-空间直线的向量表示式]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "eba5c37187991ac1",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-如何用向量表示一条直线|思考-如何用向量表示一条直线]]",
+      "x": -50,
+      "y": 520,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f2a59e787be59c55",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-空间直线向量表示式的证明|思考-空间直线向量表示式的证明]]",
+      "x": 1030,
+      "y": 520,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4fe28a650d97ccca",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间平面的向量表示式|知识点-空间平面的向量表示式]]\n![[Mathmap/概念或公式/重点/重点-空间平面的向量表示式|重点-空间平面的向量表示式]]",
+      "x": 450,
+      "y": 710,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "fb35f1e6606155e8",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-用点与方向确定平面|思考-用点与方向确定平面]]",
+      "x": -50,
+      "y": 780,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "070c998cad6d8da1",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-空间平面向量表示式的证明|思考-空间平面向量表示式的证明]]",
+      "x": 1030,
+      "y": 780,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "48ca6120f7edf43f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面的法向量及法向量表示|知识点-平面的法向量及法向量表示]]\n![[Mathmap/概念或公式/重点/重点-平面的法向量及法向量表示|重点-平面的法向量及法向量表示]]\n![[Mathmap/概念或公式/公式/公式-平面的点法向量表示式|公式-平面的点法向量表示式]]",
+      "x": 450,
+      "y": 970,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "b6f266a2b8d2be4e",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-同一平面法向量之间的关系|思考-同一平面法向量之间的关系]]",
+      "x": 1030,
+      "y": 1012,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "41806e34ad181f2e",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001255|LQ070000000062]]",
+      "x": 1030,
+      "y": 1132,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "468d2315156c71d7",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-法向量与方向向量只需求出一个|小提示-法向量与方向向量只需求出一个]]",
+      "x": 1530,
+      "y": 1132,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d8eb9790f367cf6d",
+      "fromNode": "54a2fcb9f1551f99",
+      "fromSide": "right",
+      "toNode": "c4c919214d6f23d1",
+      "toSide": "left"
+    },
+    {
+      "id": "c2d4e76d9bbc870a",
+      "fromNode": "49bd73523b0fed3f",
+      "fromSide": "right",
+      "toNode": "c4c919214d6f23d1",
+      "toSide": "left"
+    },
+    {
+      "id": "c8820b1e523d1922",
+      "fromNode": "e05fc3f127b47854",
+      "fromSide": "right",
+      "toNode": "c4c919214d6f23d1",
+      "toSide": "left"
+    },
+    {
+      "id": "fd224d61643ac45b",
+      "fromNode": "eba5c37187991ac1",
+      "fromSide": "right",
+      "toNode": "81b89f49e4172463",
+      "toSide": "left"
+    },
+    {
+      "id": "88f375e3537db6f6",
+      "fromNode": "81b89f49e4172463",
+      "fromSide": "right",
+      "toNode": "f2a59e787be59c55",
+      "toSide": "left"
+    },
+    {
+      "id": "d8f03ca4dab1c89c",
+      "fromNode": "fb35f1e6606155e8",
+      "fromSide": "right",
+      "toNode": "4fe28a650d97ccca",
+      "toSide": "left"
+    },
+    {
+      "id": "4c6e3e7367f63888",
+      "fromNode": "4fe28a650d97ccca",
+      "fromSide": "right",
+      "toNode": "070c998cad6d8da1",
+      "toSide": "left"
+    },
+    {
+      "id": "17added918282a94",
+      "fromNode": "48ca6120f7edf43f",
+      "fromSide": "right",
+      "toNode": "b6f266a2b8d2be4e",
+      "toSide": "left"
+    },
+    {
+      "id": "569ffcce027ab7c1",
+      "fromNode": "48ca6120f7edf43f",
+      "fromSide": "right",
+      "toNode": "41806e34ad181f2e",
+      "toSide": "left"
+    },
+    {
+      "id": "1a7d463f2dee43b3",
+      "fromNode": "41806e34ad181f2e",
+      "fromSide": "right",
+      "toNode": "468d2315156c71d7",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l1.4.1a",
+    "source_id": "rja-selective-1"
+  }
+}

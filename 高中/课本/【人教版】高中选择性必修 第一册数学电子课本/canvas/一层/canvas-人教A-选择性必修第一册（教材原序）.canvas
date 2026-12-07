@@ -1,0 +1,47 @@
+{
+	"nodes": [
+		{
+			"id": "81d5b604d5d44499",
+			"type": "text",
+			"text": "# 人教A-选择性必修第一册\n\n全书知识图谱总览",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 120
+		},
+		{
+			"id": "739256d6d559dc42",
+			"type": "text",
+			"text": "[第一章 空间向量与立体几何](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 0,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "389c524b5dfe960f",
+			"type": "text",
+			"text": "[第二章 直线和圆的方程](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 400,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "18b3d3d18f08b5a6",
+			"type": "text",
+			"text": "[第三章 圆锥曲线的方程](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 800,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "一层",
+		"scope_key": "一层:人教A-选择性必修第一册",
+		"source_id": "rja-selective-1"
+	}
+}

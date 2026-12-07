@@ -1,0 +1,105 @@
+{
+  "nodes": [
+    {
+      "id": "fa8b413e69013241",
+      "type": "text",
+      "text": "# 两条平行直线间的距离（教材原序）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c4beeb4ad71dd86d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%BA%A4%E7%82%B9%E5%9D%90%E6%A0%87%E4%B8%8E%E8%B7%9D%E7%A6%BB%E5%85%AC%E5%BC%8F%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "facf2226087cba66",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/两条平行直线间的距离（教材原序）练习|两条平行直线间的距离（教材原序）练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "56c7a9cdf6d51c4f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条平行直线间距离的含义与转化|知识点-两条平行直线间距离的含义与转化]]\n![[Mathmap/概念或公式/重点/重点-两条平行直线间距离的含义与转化|重点-两条平行直线间距离的含义与转化]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "86d2702ff20f884f",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001387|LQ070000000194]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1039c95c08c603b0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-求距离时如何选择简便的点|思考-求距离时如何选择简便的点]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5566d4ed7a38e3b3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条平行直线间的距离公式与推导|知识点-两条平行直线间的距离公式与推导]]\n![[Mathmap/概念或公式/重点/重点-两条平行直线间的距离公式与推导|重点-两条平行直线间的距离公式与推导]]\n![[Mathmap/概念或公式/公式/公式-两条平行直线间的距离公式|公式-两条平行直线间的距离公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "8fdbc1a9cac0ac23",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-如何求两条平行直线间的距离|思考-如何求两条平行直线间的距离]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e435eff5b6bffcfc",
+      "fromNode": "56c7a9cdf6d51c4f",
+      "fromSide": "right",
+      "toNode": "86d2702ff20f884f",
+      "toSide": "left"
+    },
+    {
+      "id": "d1099c0f7e52197a",
+      "fromNode": "56c7a9cdf6d51c4f",
+      "fromSide": "right",
+      "toNode": "1039c95c08c603b0",
+      "toSide": "left"
+    },
+    {
+      "id": "b138c18133912a46",
+      "fromNode": "8fdbc1a9cac0ac23",
+      "fromSide": "right",
+      "toNode": "5566d4ed7a38e3b3",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l2.3.4",
+    "source_id": "rja-selective-1"
+  }
+}

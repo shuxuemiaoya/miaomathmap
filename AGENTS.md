@@ -22,6 +22,7 @@
 - 知识图谱结构、六 Agent 职责边界、命名/属性与质检门禁详规见 [Mathmap 总控与目录契约](Mathmap/AGENTS.md)。
 - 原始切分成果存放于学段来源目录（如 `高中/课本/<来源书名>/`），每个教材切分包根目录下包含可顺序通读全书的 `<完整书名>.md` 与交接报告 `chunking-report.json/.md`。
 
-## 6. 工作记录与 GitHub 交互式自动上传铁律
-- **未上传 GitHub 不记录**：[工作记录](Mathmap/工作记录.md) **仅记录已成功上传（`git push`）至 GitHub 远程仓库的更新内容**；所有仅在本地运行、测试或暂存且尚未推送至 GitHub 的变更与过程日志（`.mathmap-runs/`），严禁提前写入 `Mathmap/工作记录.md`。
-- **询问确认 + 自动推送与推后同步**：每次本地流水线收尾（Stage 7 之后），Agent 必须主动询问用户是否上传 GitHub；用户确认后由 Agent 自动调用 `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-pipeline-orchestrator/scripts/github_worklog.py push /Users/oven/Documents/miaomathmap --branch main` 自动提交、推送至 GitHub 并同步写入 `Mathmap/工作记录.md`（不再要求用户手动运行 Git 推送命令）。
+## 6. 工作记录与 GitHub 同批上传铁律
+- **一次确认同时授权记录与上传**：本地流水线收尾（Stage 7 之后）主动询问用户是否“记录本次工作内容并上传 GitHub”。用户选择上传即同时授权两项工作，无需另行确认是否写记录；尚未确认或选择暂不上传时，不添加本次记录，也不清空已有记录，过程日志留在 `.mathmap-runs/`。
+- **先记录，再一并提交与上传**：确认后由 Agent 调用 `/Users/oven/Documents/Mathematics-Knowledge-code/mathmap-pipeline-orchestrator/scripts/github_worklog.py push /Users/oven/Documents/miaomathmap --branch main --note "<本次已完成工作、范围与验收结果>"`，先生成 `Mathmap/工作记录.md`，再把成果和记录一并提交、一次推送并核验远程；不得先上传成果再另行补推记录，不要求用户手动执行 Git 命令。
+- **失败保留整批重试**：推送失败时保留同一本地提交中的成果和记录，不标记上传完成；重试不得重复追加本批次。

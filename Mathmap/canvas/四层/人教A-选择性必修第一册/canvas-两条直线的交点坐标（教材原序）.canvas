@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "543ae4b2a8ee174f",
+      "type": "text",
+      "text": "# 两条直线的交点坐标（教材原序）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "9564dd69ec579ecc",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%BA%A4%E7%82%B9%E5%9D%90%E6%A0%87%E4%B8%8E%E8%B7%9D%E7%A6%BB%E5%85%AC%E5%BC%8F%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "0ecc42e976838483",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/两条直线的交点坐标（教材原序）练习|两条直线的交点坐标（教材原序）练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5504cb152481ff46",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线交点坐标的求法|知识点-两条直线交点坐标的求法]]\n![[Mathmap/概念或公式/重点/重点-两条直线交点坐标的求法|重点-两条直线交点坐标的求法]]\n![[Mathmap/概念或公式/公式/公式-两直线交点坐标的联立方程法|公式-两直线交点坐标的联立方程法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "a6b533e2fd6a88ff",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-通过方程研究交点与距离|情境引入-通过方程研究交点与距离]]",
+      "x": -50,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bf31fa43245f1680",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-直线交点坐标与方程组的联系|思考-直线交点坐标与方程组的联系]]",
+      "x": -50,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6313932388b9eb95",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001372|LQ070000000179]]",
+      "x": 1030,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fc3528cef42b58c0",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001373|LQ070000000180]]",
+      "x": 1030,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2dbdad3c035e7365",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方程组解与直线位置关系|知识点-方程组解与直线位置关系]]\n![[Mathmap/概念或公式/重点/重点-方程组解与直线位置关系|重点-方程组解与直线位置关系]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "1f559d6529dd2e46",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-斜率法与方程组法的比较|思考-斜率法与方程组法的比较]]",
+      "x": 1030,
+      "y": 535,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "2e4c6962843693d2",
+      "fromNode": "a6b533e2fd6a88ff",
+      "fromSide": "right",
+      "toNode": "5504cb152481ff46",
+      "toSide": "left"
+    },
+    {
+      "id": "15777c192128a9a0",
+      "fromNode": "bf31fa43245f1680",
+      "fromSide": "right",
+      "toNode": "5504cb152481ff46",
+      "toSide": "left"
+    },
+    {
+      "id": "aabbbc3654a3ea49",
+      "fromNode": "5504cb152481ff46",
+      "fromSide": "right",
+      "toNode": "6313932388b9eb95",
+      "toSide": "left"
+    },
+    {
+      "id": "3437182961c05f1f",
+      "fromNode": "5504cb152481ff46",
+      "fromSide": "right",
+      "toNode": "fc3528cef42b58c0",
+      "toSide": "left"
+    },
+    {
+      "id": "6c67710a01178d96",
+      "fromNode": "2dbdad3c035e7365",
+      "fromSide": "right",
+      "toNode": "1f559d6529dd2e46",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l2.3.1",
+    "source_id": "rja-selective-1"
+  }
+}

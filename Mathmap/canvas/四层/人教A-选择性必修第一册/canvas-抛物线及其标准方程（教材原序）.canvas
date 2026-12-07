@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "ef4e910c097bff26",
+      "type": "text",
+      "text": "# 抛物线及其标准方程",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8f03995f61834a33",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8A%9B%E7%89%A9%E7%BA%BF%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4004cb9a6b1efc6d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线及其标准方程练习|抛物线及其标准方程练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c9e53f3555a6bb6d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线、焦点与准线|知识点-抛物线、焦点与准线]]\n![[Mathmap/概念或公式/重点/重点-抛物线、焦点与准线|重点-抛物线、焦点与准线]]\n![[Mathmap/概念或公式/公式/公式-抛物线的等距条件|公式-抛物线的等距条件]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "dcbbe1612dfd1266",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-焦点准线距离比等于1的轨迹|情境引入-焦点准线距离比等于1的轨迹]]",
+      "x": -50,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ff964ed77512afd9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/探究-通过垂线与中垂线构造等距轨迹|探究-通过垂线与中垂线构造等距轨迹]]",
+      "x": -50,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ff0ddc18c0a75f4f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线标准方程的建立|知识点-抛物线标准方程的建立]]\n![[Mathmap/概念或公式/重点/重点-抛物线标准方程的建立|重点-抛物线标准方程的建立]]\n![[Mathmap/概念或公式/公式/公式-向右开口抛物线的标准方程、焦点与准线|公式-向右开口抛物线的标准方程、焦点与准线]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "5e1d8b0ada052ed4",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-选择抛物线方程的简洁坐标系|思考-选择抛物线方程的简洁坐标系]]",
+      "x": -50,
+      "y": 568,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "55ae00337a2a0b69",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/探究-探究抛物线标准方程的不同形式|探究-探究抛物线标准方程的不同形式]]",
+      "x": 1030,
+      "y": 388,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9ee5a95a612b93fe",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001544|LQ070000000351]]",
+      "x": 1030,
+      "y": 508,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6cf29f27458d69e8",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001545|LQ070000000352]]",
+      "x": 1030,
+      "y": 628,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ee3b1f953a322d92",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-为什么二次函数图象是抛物线|思考-为什么二次函数图象是抛物线]]",
+      "x": 1030,
+      "y": 748,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e47521b4a601ffaa",
+      "fromNode": "dcbbe1612dfd1266",
+      "fromSide": "right",
+      "toNode": "c9e53f3555a6bb6d",
+      "toSide": "left"
+    },
+    {
+      "id": "313908f161bd9e7d",
+      "fromNode": "ff964ed77512afd9",
+      "fromSide": "right",
+      "toNode": "c9e53f3555a6bb6d",
+      "toSide": "left"
+    },
+    {
+      "id": "16b105f9e19bf068",
+      "fromNode": "5e1d8b0ada052ed4",
+      "fromSide": "right",
+      "toNode": "ff0ddc18c0a75f4f",
+      "toSide": "left"
+    },
+    {
+      "id": "1b5650d0687d90ff",
+      "fromNode": "ff0ddc18c0a75f4f",
+      "fromSide": "right",
+      "toNode": "55ae00337a2a0b69",
+      "toSide": "left"
+    },
+    {
+      "id": "1df97f476a7cc3c4",
+      "fromNode": "ff0ddc18c0a75f4f",
+      "fromSide": "right",
+      "toNode": "9ee5a95a612b93fe",
+      "toSide": "left"
+    },
+    {
+      "id": "dd98ce397ae80a12",
+      "fromNode": "ff0ddc18c0a75f4f",
+      "fromSide": "right",
+      "toNode": "6cf29f27458d69e8",
+      "toSide": "left"
+    },
+    {
+      "id": "7438bc6ff2ed9f5d",
+      "fromNode": "ff0ddc18c0a75f4f",
+      "fromSide": "right",
+      "toNode": "ee3b1f953a322d92",
+      "toSide": "left"
+    },
+    {
+      "id": "bbbcabe751191e2e",
+      "fromNode": "c9e53f3555a6bb6d",
+      "fromSide": "bottom",
+      "toNode": "ff0ddc18c0a75f4f",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l3.3.1",
+    "source_id": "rja-selective-1"
+  }
+}

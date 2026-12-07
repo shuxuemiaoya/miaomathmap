@@ -1,0 +1,203 @@
+{
+	"nodes": [
+		{
+			"id": "92a4a4433a696288",
+			"type": "text",
+			"text": "# 直线的点斜式与斜截式方程（教材原序）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "18c1c6c3b54ed7d6",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "5a2a11db2fd2fbc9",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线的点斜式与斜截式方程（教材原序）练习|直线的点斜式与斜截式方程（教材原序）练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "051bf5566e24a5e6",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的点斜式方程|知识点-直线的点斜式方程]]\n![[概念或公式/重点/重点-直线的点斜式方程|重点-直线的点斜式方程]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "ad8a470936df36e8",
+			"type": "text",
+			"text": "[[问题袋/情境引入-由一点和斜率求直线方程|情境引入-由一点和斜率求直线方程]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "593ccb6c1e88144d",
+			"type": "text",
+			"text": "[[问题袋/思考-定点是否满足点斜式关系|思考-定点是否满足点斜式关系]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "fdf3f1ff43757f5a",
+			"type": "text",
+			"text": "[[知识点/知识点-直线方程的几何含义|知识点-直线方程的几何含义]]\n![[概念或公式/重点/重点-直线方程的几何含义|重点-直线方程的几何含义]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "80855c525478cb55",
+			"type": "text",
+			"text": "[[知识点/知识点-平行于坐标轴的直线方程|知识点-平行于坐标轴的直线方程]]\n![[概念或公式/重点/重点-平行于坐标轴的直线方程|重点-平行于坐标轴的直线方程]]",
+			"x": 450,
+			"y": 660,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "cf9c33db20ef17f4",
+			"type": "text",
+			"text": "[[问题袋/思考-水平与竖直直线的方程|思考-水平与竖直直线的方程]]",
+			"x": -50,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "534bc0a16e7e4ff6",
+			"type": "text",
+			"text": "[[习题/LQ070000000148|LQ070000000148]]",
+			"x": 1030,
+			"y": 730,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "35665ca21aa8bfda",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的斜截式方程与纵截距|知识点-直线的斜截式方程与纵截距]]\n![[概念或公式/重点/重点-直线的斜截式方程与纵截距|重点-直线的斜截式方程与纵截距]]",
+			"x": 450,
+			"y": 920,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "cc563b6e7a8bca29",
+			"type": "text",
+			"text": "[[问题袋/思考-截距是否等于距离|思考-截距是否等于距离]]",
+			"x": 1030,
+			"y": 870,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "939f11f74d3b9fc7",
+			"type": "text",
+			"text": "[[问题袋/思考-从直线方程理解一次函数|思考-从直线方程理解一次函数]]",
+			"x": 1030,
+			"y": 990,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "902c932145f3eaec",
+			"type": "text",
+			"text": "[[习题/LQ070000000149|LQ070000000149]]",
+			"x": 1030,
+			"y": 1110,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "862cbaad8f745a9f",
+			"type": "text",
+			"text": "[[知识点/知识点-斜截式方程判定两直线平行和垂直|知识点-斜截式方程判定两直线平行和垂直]]\n![[概念或公式/重点/重点-斜截式方程判定两直线平行和垂直|重点-斜截式方程判定两直线平行和垂直]]\n![[概念或公式/公式/公式-斜截式直线平行与垂直判定|公式-斜截式直线平行与垂直判定]]",
+			"x": 450,
+			"y": 1230,
+			"width": 330,
+			"height": 265
+		}
+	],
+	"edges": [
+		{
+			"id": "6ebfa3aa43f7e4c9",
+			"fromNode": "ad8a470936df36e8",
+			"fromSide": "right",
+			"toNode": "051bf5566e24a5e6",
+			"toSide": "left"
+		},
+		{
+			"id": "68f0c4f8bee10438",
+			"fromNode": "051bf5566e24a5e6",
+			"fromSide": "right",
+			"toNode": "593ccb6c1e88144d",
+			"toSide": "left"
+		},
+		{
+			"id": "916569a97bd9013e",
+			"fromNode": "cf9c33db20ef17f4",
+			"fromSide": "right",
+			"toNode": "80855c525478cb55",
+			"toSide": "left"
+		},
+		{
+			"id": "78ae8a37c0d3a8f9",
+			"fromNode": "80855c525478cb55",
+			"fromSide": "right",
+			"toNode": "534bc0a16e7e4ff6",
+			"toSide": "left"
+		},
+		{
+			"id": "433a27881cbb2ea5",
+			"fromNode": "35665ca21aa8bfda",
+			"fromSide": "right",
+			"toNode": "cc563b6e7a8bca29",
+			"toSide": "left"
+		},
+		{
+			"id": "7162a84bd993195b",
+			"fromNode": "35665ca21aa8bfda",
+			"fromSide": "right",
+			"toNode": "939f11f74d3b9fc7",
+			"toSide": "left"
+		},
+		{
+			"id": "49af86d97776adaf",
+			"fromNode": "35665ca21aa8bfda",
+			"fromSide": "right",
+			"toNode": "902c932145f3eaec",
+			"toSide": "left"
+		},
+		{
+			"id": "56b94399a5df4ae3",
+			"fromNode": "051bf5566e24a5e6",
+			"fromSide": "bottom",
+			"toNode": "35665ca21aa8bfda",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "l2.2.1",
+		"source_id": "rja-selective-1"
+	}
+}

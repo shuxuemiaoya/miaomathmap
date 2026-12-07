@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "301f1af9584a1989",
+      "type": "text",
+      "text": "# 直线与圆的位置关系（教材原序）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "51b02cd28e54e9aa",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%9C%86%E3%80%81%E5%9C%86%E4%B8%8E%E5%9C%86%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f191767872a61359",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线与圆的位置关系（教材原序）练习|直线与圆的位置关系（教材原序）练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "25ba91191e46efa4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与圆的三种位置关系|知识点-直线与圆的三种位置关系]]\n![[Mathmap/概念或公式/重点/重点-直线与圆的三种位置关系|重点-直线与圆的三种位置关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "af388e15bcc3bdd5",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-类比研究直线与圆、圆与圆的位置关系|情境引入-类比研究直线与圆、圆与圆的位置关系]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a2c1f7828a25785d",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001430|LQ070000000237]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d4d9ca6325124696",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方程法与距离法判断直线和圆的位置关系|知识点-方程法与距离法判断直线和圆的位置关系]]\n![[Mathmap/概念或公式/重点/重点-方程法与距离法判断直线和圆的位置关系|重点-方程法与距离法判断直线和圆的位置关系]]\n![[Mathmap/概念或公式/公式/公式-直线与圆位置关系的联立方程判定|公式-直线与圆位置关系的联立方程判定]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "f831f1507260daa0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-如何用方程判断直线与圆的位置关系|思考-如何用方程判断直线与圆的位置关系]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "62ce2092709e2b1b",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-用方程研究直线与圆的优势|思考-用方程研究直线与圆的优势]]",
+      "x": 1030,
+      "y": 382,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "48550a0a0ce8b6b0",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001431|LQ070000000238]]",
+      "x": 1030,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "afeb652c0dc116a8",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-利用几何性质简化计算|小提示-利用几何性质简化计算]]",
+      "x": 1030,
+      "y": 622,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "90512713d86e7502",
+      "fromNode": "af388e15bcc3bdd5",
+      "fromSide": "right",
+      "toNode": "25ba91191e46efa4",
+      "toSide": "left"
+    },
+    {
+      "id": "4b56580f36ad9384",
+      "fromNode": "25ba91191e46efa4",
+      "fromSide": "right",
+      "toNode": "a2c1f7828a25785d",
+      "toSide": "left"
+    },
+    {
+      "id": "9ef03c4de85038d9",
+      "fromNode": "f831f1507260daa0",
+      "fromSide": "right",
+      "toNode": "d4d9ca6325124696",
+      "toSide": "left"
+    },
+    {
+      "id": "77e017025ee1c111",
+      "fromNode": "d4d9ca6325124696",
+      "fromSide": "right",
+      "toNode": "62ce2092709e2b1b",
+      "toSide": "left"
+    },
+    {
+      "id": "ea0b0857885c1cf6",
+      "fromNode": "d4d9ca6325124696",
+      "fromSide": "right",
+      "toNode": "48550a0a0ce8b6b0",
+      "toSide": "left"
+    },
+    {
+      "id": "176a8f766e38d1d4",
+      "fromNode": "d4d9ca6325124696",
+      "fromSide": "right",
+      "toNode": "afeb652c0dc116a8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l2.5.1a",
+    "source_id": "rja-selective-1"
+  }
+}

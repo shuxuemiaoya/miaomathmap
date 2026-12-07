@@ -4848,6 +4848,1881 @@
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K947cd52d168bd5"
+    },
+    {
+      "id": "7d40dfff9714b41e",
+      "type": "group",
+      "label": "【学科二】代数与函数分析 · 延续",
+      "mathmap_extension_of": "8423bf8372eda18c",
+      "x": 8256,
+      "y": 0,
+      "width": 664,
+      "height": 728
+    },
+    {
+      "id": "9ff7097714a10d84",
+      "type": "group",
+      "label": "多维向量与线性结构",
+      "x": 8344,
+      "y": 96,
+      "width": 488,
+      "height": 560
+    },
+    {
+      "id": "1f9e5236e9ef723f",
+      "type": "group",
+      "label": "从几何向量推广到多维向量",
+      "x": 8412,
+      "y": 172,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "cd39f22198e2d684",
+      "type": "group",
+      "label": "多维向量运算与欧氏距离",
+      "x": 8412,
+      "y": 438,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "372b84794c27653d",
+      "type": "group",
+      "label": "【学科三】几何与向量 · 延续",
+      "mathmap_extension_of": "b77abe45a3a396fc",
+      "x": 8256,
+      "y": 1088,
+      "width": 2128,
+      "height": 15550
+    },
+    {
+      "id": "33756fe04254c81b",
+      "type": "group",
+      "label": "三角形与几何证明",
+      "x": 8344,
+      "y": 1184,
+      "width": 448,
+      "height": 294
+    },
+    {
+      "id": "f44193430bf6904e",
+      "type": "group",
+      "label": "中线、角平分线与垂直平分线 · 三角形外接圆的圆心",
+      "x": 8412,
+      "y": 1260,
+      "width": 312,
+      "height": 162
+    },
+    {
+      "id": "e5a2579fdf2688b0",
+      "type": "group",
+      "label": "坐标与解析几何",
+      "x": 8344,
+      "y": 1658,
+      "width": 1952,
+      "height": 6596
+    },
+    {
+      "id": "cdf6223580debbc8",
+      "type": "group",
+      "label": "直线方向与方程（1）",
+      "x": 8412,
+      "y": 1734,
+      "width": 1816,
+      "height": 626
+    },
+    {
+      "id": "e1176f952a025d0b",
+      "type": "group",
+      "label": "直线方向与方程（2）",
+      "x": 8412,
+      "y": 2464,
+      "width": 748,
+      "height": 176
+    },
+    {
+      "id": "ed61c75862fc36d5",
+      "type": "group",
+      "label": "坐标距离（1）",
+      "x": 8412,
+      "y": 2744,
+      "width": 1188,
+      "height": 176
+    },
+    {
+      "id": "e1f2fa7db175f8f4",
+      "type": "group",
+      "label": "坐标距离（2）",
+      "x": 8412,
+      "y": 3024,
+      "width": 748,
+      "height": 176
+    },
+    {
+      "id": "8d302382cd25f3c3",
+      "type": "group",
+      "label": "圆的方程",
+      "x": 8412,
+      "y": 3304,
+      "width": 880,
+      "height": 162
+    },
+    {
+      "id": "f3902b1b6e511b2a",
+      "type": "group",
+      "label": "椭圆",
+      "x": 8412,
+      "y": 3570,
+      "width": 904,
+      "height": 544
+    },
+    {
+      "id": "8a7568559e92b807",
+      "type": "group",
+      "label": "双曲线",
+      "x": 8412,
+      "y": 4218,
+      "width": 1204,
+      "height": 484
+    },
+    {
+      "id": "933dd0e48724fdf7",
+      "type": "group",
+      "label": "抛物线",
+      "x": 8412,
+      "y": 4806,
+      "width": 1024,
+      "height": 438
+    },
+    {
+      "id": "8b105ad786f3d43a",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展 · 解析几何形成的历史作用",
+      "x": 8412,
+      "y": 5348,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "c8078bbb03017e30",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展 · 用方程研究圆锥曲线的共同方法",
+      "x": 8412,
+      "y": 5614,
+      "width": 352,
+      "height": 176
+    },
+    {
+      "id": "784ad984a5da3448",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展 · 椭圆与双曲线的光学性质",
+      "x": 8412,
+      "y": 5894,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "2fb1fd134dba4169",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展（6）",
+      "x": 8412,
+      "y": 6160,
+      "width": 748,
+      "height": 176
+    },
+    {
+      "id": "0f751fb7b307a5b8",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展 · 点的轨迹与轨迹方程",
+      "x": 8412,
+      "y": 6440,
+      "width": 312,
+      "height": 162
+    },
+    {
+      "id": "2bb254d3c0a3bb7f",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展（8）",
+      "x": 8412,
+      "y": 6706,
+      "width": 708,
+      "height": 162
+    },
+    {
+      "id": "e604fdf062b8ed1a",
+      "type": "group",
+      "label": "轨迹、方法与解析几何拓展 · 笛卡儿与解析几何的创立",
+      "x": 8412,
+      "y": 6972,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "71b6e80b81e74184",
+      "type": "group",
+      "label": "直线与圆、圆与圆的位置关系 · 两个圆的三类位置关系",
+      "x": 8412,
+      "y": 7238,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "f90b8e457514169d",
+      "type": "group",
+      "label": "直线与圆、圆与圆的位置关系（2）",
+      "x": 8412,
+      "y": 7504,
+      "width": 628,
+      "height": 162
+    },
+    {
+      "id": "a3a6eaf14db2e15c",
+      "type": "group",
+      "label": "圆锥曲线与曲线方程 · 曲线与方程的对应关系",
+      "x": 8412,
+      "y": 7770,
+      "width": 328,
+      "height": 162
+    },
+    {
+      "id": "87cf1e2c36716e96",
+      "type": "group",
+      "label": "圆锥曲线与曲线方程 · 圆锥曲线的分类",
+      "x": 8412,
+      "y": 8036,
+      "width": 280,
+      "height": 162
+    },
+    {
+      "id": "9b66187fbb92efe4",
+      "type": "group",
+      "label": "平面与空间向量",
+      "x": 8344,
+      "y": 8434,
+      "width": 1556,
+      "height": 8132
+    },
+    {
+      "id": "42454b947ae0eee0",
+      "type": "group",
+      "label": "空间向量基本定理",
+      "x": 8412,
+      "y": 8510,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "9b196e90b437a71f",
+      "type": "group",
+      "label": "空间向量数量积的定义及基本性质",
+      "x": 8412,
+      "y": 8776,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "f3c79b6be0227a1a",
+      "type": "group",
+      "label": "空间向量的含义与有向线段表示",
+      "x": 8412,
+      "y": 9042,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "8e8f2888cb14b066",
+      "type": "group",
+      "label": "空间向量线性运算与数量积的坐标表示",
+      "x": 8412,
+      "y": 9308,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "a28be3deacb7bf71",
+      "type": "group",
+      "label": "空间直角坐标系的构建",
+      "x": 8412,
+      "y": 9574,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "8aa9c64031a258ff",
+      "type": "group",
+      "label": "空间位置与度量的向量法",
+      "x": 8412,
+      "y": 9840,
+      "width": 232,
+      "height": 162
+    },
+    {
+      "id": "59118e88bb0e34d5",
+      "type": "group",
+      "label": "空间向量的概念与线性运算 · 空间零向量、单位向量与平行向量",
+      "x": 8412,
+      "y": 10106,
+      "width": 352,
+      "height": 176
+    },
+    {
+      "id": "15d798fa16152740",
+      "type": "group",
+      "label": "空间向量的概念与线性运算（2）",
+      "x": 8412,
+      "y": 10386,
+      "width": 1420,
+      "height": 362
+    },
+    {
+      "id": "c2778bb8da4d108c",
+      "type": "group",
+      "label": "空间基底与向量表示 · 直线的方向向量与向量表示",
+      "x": 8412,
+      "y": 10852,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "07d08b02245bbe38",
+      "type": "group",
+      "label": "空间基底与向量表示（2）",
+      "x": 8412,
+      "y": 11118,
+      "width": 1024,
+      "height": 254
+    },
+    {
+      "id": "5b0c1205e1a4e68c",
+      "type": "group",
+      "label": "空间基底与向量表示（3）",
+      "x": 8412,
+      "y": 11476,
+      "width": 628,
+      "height": 176
+    },
+    {
+      "id": "7df361d50ae2b0a8",
+      "type": "group",
+      "label": "空间距离与夹角的向量法 · 异面直线所成角的向量公式",
+      "x": 8412,
+      "y": 11756,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "a1204beba8327044",
+      "type": "group",
+      "label": "空间距离与夹角的向量法 · 直线与平面所成角的向量公式",
+      "x": 8412,
+      "y": 12022,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "19371b8199aa65cc",
+      "type": "group",
+      "label": "空间距离与夹角的向量法 · 两个平面的夹角及向量公式",
+      "x": 8412,
+      "y": 12288,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "4cb5a1730556d3eb",
+      "type": "group",
+      "label": "空间距离与夹角的向量法 · 点到平面距离的向量方法",
+      "x": 8412,
+      "y": 12554,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "2732c0ebe1515c7d",
+      "type": "group",
+      "label": "空间距离与夹角的向量法 · 点到空间直线距离的向量方法",
+      "x": 8412,
+      "y": 12820,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "497058ce8ce429c2",
+      "type": "group",
+      "label": "向量法的方法与结构",
+      "x": 8412,
+      "y": 13086,
+      "width": 1032,
+      "height": 176
+    },
+    {
+      "id": "286f825cd4232c9b",
+      "type": "group",
+      "label": "空间数量积、投影与坐标 · 空间向量的夹角与垂直",
+      "x": 8412,
+      "y": 13366,
+      "width": 328,
+      "height": 162
+    },
+    {
+      "id": "6473dc9c96282d87",
+      "type": "group",
+      "label": "空间数量积、投影与坐标 · 空间向量在向量和直线上的投影",
+      "x": 8412,
+      "y": 13632,
+      "width": 352,
+      "height": 176
+    },
+    {
+      "id": "296a490f22569ee2",
+      "type": "group",
+      "label": "空间数量积、投影与坐标 · 空间向量在平面上的投影",
+      "x": 8412,
+      "y": 13912,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "6dbe169b14822b30",
+      "type": "group",
+      "label": "空间数量积、投影与坐标 · 空间向量数量积的运算律",
+      "x": 8412,
+      "y": 14178,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "9bf0dd2eb6221037",
+      "type": "group",
+      "label": "空间数量积、投影与坐标（5）",
+      "x": 8412,
+      "y": 14444,
+      "width": 1000,
+      "height": 176
+    },
+    {
+      "id": "cbf8862fc515f025",
+      "type": "group",
+      "label": "空间数量积、投影与坐标（6）",
+      "x": 8412,
+      "y": 14724,
+      "width": 652,
+      "height": 162
+    },
+    {
+      "id": "8aa6d572ef36535d",
+      "type": "group",
+      "label": "空间位置关系的向量判定 · 空间直线垂直的向量判定",
+      "x": 8412,
+      "y": 14990,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "1a2bf9db6b33b5b2",
+      "type": "group",
+      "label": "空间位置关系的向量判定 · 空间直线与平面垂直的向量判定",
+      "x": 8412,
+      "y": 15256,
+      "width": 352,
+      "height": 176
+    },
+    {
+      "id": "793e6451a1545fcb",
+      "type": "group",
+      "label": "空间位置关系的向量判定 · 空间平面垂直的向量判定",
+      "x": 8412,
+      "y": 15536,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "0f887adb93ff98a7",
+      "type": "group",
+      "label": "空间位置关系的向量判定 · 空间直线平行的向量判定",
+      "x": 8412,
+      "y": 15802,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "036f9e1b1955d794",
+      "type": "group",
+      "label": "空间位置关系的向量判定 · 空间直线与平面平行的向量判定",
+      "x": 8412,
+      "y": 16068,
+      "width": 352,
+      "height": 176
+    },
+    {
+      "id": "ff2a662a772b8497",
+      "type": "group",
+      "label": "空间位置关系的向量判定 · 空间平面平行的向量判定",
+      "x": 8412,
+      "y": 16348,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "8917a9afa10c3398",
+      "type": "group",
+      "label": "【学科四】概率与数理统计 · 延续",
+      "mathmap_extension_of": "1ea1d45bd3cb2ea7",
+      "x": 8256,
+      "y": 16998,
+      "width": 664,
+      "height": 462
+    },
+    {
+      "id": "3a9cf6f1d4806d6d",
+      "type": "group",
+      "label": "多指标数据与向量分析",
+      "x": 8344,
+      "y": 17094,
+      "width": 488,
+      "height": 294
+    },
+    {
+      "id": "274c566e61d6826d",
+      "type": "group",
+      "label": "多指标数据与向量分析",
+      "x": 8412,
+      "y": 17170,
+      "width": 352,
+      "height": 162
+    },
+    {
+      "id": "bb85b63611a6b1d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从几何向量推广到多维向量|从几何向量推广到多维向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从几何向量推广到多维向量.md",
+      "color": "5",
+      "x": 8464,
+      "y": 236,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kee360bfbd0d5b0"
+    },
+    {
+      "id": "0aa6a4f1899438fc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-多维向量运算与欧氏距离|多维向量运算与欧氏距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-多维向量运算与欧氏距离.md",
+      "color": "5",
+      "x": 8464,
+      "y": 502,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb9f4dcb7bd5d89"
+    },
+    {
+      "id": "b6ba0e1af111f189",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形外接圆的圆心|三角形外接圆的圆心]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形外接圆的圆心.md",
+      "color": "2",
+      "x": 8464,
+      "y": 1324,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kc3b24b951b1104"
+    },
+    {
+      "id": "b62a988cd5e2f694",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线方程的几何含义|直线方程的几何含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线方程的几何含义.md",
+      "color": "2",
+      "x": 8464,
+      "y": 1848,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K1ea91a22a25c8c"
+    },
+    {
+      "id": "7144a6a6309b5713",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倾斜角正切与两点坐标的关系|倾斜角正切与两点坐标的关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倾斜角正切与两点坐标的关系.md",
+      "color": "2",
+      "x": 8464,
+      "y": 1986,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K3126d454ed9cb8"
+    },
+    {
+      "id": "1100c8394156ae7f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的倾斜角及取值范围|倾斜角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的倾斜角及取值范围.md",
+      "color": "2",
+      "x": 8464,
+      "y": 2078,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K05e0941be6321a"
+    },
+    {
+      "id": "2453469deda2a01d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线交点坐标的求法|交点坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条直线交点坐标的求法.md",
+      "color": "2",
+      "x": 8464,
+      "y": 2170,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb3ae272b63b95f"
+    },
+    {
+      "id": "ce05b4be5bf13c9a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方程组解与直线位置关系|方程组解与直线位置关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方程组解与直线位置关系.md",
+      "color": "2",
+      "x": 8464,
+      "y": 2262,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K1e6638803782f4"
+    },
+    {
+      "id": "89f9ea8e4689f9b8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线斜率的定义与两点斜率公式|斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线斜率的定义与两点斜率公式.md",
+      "color": "2",
+      "x": 8860,
+      "y": 2031,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7cad7450c0fd03"
+    },
+    {
+      "id": "1f002b5d747dcf0b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的点斜式方程|点斜式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的点斜式方程.md",
+      "color": "2",
+      "x": 9136,
+      "y": 1859,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kac6f4ca821e56a"
+    },
+    {
+      "id": "146c603dab72bc8e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线平行的斜率判定|两条直线平行的斜率判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条直线平行的斜率判定.md",
+      "color": "2",
+      "x": 9136,
+      "y": 1997,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K1c1a1c1a45b852"
+    },
+    {
+      "id": "1366945113e3b3cf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线垂直的斜率判定|两条直线垂直的斜率判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条直线垂直的斜率判定.md",
+      "color": "2",
+      "x": 9136,
+      "y": 2089,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K522ad420a3b86d"
+    },
+    {
+      "id": "fa4157215b3dca68",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线方向向量与斜率|直线方向向量与斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线方向向量与斜率.md",
+      "color": "2",
+      "x": 9136,
+      "y": 2181,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kc078fa6cc5b062"
+    },
+    {
+      "id": "749170a648425ce4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的一般式方程|一般式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的一般式方程.md",
+      "color": "2",
+      "x": 9532,
+      "y": 1812,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Ke249385024e89a"
+    },
+    {
+      "id": "035d33267b356d45",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平行于坐标轴的直线方程|平行于坐标轴的直线方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平行于坐标轴的直线方程.md",
+      "color": "2",
+      "x": 9532,
+      "y": 1904,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kd29b66d39c0112"
+    },
+    {
+      "id": "96c2a5c553f69547",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的斜截式方程与纵截距|直线的斜截式方程与纵截距]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的斜截式方程与纵截距.md",
+      "color": "2",
+      "x": 9532,
+      "y": 1996,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kab4d86f78aa841"
+    },
+    {
+      "id": "a175c7d3b84d3083",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的两点式方程|两点式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的两点式方程.md",
+      "color": "2",
+      "x": 9532,
+      "y": 2088,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K0187554fe462f4"
+    },
+    {
+      "id": "0d94f634ff78fdb5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二元一次方程解集与平面直线|二元一次方程解集与平面直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二元一次方程解集与平面直线.md",
+      "color": "2",
+      "x": 9928,
+      "y": 1798,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K4bd0d1091155ae"
+    },
+    {
+      "id": "f71ce0e979ef1fcc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线各种方程形式的内在联系|直线各种方程形式的内在联系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线各种方程形式的内在联系.md",
+      "color": "2",
+      "x": 9928,
+      "y": 1890,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kc19d8ea96f0b9f"
+    },
+    {
+      "id": "9a2baf6daeef466b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-斜截式方程判定两直线平行和垂直|斜截式方程判定两直线平行和垂直]]",
+      "mathmap_file": "Mathmap/知识点/知识点-斜截式方程判定两直线平行和垂直.md",
+      "color": "2",
+      "x": 9928,
+      "y": 1982,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb44d7a723cdc17"
+    },
+    {
+      "id": "60a16829b2d017b0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的截距式方程与横截距|直线的截距式方程与横截距]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的截距式方程与横截距.md",
+      "color": "2",
+      "x": 9928,
+      "y": 2088,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb637e0ce67bfc8"
+    },
+    {
+      "id": "f0a761c911c7a034",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方向向量与直线的参数方程|方向向量与直线的参数方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方向向量与直线的参数方程.md",
+      "color": "5",
+      "x": 8464,
+      "y": 2535,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K3e5a0a5c9cb4a5"
+    },
+    {
+      "id": "3541c2e3cf6e6133",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线参数方程与普通方程的转化|直线参数方程与普通方程的转化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线参数方程与普通方程的转化.md",
+      "color": "5",
+      "x": 8860,
+      "y": 2528,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K1ac54cfef11b42"
+    },
+    {
+      "id": "c5e58d6669f35fac",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面两点间的距离公式|两点距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面两点间的距离公式.md",
+      "color": "2",
+      "x": 8464,
+      "y": 2815,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K63a5d330170596"
+    },
+    {
+      "id": "4fc4b1125dad63d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点到直线距离公式的代数推导|点线距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点到直线距离公式的代数推导.md",
+      "color": "2",
+      "x": 8740,
+      "y": 2815,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K859fa08e7c6e71"
+    },
+    {
+      "id": "e83d29bdb38a6c11",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条平行直线间距离的含义与转化|两条平行直线间距离的含义与转化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条平行直线间距离的含义与转化.md",
+      "color": "2",
+      "x": 9016,
+      "y": 2808,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K1a1eb08cbbd200"
+    },
+    {
+      "id": "a87146bc522487c9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条平行直线间的距离公式与推导|平行线距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条平行直线间的距离公式与推导.md",
+      "color": "2",
+      "x": 9412,
+      "y": 2815,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K161dacf2c91ce2"
+    },
+    {
+      "id": "e8eacfefc018d58a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点线距离与单位法向量的投影表达|点线距离与单位法向量的投影表达]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点线距离与单位法向量的投影表达.md",
+      "color": "2",
+      "x": 8464,
+      "y": 3088,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K3620acb74bf34a"
+    },
+    {
+      "id": "67c8451e3c032155",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由直线系数求单位法向量并推导距离公式|由直线系数求单位法向量并推导距离公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由直线系数求单位法向量并推导距离公式.md",
+      "color": "2",
+      "x": 8860,
+      "y": 3088,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K4af0239101a3c2"
+    },
+    {
+      "id": "65d736143fabb595",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的标准方程|标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的标准方程.md",
+      "color": "2",
+      "x": 8464,
+      "y": 3368,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kfaadd58c2e1532"
+    },
+    {
+      "id": "447bd6de3d2c4595",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的一般方程及成立条件|一般方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的一般方程及成立条件.md",
+      "color": "2",
+      "x": 8740,
+      "y": 3368,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K18cb34ea237226"
+    },
+    {
+      "id": "7d501c2d85019a19",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-待定系数法求圆的方程|待定系数法求圆的方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-待定系数法求圆的方程.md",
+      "color": "2",
+      "x": 9016,
+      "y": 3368,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K344532ebade6ae"
+    },
+    {
+      "id": "21d879060de81c75",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆、焦点与焦距|定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆、焦点与焦距.md",
+      "color": "2",
+      "x": 8464,
+      "y": 3727,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K996a153fddb3b7"
+    },
+    {
+      "id": "2cb940a53681154c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆标准方程的建立|标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆标准方程的建立.md",
+      "color": "2",
+      "x": 8740,
+      "y": 3727,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K17e8982df929ba"
+    },
+    {
+      "id": "db606de824bdabae",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的对称性与中心|椭圆的对称性与中心]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的对称性与中心.md",
+      "color": "2",
+      "x": 9016,
+      "y": 3634,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K4142ce58582e28"
+    },
+    {
+      "id": "3b3f46450427a5a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的离心率与形状|离心率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的离心率与形状.md",
+      "color": "2",
+      "x": 9016,
+      "y": 3726,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K1460e85e480078"
+    },
+    {
+      "id": "e7ae6c29301309a6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的范围|椭圆的范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的范围.md",
+      "color": "2",
+      "x": 9016,
+      "y": 3818,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K5905e1799b6a07"
+    },
+    {
+      "id": "612bfb40f8350f1b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的顶点、长轴与短轴|顶点与轴]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的顶点、长轴与短轴.md",
+      "color": "2",
+      "x": 9016,
+      "y": 3910,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K07de89e47ef6c4"
+    },
+    {
+      "id": "82037c9de332d661",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的焦点准线定义及准线方程|椭圆的焦点准线定义及准线方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的焦点准线定义及准线方程.md",
+      "color": "5",
+      "x": 9016,
+      "y": 4002,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K02c931bccd413c"
+    },
+    {
+      "id": "2c935bdaa1985914",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线、焦点与焦距|定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线、焦点与焦距.md",
+      "color": "2",
+      "x": 8464,
+      "y": 4454,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kae9d3f461a93da"
+    },
+    {
+      "id": "df7c88d813ff86de",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线标准方程的建立|标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线标准方程的建立.md",
+      "color": "2",
+      "x": 8740,
+      "y": 4454,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K3b2ded6b991cee"
+    },
+    {
+      "id": "deee11671374919e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的渐近线与等轴双曲线|渐近线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的渐近线与等轴双曲线.md",
+      "color": "2",
+      "x": 9016,
+      "y": 4282,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb79ca403c154a3"
+    },
+    {
+      "id": "9d594414fa607017",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的对称性、顶点与轴|顶点与轴]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的对称性、顶点与轴.md",
+      "color": "2",
+      "x": 9016,
+      "y": 4420,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K60f2e01cd82d64"
+    },
+    {
+      "id": "b68e93745112aa1e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的离心率与张口大小|离心率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的离心率与张口大小.md",
+      "color": "2",
+      "x": 9016,
+      "y": 4512,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K589f465de8737c"
+    },
+    {
+      "id": "05438742efa7ac79",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的范围|双曲线的范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的范围.md",
+      "color": "2",
+      "x": 9016,
+      "y": 4604,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K2a39e1b1819245"
+    },
+    {
+      "id": "3450ab2f2eb032e9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线渐近线的代数证明|双曲线渐近线的代数证明]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线渐近线的代数证明.md",
+      "color": "5",
+      "x": 9316,
+      "y": 4282,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kd80631f2b8cd8a"
+    },
+    {
+      "id": "d8e7b4116d501757",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线、焦点与准线|定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物线、焦点与准线.md",
+      "color": "2",
+      "x": 8464,
+      "y": 4996,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K9b7b8364881e19"
+    },
+    {
+      "id": "061bb426998fa909",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线标准方程的建立|标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物线标准方程的建立.md",
+      "color": "2",
+      "x": 8740,
+      "y": 4939,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb8204f9950a0b4"
+    },
+    {
+      "id": "20e6dc5871483163",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线的光学性质与应用|抛物线的光学性质与应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物线的光学性质与应用.md",
+      "color": "5",
+      "x": 8740,
+      "y": 5031,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K4cff6e2cf32594"
+    },
+    {
+      "id": "d599149898ef76bd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线的离心率|离心率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物线的离心率.md",
+      "color": "2",
+      "x": 9136,
+      "y": 4870,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kc7d51bb8f4fe02"
+    },
+    {
+      "id": "8fb5ef3551752395",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物拱轨迹方程的建立|抛物拱轨迹方程的建立]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物拱轨迹方程的建立.md",
+      "color": "2",
+      "x": 9136,
+      "y": 4962,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K08983f46672a96"
+    },
+    {
+      "id": "4fb04c94537d5fc5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线的范围、对称轴与顶点|几何性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物线的范围、对称轴与顶点.md",
+      "color": "2",
+      "x": 9136,
+      "y": 5054,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K372abde25f05d1"
+    },
+    {
+      "id": "4fd17417eefde818",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二次函数图象是抛物线的证明|二次函数图象是抛物线的证明]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二次函数图象是抛物线的证明.md",
+      "color": "5",
+      "x": 9136,
+      "y": 5146,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb3b4719db112a6"
+    },
+    {
+      "id": "78dec9367ff2f80d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-解析几何形成的历史作用|解析几何形成的历史作用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-解析几何形成的历史作用.md",
+      "color": "5",
+      "x": 8464,
+      "y": 5412,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kd905b838d71516"
+    },
+    {
+      "id": "a37e7ceca9bf1eb1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方程研究圆锥曲线的共同方法|用方程研究圆锥曲线的共同方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方程研究圆锥曲线的共同方法.md",
+      "color": "4",
+      "x": 8464,
+      "y": 5678,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K8cb3b79a934b4a"
+    },
+    {
+      "id": "12d1f35bc1961bd6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆与双曲线的光学性质|椭圆与双曲线的光学性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆与双曲线的光学性质.md",
+      "color": "5",
+      "x": 8464,
+      "y": 5958,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kab9208a1d77d23"
+    },
+    {
+      "id": "c45b5581c7e2ac45",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-坐标法解决平面几何问题的步骤|坐标法解决平面几何问题的步骤]]",
+      "mathmap_file": "Mathmap/知识点/知识点-坐标法解决平面几何问题的步骤.md",
+      "color": "2",
+      "x": 8464,
+      "y": 6224,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K9d93912cad60b7"
+    },
+    {
+      "id": "6cdb77d8a3741295",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与圆的知识结构与坐标思想|直线与圆的知识结构与坐标思想]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与圆的知识结构与坐标思想.md",
+      "color": "4",
+      "x": 8860,
+      "y": 6224,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K50d71196d4d485"
+    },
+    {
+      "id": "f8d77e51de455bd6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点的轨迹与轨迹方程|点的轨迹与轨迹方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点的轨迹与轨迹方程.md",
+      "color": "2",
+      "x": 8464,
+      "y": 6504,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Ka5c35e34488b65"
+    },
+    {
+      "id": "2194161646f82bc1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-坐标法解决几何问题的三步曲|坐标法解决几何问题的三步曲]]",
+      "mathmap_file": "Mathmap/知识点/知识点-坐标法解决几何问题的三步曲.md",
+      "color": "2",
+      "x": 8464,
+      "y": 6770,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K80e75994d7b262"
+    },
+    {
+      "id": "0c86e8798c9af91e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-坐标法与数学机械化|坐标法与数学机械化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-坐标法与数学机械化.md",
+      "color": "5",
+      "x": 8860,
+      "y": 6770,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K47e2fe9fd01f2f"
+    },
+    {
+      "id": "2b6fd28597411337",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-笛卡儿与解析几何的创立|笛卡儿与解析几何的创立]]",
+      "mathmap_file": "Mathmap/知识点/知识点-笛卡儿与解析几何的创立.md",
+      "color": "5",
+      "x": 8464,
+      "y": 7036,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K0760bda1a2bdb3"
+    },
+    {
+      "id": "df2d8b2fe03d6316",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两个圆的三类位置关系|圆与圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两个圆的三类位置关系.md",
+      "color": "2",
+      "x": 8464,
+      "y": 7302,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kf4c762e40bf94d"
+    },
+    {
+      "id": "9e79abb1262958e5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与圆的三种位置关系|直线与圆的三种位置关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与圆的三种位置关系.md",
+      "color": "2",
+      "x": 8464,
+      "y": 7568,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K3bc99c79af79c6"
+    },
+    {
+      "id": "82e92d9bc7cce0d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方程法与距离法判断直线和圆的位置关系|直线与圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方程法与距离法判断直线和圆的位置关系.md",
+      "color": "2",
+      "x": 8860,
+      "y": 7568,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K591b310b7cb16d"
+    },
+    {
+      "id": "1fa19341264762ba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-曲线与方程的对应关系|曲线与方程的对应关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-曲线与方程的对应关系.md",
+      "color": "4",
+      "x": 8464,
+      "y": 7834,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K09de1c40ac4ddc"
+    },
+    {
+      "id": "df6bcee763b75833",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆锥曲线的分类|圆锥曲线的分类]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆锥曲线的分类.md",
+      "color": "2",
+      "x": 8464,
+      "y": 8100,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kedee8081a58e16"
+    },
+    {
+      "id": "ab0032f8d3f7f88b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量基本定理|基本定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量基本定理.md",
+      "color": "2",
+      "x": 8464,
+      "y": 8574,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb8895fa7d7bb95"
+    },
+    {
+      "id": "8d170e15ed337d43",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量数量积的定义及基本性质|数量积]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量数量积的定义及基本性质.md",
+      "color": "2",
+      "x": 8464,
+      "y": 8840,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kaf365a9cd5ba75"
+    },
+    {
+      "id": "66835c9b0e7542f5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的含义与有向线段表示|定义表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的含义与有向线段表示.md",
+      "color": "2",
+      "x": 8464,
+      "y": 9106,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K0d9ee117e6a390"
+    },
+    {
+      "id": "25b2b8b1bb094d59",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量线性运算与数量积的坐标表示|坐标运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量线性运算与数量积的坐标表示.md",
+      "color": "2",
+      "x": 8464,
+      "y": 9372,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kae2562da32de77"
+    },
+    {
+      "id": "cd10d0bd94244e91",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直角坐标系的构建|坐标系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直角坐标系的构建.md",
+      "color": "2",
+      "x": 8464,
+      "y": 9638,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kad0193d719033c"
+    },
+    {
+      "id": "fc5867e7ce39c5c2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线的向量表示式|直线表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直线的向量表示式.md",
+      "color": "2",
+      "x": 8464,
+      "y": 9904,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K07e10effc55a7b"
+    },
+    {
+      "id": "5eb487a7d956d373",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间零向量、单位向量与平行向量|空间零向量、单位向量与平行向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间零向量、单位向量与平行向量.md",
+      "color": "2",
+      "x": 8464,
+      "y": 10170,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K506f0607523fd3"
+    },
+    {
+      "id": "19f8f35debfc8c42",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-相等空间向量与自由平移|相等空间向量与自由平移]]",
+      "mathmap_file": "Mathmap/知识点/知识点-相等空间向量与自由平移.md",
+      "color": "2",
+      "x": 8464,
+      "y": 10561,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K95f78b5d537bf3"
+    },
+    {
+      "id": "41bd277c6a4ddda4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的线性运算|线性运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的线性运算.md",
+      "color": "2",
+      "x": 8860,
+      "y": 10561,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K3c77e4b2bc5d6f"
+    },
+    {
+      "id": "478a1a413cc4ba73",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量线性运算的运算律|运算律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量线性运算的运算律.md",
+      "color": "2",
+      "x": 9136,
+      "y": 10450,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kfe31e7601890c6"
+    },
+    {
+      "id": "e59e1d3a3363c277",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量共线的充要条件|空间向量共线的充要条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量共线的充要条件.md",
+      "color": "2",
+      "x": 9136,
+      "y": 10544,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb7600b56a35faf"
+    },
+    {
+      "id": "68ad8c4f6a6cba46",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量平行于直线、平面与共面向量|向量平行于直线、平面与共面向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量平行于直线、平面与共面向量.md",
+      "color": "2",
+      "x": 9136,
+      "y": 10636,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kdca556b9f778e3"
+    },
+    {
+      "id": "570534aad73710bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-向量求和的平行六面体法则|向量求和的平行六面体法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-向量求和的平行六面体法则.md",
+      "color": "2",
+      "x": 9532,
+      "y": 10450,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K6f68c6b44ea21a"
+    },
+    {
+      "id": "8da1118b1eaee3a6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的方向向量与向量表示|直线的方向向量与向量表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的方向向量与向量表示.md",
+      "color": "2",
+      "x": 8464,
+      "y": 10916,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K0c0745328ef989"
+    },
+    {
+      "id": "848fb4e9a3fb03b4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量共面的充要条件|空间向量共面的充要条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量共面的充要条件.md",
+      "color": "2",
+      "x": 8464,
+      "y": 11182,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K2ccc68880a2a89"
+    },
+    {
+      "id": "8e34823d9f842576",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间点的位置向量|位置向量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间点的位置向量.md",
+      "color": "2",
+      "x": 8464,
+      "y": 11274,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K657717bdf225ba"
+    },
+    {
+      "id": "ff10d290d427da13",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间平面的向量表示式|平面表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间平面的向量表示式.md",
+      "color": "2",
+      "x": 8860,
+      "y": 11205,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K58875e6be1a902"
+    },
+    {
+      "id": "4735436a22a70a45",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面的法向量及法向量表示|平面的法向量及法向量表示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面的法向量及法向量表示.md",
+      "color": "2",
+      "x": 9136,
+      "y": 11205,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K9e4f0537c1df4a"
+    },
+    {
+      "id": "7471aedbd6e53b24",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两两垂直基向量下的空间向量分解|两两垂直基向量下的空间向量分解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两两垂直基向量下的空间向量分解.md",
+      "color": "2",
+      "x": 8464,
+      "y": 11540,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K16f1dcb6f29b81"
+    },
+    {
+      "id": "c73682c70de988cc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间基底与单位正交基底|空间基底]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间基底与单位正交基底.md",
+      "color": "2",
+      "x": 8860,
+      "y": 11547,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K1eb5408be4c32d"
+    },
+    {
+      "id": "4c29479a4fc4d2ec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-异面直线所成角的向量公式|异面直线所成角的向量公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-异面直线所成角的向量公式.md",
+      "color": "2",
+      "x": 8464,
+      "y": 11820,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kc10d285f57cfa8"
+    },
+    {
+      "id": "96984091b5d0f1c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线与平面所成角的向量公式|直线与平面所成角的向量公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线与平面所成角的向量公式.md",
+      "color": "2",
+      "x": 8464,
+      "y": 12086,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K51fed541f8bc40"
+    },
+    {
+      "id": "7de6f426baa759d8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两个平面的夹角及向量公式|两个平面的夹角及向量公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两个平面的夹角及向量公式.md",
+      "color": "2",
+      "x": 8464,
+      "y": 12352,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K42f1a179df72c5"
+    },
+    {
+      "id": "a76a8ba6c30c913d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点到平面距离的向量方法|点到平面距离的向量方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点到平面距离的向量方法.md",
+      "color": "2",
+      "x": 8464,
+      "y": 12618,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb5c5eea804b345"
+    },
+    {
+      "id": "787ae97a6954f652",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点到空间直线距离的向量方法|点到空间直线距离的向量方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点到空间直线距离的向量方法.md",
+      "color": "2",
+      "x": 8464,
+      "y": 12884,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kc38af9edc490bf"
+    },
+    {
+      "id": "4f313c6a20ad884c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-综合法、向量法与坐标法的选择|综合法、向量法与坐标法的选择]]",
+      "mathmap_file": "Mathmap/知识点/知识点-综合法、向量法与坐标法的选择.md",
+      "color": "2",
+      "x": 8464,
+      "y": 13150,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K350be19d92745b"
+    },
+    {
+      "id": "4ebd52522544e0fa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用空间向量解决立体几何的三步曲|向量三步曲]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用空间向量解决立体几何的三步曲.md",
+      "color": "2",
+      "x": 8860,
+      "y": 13157,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kd36e75a3906909"
+    },
+    {
+      "id": "bf2219dd938efc31",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量研究立体几何的知识结构|空间向量研究立体几何的知识结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量研究立体几何的知识结构.md",
+      "color": "4",
+      "x": 9144,
+      "y": 13150,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kbaf0515991a5cb"
+    },
+    {
+      "id": "9ca59dab8ada0260",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的夹角与垂直|空间向量的夹角与垂直]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的夹角与垂直.md",
+      "color": "2",
+      "x": 8464,
+      "y": 13430,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K9ae39bbbda92ec"
+    },
+    {
+      "id": "b23d97354ef86cbd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量在向量和直线上的投影|空间向量在向量和直线上的投影]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量在向量和直线上的投影.md",
+      "color": "2",
+      "x": 8464,
+      "y": 13696,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kc36c46d8858e30"
+    },
+    {
+      "id": "6563ee3333e83eb8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量在平面上的投影|空间向量在平面上的投影]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量在平面上的投影.md",
+      "color": "2",
+      "x": 8464,
+      "y": 13976,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K482068d6d89d04"
+    },
+    {
+      "id": "e24ea84793922ba0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量数量积的运算律|空间向量数量积的运算律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量数量积的运算律.md",
+      "color": "2",
+      "x": 8464,
+      "y": 14242,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K2e1766dea52ed3"
+    },
+    {
+      "id": "69bb55d2208eee50",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的坐标|向量坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的坐标.md",
+      "color": "2",
+      "x": 8464,
+      "y": 14515,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K403e39695777b9"
+    },
+    {
+      "id": "6087285583da190c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的坐标与平行、垂直、模和夹角|空间向量的坐标与平行、垂直、模和夹角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的坐标与平行、垂直、模和夹角.md",
+      "color": "2",
+      "x": 8740,
+      "y": 14508,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Ke17cc6bdcfd25e"
+    },
+    {
+      "id": "b6422084a5d75232",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间两点间的距离公式|空间两点间的距离公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间两点间的距离公式.md",
+      "color": "2",
+      "x": 9136,
+      "y": 14515,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K2e6936f20d22b9"
+    },
+    {
+      "id": "295b581529a2251a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间点的坐标|空间点的坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间点的坐标.md",
+      "color": "2",
+      "x": 8464,
+      "y": 14788,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K16ae175b4ee035"
+    },
+    {
+      "id": "bbadbfa28fecfee9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-通过坐标轴投影确定空间坐标|通过坐标轴投影确定空间坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-通过坐标轴投影确定空间坐标.md",
+      "color": "2",
+      "x": 8764,
+      "y": 14788,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K584b14e65725b3"
+    },
+    {
+      "id": "8b6480858978bb58",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线垂直的向量判定|空间直线垂直的向量判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直线垂直的向量判定.md",
+      "color": "2",
+      "x": 8464,
+      "y": 15054,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K393ee02a6f3cb1"
+    },
+    {
+      "id": "ee38f2fd9e5f7849",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线与平面垂直的向量判定|空间直线与平面垂直的向量判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直线与平面垂直的向量判定.md",
+      "color": "2",
+      "x": 8464,
+      "y": 15320,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K2aaf3875ac8ce4"
+    },
+    {
+      "id": "aa19bc20437497d7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间平面垂直的向量判定|空间平面垂直的向量判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间平面垂直的向量判定.md",
+      "color": "2",
+      "x": 8464,
+      "y": 15600,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K5bd60e32a88c88"
+    },
+    {
+      "id": "e6fd98c285bffbcc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线平行的向量判定|空间直线平行的向量判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直线平行的向量判定.md",
+      "color": "2",
+      "x": 8464,
+      "y": 15866,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K355a17b77255b1"
+    },
+    {
+      "id": "1341962b4dce5656",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直线与平面平行的向量判定|空间直线与平面平行的向量判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直线与平面平行的向量判定.md",
+      "color": "2",
+      "x": 8464,
+      "y": 16132,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K2627ede5fd6154"
+    },
+    {
+      "id": "3feae168a79f7ee6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间平面平行的向量判定|空间平面平行的向量判定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间平面平行的向量判定.md",
+      "color": "2",
+      "x": 8464,
+      "y": 16412,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kacdaa67af35eab"
+    },
+    {
+      "id": "ac9f25367a3058c2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-多维向量在数据分析中的应用|多维向量在数据分析中的应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-多维向量在数据分析中的应用.md",
+      "color": "2",
+      "x": 8464,
+      "y": 17234,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K3b4a336b7b9536"
     }
   ],
   "edges": [
@@ -7362,6 +9237,737 @@
       "toSide": "top",
       "color": "2",
       "label": "立体图形结构→空间公理推证"
+    },
+    {
+      "id": "d69992abd49ef311",
+      "fromNode": "7471aedbd6e53b24",
+      "fromSide": "right",
+      "toNode": "c73682c70de988cc",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "fdcf7950004c1339",
+      "fromNode": "2c935bdaa1985914",
+      "fromSide": "right",
+      "toNode": "df7c88d813ff86de",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "ba71f51cafe517e4",
+      "fromNode": "df7c88d813ff86de",
+      "fromSide": "right",
+      "toNode": "9d594414fa607017",
+      "toSide": "left"
+    },
+    {
+      "id": "a4d4ed2ff9d38e39",
+      "fromNode": "df7c88d813ff86de",
+      "fromSide": "right",
+      "toNode": "deee11671374919e",
+      "toSide": "left"
+    },
+    {
+      "id": "b4ba5e743c0bc927",
+      "fromNode": "df7c88d813ff86de",
+      "fromSide": "right",
+      "toNode": "b68e93745112aa1e",
+      "toSide": "left"
+    },
+    {
+      "id": "35d449a67b132b6a",
+      "fromNode": "df7c88d813ff86de",
+      "fromSide": "right",
+      "toNode": "05438742efa7ac79",
+      "toSide": "left"
+    },
+    {
+      "id": "375268176a027073",
+      "fromNode": "deee11671374919e",
+      "fromSide": "right",
+      "toNode": "3450ab2f2eb032e9",
+      "toSide": "left"
+    },
+    {
+      "id": "fd39b8d636b04e30",
+      "fromNode": "65d736143fabb595",
+      "fromSide": "right",
+      "toNode": "447bd6de3d2c4595",
+      "toSide": "left"
+    },
+    {
+      "id": "96aa22211c632f0f",
+      "fromNode": "2194161646f82bc1",
+      "fromSide": "right",
+      "toNode": "0c86e8798c9af91e",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "16a9f8bf581531df",
+      "fromNode": "c45b5581c7e2ac45",
+      "fromSide": "right",
+      "toNode": "6cdb77d8a3741295",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "3ae83982da2f9238",
+      "fromNode": "c5e58d6669f35fac",
+      "fromSide": "right",
+      "toNode": "4fc4b1125dad63d3",
+      "toSide": "left"
+    },
+    {
+      "id": "d2d8e54822363ebe",
+      "fromNode": "d8e7b4116d501757",
+      "fromSide": "right",
+      "toNode": "061bb426998fa909",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "7c12febb0461e295",
+      "fromNode": "d8e7b4116d501757",
+      "fromSide": "right",
+      "toNode": "20e6dc5871483163",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "d7a97ca399402001",
+      "fromNode": "061bb426998fa909",
+      "fromSide": "right",
+      "toNode": "4fd17417eefde818",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "d3cc3c5a42b89827",
+      "fromNode": "061bb426998fa909",
+      "fromSide": "right",
+      "toNode": "8fb5ef3551752395",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "a5cf34a6908aaa5b",
+      "fromNode": "061bb426998fa909",
+      "fromSide": "right",
+      "toNode": "d599149898ef76bd",
+      "toSide": "left"
+    },
+    {
+      "id": "7646defdda4bc42f",
+      "fromNode": "061bb426998fa909",
+      "fromSide": "right",
+      "toNode": "4fb04c94537d5fc5",
+      "toSide": "left"
+    },
+    {
+      "id": "c8efa934cceca9bb",
+      "fromNode": "f0a761c911c7a034",
+      "fromSide": "right",
+      "toNode": "3541c2e3cf6e6133",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "96037a10392f218a",
+      "fromNode": "21d879060de81c75",
+      "fromSide": "right",
+      "toNode": "2cb940a53681154c",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "64545b78b8311a4d",
+      "fromNode": "2cb940a53681154c",
+      "fromSide": "right",
+      "toNode": "db606de824bdabae",
+      "toSide": "left"
+    },
+    {
+      "id": "c1a50015c1e09eab",
+      "fromNode": "2cb940a53681154c",
+      "fromSide": "right",
+      "toNode": "82037c9de332d661",
+      "toSide": "left",
+      "color": "2",
+      "label": "准线定义"
+    },
+    {
+      "id": "5d3daa0dc4882722",
+      "fromNode": "2cb940a53681154c",
+      "fromSide": "right",
+      "toNode": "3b3f46450427a5a0",
+      "toSide": "left"
+    },
+    {
+      "id": "f0a6d69754c7be67",
+      "fromNode": "2cb940a53681154c",
+      "fromSide": "right",
+      "toNode": "e7ae6c29301309a6",
+      "toSide": "left"
+    },
+    {
+      "id": "764a36e08e304455",
+      "fromNode": "2cb940a53681154c",
+      "fromSide": "right",
+      "toNode": "612bfb40f8350f1b",
+      "toSide": "left"
+    },
+    {
+      "id": "20d8b13426baa62d",
+      "fromNode": "e8eacfefc018d58a",
+      "fromSide": "right",
+      "toNode": "67c8451e3c032155",
+      "toSide": "left"
+    },
+    {
+      "id": "6fbcc8b176cccf4e",
+      "fromNode": "4ebd52522544e0fa",
+      "fromSide": "right",
+      "toNode": "bf2219dd938efc31",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "48c9f238d04c0346",
+      "fromNode": "9e79abb1262958e5",
+      "fromSide": "right",
+      "toNode": "82e92d9bc7cce0d3",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "37762de0fe75aa8a",
+      "fromNode": "89f9ea8e4689f9b8",
+      "fromSide": "right",
+      "toNode": "1f002b5d747dcf0b",
+      "toSide": "left"
+    },
+    {
+      "id": "43a5f9d9e185d52c",
+      "fromNode": "b62a988cd5e2f694",
+      "fromSide": "bottom",
+      "toNode": "ce05b4be5bf13c9a",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "b507c71b300c9bf8",
+      "fromNode": "1f002b5d747dcf0b",
+      "fromSide": "right",
+      "toNode": "035d33267b356d45",
+      "toSide": "left"
+    },
+    {
+      "id": "6a530da628ca9e0c",
+      "fromNode": "1f002b5d747dcf0b",
+      "fromSide": "right",
+      "toNode": "a175c7d3b84d3083",
+      "toSide": "left"
+    },
+    {
+      "id": "d20b819c782701cd",
+      "fromNode": "1f002b5d747dcf0b",
+      "fromSide": "right",
+      "toNode": "96c2a5c553f69547",
+      "toSide": "left"
+    },
+    {
+      "id": "9114716dff4c0d35",
+      "fromNode": "19f8f35debfc8c42",
+      "fromSide": "right",
+      "toNode": "41bd277c6a4ddda4",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "bb987f435891ce5e",
+      "fromNode": "848fb4e9a3fb03b4",
+      "fromSide": "right",
+      "toNode": "ff10d290d427da13",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "850c5b106dac5ee6",
+      "fromNode": "69bb55d2208eee50",
+      "fromSide": "right",
+      "toNode": "6087285583da190c",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "5e71f870b462bc4c",
+      "fromNode": "6087285583da190c",
+      "fromSide": "right",
+      "toNode": "b6422084a5d75232",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "3f47d3614841f016",
+      "fromNode": "41bd277c6a4ddda4",
+      "fromSide": "right",
+      "toNode": "478a1a413cc4ba73",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "c2bc979142b60af7",
+      "fromNode": "478a1a413cc4ba73",
+      "fromSide": "right",
+      "toNode": "570534aad73710bf",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "8106b1982e09ef85",
+      "fromNode": "8e34823d9f842576",
+      "fromSide": "right",
+      "toNode": "ff10d290d427da13",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "74552f8fafe24bfb",
+      "fromNode": "295b581529a2251a",
+      "fromSide": "right",
+      "toNode": "bbadbfa28fecfee9",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "1182e45188d458d7",
+      "fromNode": "4f313c6a20ad884c",
+      "fromSide": "right",
+      "toNode": "4ebd52522544e0fa",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "9398e21a3e46f57d",
+      "fromNode": "e83d29bdb38a6c11",
+      "fromSide": "right",
+      "toNode": "a87146bc522487c9",
+      "toSide": "left",
+      "label": "取点代入"
+    },
+    {
+      "id": "0d4f58f8a9c8395e",
+      "fromNode": "2453469deda2a01d",
+      "fromSide": "bottom",
+      "toNode": "ce05b4be5bf13c9a",
+      "toSide": "top",
+      "label": "方程组解"
+    },
+    {
+      "id": "c974f4c691dbae80",
+      "fromNode": "7144a6a6309b5713",
+      "fromSide": "right",
+      "toNode": "89f9ea8e4689f9b8",
+      "toSide": "left",
+      "label": "定义斜率"
+    },
+    {
+      "id": "902b948704b42cb5",
+      "fromNode": "447bd6de3d2c4595",
+      "fromSide": "right",
+      "toNode": "7d501c2d85019a19",
+      "toSide": "left",
+      "label": "待定系数"
+    },
+    {
+      "id": "fce11d6b83b8d340",
+      "fromNode": "4fc4b1125dad63d3",
+      "fromSide": "right",
+      "toNode": "e83d29bdb38a6c11",
+      "toSide": "left"
+    },
+    {
+      "id": "94ff490e53b5a0b9",
+      "fromNode": "89f9ea8e4689f9b8",
+      "fromSide": "right",
+      "toNode": "1366945113e3b3cf",
+      "toSide": "left",
+      "label": "斜率乘积"
+    },
+    {
+      "id": "ecbceac67a3d674b",
+      "fromNode": "89f9ea8e4689f9b8",
+      "fromSide": "right",
+      "toNode": "146c603dab72bc8e",
+      "toSide": "left",
+      "label": "斜率相等"
+    },
+    {
+      "id": "81cb92f9fda0c652",
+      "fromNode": "89f9ea8e4689f9b8",
+      "fromSide": "right",
+      "toNode": "fa4157215b3dca68",
+      "toSide": "left",
+      "label": "方向表示"
+    },
+    {
+      "id": "43edabe6dd892909",
+      "fromNode": "b62a988cd5e2f694",
+      "fromSide": "right",
+      "toNode": "1f002b5d747dcf0b",
+      "toSide": "left"
+    },
+    {
+      "id": "28ac93c6804dc838",
+      "fromNode": "749170a648425ce4",
+      "fromSide": "right",
+      "toNode": "0d94f634ff78fdb5",
+      "toSide": "left",
+      "label": "解集为直线"
+    },
+    {
+      "id": "9bd4a9e8fdd84b88",
+      "fromNode": "749170a648425ce4",
+      "fromSide": "right",
+      "toNode": "f71ce0e979ef1fcc",
+      "toSide": "left"
+    },
+    {
+      "id": "65c3f476dd5e33f6",
+      "fromNode": "a175c7d3b84d3083",
+      "fromSide": "right",
+      "toNode": "60a16829b2d017b0",
+      "toSide": "left",
+      "label": "截距特例"
+    },
+    {
+      "id": "a9d4656c85155b12",
+      "fromNode": "1100c8394156ae7f",
+      "fromSide": "top",
+      "toNode": "7144a6a6309b5713",
+      "toSide": "bottom",
+      "label": "正切与坐标"
+    },
+    {
+      "id": "ee26873a6ce7a1cf",
+      "fromNode": "96c2a5c553f69547",
+      "fromSide": "right",
+      "toNode": "9a2baf6daeef466b",
+      "toSide": "left",
+      "label": "比较系数"
+    },
+    {
+      "id": "da53a8f590a72024",
+      "fromNode": "1f002b5d747dcf0b",
+      "fromSide": "right",
+      "toNode": "749170a648425ce4",
+      "toSide": "left",
+      "label": "整理方程"
+    },
+    {
+      "id": "3b05dfeb626c45b2",
+      "fromNode": "41bd277c6a4ddda4",
+      "fromSide": "right",
+      "toNode": "68ad8c4f6a6cba46",
+      "toSide": "left",
+      "label": "线性表示"
+    },
+    {
+      "id": "5eb2de09c60b4fd9",
+      "fromNode": "41bd277c6a4ddda4",
+      "fromSide": "right",
+      "toNode": "e59e1d3a3363c277",
+      "toSide": "left",
+      "label": "实数倍"
+    },
+    {
+      "id": "59969e1807580e98",
+      "fromNode": "ff10d290d427da13",
+      "fromSide": "right",
+      "toNode": "4735436a22a70a45",
+      "toSide": "left",
+      "label": "垂直刻画"
+    },
+    {
+      "id": "4e158198821b8f35",
+      "fromNode": "8da1118b1eaee3a6",
+      "fromSide": "top",
+      "toNode": "f0a761c911c7a034",
+      "toSide": "bottom",
+      "color": "4"
+    },
+    {
+      "id": "26026c61ddee6157",
+      "fromNode": "df6bcee763b75833",
+      "fromSide": "top",
+      "toNode": "21d879060de81c75",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "椭圆一类"
+    },
+    {
+      "id": "f80527fe4d14fb73",
+      "fromNode": "0aa6a4f1899438fc",
+      "fromSide": "bottom",
+      "toNode": "ac9f25367a3058c2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "54aa972b9d467d04",
+      "fromNode": "4735436a22a70a45",
+      "fromSide": "left",
+      "toNode": "7de6f426baa759d8",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "f03ccc18ce5b4750",
+      "fromNode": "4735436a22a70a45",
+      "fromSide": "left",
+      "toNode": "96984091b5d0f1c4",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "e16fa1273b07dcdc",
+      "fromNode": "4735436a22a70a45",
+      "fromSide": "left",
+      "toNode": "aa19bc20437497d7",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "fba75f1e608e0663",
+      "fromNode": "4735436a22a70a45",
+      "fromSide": "left",
+      "toNode": "3feae168a79f7ee6",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "770d5a64f0d4e907",
+      "fromNode": "4735436a22a70a45",
+      "fromSide": "left",
+      "toNode": "ee38f2fd9e5f7849",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "c4f8d9385dda28c4",
+      "fromNode": "4735436a22a70a45",
+      "fromSide": "left",
+      "toNode": "1341962b4dce5656",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "28a2dd2fdfb59854",
+      "fromNode": "1fa19341264762ba",
+      "fromSide": "top",
+      "toNode": "a37e7ceca9bf1eb1",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "b045def779e9fc3b",
+      "fromNode": "1fa19341264762ba",
+      "fromSide": "top",
+      "toNode": "78dec9367ff2f80d",
+      "toSide": "bottom",
+      "color": "5",
+      "label": "方法史料"
+    },
+    {
+      "id": "738730ebf3afb979",
+      "fromNode": "21d879060de81c75",
+      "fromSide": "bottom",
+      "toNode": "12d1f35bc1961bd6",
+      "toSide": "top",
+      "color": "2",
+      "label": "焦点光学"
+    },
+    {
+      "id": "28f4995850e685da",
+      "fromNode": "8da1118b1eaee3a6",
+      "fromSide": "bottom",
+      "toNode": "e6fd98c285bffbcc",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "e659e79b10d5c9c6",
+      "fromNode": "b23d97354ef86cbd",
+      "fromSide": "top",
+      "toNode": "a76a8ba6c30c913d",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "484752be88aacb9b",
+      "fromNode": "b23d97354ef86cbd",
+      "fromSide": "top",
+      "toNode": "787ae97a6954f652",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "820f20b701402d22",
+      "fromNode": "6563ee3333e83eb8",
+      "fromSide": "top",
+      "toNode": "7471aedbd6e53b24",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "5e1bbd4ac136a445",
+      "fromNode": "66835c9b0e7542f5",
+      "fromSide": "top",
+      "toNode": "bb85b63611a6b1d3",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "3b5021b54120a07c",
+      "fromNode": "66835c9b0e7542f5",
+      "fromSide": "bottom",
+      "toNode": "5eb487a7d956d373",
+      "toSide": "top",
+      "color": "2",
+      "label": "特殊向量"
+    },
+    {
+      "id": "492fa9fbee4344b8",
+      "fromNode": "6087285583da190c",
+      "fromSide": "left",
+      "toNode": "4c29479a4fc4d2ec",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "cff01812e9177bd0",
+      "fromNode": "9ca59dab8ada0260",
+      "fromSide": "bottom",
+      "toNode": "8b6480858978bb58",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c0ab04fcc7e2e326",
+      "fromNode": "2b6fd28597411337",
+      "fromSide": "top",
+      "toNode": "78dec9367ff2f80d",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "创立与影响"
+    },
+    {
+      "id": "7f3e6ee13fb0975e",
+      "fromNode": "7471aedbd6e53b24",
+      "fromSide": "top",
+      "toNode": "ab0032f8d3f7f88b",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "由特殊到一般"
+    },
+    {
+      "id": "c0a0b3d1937e4842",
+      "fromNode": "df2d8b2fe03d6316",
+      "fromSide": "top",
+      "toNode": "2194161646f82bc1",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "圆心距与半径"
+    },
+    {
+      "id": "6bf618baac0acb33",
+      "fromNode": "65d736143fabb595",
+      "fromSide": "top",
+      "toNode": "b6ba0e1af111f189",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "等距确定圆心"
+    },
+    {
+      "id": "e5e6beaf1e67a6c6",
+      "fromNode": "65d736143fabb595",
+      "fromSide": "bottom",
+      "toNode": "f8d77e51de455bd6",
+      "toSide": "top",
+      "color": "2",
+      "label": "几何条件代数化"
+    },
+    {
+      "id": "cb62c22dbb186164",
+      "fromNode": "8d170e15ed337d43",
+      "fromSide": "bottom",
+      "toNode": "b23d97354ef86cbd",
+      "toSide": "top",
+      "color": "2",
+      "label": "投影解释"
+    },
+    {
+      "id": "85c6f017990ea471",
+      "fromNode": "8d170e15ed337d43",
+      "fromSide": "bottom",
+      "toNode": "e24ea84793922ba0",
+      "toSide": "top",
+      "color": "2",
+      "label": "运算性质"
+    },
+    {
+      "id": "2e605882b9156450",
+      "fromNode": "69bb55d2208eee50",
+      "fromSide": "top",
+      "toNode": "25b2b8b1bb094d59",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "运算代数化"
+    },
+    {
+      "id": "65de55bed524ae58",
+      "fromNode": "8e34823d9f842576",
+      "fromSide": "top",
+      "toNode": "fc5867e7ce39c5c2",
+      "toSide": "bottom",
+      "color": "2",
+      "label": "表示几何元素"
+    },
+    {
+      "id": "90e02439d08369b1",
+      "fromNode": "cd10d0bd94244e91",
+      "fromSide": "bottom",
+      "toNode": "69bb55d2208eee50",
+      "toSide": "top",
+      "color": "2",
+      "label": "基底分解"
+    },
+    {
+      "id": "a2383c2d57873d29",
+      "fromNode": "f3902b1b6e511b2a",
+      "fromSide": "bottom",
+      "toNode": "8a7568559e92b807",
+      "toSide": "top",
+      "color": "2",
+      "label": "先修支撑"
+    },
+    {
+      "id": "0766817aad773b70",
+      "fromNode": "15d798fa16152740",
+      "fromSide": "bottom",
+      "toNode": "c2778bb8da4d108c",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "fcf250dfe9189019",
+      "fromNode": "15d798fa16152740",
+      "fromSide": "bottom",
+      "toNode": "07d08b02245bbe38",
+      "toSide": "top",
+      "color": "2"
     }
   ],
   "mathmap": {
@@ -7372,9 +9978,10 @@
     "strict_lesson_source": true,
     "systems": [
       "人教A-必修第一册",
-      "人教A-必修第二册"
+      "人教A-必修第二册",
+      "人教A-选择性必修第一册"
     ],
     "discipline_count": 4,
-    "kp_count": 352
+    "kp_count": 463
   }
 }

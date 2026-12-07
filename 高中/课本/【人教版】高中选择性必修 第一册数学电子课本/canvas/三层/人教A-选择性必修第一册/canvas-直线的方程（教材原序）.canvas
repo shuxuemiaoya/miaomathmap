@@ -1,0 +1,229 @@
+{
+	"nodes": [
+		{
+			"id": "0986edfd0be006ce",
+			"type": "text",
+			"text": "# 2.2 直线的方程\n[课时详图：直线的点斜式与斜截式方程（教材原序）](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E7%82%B9%E6%96%9C%E5%BC%8F%E4%B8%8E%E6%96%9C%E6%88%AA%E5%BC%8F%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[课时详图：直线的两点式与截距式方程（教材原序）](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%B8%A4%E7%82%B9%E5%BC%8F%E4%B8%8E%E6%88%AA%E8%B7%9D%E5%BC%8F%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[课时详图：直线的一般式方程（教材原序）](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%B8%80%E8%88%AC%E5%BC%8F%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 152
+		},
+		{
+			"id": "bee16765ca54417c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fc9849766c93addf",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/习题2.2（教材原序）|习题2.2（教材原序）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "d32c2f1074c3a032",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E4%B8%80%E7%82%B9%E5%92%8C%E6%96%9C%E7%8E%87%E6%B1%82%E7%9B%B4%E7%BA%BF%E6%96%B9%E7%A8%8B.md)",
+			"x": -220,
+			"y": 282,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "e7a1af14264438bb",
+			"type": "text",
+			"text": "[[知识点/知识点-直线方程的几何含义|知识点-直线方程的几何含义]]\n![[概念或公式/重点/重点-直线方程的几何含义|重点-直线方程的几何含义]]",
+			"mathmap_file": "知识点/知识点-直线方程的几何含义.md",
+			"x": 350,
+			"y": 242,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_line_equation"
+		},
+		{
+			"id": "1b1c30c9c2c5145e",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的点斜式方程|知识点-直线的点斜式方程]]\n![[概念或公式/重点/重点-直线的点斜式方程|重点-直线的点斜式方程]]",
+			"mathmap_file": "知识点/知识点-直线的点斜式方程.md",
+			"x": 930,
+			"y": 112,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_point_slope"
+		},
+		{
+			"id": "aa70eb13ab93c2d1",
+			"type": "text",
+			"text": "[[知识点/知识点-平行于坐标轴的直线方程|知识点-平行于坐标轴的直线方程]]\n![[概念或公式/重点/重点-平行于坐标轴的直线方程|重点-平行于坐标轴的直线方程]]",
+			"mathmap_file": "知识点/知识点-平行于坐标轴的直线方程.md",
+			"x": 930,
+			"y": 372,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_axis_forms"
+		},
+		{
+			"id": "17ffeb259650da59",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的斜截式方程与纵截距|知识点-直线的斜截式方程与纵截距]]\n![[概念或公式/重点/重点-直线的斜截式方程与纵截距|重点-直线的斜截式方程与纵截距]]",
+			"mathmap_file": "知识点/知识点-直线的斜截式方程与纵截距.md",
+			"x": 1510,
+			"y": 112,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_slope_intercept"
+		},
+		{
+			"id": "5a95f84c817b5dc5",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的两点式方程|知识点-直线的两点式方程]]\n![[概念或公式/重点/重点-直线的两点式方程|重点-直线的两点式方程]]",
+			"mathmap_file": "知识点/知识点-直线的两点式方程.md",
+			"x": 1510,
+			"y": 372,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_two_points"
+		},
+		{
+			"id": "001eff74deff5a00",
+			"type": "text",
+			"text": "[[知识点/知识点-斜截式方程判定两直线平行和垂直|知识点-斜截式方程判定两直线平行和垂直]]\n![[概念或公式/重点/重点-斜截式方程判定两直线平行和垂直|重点-斜截式方程判定两直线平行和垂直]]\n![[概念或公式/公式/公式-斜截式直线平行与垂直判定|公式-斜截式直线平行与垂直判定]]",
+			"mathmap_file": "知识点/知识点-斜截式方程判定两直线平行和垂直.md",
+			"x": 2090,
+			"y": 80,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK2_intercept_position"
+		},
+		{
+			"id": "98de5758d500559e",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的截距式方程与横截距|知识点-直线的截距式方程与横截距]]\n![[概念或公式/重点/重点-直线的截距式方程与横截距|重点-直线的截距式方程与横截距]]",
+			"mathmap_file": "知识点/知识点-直线的截距式方程与横截距.md",
+			"x": 2090,
+			"y": 405,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_intercept_form"
+		},
+		{
+			"id": "1c4ee12eb4007b4e",
+			"type": "text",
+			"text": "[[知识点/知识点-直线的一般式方程|知识点-直线的一般式方程]]\n![[概念或公式/重点/重点-直线的一般式方程|重点-直线的一般式方程]]",
+			"mathmap_file": "知识点/知识点-直线的一般式方程.md",
+			"x": 2670,
+			"y": 242,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_general_form"
+		},
+		{
+			"id": "0cc275ba1f6c35d3",
+			"type": "text",
+			"text": "[[知识点/知识点-二元一次方程解集与平面直线|知识点-二元一次方程解集与平面直线]]\n![[概念或公式/重点/重点-二元一次方程解集与平面直线|重点-二元一次方程解集与平面直线]]",
+			"mathmap_file": "知识点/知识点-二元一次方程解集与平面直线.md",
+			"x": 3250,
+			"y": 112,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_equation_geometry"
+		},
+		{
+			"id": "e8a1f786b276c475",
+			"type": "text",
+			"text": "[[知识点/知识点-直线各种方程形式的内在联系|知识点-直线各种方程形式的内在联系]]\n![[概念或公式/重点/重点-直线各种方程形式的内在联系|重点-直线各种方程形式的内在联系]]",
+			"mathmap_file": "知识点/知识点-直线各种方程形式的内在联系.md",
+			"x": 3250,
+			"y": 372,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK2_line_forms"
+		}
+	],
+	"edges": [
+		{
+			"id": "8c0732e4532425c4",
+			"fromNode": "d32c2f1074c3a032",
+			"fromSide": "right",
+			"toNode": "e7a1af14264438bb",
+			"toSide": "left"
+		},
+		{
+			"id": "87f6f6b71965230f",
+			"fromNode": "e7a1af14264438bb",
+			"fromSide": "right",
+			"toNode": "1b1c30c9c2c5145e",
+			"toSide": "left",
+			"label": "点与斜率确定"
+		},
+		{
+			"id": "6359109361345e7b",
+			"fromNode": "1b1c30c9c2c5145e",
+			"fromSide": "right",
+			"toNode": "17ffeb259650da59",
+			"toSide": "left",
+			"label": "定点在纵轴"
+		},
+		{
+			"id": "8c369c8ab7149d9b",
+			"fromNode": "1b1c30c9c2c5145e",
+			"fromSide": "right",
+			"toNode": "5a95f84c817b5dc5",
+			"toSide": "left",
+			"label": "代入两点坐标"
+		},
+		{
+			"id": "6ea85b9467361a62",
+			"fromNode": "17ffeb259650da59",
+			"fromSide": "right",
+			"toNode": "001eff74deff5a00",
+			"toSide": "left",
+			"label": "比较系数"
+		},
+		{
+			"id": "006189675f43940c",
+			"fromNode": "5a95f84c817b5dc5",
+			"fromSide": "right",
+			"toNode": "98de5758d500559e",
+			"toSide": "left",
+			"label": "截距特例"
+		},
+		{
+			"id": "77331c32b9ddf4f7",
+			"fromNode": "1b1c30c9c2c5145e",
+			"fromSide": "right",
+			"toNode": "1c4ee12eb4007b4e",
+			"toSide": "left",
+			"label": "整理方程"
+		},
+		{
+			"id": "68c30a298b475ded",
+			"fromNode": "1c4ee12eb4007b4e",
+			"fromSide": "right",
+			"toNode": "0cc275ba1f6c35d3",
+			"toSide": "left",
+			"label": "解集为直线"
+		},
+		{
+			"id": "ee8c30dc69f222ac",
+			"fromNode": "1c4ee12eb4007b4e",
+			"fromSide": "right",
+			"toNode": "e8a1f786b276c475",
+			"toSide": "left",
+			"label": "统一方程形式"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "2.2 直线的方程",
+		"source_id": "rja-selective-1"
+	}
+}

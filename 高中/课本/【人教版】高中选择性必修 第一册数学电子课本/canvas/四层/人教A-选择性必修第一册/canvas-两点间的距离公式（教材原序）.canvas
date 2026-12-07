@@ -1,0 +1,169 @@
+{
+	"nodes": [
+		{
+			"id": "66f1dce5fb214b06",
+			"type": "text",
+			"text": "# 两点间的距离公式",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8dba5c4e35753f4c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%BA%A4%E7%82%B9%E5%9D%90%E6%A0%87%E4%B8%8E%E8%B7%9D%E7%A6%BB%E5%85%AC%E5%BC%8F%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0d1b6cc94fd6a01f",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/两点间的距离公式练习|两点间的距离公式练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "801809bc10155097",
+			"type": "text",
+			"text": "[[知识点/知识点-平面两点间的距离公式|知识点-平面两点间的距离公式]]\n![[概念或公式/重点/重点-平面两点间的距离公式|重点-平面两点间的距离公式]]\n![[概念或公式/公式/公式-平面两点间的距离公式|公式-平面两点间的距离公式]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "7261c93933829df2",
+			"type": "text",
+			"text": "[[问题袋/探究-用两点坐标表示距离|探究-用两点坐标表示距离]]",
+			"x": -50,
+			"y": 242,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d3b0e29df8c83012",
+			"type": "text",
+			"text": "[[问题袋/思考-勾股定理与向量法推导距离的比较|思考-勾股定理与向量法推导距离的比较]]",
+			"x": 1030,
+			"y": 2,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b225efc327fb9478",
+			"type": "text",
+			"text": "[[习题/LQ070000000184|LQ070000000184]]",
+			"x": 1030,
+			"y": 122,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "07933602b5d43bda",
+			"type": "text",
+			"text": "[[习题/LQ070000000185|LQ070000000185]]",
+			"x": 1030,
+			"y": 242,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4b604c3b1361d2a4",
+			"type": "text",
+			"text": "[[问题袋/思考-平行四边形第四个顶点的坐标|思考-平行四边形第四个顶点的坐标]]",
+			"x": 1030,
+			"y": 362,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4cd3957514ffea27",
+			"type": "text",
+			"text": "[[问题袋/思考-坐标法与向量法的证明比较|思考-坐标法与向量法的证明比较]]",
+			"x": 1030,
+			"y": 482,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6ce6e565574882ae",
+			"type": "text",
+			"text": "[[知识点/知识点-坐标法解决平面几何问题的步骤|知识点-坐标法解决平面几何问题的步骤]]\n![[概念或公式/重点/重点-坐标法解决平面几何问题的步骤|重点-坐标法解决平面几何问题的步骤]]",
+			"x": 450,
+			"y": 602,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "720dc561a57a3267",
+			"type": "text",
+			"text": "[[问题袋/思考-坐标系选择对证明的影响|思考-坐标系选择对证明的影响]]",
+			"x": 1030,
+			"y": 672,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "72e6f2237dae6d3a",
+			"fromNode": "7261c93933829df2",
+			"fromSide": "right",
+			"toNode": "801809bc10155097",
+			"toSide": "left"
+		},
+		{
+			"id": "cbaf4fde6ec8cbc2",
+			"fromNode": "801809bc10155097",
+			"fromSide": "right",
+			"toNode": "d3b0e29df8c83012",
+			"toSide": "left"
+		},
+		{
+			"id": "679e103ff79d1637",
+			"fromNode": "801809bc10155097",
+			"fromSide": "right",
+			"toNode": "b225efc327fb9478",
+			"toSide": "left"
+		},
+		{
+			"id": "3ff628d1f8726c07",
+			"fromNode": "801809bc10155097",
+			"fromSide": "right",
+			"toNode": "07933602b5d43bda",
+			"toSide": "left"
+		},
+		{
+			"id": "9238ce1778a81cbf",
+			"fromNode": "801809bc10155097",
+			"fromSide": "right",
+			"toNode": "4b604c3b1361d2a4",
+			"toSide": "left"
+		},
+		{
+			"id": "cff70637a80596e7",
+			"fromNode": "801809bc10155097",
+			"fromSide": "right",
+			"toNode": "4cd3957514ffea27",
+			"toSide": "left"
+		},
+		{
+			"id": "cb856aa3cbab91f4",
+			"fromNode": "6ce6e565574882ae",
+			"fromSide": "right",
+			"toNode": "720dc561a57a3267",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "l2.3.2",
+		"source_id": "rja-selective-1"
+	}
+}

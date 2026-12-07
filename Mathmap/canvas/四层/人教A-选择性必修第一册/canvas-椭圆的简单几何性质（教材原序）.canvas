@@ -1,0 +1,267 @@
+{
+  "nodes": [
+    {
+      "id": "9223f458804d0d2b",
+      "type": "text",
+      "text": "# 椭圆的简单几何性质（教材原序）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "dcbb5a0358a778b8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%A4%AD%E5%9C%86%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4aeefc83e356a37a",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/椭圆的简单几何性质（教材原序）练习|椭圆的简单几何性质（教材原序）练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "da57c4ae29fb9102",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的范围|知识点-椭圆的范围]]\n![[Mathmap/概念或公式/重点/重点-椭圆的范围|重点-椭圆的范围]]\n![[Mathmap/概念或公式/公式/公式-椭圆的坐标范围|公式-椭圆的坐标范围]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "5f788c03fbc665ff",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-用代数方法确定椭圆所在矩形|思考-用代数方法确定椭圆所在矩形]]",
+      "x": 1030,
+      "y": 122,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d37c257810bc38a8",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-从范围、对称性及特殊点研究曲线|小提示-从范围、对称性及特殊点研究曲线]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1df4c7af3fb4b385",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-用方程确定曲线的坐标范围|小提示-用方程确定曲线的坐标范围]]",
+      "x": 1030,
+      "y": 362,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d0fbd0e9bb238948",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的对称性与中心|知识点-椭圆的对称性与中心]]\n![[Mathmap/概念或公式/重点/重点-椭圆的对称性与中心|重点-椭圆的对称性与中心]]\n![[Mathmap/概念或公式/公式/公式-标准椭圆对称点的坐标|公式-标准椭圆对称点的坐标]]",
+      "x": 450,
+      "y": 482,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "dda2519f1f2c3702",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/观察-观察椭圆的范围、对称性与特殊点|观察-观察椭圆的范围、对称性与特殊点]]",
+      "x": -50,
+      "y": 524,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "39b2ac2d6d092a7a",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/探究-用方程说明椭圆的对称性|探究-用方程说明椭圆的对称性]]",
+      "x": -50,
+      "y": 644,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7a78a0a2c5e7222d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的顶点、长轴与短轴|知识点-椭圆的顶点、长轴与短轴]]\n![[Mathmap/概念或公式/重点/重点-椭圆的顶点、长轴与短轴|重点-椭圆的顶点、长轴与短轴]]\n![[Mathmap/概念或公式/公式/公式-标准椭圆顶点坐标与轴长|公式-标准椭圆顶点坐标与轴长]]",
+      "x": 450,
+      "y": 807,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "9b4d27b549911a7b",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-确定椭圆的特殊点坐标|思考-确定椭圆的特殊点坐标]]",
+      "x": 1030,
+      "y": 910,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "70265df96ba51fc0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的离心率与形状|知识点-椭圆的离心率与形状]]\n![[Mathmap/概念或公式/重点/重点-椭圆的离心率与形状|重点-椭圆的离心率与形状]]\n![[Mathmap/概念或公式/公式/公式-椭圆离心率的公式与范围|公式-椭圆离心率的公式与范围]]",
+      "x": 450,
+      "y": 1132,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "77c6d66b8698f3fa",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-刻画椭圆的扁平程度|思考-刻画椭圆的扁平程度]]",
+      "x": -50,
+      "y": 1234,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d784646844df0945",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-用三角函数解释离心率与形状|思考-用三角函数解释离心率与形状]]",
+      "x": 1030,
+      "y": 994,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5141dab4e1a66142",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001486|LQ070000000293]]",
+      "x": 1030,
+      "y": 1114,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a2ec0a3f12e3e9ca",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001492|LQ070000000299]]",
+      "x": 1030,
+      "y": 1234,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6fee85568957678d",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001493|LQ070000000300]]",
+      "x": 1030,
+      "y": 1354,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f804c385ab0ed21a",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001494|LQ070000000301]]",
+      "x": 1030,
+      "y": 1474,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "40c323d23d653d7a",
+      "fromNode": "da57c4ae29fb9102",
+      "fromSide": "right",
+      "toNode": "5f788c03fbc665ff",
+      "toSide": "left"
+    },
+    {
+      "id": "481bab2ac18777fb",
+      "fromNode": "da57c4ae29fb9102",
+      "fromSide": "right",
+      "toNode": "d37c257810bc38a8",
+      "toSide": "left"
+    },
+    {
+      "id": "e3e96f75fb0a949e",
+      "fromNode": "da57c4ae29fb9102",
+      "fromSide": "right",
+      "toNode": "1df4c7af3fb4b385",
+      "toSide": "left"
+    },
+    {
+      "id": "c80dee95944351d4",
+      "fromNode": "dda2519f1f2c3702",
+      "fromSide": "right",
+      "toNode": "d0fbd0e9bb238948",
+      "toSide": "left"
+    },
+    {
+      "id": "8e9f220118f01876",
+      "fromNode": "39b2ac2d6d092a7a",
+      "fromSide": "right",
+      "toNode": "d0fbd0e9bb238948",
+      "toSide": "left"
+    },
+    {
+      "id": "9fbdc30873644ab0",
+      "fromNode": "7a78a0a2c5e7222d",
+      "fromSide": "right",
+      "toNode": "9b4d27b549911a7b",
+      "toSide": "left"
+    },
+    {
+      "id": "79c768370aab10b4",
+      "fromNode": "77c6d66b8698f3fa",
+      "fromSide": "right",
+      "toNode": "70265df96ba51fc0",
+      "toSide": "left"
+    },
+    {
+      "id": "be88781a0badd510",
+      "fromNode": "70265df96ba51fc0",
+      "fromSide": "right",
+      "toNode": "d784646844df0945",
+      "toSide": "left"
+    },
+    {
+      "id": "dfcdafd9118b4562",
+      "fromNode": "70265df96ba51fc0",
+      "fromSide": "right",
+      "toNode": "5141dab4e1a66142",
+      "toSide": "left"
+    },
+    {
+      "id": "6ea2f0bde3d7a932",
+      "fromNode": "70265df96ba51fc0",
+      "fromSide": "right",
+      "toNode": "a2ec0a3f12e3e9ca",
+      "toSide": "left"
+    },
+    {
+      "id": "6f88fd2750b86ad1",
+      "fromNode": "70265df96ba51fc0",
+      "fromSide": "right",
+      "toNode": "6fee85568957678d",
+      "toSide": "left"
+    },
+    {
+      "id": "bbf8b9b1cec88729",
+      "fromNode": "70265df96ba51fc0",
+      "fromSide": "right",
+      "toNode": "f804c385ab0ed21a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l3.1.2",
+    "source_id": "rja-selective-1"
+  }
+}

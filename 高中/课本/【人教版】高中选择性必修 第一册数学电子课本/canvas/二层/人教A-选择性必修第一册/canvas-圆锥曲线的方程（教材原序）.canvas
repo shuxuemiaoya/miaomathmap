@@ -1,0 +1,452 @@
+{
+	"nodes": [
+		{
+			"id": "109e59c175f6f79e",
+			"type": "text",
+			"text": "# 第三章 圆锥曲线的方程\n[3.1 椭圆](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%A4%AD%E5%9C%86%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[3.2 双曲线](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8F%8C%E6%9B%B2%E7%BA%BF%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[3.3 抛物线](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8A%9B%E7%89%A9%E7%BA%BF%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[信息技术应用 用信息技术探究点的轨迹：椭圆](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E7%94%A8%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E6%8E%A2%E7%A9%B6%E7%82%B9%E7%9A%84%E8%BD%A8%E8%BF%B9%EF%BC%9A%E6%A4%AD%E5%9C%86%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[探究与发现 双曲线渐近线的解释](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E5%8F%8C%E6%9B%B2%E7%BA%BF%E6%B8%90%E8%BF%91%E7%BA%BF%E7%9A%84%E8%A7%A3%E9%87%8A%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[探究与发现 二次函数的图象是抛物线](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E6%98%AF%E6%8A%9B%E7%89%A9%E7%BA%BF%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 圆锥曲线的光学性质及其应用（教材原序）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E5%85%89%E5%AD%A6%E6%80%A7%E8%B4%A8%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[文献阅读与数学写作 解析几何的形成与发展](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%86%99%E4%BD%9C%20%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E7%9A%84%E5%BD%A2%E6%88%90%E4%B8%8E%E5%8F%91%E5%B1%95%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第三章 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B/%E7%AC%AC%E4%B8%89%E7%AB%A0%20%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 304
+		},
+		{
+			"id": "3ed8239e55fc1ca4",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "a520a07ef915d66a",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/复习参考题3|复习参考题3]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "acfa562a5a2d41ac",
+			"type": "text",
+			"text": "[3.1 椭圆](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%A4%AD%E5%9C%86%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 185,
+			"y": 324,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "d620c4504eae7fc3",
+			"type": "text",
+			"text": "[[知识点/知识点-椭圆、焦点与焦距|定义]]",
+			"mathmap_file": "知识点/知识点-椭圆、焦点与焦距.md",
+			"x": 0,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_ellipse_def"
+		},
+		{
+			"id": "1adf097c2ee9f8ec",
+			"type": "text",
+			"text": "[[知识点/知识点-椭圆标准方程的建立|标准方程]]",
+			"mathmap_file": "知识点/知识点-椭圆标准方程的建立.md",
+			"x": 160,
+			"y": 478,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK3_ellipse_standard"
+		},
+		{
+			"id": "9e5ea54c14ca5cc1",
+			"type": "text",
+			"text": "[[知识点/知识点-椭圆的顶点、长轴与短轴|顶点与轴]]",
+			"mathmap_file": "知识点/知识点-椭圆的顶点、长轴与短轴.md",
+			"x": 330,
+			"y": 478,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK3_ellipse_vertices"
+		},
+		{
+			"id": "4b09b71579a34f9e",
+			"type": "text",
+			"text": "[[知识点/知识点-椭圆的离心率与形状|离心率]]",
+			"mathmap_file": "知识点/知识点-椭圆的离心率与形状.md",
+			"x": 500,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_ellipse_eccentricity"
+		},
+		{
+			"id": "a6aa5e22dfb01dd0",
+			"type": "text",
+			"text": "[3.2 双曲线](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8F%8C%E6%9B%B2%E7%BA%BF%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 935,
+			"y": 324,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "815e116a4ec1f8a8",
+			"type": "text",
+			"text": "[[知识点/知识点-双曲线、焦点与焦距|定义]]",
+			"mathmap_file": "知识点/知识点-双曲线、焦点与焦距.md",
+			"x": 670,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_hyperbola_def"
+		},
+		{
+			"id": "2e19137c6ca678c8",
+			"type": "text",
+			"text": "[[知识点/知识点-双曲线标准方程的建立|标准方程]]",
+			"mathmap_file": "知识点/知识点-双曲线标准方程的建立.md",
+			"x": 830,
+			"y": 478,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK3_hyperbola_standard"
+		},
+		{
+			"id": "ca046045be7a74d0",
+			"type": "text",
+			"text": "[[知识点/知识点-双曲线的对称性、顶点与轴|顶点与轴]]",
+			"mathmap_file": "知识点/知识点-双曲线的对称性、顶点与轴.md",
+			"x": 1000,
+			"y": 478,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK3_hyperbola_axes"
+		},
+		{
+			"id": "4b847371ccb0524b",
+			"type": "text",
+			"text": "[[知识点/知识点-双曲线的渐近线与等轴双曲线|渐近线]]",
+			"mathmap_file": "知识点/知识点-双曲线的渐近线与等轴双曲线.md",
+			"x": 1170,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_hyperbola_asymptote"
+		},
+		{
+			"id": "abb967cedf4b61fe",
+			"type": "text",
+			"text": "[[知识点/知识点-双曲线的离心率与张口大小|离心率]]",
+			"mathmap_file": "知识点/知识点-双曲线的离心率与张口大小.md",
+			"x": 1330,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_hyperbola_eccentricity"
+		},
+		{
+			"id": "bed5568ec6336cda",
+			"type": "text",
+			"text": "[3.3 抛物线](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8A%9B%E7%89%A9%E7%BA%BF%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+			"x": 1685,
+			"y": 324,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "30a36c0e701382c0",
+			"type": "text",
+			"text": "[[知识点/知识点-抛物线、焦点与准线|定义]]",
+			"mathmap_file": "知识点/知识点-抛物线、焦点与准线.md",
+			"x": 1500,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_parabola_def"
+		},
+		{
+			"id": "c07f1b47682e79a6",
+			"type": "text",
+			"text": "[[知识点/知识点-抛物线标准方程的建立|标准方程]]",
+			"mathmap_file": "知识点/知识点-抛物线标准方程的建立.md",
+			"x": 1660,
+			"y": 478,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK3_parabola_standard"
+		},
+		{
+			"id": "72a76baf8248e777",
+			"type": "text",
+			"text": "[[知识点/知识点-抛物线的范围、对称轴与顶点|几何性质]]",
+			"mathmap_file": "知识点/知识点-抛物线的范围、对称轴与顶点.md",
+			"x": 1830,
+			"y": 478,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK3_parabola_geometry"
+		},
+		{
+			"id": "2f2d86a5f92f30b6",
+			"type": "text",
+			"text": "[[知识点/知识点-抛物线的离心率|离心率]]",
+			"mathmap_file": "知识点/知识点-抛物线的离心率.md",
+			"x": 2000,
+			"y": 478,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK3_parabola_eccentricity"
+		},
+		{
+			"id": "a888f4f7497f1612",
+			"type": "text",
+			"text": "### 用平面截圆锥",
+			"x": 965,
+			"y": 154,
+			"width": 180,
+			"height": 64
+		}
+	],
+	"edges": [
+		{
+			"id": "18863d20014ee798",
+			"fromNode": "acfa562a5a2d41ac",
+			"fromSide": "bottom",
+			"toNode": "d620c4504eae7fc3",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1030f3ea6ea7e999",
+			"fromNode": "acfa562a5a2d41ac",
+			"fromSide": "bottom",
+			"toNode": "1adf097c2ee9f8ec",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "9126d3ffe4982242",
+			"fromNode": "acfa562a5a2d41ac",
+			"fromSide": "bottom",
+			"toNode": "9e5ea54c14ca5cc1",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0bc0d5997315ac15",
+			"fromNode": "acfa562a5a2d41ac",
+			"fromSide": "bottom",
+			"toNode": "4b09b71579a34f9e",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0b5c08e474a3e5ab",
+			"fromNode": "a6aa5e22dfb01dd0",
+			"fromSide": "bottom",
+			"toNode": "815e116a4ec1f8a8",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7d0f4f60cf2c5f52",
+			"fromNode": "a6aa5e22dfb01dd0",
+			"fromSide": "bottom",
+			"toNode": "2e19137c6ca678c8",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0af6463a6c2f5bce",
+			"fromNode": "a6aa5e22dfb01dd0",
+			"fromSide": "bottom",
+			"toNode": "ca046045be7a74d0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d98096789af27bee",
+			"fromNode": "a6aa5e22dfb01dd0",
+			"fromSide": "bottom",
+			"toNode": "4b847371ccb0524b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d13f6aeafea44c35",
+			"fromNode": "a6aa5e22dfb01dd0",
+			"fromSide": "bottom",
+			"toNode": "abb967cedf4b61fe",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0578ab2a8d69677d",
+			"fromNode": "bed5568ec6336cda",
+			"fromSide": "bottom",
+			"toNode": "30a36c0e701382c0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "38387ef6724b0f24",
+			"fromNode": "bed5568ec6336cda",
+			"fromSide": "bottom",
+			"toNode": "c07f1b47682e79a6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "a7155f074f762f42",
+			"fromNode": "bed5568ec6336cda",
+			"fromSide": "bottom",
+			"toNode": "72a76baf8248e777",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e13b9ed26e47dcb8",
+			"fromNode": "bed5568ec6336cda",
+			"fromSide": "bottom",
+			"toNode": "2f2d86a5f92f30b6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ea94541ec7bb211a",
+			"fromNode": "a888f4f7497f1612",
+			"fromSide": "bottom",
+			"toNode": "acfa562a5a2d41ac",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5cf325e23d6887af",
+			"fromNode": "a888f4f7497f1612",
+			"fromSide": "bottom",
+			"toNode": "a6aa5e22dfb01dd0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "35aad5a0bbcee531",
+			"fromNode": "a888f4f7497f1612",
+			"fromSide": "bottom",
+			"toNode": "bed5568ec6336cda",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0b7df56d8f3300d1",
+			"fromNode": "d620c4504eae7fc3",
+			"fromSide": "bottom",
+			"toNode": "1adf097c2ee9f8ec",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "337d066e70d0fe9a",
+			"fromNode": "1adf097c2ee9f8ec",
+			"fromSide": "bottom",
+			"toNode": "9e5ea54c14ca5cc1",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "770e47fe43399153",
+			"fromNode": "1adf097c2ee9f8ec",
+			"fromSide": "bottom",
+			"toNode": "4b09b71579a34f9e",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "3eafc8ca3a34a7ed",
+			"fromNode": "815e116a4ec1f8a8",
+			"fromSide": "bottom",
+			"toNode": "2e19137c6ca678c8",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "2eddbe8a8d62fc07",
+			"fromNode": "2e19137c6ca678c8",
+			"fromSide": "bottom",
+			"toNode": "ca046045be7a74d0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "c9f6f8e5f9f860c4",
+			"fromNode": "2e19137c6ca678c8",
+			"fromSide": "bottom",
+			"toNode": "4b847371ccb0524b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "62cc1e369c18a6c1",
+			"fromNode": "2e19137c6ca678c8",
+			"fromSide": "bottom",
+			"toNode": "abb967cedf4b61fe",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "0fa4c54e31f2c016",
+			"fromNode": "30a36c0e701382c0",
+			"fromSide": "bottom",
+			"toNode": "c07f1b47682e79a6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "6a279b175a1fb966",
+			"fromNode": "c07f1b47682e79a6",
+			"fromSide": "bottom",
+			"toNode": "72a76baf8248e777",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "4e80d64cf88a5759",
+			"fromNode": "c07f1b47682e79a6",
+			"fromSide": "bottom",
+			"toNode": "2f2d86a5f92f30b6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "arrow"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第三章 圆锥曲线的方程",
+		"source_id": "rja-selective-1"
+	}
+}

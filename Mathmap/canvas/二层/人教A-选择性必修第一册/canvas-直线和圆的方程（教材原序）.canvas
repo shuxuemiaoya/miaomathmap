@@ -1,0 +1,488 @@
+{
+  "nodes": [
+    {
+      "id": "57570cd87706eeb2",
+      "type": "text",
+      "text": "# 第二章 直线和圆的方程\n[2.1 直线的倾斜角与斜率](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E5%80%BE%E6%96%9C%E8%A7%92%E4%B8%8E%E6%96%9C%E7%8E%87%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[2.2 直线的方程](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[2.3 直线的交点坐标与距离公式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%BA%A4%E7%82%B9%E5%9D%90%E6%A0%87%E4%B8%8E%E8%B7%9D%E7%A6%BB%E5%85%AC%E5%BC%8F%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[2.4 圆的方程](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[2.5 直线与圆、圆与圆的位置关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%9C%86%E3%80%81%E5%9C%86%E4%B8%8E%E5%9C%86%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)\n[探究与发现 方向向量与直线的参数方程（教材原序）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E6%96%B9%E5%90%91%E5%90%91%E9%87%8F%E4%B8%8E%E7%9B%B4%E7%BA%BF%E7%9A%84%E5%8F%82%E6%95%B0%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 笛卡儿与解析几何（教材原序）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E7%AC%9B%E5%8D%A1%E5%84%BF%E4%B8%8E%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 坐标法与数学机械化（教材原序）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%9D%90%E6%A0%87%E6%B3%95%E4%B8%8E%E6%95%B0%E5%AD%A6%E6%9C%BA%E6%A2%B0%E5%8C%96%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第二章 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B/%E7%AC%AC%E4%BA%8C%E7%AB%A0%20%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 304
+    },
+    {
+      "id": "fb2ff405d4768a6e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6ae687f088e3dd92",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/复习参考题2|复习参考题2]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "9437550d29f98e53",
+      "type": "text",
+      "text": "[2.1 直线的倾斜角与斜率](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E5%80%BE%E6%96%9C%E8%A7%92%E4%B8%8E%E6%96%9C%E7%8E%87%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 0,
+      "y": 324,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "32cc96bd48319c90",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的倾斜角及取值范围|倾斜角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的倾斜角及取值范围.md",
+      "x": 5,
+      "y": 478,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK2_inclination"
+    },
+    {
+      "id": "1e98bfe4f44b0b8e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线斜率的定义与两点斜率公式|斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线斜率的定义与两点斜率公式.md",
+      "x": 165,
+      "y": 478,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK2_slope"
+    },
+    {
+      "id": "fe2593667acc89b9",
+      "type": "text",
+      "text": "[2.2 直线的方程](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 435,
+      "y": 324,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "c97dbe01d8c458d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的点斜式方程|点斜式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的点斜式方程.md",
+      "x": 340,
+      "y": 478,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK2_point_slope"
+    },
+    {
+      "id": "ef50bb253d56b43e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的两点式方程|两点式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的两点式方程.md",
+      "x": 500,
+      "y": 478,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK2_two_points"
+    },
+    {
+      "id": "bc098eb2230ae72b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直线的一般式方程|一般式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直线的一般式方程.md",
+      "x": 660,
+      "y": 478,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK2_general_form"
+    },
+    {
+      "id": "73776550846b1661",
+      "type": "text",
+      "text": "[2.3 直线的交点坐标与距离公式](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%BA%A4%E7%82%B9%E5%9D%90%E6%A0%87%E4%B8%8E%E8%B7%9D%E7%A6%BB%E5%85%AC%E5%BC%8F%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 1014,
+      "y": 324,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "7440fdb4d77c4619",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线交点坐标的求法|交点坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条直线交点坐标的求法.md",
+      "x": 830,
+      "y": 478,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK2_intersection"
+    },
+    {
+      "id": "f947e208f5920624",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面两点间的距离公式|两点距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面两点间的距离公式.md",
+      "x": 1000,
+      "y": 478,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK2_distance_points"
+    },
+    {
+      "id": "74c7b4d44c9b3548",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点到直线距离公式的代数推导|点线距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点到直线距离公式的代数推导.md",
+      "x": 1170,
+      "y": 478,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK2_distance_line"
+    },
+    {
+      "id": "066dab32d4683141",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条平行直线间的距离公式与推导|平行线距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两条平行直线间的距离公式与推导.md",
+      "x": 1340,
+      "y": 478,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK2_parallel_distance_formula"
+    },
+    {
+      "id": "2a4913e3af1ac0a7",
+      "type": "text",
+      "text": "[2.4 圆的方程](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 1563,
+      "y": 324,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "750789208a5ec6ae",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的标准方程|标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的标准方程.md",
+      "x": 1538,
+      "y": 478,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK2_circle_standard"
+    },
+    {
+      "id": "74083b575c3af1fa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的一般方程及成立条件|一般方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的一般方程及成立条件.md",
+      "x": 1708,
+      "y": 478,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK2_circle_general"
+    },
+    {
+      "id": "9cbdc8a24d469bcd",
+      "type": "text",
+      "text": "[2.5 直线与圆、圆与圆的位置关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%9C%86%E3%80%81%E5%9C%86%E4%B8%8E%E5%9C%86%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 1888,
+      "y": 324,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "84245b4c4682babb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方程法与距离法判断直线和圆的位置关系|直线与圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方程法与距离法判断直线和圆的位置关系.md",
+      "x": 1888,
+      "y": 478,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK2_line_circle_methods"
+    },
+    {
+      "id": "0d33a18d81221eaf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两个圆的三类位置关系|圆与圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两个圆的三类位置关系.md",
+      "x": 2058,
+      "y": 478,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK2_circle_circle"
+    },
+    {
+      "id": "7e2ab3268fbbaa58",
+      "type": "text",
+      "text": "### 坐标法",
+      "x": 994,
+      "y": 154,
+      "width": 180,
+      "height": 64
+    }
+  ],
+  "edges": [
+    {
+      "id": "d5e9ec45e20daaa3",
+      "fromNode": "9437550d29f98e53",
+      "fromSide": "bottom",
+      "toNode": "32cc96bd48319c90",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "cdcedc391e4610b2",
+      "fromNode": "9437550d29f98e53",
+      "fromSide": "bottom",
+      "toNode": "1e98bfe4f44b0b8e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "be7b59e12f5a677b",
+      "fromNode": "fe2593667acc89b9",
+      "fromSide": "bottom",
+      "toNode": "c97dbe01d8c458d3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "46900e7b98f79059",
+      "fromNode": "fe2593667acc89b9",
+      "fromSide": "bottom",
+      "toNode": "ef50bb253d56b43e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3e38e5c9eb26ed15",
+      "fromNode": "fe2593667acc89b9",
+      "fromSide": "bottom",
+      "toNode": "bc098eb2230ae72b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "f4cc4fce0ee26e4f",
+      "fromNode": "73776550846b1661",
+      "fromSide": "bottom",
+      "toNode": "7440fdb4d77c4619",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b226c990f8e96e10",
+      "fromNode": "73776550846b1661",
+      "fromSide": "bottom",
+      "toNode": "f947e208f5920624",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e566b2581853e54f",
+      "fromNode": "73776550846b1661",
+      "fromSide": "bottom",
+      "toNode": "74c7b4d44c9b3548",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "321d9554d62f946c",
+      "fromNode": "73776550846b1661",
+      "fromSide": "bottom",
+      "toNode": "066dab32d4683141",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "85457c9a3647ca52",
+      "fromNode": "2a4913e3af1ac0a7",
+      "fromSide": "bottom",
+      "toNode": "750789208a5ec6ae",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4044b27c92644fe3",
+      "fromNode": "2a4913e3af1ac0a7",
+      "fromSide": "bottom",
+      "toNode": "74083b575c3af1fa",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b899b4e4eb6b870d",
+      "fromNode": "9cbdc8a24d469bcd",
+      "fromSide": "bottom",
+      "toNode": "84245b4c4682babb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5d12e8f805600ee1",
+      "fromNode": "9cbdc8a24d469bcd",
+      "fromSide": "bottom",
+      "toNode": "0d33a18d81221eaf",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a1cf811a297bbbed",
+      "fromNode": "7e2ab3268fbbaa58",
+      "fromSide": "bottom",
+      "toNode": "9437550d29f98e53",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "25fb0484a86e5d42",
+      "fromNode": "7e2ab3268fbbaa58",
+      "fromSide": "bottom",
+      "toNode": "fe2593667acc89b9",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4977e11211a6996d",
+      "fromNode": "7e2ab3268fbbaa58",
+      "fromSide": "bottom",
+      "toNode": "73776550846b1661",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ade929c4fd190da7",
+      "fromNode": "7e2ab3268fbbaa58",
+      "fromSide": "bottom",
+      "toNode": "2a4913e3af1ac0a7",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "dac9e939b94a81e1",
+      "fromNode": "7e2ab3268fbbaa58",
+      "fromSide": "bottom",
+      "toNode": "9cbdc8a24d469bcd",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "7cd44aa86fedb1db",
+      "fromNode": "1e98bfe4f44b0b8e",
+      "fromSide": "bottom",
+      "toNode": "c97dbe01d8c458d3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "6091fb9d4c4e2b5d",
+      "fromNode": "c97dbe01d8c458d3",
+      "fromSide": "bottom",
+      "toNode": "ef50bb253d56b43e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "4a5c025b2af6b121",
+      "fromNode": "c97dbe01d8c458d3",
+      "fromSide": "bottom",
+      "toNode": "bc098eb2230ae72b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "22ca659f39aa214b",
+      "fromNode": "bc098eb2230ae72b",
+      "fromSide": "bottom",
+      "toNode": "74c7b4d44c9b3548",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "571eaab243586a07",
+      "fromNode": "f947e208f5920624",
+      "fromSide": "bottom",
+      "toNode": "74c7b4d44c9b3548",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "bd7076d3f3b150c6",
+      "fromNode": "f947e208f5920624",
+      "fromSide": "bottom",
+      "toNode": "750789208a5ec6ae",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "7a22fd095065566f",
+      "fromNode": "750789208a5ec6ae",
+      "fromSide": "bottom",
+      "toNode": "74083b575c3af1fa",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "d32c89fe7873cf6d",
+      "fromNode": "bc098eb2230ae72b",
+      "fromSide": "bottom",
+      "toNode": "84245b4c4682babb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "c0358af8570080fa",
+      "fromNode": "74083b575c3af1fa",
+      "fromSide": "bottom",
+      "toNode": "84245b4c4682babb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "5f7c31023e8e0b74",
+      "fromNode": "74083b575c3af1fa",
+      "fromSide": "bottom",
+      "toNode": "0d33a18d81221eaf",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第二章 直线和圆的方程",
+    "source_id": "rja-selective-1"
+  }
+}

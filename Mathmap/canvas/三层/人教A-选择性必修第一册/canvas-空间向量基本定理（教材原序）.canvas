@@ -1,0 +1,104 @@
+{
+  "nodes": [
+    {
+      "id": "e6759db33b620807",
+      "type": "text",
+      "text": "# 1.2 空间向量基本定理\n[课时详图：空间向量基本定理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "abe0db679fbf8d80",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cfa0805c1907d13f",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/习题1.2（教材原序）|习题1.2（教材原序）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "619db579d05be486",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%80%9D%E8%80%83-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E8%83%BD%E5%90%A6%E7%94%B1%E4%B8%89%E4%B8%AA%E4%B8%8D%E5%85%B1%E9%9D%A2%E5%90%91%E9%87%8F%E8%A1%A8%E7%A4%BA.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "3a0780cb381d2fe0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两两垂直基向量下的空间向量分解|知识点-两两垂直基向量下的空间向量分解]]\n![[Mathmap/概念或公式/重点/重点-两两垂直基向量下的空间向量分解|重点-两两垂直基向量下的空间向量分解]]\n![[Mathmap/概念或公式/公式/公式-空间向量的正交分解表达式|公式-空间向量的正交分解表达式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两两垂直基向量下的空间向量分解.md",
+      "x": 350,
+      "y": 168,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK1_orthogonal_decomp"
+    },
+    {
+      "id": "87105664f25b6701",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量基本定理|知识点-空间向量基本定理]]\n![[Mathmap/概念或公式/重点/重点-空间向量基本定理|重点-空间向量基本定理]]\n![[Mathmap/概念或公式/公式/公式-空间向量基本定理|公式-空间向量基本定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量基本定理.md",
+      "x": 930,
+      "y": 168,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK1_basic"
+    },
+    {
+      "id": "cec29c7d37eaa9d5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间基底与单位正交基底|知识点-空间基底与单位正交基底]]\n![[Mathmap/概念或公式/重点/重点-空间基底与单位正交基底|重点-空间基底与单位正交基底]]\n![[Mathmap/概念或公式/公式/公式-空间基底生成的向量集合|公式-空间基底生成的向量集合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间基底与单位正交基底.md",
+      "x": 1510,
+      "y": 168,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK1_basis"
+    }
+  ],
+  "edges": [
+    {
+      "id": "33a23651a67a7225",
+      "fromNode": "619db579d05be486",
+      "fromSide": "right",
+      "toNode": "3a0780cb381d2fe0",
+      "toSide": "left"
+    },
+    {
+      "id": "2356f96e302c6f9d",
+      "fromNode": "3a0780cb381d2fe0",
+      "fromSide": "right",
+      "toNode": "87105664f25b6701",
+      "toSide": "left",
+      "label": "由特殊到一般"
+    },
+    {
+      "id": "f3a3519ce68a7a1c",
+      "fromNode": "87105664f25b6701",
+      "fromSide": "right",
+      "toNode": "cec29c7d37eaa9d5",
+      "toSide": "left",
+      "label": "选取基底"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "1.2 空间向量基本定理",
+    "source_id": "rja-selective-1"
+  }
+}

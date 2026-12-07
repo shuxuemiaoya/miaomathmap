@@ -1,0 +1,219 @@
+{
+  "nodes": [
+    {
+      "id": "6ea92ee51e755a57",
+      "type": "text",
+      "text": "# 双曲线的简单几何性质（教材原序）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "572eec031cd5e0cf",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8F%8C%E6%9B%B2%E7%BA%BF%EF%BC%88%E6%95%99%E6%9D%90%E5%8E%9F%E5%BA%8F%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ed2b88fe2d85efca",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/双曲线的简单几何性质（教材原序）练习|双曲线的简单几何性质（教材原序）练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c7ec67e2167f6c2d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的范围|知识点-双曲线的范围]]\n![[Mathmap/概念或公式/重点/重点-双曲线的范围|重点-双曲线的范围]]\n![[Mathmap/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "57bd7f34a5650d30",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-研究双曲线几何性质的思路|思考-研究双曲线几何性质的思路]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f676d88c0905feee",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的对称性、顶点与轴|知识点-双曲线的对称性、顶点与轴]]\n![[Mathmap/概念或公式/重点/重点-双曲线的对称性、顶点与轴|重点-双曲线的对称性、顶点与轴]]\n![[Mathmap/概念或公式/公式/公式-横轴型双曲线顶点坐标与轴长|公式-横轴型双曲线顶点坐标与轴长]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "06e138491bf2b380",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001518|LQ070000000325]]",
+      "x": 1030,
+      "y": 568,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "39da82653e168699",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的渐近线与等轴双曲线|知识点-双曲线的渐近线与等轴双曲线]]\n![[Mathmap/概念或公式/重点/重点-双曲线的渐近线与等轴双曲线|重点-双曲线的渐近线与等轴双曲线]]\n![[Mathmap/概念或公式/公式/公式-横轴型双曲线渐近线方程|公式-横轴型双曲线渐近线方程]]",
+      "x": 450,
+      "y": 790,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "03889ca6238927b4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的离心率与张口大小|知识点-双曲线的离心率与张口大小]]\n![[Mathmap/概念或公式/重点/重点-双曲线的离心率与张口大小|重点-双曲线的离心率与张口大小]]\n![[Mathmap/概念或公式/公式/公式-双曲线离心率的公式与范围|公式-双曲线离心率的公式与范围]]",
+      "x": 450,
+      "y": 1115,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "3e497ed52b82521e",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-离心率刻画双曲线的什么特征|思考-离心率刻画双曲线的什么特征]]",
+      "x": 1030,
+      "y": 858,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cd2f3e4ad3bc759a",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001519|LQ070000000326]]",
+      "x": 1030,
+      "y": 978,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e2f0c0f3edc217b7",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001524|LQ070000000331]]",
+      "x": 1030,
+      "y": 1098,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0c26bfd06e651202",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001525|LQ070000000332]]",
+      "x": 1030,
+      "y": 1218,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "44b957dbcf835d78",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-比较椭圆和双曲线的焦点准线距离比|思考-比较椭圆和双曲线的焦点准线距离比]]",
+      "x": 1030,
+      "y": 1338,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c93b334dd59e32e1",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001526|LQ070000000333]]",
+      "x": 1030,
+      "y": 1458,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f60e8622afe27afa",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-渐近线斜率与离心率刻画张口的比较|思考-渐近线斜率与离心率刻画张口的比较]]",
+      "x": 1030,
+      "y": 1578,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "91d43cce9795cf82",
+      "fromNode": "57bd7f34a5650d30",
+      "fromSide": "right",
+      "toNode": "c7ec67e2167f6c2d",
+      "toSide": "left"
+    },
+    {
+      "id": "3be4f8d3c48a89fc",
+      "fromNode": "f676d88c0905feee",
+      "fromSide": "right",
+      "toNode": "06e138491bf2b380",
+      "toSide": "left"
+    },
+    {
+      "id": "7c11355aa3f3b991",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "3e497ed52b82521e",
+      "toSide": "left"
+    },
+    {
+      "id": "3e8d08648a20a14f",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "cd2f3e4ad3bc759a",
+      "toSide": "left"
+    },
+    {
+      "id": "bde63883cff699f7",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "e2f0c0f3edc217b7",
+      "toSide": "left"
+    },
+    {
+      "id": "3cec5f84bcbc3a1c",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "0c26bfd06e651202",
+      "toSide": "left"
+    },
+    {
+      "id": "e6284ec317c42be7",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "44b957dbcf835d78",
+      "toSide": "left"
+    },
+    {
+      "id": "5aca7994b8afe8f4",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "c93b334dd59e32e1",
+      "toSide": "left"
+    },
+    {
+      "id": "2dcdeae6dabec682",
+      "fromNode": "03889ca6238927b4",
+      "fromSide": "right",
+      "toNode": "f60e8622afe27afa",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l3.2.2",
+    "source_id": "rja-selective-1"
+  }
+}
