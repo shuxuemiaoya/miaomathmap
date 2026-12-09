@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "b3350c490c1464f0",
+      "type": "text",
+      "text": "# 加法交换律和乘法交换律\n[课时详图：加法交换律和乘法交换律](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B%E5%92%8C%E4%B9%98%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "cce3823c18da2b6d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%BF%90%E7%AE%97%E5%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7eb591a6735dfca3",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第五单元 运算律/练一练（加法交换律和乘法交换律）|练一练（加法交换律和乘法交换律）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "1148d12573af02ac",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%A7%82%E5%AF%9F%E5%8A%A0%E6%B3%95%E4%B8%8E%E4%B9%98%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BC%8F%E5%AD%90%E5%8F%91%E7%8E%B0%E8%A7%84%E5%BE%8B.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "9fdafdac0711916f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-加法交换律和乘法交换律|知识点-加法交换律和乘法交换律]]\n![[Mathmap/概念或公式/重点/重点-加法交换律和乘法交换律|重点-加法交换律和乘法交换律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-加法交换律和乘法交换律.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_2_commutative"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7fa5ad2b867397bb",
+      "fromNode": "1148d12573af02ac",
+      "fromSide": "right",
+      "toNode": "9fdafdac0711916f",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:加法交换律和乘法交换律",
+    "source_id": "bsd-primary-4a"
+  }
+}

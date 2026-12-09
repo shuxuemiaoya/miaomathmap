@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "6039cf002c5db780",
+      "type": "text",
+      "text": "# 总量与分量",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "70641cc21aa835f9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%80%BB%E9%87%8F%E4%B8%8E%E5%88%86%E9%87%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "76c98fb1fedbd1b4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总量与分量的数量关系|知识点-总量与分量的数量关系]]\n![[Mathmap/概念或公式/重点/重点-总量与分量的数量关系|重点-总量与分量的数量关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d8131bb857c22289",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-中国年画艺术展参观人数问题|情境引入-中国年画艺术展参观人数问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "c00dea426236be3d",
+      "fromNode": "d8131bb857c22289",
+      "fromSide": "right",
+      "toNode": "76c98fb1fedbd1b4",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4a"
+  }
+}

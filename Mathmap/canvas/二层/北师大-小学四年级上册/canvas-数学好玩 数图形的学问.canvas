@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "29e9a2601a176cd5",
+      "type": "text",
+      "text": "# 数学好玩 数图形的学问\n[数学好玩 数图形的学问](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E6%95%B0%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%AD%A6%E9%97%AE/%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E6%95%B0%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%AD%A6%E9%97%AE%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "25887c88da8a7e59",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:数学好玩 数图形的学问",
+    "source_id": "bsd-primary-4a"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "6c2451c38dc0b6f9",
+      "type": "text",
+      "text": "# 第六单元 图形的奥秘\n[切开立体图形](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%87%E5%BC%80%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.canvas)\n[搭建立体大楼](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E5%BB%BA%E7%AB%8B%E4%BD%93%E5%A4%A7%E6%A5%BC.canvas)\n[翻滚正方体](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BF%BB%E6%BB%9A%E6%AD%A3%E6%96%B9%E4%BD%93.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 160
+    },
+    {
+      "id": "bca0773dd62301c4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b6bd692274e2dd2b",
+      "type": "text",
+      "text": "[切开立体图形](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%87%E5%BC%80%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6c6ec3029e5dcb0f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-切开立体图形观察截面形状|切开立体图形观察]]",
+      "mathmap_file": "Mathmap/知识点/知识点-切开立体图形观察截面形状.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_1_slice_3d"
+    },
+    {
+      "id": "2fb0539a132767b8",
+      "type": "text",
+      "text": "[搭建立体大楼](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E5%BB%BA%E7%AB%8B%E4%BD%93%E5%A4%A7%E6%A5%BC.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "b098eaaaa7465651",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据指令搭建立体图形|根据指令搭建立体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据指令搭建立体图形.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_2_build_3d"
+    },
+    {
+      "id": "89fb78df49752a52",
+      "type": "text",
+      "text": "[翻滚正方体](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BF%BB%E6%BB%9A%E6%AD%A3%E6%96%B9%E4%BD%93.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "1d0c367ac9c0c08f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-翻滚正方体判断各面位置变化|翻滚正方体判断各]]",
+      "mathmap_file": "Mathmap/知识点/知识点-翻滚正方体判断各面位置变化.md",
+      "x": 520,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_3_roll_cube"
+    }
+  ],
+  "edges": [
+    {
+      "id": "aac552cec412901a",
+      "fromNode": "b6bd692274e2dd2b",
+      "fromSide": "bottom",
+      "toNode": "6c6ec3029e5dcb0f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d21d570f775db52a",
+      "fromNode": "2fb0539a132767b8",
+      "fromSide": "bottom",
+      "toNode": "b098eaaaa7465651",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b8a0ed138b48ba8a",
+      "fromNode": "89fb78df49752a52",
+      "fromSide": "bottom",
+      "toNode": "1d0c367ac9c0c08f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第六单元 图形的奥秘",
+    "source_id": "bsd-primary-4a"
+  }
+}

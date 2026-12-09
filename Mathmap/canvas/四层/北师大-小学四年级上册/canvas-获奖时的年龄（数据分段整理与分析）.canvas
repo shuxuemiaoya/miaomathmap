@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "aece3a3651514fcd",
+      "type": "text",
+      "text": "# 获奖时的年龄（数据分段整理与分析）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "cf821907ace3f426",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8E%B7%E5%A5%96%E6%97%B6%E7%9A%84%E5%B9%B4%E9%BE%84.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c2c19919310d58e5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数据的分段整理与条形统计图分析|知识点-数据的分段整理与条形统计图分析]]\n![[Mathmap/概念或公式/重点/重点-数据的分段整理与条形统计图分析|重点-数据的分段整理与条形统计图分析]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "cbe4d565fbd691fb",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-科学家获奖年龄数据整理引入|情境引入-科学家获奖年龄数据整理引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "fd51450ad7259109",
+      "fromNode": "cbe4d565fbd691fb",
+      "fromSide": "right",
+      "toNode": "c2c19919310d58e5",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4a"
+  }
+}

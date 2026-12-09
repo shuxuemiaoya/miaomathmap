@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "495da212e1e284e9",
+      "type": "text",
+      "text": "# 总量与分量\n[课时详图：总量与分量](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%80%BB%E9%87%8F%E4%B8%8E%E5%88%86%E9%87%8F.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e1cb78be25a3b164",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%BF%90%E7%94%A8%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7abb59c7efe17f42",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第七单元 运用数量关系解决问题/练一练（总量与分量）|练一练（总量与分量）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "ee65b84244e30772",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%AD%E5%9B%BD%E5%B9%B4%E7%94%BB%E8%89%BA%E6%9C%AF%E5%B1%95%E5%8F%82%E8%A7%82%E4%BA%BA%E6%95%B0%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "30f8bfa51065b3a3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总量与分量的数量关系|知识点-总量与分量的数量关系]]\n![[Mathmap/概念或公式/重点/重点-总量与分量的数量关系|重点-总量与分量的数量关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总量与分量的数量关系.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_7_1_total_part"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7a53b48f4d7c0a83",
+      "fromNode": "ee65b84244e30772",
+      "fromSide": "right",
+      "toNode": "30f8bfa51065b3a3",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:总量与分量",
+    "source_id": "bsd-primary-4a"
+  }
+}

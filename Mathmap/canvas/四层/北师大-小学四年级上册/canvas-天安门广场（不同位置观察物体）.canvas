@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "d8ac7d30dfc9712c",
+      "type": "text",
+      "text": "# 天安门广场（不同位置观察物体）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3d8db6f6a4523595",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f3b74abfe2016dcd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据观察位置判断看到的物体形状与顺序|知识点-根据观察位置判断看到的物体形状与顺序]]\n![[Mathmap/概念或公式/重点/重点-根据观察位置判断看到的物体形状与顺序|重点-根据观察位置判断看到的物体形状与顺序]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "dbe8be51226bb166",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-天安门广场不同位置拍摄照片辨析|情境引入-天安门广场不同位置拍摄照片辨析]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "40829fadfa9855a8",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/探究-淘气乘船游览图片顺序判断|探究-淘气乘船游览图片顺序判断]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "208234aeea1301d3",
+      "fromNode": "dbe8be51226bb166",
+      "fromSide": "right",
+      "toNode": "f3b74abfe2016dcd",
+      "toSide": "left"
+    },
+    {
+      "id": "c594f77408b74271",
+      "fromNode": "f3b74abfe2016dcd",
+      "fromSide": "right",
+      "toNode": "40829fadfa9855a8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4a"
+  }
+}

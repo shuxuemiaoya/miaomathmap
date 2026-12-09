@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "2b915c7b6355295d",
+      "type": "text",
+      "text": "# 速度、时间与路程\n[课时详图：速度、时间与路程](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%80%9F%E5%BA%A6%E3%80%81%E6%97%B6%E9%97%B4%E4%B8%8E%E8%B7%AF%E7%A8%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7ef3234ac05b6e4f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%BF%90%E7%94%A8%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "dda9b33054a8da3d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第七单元 运用数量关系解决问题/练一练（速度、时间与路程）|练一练（速度、时间与路程）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "5784e685e3c356f6",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%80%9F%E5%BA%A6%E6%AF%94%E8%BE%83%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "7384f1e7614538a6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-速度、时间与路程的数量关系|知识点-速度、时间与路程的数量关系]]\n![[Mathmap/概念或公式/重点/重点-速度、时间与路程的数量关系|重点-速度、时间与路程的数量关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-速度、时间与路程的数量关系.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_7_3_speed_time"
+    }
+  ],
+  "edges": [
+    {
+      "id": "c421f1828ed669db",
+      "fromNode": "5784e685e3c356f6",
+      "fromSide": "right",
+      "toNode": "7384f1e7614538a6",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:速度、时间与路程",
+    "source_id": "bsd-primary-4a"
+  }
+}
