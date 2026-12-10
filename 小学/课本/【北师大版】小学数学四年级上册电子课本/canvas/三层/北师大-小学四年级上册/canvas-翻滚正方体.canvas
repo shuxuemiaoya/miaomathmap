@@ -1,49 +1,49 @@
 {
-	"nodes": [
-		{
-			"id": "980a341e6e575d1c",
-			"type": "text",
-			"text": "# 翻滚正方体\n[课时详图：翻滚正方体](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BF%BB%E6%BB%9A%E6%AD%A3%E6%96%B9%E4%BD%93.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "35c22b5ab715cacb",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "7142b1e10ed476b5",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学四年级上册/第六单元 图形的奥秘/练一练（翻滚正方体）|练一练（翻滚正方体）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "438f6a8f44bffa47",
-			"type": "text",
-			"text": "[[知识点/知识点-翻滚正方体判断各面位置变化|知识点-翻滚正方体判断各面位置变化]]\n![[概念或公式/重点/重点-翻滚正方体判断各面位置变化|重点-翻滚正方体判断各面位置变化]]",
-			"mathmap_file": "知识点/知识点-翻滚正方体判断各面位置变化.md",
-			"x": 260,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_6_3_roll_cube"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:翻滚正方体",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "980a341e6e575d1c",
+      "type": "text",
+      "text": "# 翻滚正方体\n[课时详图：翻滚正方体](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BF%BB%E6%BB%9A%E6%AD%A3%E6%96%B9%E4%BD%93.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "35c22b5ab715cacb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7142b1e10ed476b5",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学四年级上册/第六单元 图形的奥秘/练一练（翻滚正方体）|练一练（翻滚正方体）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "438f6a8f44bffa47",
+      "type": "text",
+      "text": "[[知识点/知识点-翻滚正方体判断各面位置变化|知识点-翻滚正方体判断各面位置变化]]\n![[概念或公式/重点/重点-翻滚正方体判断各面位置变化|重点-翻滚正方体判断各面位置变化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-翻滚正方体判断各面位置变化.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_6_3_roll_cube"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:翻滚正方体",
+    "source_id": "bsd-primary-4a"
+  }
 }

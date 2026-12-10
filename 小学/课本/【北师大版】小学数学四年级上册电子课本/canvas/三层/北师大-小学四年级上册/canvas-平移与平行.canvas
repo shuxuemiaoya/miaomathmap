@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "d795de5a96d6a7bf",
-			"type": "text",
-			"text": "# 平移与平行\n[课时详图：平移与平行](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B9%B3%E7%A7%BB%E4%B8%8E%E5%B9%B3%E8%A1%8C.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "8966771cf07e555d",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E7%BA%BF%E4%B8%8E%E8%A7%92.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "91b548b7e7a846ea",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（平移与平行）|练一练（平移与平行）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "d6d31e2eb7aede55",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B9%B3%E7%A7%BB%E9%93%85%E7%AC%94%E5%8F%91%E7%8E%B0%E5%B9%B3%E8%A1%8C%E7%8E%B0%E8%B1%A1.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "772bc611986b17cf",
-			"type": "text",
-			"text": "[[知识点/知识点-互相平行的概念及平行线画法|知识点-互相平行的概念及平行线画法]]\n![[概念或公式/重点/重点-互相平行的概念及平行线画法|重点-互相平行的概念及平行线画法]]",
-			"mathmap_file": "知识点/知识点-互相平行的概念及平行线画法.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_3_parallel"
-		}
-	],
-	"edges": [
-		{
-			"id": "3fb8a597c3385044",
-			"fromNode": "d6d31e2eb7aede55",
-			"fromSide": "right",
-			"toNode": "772bc611986b17cf",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:平移与平行",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "d795de5a96d6a7bf",
+      "type": "text",
+      "text": "# 平移与平行\n[课时详图：平移与平行](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B9%B3%E7%A7%BB%E4%B8%8E%E5%B9%B3%E8%A1%8C.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8966771cf07e555d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E7%BA%BF%E4%B8%8E%E8%A7%92.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "91b548b7e7a846ea",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（平移与平行）|练一练（平移与平行）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d6d31e2eb7aede55",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B9%B3%E7%A7%BB%E9%93%85%E7%AC%94%E5%8F%91%E7%8E%B0%E5%B9%B3%E8%A1%8C%E7%8E%B0%E8%B1%A1.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "772bc611986b17cf",
+      "type": "text",
+      "text": "[[知识点/知识点-互相平行的概念及平行线画法|知识点-互相平行的概念及平行线画法]]\n![[概念或公式/重点/重点-互相平行的概念及平行线画法|重点-互相平行的概念及平行线画法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-互相平行的概念及平行线画法.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_parallel"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3fb8a597c3385044",
+      "fromNode": "d6d31e2eb7aede55",
+      "fromSide": "right",
+      "toNode": "772bc611986b17cf",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:平移与平行",
+    "source_id": "bsd-primary-4a"
+  }
 }

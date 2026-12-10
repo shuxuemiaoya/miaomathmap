@@ -1,60 +1,60 @@
 {
-	"nodes": [
-		{
-			"id": "847f6b55850c85d1",
-			"type": "text",
-			"text": "# 角的度量（二）\n[课时详图：角的度量（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A7%92%E7%9A%84%E5%BA%A6%E9%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "65ea96dc4aa4db8e",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E7%BA%BF%E4%B8%8E%E8%A7%92.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "f77c8c29b28e3a32",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（角的度量二）|练一练（角的度量二）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "816baa4cfe4d96d3",
-			"type": "text",
-			"text": "[[知识点/知识点-量角器的构造与内外圈刻度|知识点-量角器的构造与内外圈刻度]]\n![[概念或公式/重点/重点-量角器的构造与内外圈刻度|重点-量角器的构造与内外圈刻度]]",
-			"mathmap_file": "知识点/知识点-量角器的构造与内外圈刻度.md",
-			"x": 260,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_6_protractor"
-		},
-		{
-			"id": "a47e40f79ddf6d43",
-			"type": "text",
-			"text": "[[知识点/知识点-用量角器度量角和画指定度数角的方法|知识点-用量角器度量角和画指定度数角的方法]]\n![[概念或公式/重点/重点-用量角器度量角和画指定度数角的方法|重点-用量角器度量角和画指定度数角的方法]]",
-			"mathmap_file": "知识点/知识点-用量角器度量角和画指定度数角的方法.md",
-			"x": 260,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_6_measure_draw"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:角的度量（二）",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "847f6b55850c85d1",
+      "type": "text",
+      "text": "# 角的度量（二）\n[课时详图：角的度量（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A7%92%E7%9A%84%E5%BA%A6%E9%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "65ea96dc4aa4db8e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E7%BA%BF%E4%B8%8E%E8%A7%92.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f77c8c29b28e3a32",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（角的度量二）|练一练（角的度量二）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "816baa4cfe4d96d3",
+      "type": "text",
+      "text": "[[知识点/知识点-量角器的构造与内外圈刻度|知识点-量角器的构造与内外圈刻度]]\n![[概念或公式/重点/重点-量角器的构造与内外圈刻度|重点-量角器的构造与内外圈刻度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-量角器的构造与内外圈刻度.md",
+      "x": 260,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_6_protractor"
+    },
+    {
+      "id": "a47e40f79ddf6d43",
+      "type": "text",
+      "text": "[[知识点/知识点-用量角器度量角和画指定度数角的方法|知识点-用量角器度量角和画指定度数角的方法]]\n![[概念或公式/重点/重点-用量角器度量角和画指定度数角的方法|重点-用量角器度量角和画指定度数角的方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用量角器度量角和画指定度数角的方法.md",
+      "x": 260,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_6_measure_draw"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:角的度量（二）",
+    "source_id": "bsd-primary-4a"
+  }
 }

@@ -1,71 +1,80 @@
 {
-  "nodes": [
-    {
-      "id": "1fd31fbef9cc0ae6",
-      "type": "text",
-      "text": "# 生态养殖（四则混合运算顺序与括号）",
-      "x": 0,
-      "y": -240,
-      "width": 700,
-      "height": 130
-    },
-    {
-      "id": "a709cb70f89ecca5",
-      "type": "text",
-      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96.canvas)",
-      "x": 780,
-      "y": -240,
-      "width": 380,
-      "height": 100
-    },
-    {
-      "id": "c9e0ac1aaa0b7983",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-四则混合运算顺序（不含中括号）|知识点-四则混合运算顺序（不含中括号）]]\n![[Mathmap/概念或公式/重点/重点-四则混合运算顺序（不含中括号）|重点-四则混合运算顺序（不含中括号）]]",
-      "x": 450,
-      "y": 140,
-      "width": 330,
-      "height": 200
-    },
-    {
-      "id": "2dab0a77b95e93f1",
-      "type": "text",
-      "text": "[[Mathmap/问题袋/情境引入-生态养殖购买鸡鹅费用问题|情境引入-生态养殖购买鸡鹅费用问题]]",
-      "x": -50,
-      "y": 210,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "1fcf4e749faf9f88",
-      "type": "text",
-      "text": "[[Mathmap/问题袋/探究-添括号使算式成立与认识中括号|探究-添括号使算式成立与认识中括号]]",
-      "x": 1030,
-      "y": 210,
-      "width": 250,
-      "height": 60
-    }
-  ],
-  "edges": [
-    {
-      "id": "7baacebc72ba653b",
-      "fromNode": "2dab0a77b95e93f1",
-      "fromSide": "right",
-      "toNode": "c9e0ac1aaa0b7983",
-      "toSide": "left"
-    },
-    {
-      "id": "01b23af10de98e36",
-      "fromNode": "c9e0ac1aaa0b7983",
-      "fromSide": "right",
-      "toNode": "1fcf4e749faf9f88",
-      "toSide": "left"
-    }
-  ],
-  "mathmap": {
-    "contract": "knowledge-canvas/v1",
-    "level": "四层",
-    "scope_key": "",
-    "source_id": "bsd-primary-4a"
-  }
+	"nodes": [
+		{
+			"id": "1fd31fbef9cc0ae6",
+			"type": "text",
+			"text": "# 生态养殖（四则混合运算顺序与括号）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "a709cb70f89ecca5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c9e0ac1aaa0b7983",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-四则混合运算顺序（不含中括号）|知识点-四则混合运算顺序（不含中括号）]]\n![[Mathmap/概念或公式/重点/重点-四则混合运算顺序（不含中括号）|重点-四则混合运算顺序（不含中括号）]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2dab0a77b95e93f1",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-生态养殖购买鸡鹅费用问题|情境引入-生态养殖购买鸡鹅费用问题]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1fcf4e749faf9f88",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-添括号使算式成立与认识中括号|探究-添括号使算式成立与认识中括号]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "2d5ab6e186e73f4f",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第五单元 运算律/练一练（生态养殖）|练一练（生态养殖）]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "7baacebc72ba653b",
+			"fromNode": "2dab0a77b95e93f1",
+			"fromSide": "right",
+			"toNode": "c9e0ac1aaa0b7983",
+			"toSide": "left"
+		},
+		{
+			"id": "01b23af10de98e36",
+			"fromNode": "c9e0ac1aaa0b7983",
+			"fromSide": "right",
+			"toNode": "1fcf4e749faf9f88",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-4a"
+	}
 }

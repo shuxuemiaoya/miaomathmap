@@ -1,175 +1,175 @@
 {
-	"nodes": [
-		{
-			"id": "5c37e48afcdb79ea",
-			"type": "text",
-			"text": "# 第五单元 运算律\n[生态养殖](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96.canvas)\n[加法交换律和乘法交换律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B%E5%92%8C%E4%B9%98%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B.canvas)\n[加法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)\n[乘法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)\n[乘法分配律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E5%88%86%E9%85%8D%E5%BE%8B.canvas)\n[整理与复习（第五单元）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%BF%90%E7%AE%97%E5%BE%8B/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
-			"x": 0,
-			"y": -220,
-			"width": 700,
-			"height": 232
-		},
-		{
-			"id": "44b826b39208b6ba",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
-			"x": 780,
-			"y": -220,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "76c62c762ca13fa9",
-			"type": "text",
-			"text": "[生态养殖](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96.canvas)",
-			"x": 0,
-			"y": 130,
-			"width": 240,
-			"height": 64
-		},
-		{
-			"id": "e49cf257771eb596",
-			"type": "text",
-			"text": "[[知识点/知识点-四则混合运算顺序（不含中括号）|四则混合运算顺序]]",
-			"mathmap_file": "知识点/知识点-四则混合运算顺序（不含中括号）.md",
-			"x": 40,
-			"y": 284,
-			"width": 160,
-			"height": 56,
-			"mathmap_atom_id": "LK_5_1_order_ops"
-		},
-		{
-			"id": "82397b86a189bb2e",
-			"type": "text",
-			"text": "[加法交换律和乘法交换律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B%E5%92%8C%E4%B9%98%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B.canvas)",
-			"x": 240,
-			"y": 278,
-			"width": 246,
-			"height": 64
-		},
-		{
-			"id": "7297958dc09eaf34",
-			"type": "text",
-			"text": "[[知识点/知识点-加法交换律和乘法交换律|加法交换律和乘法]]",
-			"mathmap_file": "知识点/知识点-加法交换律和乘法交换律.md",
-			"x": 283,
-			"y": 358,
-			"width": 160,
-			"height": 56,
-			"mathmap_atom_id": "LK_5_2_commutative"
-		},
-		{
-			"id": "62ebb6f5dc3406de",
-			"type": "text",
-			"text": "[加法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)",
-			"x": 486,
-			"y": 130,
-			"width": 240,
-			"height": 64
-		},
-		{
-			"id": "1b9c74ae5353bca4",
-			"type": "text",
-			"text": "[[知识点/知识点-加法结合律及其简便运算应用|加法结合律]]",
-			"mathmap_file": "知识点/知识点-加法结合律及其简便运算应用.md",
-			"x": 537,
-			"y": 284,
-			"width": 138,
-			"height": 56,
-			"mathmap_atom_id": "LK_5_3_add_assoc"
-		},
-		{
-			"id": "74d8ba9ccf89c8b4",
-			"type": "text",
-			"text": "[乘法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)",
-			"x": 726,
-			"y": 278,
-			"width": 240,
-			"height": 64
-		},
-		{
-			"id": "5dec5328fccc578d",
-			"type": "text",
-			"text": "[[知识点/知识点-乘法结合律及其简便运算应用|乘法结合律]]",
-			"mathmap_file": "知识点/知识点-乘法结合律及其简便运算应用.md",
-			"x": 777,
-			"y": 358,
-			"width": 138,
-			"height": 56,
-			"mathmap_atom_id": "LK_5_4_mult_assoc"
-		},
-		{
-			"id": "fc6a5ab30d089282",
-			"type": "text",
-			"text": "[乘法分配律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E5%88%86%E9%85%8D%E5%BE%8B.canvas)",
-			"x": 966,
-			"y": 130,
-			"width": 240,
-			"height": 64
-		},
-		{
-			"id": "608cc62c515c2daf",
-			"type": "text",
-			"text": "[[知识点/知识点-乘法分配律的理解与字母表示|乘法分配律的理解]]",
-			"mathmap_file": "知识点/知识点-乘法分配律的理解与字母表示.md",
-			"x": 1006,
-			"y": 284,
-			"width": 160,
-			"height": 56,
-			"mathmap_atom_id": "LK_5_5_distributive"
-		}
-	],
-	"edges": [
-		{
-			"id": "37da733815fba909",
-			"fromNode": "76c62c762ca13fa9",
-			"fromSide": "bottom",
-			"toNode": "e49cf257771eb596",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		},
-		{
-			"id": "0e8fb0a1ee4819a0",
-			"fromNode": "82397b86a189bb2e",
-			"fromSide": "bottom",
-			"toNode": "7297958dc09eaf34",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		},
-		{
-			"id": "6d4af88d030747c4",
-			"fromNode": "62ebb6f5dc3406de",
-			"fromSide": "bottom",
-			"toNode": "1b9c74ae5353bca4",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		},
-		{
-			"id": "ceba21e3c2210b3f",
-			"fromNode": "74d8ba9ccf89c8b4",
-			"fromSide": "bottom",
-			"toNode": "5dec5328fccc578d",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		},
-		{
-			"id": "5b75548fc1f9ee9d",
-			"fromNode": "fc6a5ab30d089282",
-			"fromSide": "bottom",
-			"toNode": "608cc62c515c2daf",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "二层",
-		"scope_key": "二层:第五单元 运算律",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "5c37e48afcdb79ea",
+      "type": "text",
+      "text": "# 第五单元 运算律\n[生态养殖](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96.canvas)\n[加法交换律和乘法交换律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B%E5%92%8C%E4%B9%98%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B.canvas)\n[加法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)\n[乘法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)\n[乘法分配律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E5%88%86%E9%85%8D%E5%BE%8B.canvas)\n[整理与复习（第五单元）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%BF%90%E7%AE%97%E5%BE%8B/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "44b826b39208b6ba",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "76c62c762ca13fa9",
+      "type": "text",
+      "text": "[生态养殖](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "e49cf257771eb596",
+      "type": "text",
+      "text": "[[知识点/知识点-四则混合运算顺序（不含中括号）|四则混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-四则混合运算顺序（不含中括号）.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_1_order_ops"
+    },
+    {
+      "id": "82397b86a189bb2e",
+      "type": "text",
+      "text": "[加法交换律和乘法交换律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B%E5%92%8C%E4%B9%98%E6%B3%95%E4%BA%A4%E6%8D%A2%E5%BE%8B.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 246,
+      "height": 64
+    },
+    {
+      "id": "7297958dc09eaf34",
+      "type": "text",
+      "text": "[[知识点/知识点-加法交换律和乘法交换律|加法交换律和乘法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-加法交换律和乘法交换律.md",
+      "x": 283,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_2_commutative"
+    },
+    {
+      "id": "62ebb6f5dc3406de",
+      "type": "text",
+      "text": "[加法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A0%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)",
+      "x": 486,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "1b9c74ae5353bca4",
+      "type": "text",
+      "text": "[[知识点/知识点-加法结合律及其简便运算应用|加法结合律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-加法结合律及其简便运算应用.md",
+      "x": 537,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_3_add_assoc"
+    },
+    {
+      "id": "74d8ba9ccf89c8b4",
+      "type": "text",
+      "text": "[乘法结合律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E7%BB%93%E5%90%88%E5%BE%8B.canvas)",
+      "x": 726,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5dec5328fccc578d",
+      "type": "text",
+      "text": "[[知识点/知识点-乘法结合律及其简便运算应用|乘法结合律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘法结合律及其简便运算应用.md",
+      "x": 777,
+      "y": 358,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_4_mult_assoc"
+    },
+    {
+      "id": "fc6a5ab30d089282",
+      "type": "text",
+      "text": "[乘法分配律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E6%B3%95%E5%88%86%E9%85%8D%E5%BE%8B.canvas)",
+      "x": 966,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "608cc62c515c2daf",
+      "type": "text",
+      "text": "[[知识点/知识点-乘法分配律的理解与字母表示|乘法分配律的理解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘法分配律的理解与字母表示.md",
+      "x": 1006,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_5_distributive"
+    }
+  ],
+  "edges": [
+    {
+      "id": "37da733815fba909",
+      "fromNode": "76c62c762ca13fa9",
+      "fromSide": "bottom",
+      "toNode": "e49cf257771eb596",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "0e8fb0a1ee4819a0",
+      "fromNode": "82397b86a189bb2e",
+      "fromSide": "bottom",
+      "toNode": "7297958dc09eaf34",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "6d4af88d030747c4",
+      "fromNode": "62ebb6f5dc3406de",
+      "fromSide": "bottom",
+      "toNode": "1b9c74ae5353bca4",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ceba21e3c2210b3f",
+      "fromNode": "74d8ba9ccf89c8b4",
+      "fromSide": "bottom",
+      "toNode": "5dec5328fccc578d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5b75548fc1f9ee9d",
+      "fromNode": "fc6a5ab30d089282",
+      "fromSide": "bottom",
+      "toNode": "608cc62c515c2daf",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第五单元 运算律",
+    "source_id": "bsd-primary-4a"
+  }
 }

@@ -1,88 +1,88 @@
 {
-	"nodes": [
-		{
-			"id": "b24f96b876801835",
-			"type": "text",
-			"text": "# 第八单元 数据的表示和分析（一）\n[同学的生日](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%8C%E5%AD%A6%E7%9A%84%E7%94%9F%E6%97%A5.canvas)\n[获奖时的年龄](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8E%B7%E5%A5%96%E6%97%B6%E7%9A%84%E5%B9%B4%E9%BE%84.canvas)\n",
-			"x": 0,
-			"y": -220,
-			"width": 700,
-			"height": 136
-		},
-		{
-			"id": "69db524074ef7e59",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
-			"x": 780,
-			"y": -220,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "26e62b463897fbad",
-			"type": "text",
-			"text": "[同学的生日](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%8C%E5%AD%A6%E7%9A%84%E7%94%9F%E6%97%A5.canvas)",
-			"x": 0,
-			"y": 130,
-			"width": 240,
-			"height": 64
-		},
-		{
-			"id": "a3bd7dd0bb94f9d1",
-			"type": "text",
-			"text": "[[知识点/知识点-认识和绘制条形统计图|认识和绘制条形统]]",
-			"mathmap_file": "知识点/知识点-认识和绘制条形统计图.md",
-			"x": 40,
-			"y": 284,
-			"width": 160,
-			"height": 56,
-			"mathmap_atom_id": "LK_8_1_bar_chart"
-		},
-		{
-			"id": "34177c032a368be3",
-			"type": "text",
-			"text": "[获奖时的年龄](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8E%B7%E5%A5%96%E6%97%B6%E7%9A%84%E5%B9%B4%E9%BE%84.canvas)",
-			"x": 240,
-			"y": 278,
-			"width": 240,
-			"height": 64
-		},
-		{
-			"id": "8cb485a88074f120",
-			"type": "text",
-			"text": "[[知识点/知识点-数据的分段整理与条形统计图分析|数据的分段整理]]",
-			"mathmap_file": "知识点/知识点-数据的分段整理与条形统计图分析.md",
-			"x": 280,
-			"y": 358,
-			"width": 160,
-			"height": 56,
-			"mathmap_atom_id": "LK_8_2_grouped_data"
-		}
-	],
-	"edges": [
-		{
-			"id": "10bb802a06646b4c",
-			"fromNode": "26e62b463897fbad",
-			"fromSide": "bottom",
-			"toNode": "a3bd7dd0bb94f9d1",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		},
-		{
-			"id": "443dbf76a6966077",
-			"fromNode": "34177c032a368be3",
-			"fromSide": "bottom",
-			"toNode": "8cb485a88074f120",
-			"toSide": "top",
-			"fromEnd": "none",
-			"toEnd": "none"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "二层",
-		"scope_key": "二层:第八单元 数据的表示和分析（一）",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "b24f96b876801835",
+      "type": "text",
+      "text": "# 第八单元 数据的表示和分析（一）\n[同学的生日](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%8C%E5%AD%A6%E7%9A%84%E7%94%9F%E6%97%A5.canvas)\n[获奖时的年龄](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8E%B7%E5%A5%96%E6%97%B6%E7%9A%84%E5%B9%B4%E9%BE%84.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 136
+    },
+    {
+      "id": "69db524074ef7e59",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "26e62b463897fbad",
+      "type": "text",
+      "text": "[同学的生日](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%8C%E5%AD%A6%E7%9A%84%E7%94%9F%E6%97%A5.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "a3bd7dd0bb94f9d1",
+      "type": "text",
+      "text": "[[知识点/知识点-认识和绘制条形统计图|认识和绘制条形统]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识和绘制条形统计图.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_8_1_bar_chart"
+    },
+    {
+      "id": "34177c032a368be3",
+      "type": "text",
+      "text": "[获奖时的年龄](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8E%B7%E5%A5%96%E6%97%B6%E7%9A%84%E5%B9%B4%E9%BE%84.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "8cb485a88074f120",
+      "type": "text",
+      "text": "[[知识点/知识点-数据的分段整理与条形统计图分析|数据的分段整理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数据的分段整理与条形统计图分析.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_8_2_grouped_data"
+    }
+  ],
+  "edges": [
+    {
+      "id": "10bb802a06646b4c",
+      "fromNode": "26e62b463897fbad",
+      "fromSide": "bottom",
+      "toNode": "a3bd7dd0bb94f9d1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "443dbf76a6966077",
+      "fromNode": "34177c032a368be3",
+      "fromSide": "bottom",
+      "toNode": "8cb485a88074f120",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第八单元 数据的表示和分析（一）",
+    "source_id": "bsd-primary-4a"
+  }
 }

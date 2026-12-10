@@ -1,66 +1,13 @@
 {
-  "nodes": [
-    {
-      "id": "0b233d77cb7f8a95",
-      "type": "text",
-      "text": "# 人口普查\n[课时详图：人口普查（大数的读写）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%BA%E5%8F%A3%E6%99%AE%E6%9F%A5%EF%BC%88%E5%A4%A7%E6%95%B0%E7%9A%84%E8%AF%BB%E5%86%99%EF%BC%89.canvas)",
-      "x": 0,
-      "y": -240,
-      "width": 700,
-      "height": 130
-    },
-    {
-      "id": "89773d54799c3801",
-      "type": "text",
-      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)",
-      "x": 780,
-      "y": -240,
-      "width": 380,
-      "height": 100
-    },
-    {
-      "id": "dd986fecd1d71c53",
-      "type": "text",
-      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第一单元 认识更大的数/练一练（人口普查）|练一练（人口普查）]]",
-      "x": 1220,
-      "y": -235,
-      "width": 330,
-      "height": 60
-    },
-    {
-      "id": "18845e6cc5c809bb",
-      "type": "text",
-      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%AC%AC%E4%B8%83%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%8F%A3%E6%99%AE%E6%9F%A5%E6%95%B0%E6%8D%AE%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
-      "x": -220,
-      "y": 240,
-      "width": 320,
-      "height": 120
-    },
-    {
-      "id": "4a1c243d9f8c436d",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-亿以内及亿以上大数的读法与写法|知识点-亿以内及亿以上大数的读法与写法]]\n![[Mathmap/概念或公式/重点/重点-亿以内及亿以上大数的读法与写法|重点-亿以内及亿以上大数的读法与写法]]",
-      "mathmap_file": "Mathmap/知识点/知识点-亿以内及亿以上大数的读法与写法.md",
-      "x": 350,
-      "y": 200,
-      "width": 330,
-      "height": 200,
-      "mathmap_atom_id": "LK_1_4_read_write"
-    }
-  ],
-  "edges": [
-    {
-      "id": "6067713095239dc6",
-      "fromNode": "18845e6cc5c809bb",
-      "fromSide": "right",
-      "toNode": "4a1c243d9f8c436d",
-      "toSide": "left"
-    }
-  ],
-  "mathmap": {
-    "contract": "knowledge-canvas/v1",
-    "level": "三层",
-    "scope_key": "section:人口普查",
-    "source_id": "bsd-primary-4a"
-  }
+	"nodes":[
+		{"id":"0b233d77cb7f8a95","type":"text","text":"# 人口普查\n[课时详图：人口普查（大数的读写）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%BA%E5%8F%A3%E6%99%AE%E6%9F%A5%EF%BC%88%E5%A4%A7%E6%95%B0%E7%9A%84%E8%AF%BB%E5%86%99%EF%BC%89.canvas)","x":0,"y":-240,"width":700,"height":130},
+		{"id":"89773d54799c3801","type":"text","text":"[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)","x":780,"y":-240,"width":380,"height":100},
+		{"id":"dd986fecd1d71c53","type":"text","text":"[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第一单元 认识更大的数/练一练（人口普查）|练一练（人口普查）]]","x":1220,"y":-235,"width":330,"height":60},
+		{"id":"18845e6cc5c809bb","type":"text","text":"![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%AC%AC%E4%B8%83%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%8F%A3%E6%99%AE%E6%9F%A5%E6%95%B0%E6%8D%AE%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)","x":-220,"y":240,"width":320,"height":120},
+		{"id":"4a1c243d9f8c436d","type":"text","text":"[[Mathmap/知识点/知识点-亿以内及亿以上大数的读法与写法|知识点-亿以内及亿以上大数的读法与写法]]\n![[Mathmap/概念或公式/重点/重点-亿以内及亿以上大数的读法与写法|重点-亿以内及亿以上大数的读法与写法]]","mathmap_file":"Mathmap/知识点/知识点-亿以内及亿以上大数的读法与写法.md","x":350,"y":200,"width":330,"height":200,"mathmap_atom_id":"LK_1_4_read_write"}
+	],
+	"edges":[
+		{"id":"6067713095239dc6","fromNode":"18845e6cc5c809bb","fromSide":"right","toNode":"4a1c243d9f8c436d","toSide":"left"}
+	],
+	"mathmap":{"contract":"knowledge-canvas/v1","level":"三层","scope_key":"section:人口普查","source_id":"bsd-primary-4a"}
 }

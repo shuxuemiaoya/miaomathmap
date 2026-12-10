@@ -1,71 +1,80 @@
 {
-  "nodes": [
-    {
-      "id": "2c8431345dbc675d",
-      "type": "text",
-      "text": "# 同学的生日（条形统计图）",
-      "x": 0,
-      "y": -240,
-      "width": 700,
-      "height": 130
-    },
-    {
-      "id": "e7ef4000600f2b76",
-      "type": "text",
-      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%8C%E5%AD%A6%E7%9A%84%E7%94%9F%E6%97%A5.canvas)",
-      "x": 780,
-      "y": -240,
-      "width": 380,
-      "height": 100
-    },
-    {
-      "id": "15d209958c7e9193",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-认识和绘制条形统计图|知识点-认识和绘制条形统计图]]\n![[Mathmap/概念或公式/重点/重点-认识和绘制条形统计图|重点-认识和绘制条形统计图]]",
-      "x": 450,
-      "y": 140,
-      "width": 330,
-      "height": 200
-    },
-    {
-      "id": "579a21af9456b145",
-      "type": "text",
-      "text": "[[Mathmap/问题袋/情境引入-调查全班同学生日所在季节|情境引入-调查全班同学生日所在季节]]",
-      "x": -50,
-      "y": 210,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "52df9f2f34b52285",
-      "type": "text",
-      "text": "[[Mathmap/问题袋/探究-1格代表多个单位的条形统计图试一试|探究-1格代表多个单位的条形统计图试一试]]",
-      "x": 1030,
-      "y": 210,
-      "width": 250,
-      "height": 60
-    }
-  ],
-  "edges": [
-    {
-      "id": "546c7e4987b9068a",
-      "fromNode": "579a21af9456b145",
-      "fromSide": "right",
-      "toNode": "15d209958c7e9193",
-      "toSide": "left"
-    },
-    {
-      "id": "132d8291efc90512",
-      "fromNode": "15d209958c7e9193",
-      "fromSide": "right",
-      "toNode": "52df9f2f34b52285",
-      "toSide": "left"
-    }
-  ],
-  "mathmap": {
-    "contract": "knowledge-canvas/v1",
-    "level": "四层",
-    "scope_key": "",
-    "source_id": "bsd-primary-4a"
-  }
+	"nodes": [
+		{
+			"id": "2c8431345dbc675d",
+			"type": "text",
+			"text": "# 同学的生日（条形统计图）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e7ef4000600f2b76",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%8C%E5%AD%A6%E7%9A%84%E7%94%9F%E6%97%A5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "15d209958c7e9193",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-认识和绘制条形统计图|知识点-认识和绘制条形统计图]]\n![[Mathmap/概念或公式/重点/重点-认识和绘制条形统计图|重点-认识和绘制条形统计图]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "579a21af9456b145",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-调查全班同学生日所在季节|情境引入-调查全班同学生日所在季节]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "52df9f2f34b52285",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/探究-1格代表多个单位的条形统计图试一试|探究-1格代表多个单位的条形统计图试一试]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1d5f5d736e6113eb",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第八单元 数据的表示和分析（一）/练一练（同学的生日）|练一练（同学的生日）]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "546c7e4987b9068a",
+			"fromNode": "579a21af9456b145",
+			"fromSide": "right",
+			"toNode": "15d209958c7e9193",
+			"toSide": "left"
+		},
+		{
+			"id": "132d8291efc90512",
+			"fromNode": "15d209958c7e9193",
+			"fromSide": "right",
+			"toNode": "52df9f2f34b52285",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-4a"
+	}
 }

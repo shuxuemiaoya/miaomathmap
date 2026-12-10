@@ -1,71 +1,80 @@
 {
-  "nodes": [
-    {
-      "id": "d6210744438f32c4",
-      "type": "text",
-      "text": "# 角的度量（一）",
-      "x": 0,
-      "y": -240,
-      "width": 700,
-      "height": 130
-    },
-    {
-      "id": "c6319a1f92ef0c62",
-      "type": "text",
-      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A7%92%E7%9A%84%E5%BA%A6%E9%87%8F%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-      "x": 780,
-      "y": -240,
-      "width": 380,
-      "height": 100
-    },
-    {
-      "id": "c2e63e7b3aab1ab5",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-角的度量单位“度”及周角平角度数|知识点-角的度量单位“度”及周角平角度数]]\n![[Mathmap/概念或公式/重点/重点-角的度量单位“度”及周角平角度数|重点-角的度量单位“度”及周角平角度数]]\n![[Mathmap/概念或公式/公式/公式-周角、平角与度的换算关系|公式-周角、平角与度的换算关系]]",
-      "x": 450,
-      "y": 140,
-      "width": 330,
-      "height": 265
-    },
-    {
-      "id": "d424ce89a6766895",
-      "type": "text",
-      "text": "[[Mathmap/问题袋/情境引入-滑梯角度比较与度量单位引入|情境引入-滑梯角度比较与度量单位引入]]",
-      "x": -50,
-      "y": 242,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "6f99fd4c74ad004d",
-      "type": "text",
-      "text": "[[Mathmap/问题袋/思考-估一估三个滑梯的角度|思考-估一估三个滑梯的角度]]",
-      "x": 1030,
-      "y": 242,
-      "width": 250,
-      "height": 60
-    }
-  ],
-  "edges": [
-    {
-      "id": "34c8e4f36217ae59",
-      "fromNode": "d424ce89a6766895",
-      "fromSide": "right",
-      "toNode": "c2e63e7b3aab1ab5",
-      "toSide": "left"
-    },
-    {
-      "id": "54169a741a093d32",
-      "fromNode": "c2e63e7b3aab1ab5",
-      "fromSide": "right",
-      "toNode": "6f99fd4c74ad004d",
-      "toSide": "left"
-    }
-  ],
-  "mathmap": {
-    "contract": "knowledge-canvas/v1",
-    "level": "四层",
-    "scope_key": "",
-    "source_id": "bsd-primary-4a"
-  }
+	"nodes": [
+		{
+			"id": "d6210744438f32c4",
+			"type": "text",
+			"text": "# 角的度量（一）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c6319a1f92ef0c62",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A7%92%E7%9A%84%E5%BA%A6%E9%87%8F%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c2e63e7b3aab1ab5",
+			"type": "text",
+			"text": "[[Mathmap/知识点/知识点-角的度量单位“度”及周角平角度数|知识点-角的度量单位“度”及周角平角度数]]\n![[Mathmap/概念或公式/重点/重点-角的度量单位“度”及周角平角度数|重点-角的度量单位“度”及周角平角度数]]\n![[Mathmap/概念或公式/公式/公式-周角、平角与度的换算关系|公式-周角、平角与度的换算关系]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "d424ce89a6766895",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/情境引入-滑梯角度比较与度量单位引入|情境引入-滑梯角度比较与度量单位引入]]",
+			"x": -50,
+			"y": 242,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6f99fd4c74ad004d",
+			"type": "text",
+			"text": "[[Mathmap/问题袋/思考-估一估三个滑梯的角度|思考-估一估三个滑梯的角度]]",
+			"x": 1030,
+			"y": 242,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "24450c48d8a51a77",
+			"type": "text",
+			"text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（角的度量一）|练一练（角的度量一）]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "34c8e4f36217ae59",
+			"fromNode": "d424ce89a6766895",
+			"fromSide": "right",
+			"toNode": "c2e63e7b3aab1ab5",
+			"toSide": "left"
+		},
+		{
+			"id": "54169a741a093d32",
+			"fromNode": "c2e63e7b3aab1ab5",
+			"fromSide": "right",
+			"toNode": "6f99fd4c74ad004d",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-4a"
+	}
 }

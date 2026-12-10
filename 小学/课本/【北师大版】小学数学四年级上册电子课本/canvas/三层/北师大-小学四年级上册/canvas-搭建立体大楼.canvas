@@ -1,49 +1,49 @@
 {
-	"nodes": [
-		{
-			"id": "3240a8c520a2b74d",
-			"type": "text",
-			"text": "# 搭建立体大楼\n[课时详图：搭建立体大楼](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E5%BB%BA%E7%AB%8B%E4%BD%93%E5%A4%A7%E6%A5%BC.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "f83e7e8a60b4a70f",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "502ce94067f5e6e5",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学四年级上册/第六单元 图形的奥秘/练一练（搭建立体大楼）|练一练（搭建立体大楼）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "231edb606ecb2455",
-			"type": "text",
-			"text": "[[知识点/知识点-根据指令搭建立体图形|知识点-根据指令搭建立体图形]]\n![[概念或公式/重点/重点-根据指令搭建立体图形|重点-根据指令搭建立体图形]]",
-			"mathmap_file": "知识点/知识点-根据指令搭建立体图形.md",
-			"x": 260,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_6_2_build_3d"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:搭建立体大楼",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "3240a8c520a2b74d",
+      "type": "text",
+      "text": "# 搭建立体大楼\n[课时详图：搭建立体大楼](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E5%BB%BA%E7%AB%8B%E4%BD%93%E5%A4%A7%E6%A5%BC.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f83e7e8a60b4a70f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "502ce94067f5e6e5",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学四年级上册/第六单元 图形的奥秘/练一练（搭建立体大楼）|练一练（搭建立体大楼）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "231edb606ecb2455",
+      "type": "text",
+      "text": "[[知识点/知识点-根据指令搭建立体图形|知识点-根据指令搭建立体图形]]\n![[概念或公式/重点/重点-根据指令搭建立体图形|重点-根据指令搭建立体图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据指令搭建立体图形.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_6_2_build_3d"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:搭建立体大楼",
+    "source_id": "bsd-primary-4a"
+  }
 }

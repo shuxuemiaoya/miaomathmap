@@ -1,57 +1,57 @@
 {
-	"nodes": [
-		{
-			"id": "002c7f1575b34dd8",
-			"type": "text",
-			"text": "# 电影院\n[课时详图：电影院（乘法估算与实际应用）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%B5%E5%BD%B1%E9%99%A2%EF%BC%88%E4%B9%98%E6%B3%95%E4%BC%B0%E7%AE%97%E4%B8%8E%E5%AE%9E%E9%99%85%E5%BA%94%E7%94%A8%EF%BC%89.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "cc45d351d0632e5a",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "48611498647d1857",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B5%E5%BD%B1%E9%99%A2%E5%BA%A7%E4%BD%8D%E4%B8%8E%E4%B9%B0%E7%A5%A8%E4%BC%B0%E7%AE%97%E9%97%AE%E9%A2%98.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "49d4dc641631c238",
-			"type": "text",
-			"text": "[[知识点/知识点-乘法估算策略与往大估往小估的选择|知识点-乘法估算策略与往大估往小估的选择]]\n![[概念或公式/重点/重点-乘法估算策略与往大估往小估的选择|重点-乘法估算策略与往大估往小估的选择]]",
-			"mathmap_file": "知识点/知识点-乘法估算策略与往大估往小估的选择.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_7_estimation"
-		}
-	],
-	"edges": [
-		{
-			"id": "7cd9c80d114b4523",
-			"fromNode": "48611498647d1857",
-			"fromSide": "right",
-			"toNode": "49d4dc641631c238",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:电影院",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "002c7f1575b34dd8",
+      "type": "text",
+      "text": "# 电影院\n[课时详图：电影院（乘法估算与实际应用）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%B5%E5%BD%B1%E9%99%A2%EF%BC%88%E4%B9%98%E6%B3%95%E4%BC%B0%E7%AE%97%E4%B8%8E%E5%AE%9E%E9%99%85%E5%BA%94%E7%94%A8%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "cc45d351d0632e5a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "48611498647d1857",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B5%E5%BD%B1%E9%99%A2%E5%BA%A7%E4%BD%8D%E4%B8%8E%E4%B9%B0%E7%A5%A8%E4%BC%B0%E7%AE%97%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "49d4dc641631c238",
+      "type": "text",
+      "text": "[[知识点/知识点-乘法估算策略与往大估往小估的选择|知识点-乘法估算策略与往大估往小估的选择]]\n![[概念或公式/重点/重点-乘法估算策略与往大估往小估的选择|重点-乘法估算策略与往大估往小估的选择]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘法估算策略与往大估往小估的选择.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_7_estimation"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7cd9c80d114b4523",
+      "fromNode": "48611498647d1857",
+      "fromSide": "right",
+      "toNode": "49d4dc641631c238",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:电影院",
+    "source_id": "bsd-primary-4a"
+  }
 }

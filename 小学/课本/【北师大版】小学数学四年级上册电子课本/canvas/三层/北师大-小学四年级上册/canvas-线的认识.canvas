@@ -1,60 +1,60 @@
 {
-	"nodes": [
-		{
-			"id": "fdfc69cb5a1a94b9",
-			"type": "text",
-			"text": "# 线的认识\n[课时详图：线的认识](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BA%BF%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "f5596ccae5d3d1dc",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E7%BA%BF%E4%B8%8E%E8%A7%92.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "51a109e0baadd172",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（线的认识）|练一练（线的认识）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "dce1246ef53b3e75",
-			"type": "text",
-			"text": "[[知识点/知识点-线段、射线与直线的特征及读法|知识点-线段、射线与直线的特征及读法]]\n![[概念或公式/重点/重点-线段、射线与直线的特征及读法|重点-线段、射线与直线的特征及读法]]",
-			"mathmap_file": "知识点/知识点-线段、射线与直线的特征及读法.md",
-			"x": 260,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_1_lines"
-		},
-		{
-			"id": "83b352be6176cefa",
-			"type": "text",
-			"text": "[[知识点/知识点-两点之间线段最短与两点间的距离|知识点-两点之间线段最短与两点间的距离]]\n![[概念或公式/重点/重点-两点之间线段最短与两点间的距离|重点-两点之间线段最短与两点间的距离]]",
-			"mathmap_file": "知识点/知识点-两点之间线段最短与两点间的距离.md",
-			"x": 260,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_1_distance"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:线的认识",
-		"source_id": "bsd-primary-4a"
-	}
+  "nodes": [
+    {
+      "id": "fdfc69cb5a1a94b9",
+      "type": "text",
+      "text": "# 线的认识\n[课时详图：线的认识](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BA%BF%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f5596ccae5d3d1dc",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E7%BA%BF%E4%B8%8E%E8%A7%92.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "51a109e0baadd172",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（线的认识）|练一练（线的认识）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "dce1246ef53b3e75",
+      "type": "text",
+      "text": "[[知识点/知识点-线段、射线与直线的特征及读法|知识点-线段、射线与直线的特征及读法]]\n![[概念或公式/重点/重点-线段、射线与直线的特征及读法|重点-线段、射线与直线的特征及读法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-线段、射线与直线的特征及读法.md",
+      "x": 260,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_1_lines"
+    },
+    {
+      "id": "83b352be6176cefa",
+      "type": "text",
+      "text": "[[知识点/知识点-两点之间线段最短与两点间的距离|知识点-两点之间线段最短与两点间的距离]]\n![[概念或公式/重点/重点-两点之间线段最短与两点间的距离|重点-两点之间线段最短与两点间的距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两点之间线段最短与两点间的距离.md",
+      "x": 260,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_1_distance"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:线的认识",
+    "source_id": "bsd-primary-4a"
+  }
 }

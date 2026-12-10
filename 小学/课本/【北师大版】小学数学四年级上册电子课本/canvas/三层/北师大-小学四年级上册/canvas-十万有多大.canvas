@@ -40,18 +40,52 @@
 			"id": "d15ca22c8692d0cc",
 			"type": "text",
 			"text": "[[知识点/知识点-认识十万与一万的进率关系|知识点-认识十万与一万的进率关系]]\n![[概念或公式/重点/重点-认识十万与一万的进率关系|重点-认识十万与一万的进率关系]]",
-			"mathmap_file": "知识点/知识点-认识十万与一万的进率关系.md",
+			"mathmap_file": "Mathmap/知识点/知识点-认识十万与一万的进率关系.md",
 			"x": 350,
 			"y": 200,
 			"width": 330,
 			"height": 200,
 			"mathmap_atom_id": "LK_1_2_ten_thousand"
+		},
+		{
+			"id": "6d49e0b46774d437",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%95%B0%E8%AF%B4%E7%A5%96%E5%9B%BD%E5%A4%A7%E6%95%B0%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 398,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "90c3bcf59cca4af2",
+			"type": "text",
+			"text": "[[知识点/知识点-认识大数的必要性与表示方法|知识点-认识大数的必要性与表示方法]]\n![[概念或公式/重点/重点-认识大数的必要性与表示方法|重点-认识大数的必要性与表示方法]]",
+			"mathmap_file": "Mathmap/知识点/知识点-认识大数的必要性与表示方法.md",
+			"x": 350,
+			"y": 450,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "K0fa84518e6d7f0"
 		}
 	],
 	"edges": [
 		{
 			"id": "01db5a27fa237210",
 			"fromNode": "5637a1f53391024f",
+			"fromSide": "right",
+			"toNode": "d15ca22c8692d0cc",
+			"toSide": "left"
+		},
+		{
+			"id": "8d4dfbc70bf10ed7",
+			"fromNode": "6d49e0b46774d437",
+			"fromSide": "right",
+			"toNode": "90c3bcf59cca4af2",
+			"toSide": "left"
+		},
+		{
+			"id": "9bc4ab6371a8a363",
+			"fromNode": "6d49e0b46774d437",
 			"fromSide": "right",
 			"toNode": "d15ca22c8692d0cc",
 			"toSide": "left"
