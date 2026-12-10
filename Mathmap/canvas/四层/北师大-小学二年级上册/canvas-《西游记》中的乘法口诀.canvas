@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "f529cda2a4df5d52",
+      "type": "text",
+      "text": "# 《西游记》中的乘法口诀",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "35ead5cecd07e192",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E3%80%8A%E8%A5%BF%E6%B8%B8%E8%AE%B0%E3%80%8B%E4%B8%AD%E7%9A%84%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6c40bec43e817646",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-7、8、9的乘法口诀|知识点-7、8、9的乘法口诀]]\n![[Mathmap/概念或公式/重点/重点-7、8、9的乘法口诀|重点-7、8、9的乘法口诀]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ae5915bb4b8429ed",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-7、8、9的乘法口诀情境引入|情境引入-7、8、9的乘法口诀情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d32dac8d9a31a3eb",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-7、8、9的乘法口诀试一试|思考-7、8、9的乘法口诀试一试]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "2f65e169ddbb7ff6",
+      "fromNode": "ae5915bb4b8429ed",
+      "fromSide": "right",
+      "toNode": "6c40bec43e817646",
+      "toSide": "left"
+    },
+    {
+      "id": "65c9e6979358063c",
+      "fromNode": "6c40bec43e817646",
+      "fromSide": "right",
+      "toNode": "d32dac8d9a31a3eb",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

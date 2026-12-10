@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "418f7882730b706e",
+      "type": "text",
+      "text": "# 《西游记》中的乘法口诀\n[课时详图：《西游记》中的乘法口诀](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E3%80%8A%E8%A5%BF%E6%B8%B8%E8%AE%B0%E3%80%8B%E4%B8%AD%E7%9A%84%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "387ecc1cb06cf501",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "488f7ae2397826db",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学二年级上册/第七单元 乘法口诀（二）/练一练（《西游记》中的乘法口诀）|练一练（《西游记》中的乘法口诀）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "0b8315ca3c3e68f6",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-7%E3%80%818%E3%80%819%E7%9A%84%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "70cccd5e193fde89",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-7、8、9的乘法口诀|知识点-7、8、9的乘法口诀]]\n![[Mathmap/概念或公式/重点/重点-7、8、9的乘法口诀|重点-7、8、9的乘法口诀]]",
+      "mathmap_file": "Mathmap/知识点/知识点-7、8、9的乘法口诀.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson_7_2_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "88ada53f1ed214b6",
+      "fromNode": "0b8315ca3c3e68f6",
+      "fromSide": "right",
+      "toNode": "70cccd5e193fde89",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:《西游记》中的乘法口诀",
+    "source_id": "bsd-primary-2a"
+  }
+}

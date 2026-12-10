@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "bbd98ac48b1bfc80",
+      "type": "text",
+      "text": "# 1.4 快乐的午餐与动物乐园\n[课时详图：快乐的午餐（比多少）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BF%AB%E4%B9%90%E7%9A%84%E5%8D%88%E9%A4%90%EF%BC%88%E6%AF%94%E5%A4%9A%E5%B0%91%EF%BC%89.canvas)\n[课时详图：动物乐园（=、-、-的认识）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A8%E7%89%A9%E4%B9%90%E5%9B%AD%EF%BC%88%3D%E3%80%81-%E3%80%81-%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4e0fdf65320292e0",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "5de59f7ec31b4ddf",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学一年级上册/第一单元 生活中的数/练一练（快乐的午餐）|练一练（快乐的午餐）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d37bc6d9031fa690",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%BF%AB%E4%B9%90%E7%9A%84%E5%8D%88%E9%A4%90.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "859601403643e604",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用一一对应法比较多少|知识点-用一一对应法比较多少]]\n![[Mathmap/概念或公式/重点/重点-用一一对应法比较多少|重点-用一一对应法比较多少]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用一一对应法比较多少.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_4_1"
+    },
+    {
+      "id": "9d5e183949a3a12d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等号、小于号与大于号的认识|知识点-等号、小于号与大于号的认识]]\n![[Mathmap/概念或公式/重点/重点-等号、小于号与大于号的认识|重点-等号、小于号与大于号的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等号、小于号与大于号的认识.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_4_2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "cb142a865ea93514",
+      "fromNode": "d37bc6d9031fa690",
+      "fromSide": "right",
+      "toNode": "859601403643e604",
+      "toSide": "left"
+    },
+    {
+      "id": "342b015863398dd9",
+      "fromNode": "859601403643e604",
+      "fromSide": "right",
+      "toNode": "9d5e183949a3a12d",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.4 快乐的午餐与动物乐园",
+    "source_id": "bsd-primary-1a"
+  }
+}

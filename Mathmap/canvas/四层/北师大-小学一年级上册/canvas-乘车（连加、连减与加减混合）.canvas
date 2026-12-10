@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "098bc280f2e4af32",
+      "type": "text",
+      "text": "# 乘车（连加、连减与加减混合）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "aedf8a63a3d7bcfd",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E8%BD%A6%E3%80%81%E6%8C%96%E7%BA%A2%E8%96%AF%E4%B8%8E%E5%8F%AF%E7%88%B1%E7%9A%84%E4%BC%81%E9%B9%85.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6f428a542af18dc6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连加、连减与加减混合运算|知识点-连加、连减与加减混合运算]]\n![[Mathmap/概念或公式/重点/重点-连加、连减与加减混合运算|重点-连加、连减与加减混合运算]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2ec8a9d5f6bae87b",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-乘车情境|情境引入-乘车情境]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b939eb94bcc919d5",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-合唱队中的加减问题|思考-合唱队中的加减问题]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "886822d81815bc83",
+      "fromNode": "2ec8a9d5f6bae87b",
+      "fromSide": "right",
+      "toNode": "6f428a542af18dc6",
+      "toSide": "left"
+    },
+    {
+      "id": "7bd5457ad0229c4f",
+      "fromNode": "6f428a542af18dc6",
+      "fromSide": "right",
+      "toNode": "b939eb94bcc919d5",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-1a"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "1488dcb9065174e3",
+      "type": "text",
+      "text": "# 怎样搭得高（立体图形拼搭实践）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "21394d7bc0ec451c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%91%E8%AF%B4%E4%BD%A0%E5%81%9A%E4%B8%8E%E6%80%8E%E6%A0%B7%E6%90%AD%E5%BE%97%E9%AB%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "df322af88204a97a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-立体图形拼搭的稳定性规律|知识点-立体图形拼搭的稳定性规律]]\n![[Mathmap/概念或公式/重点/重点-立体图形拼搭的稳定性规律|重点-立体图形拼搭的稳定性规律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "800c5dedc2526be7",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-怎样搭得高|情境引入-怎样搭得高]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "253abf1222436077",
+      "fromNode": "800c5dedc2526be7",
+      "fromSide": "right",
+      "toNode": "df322af88204a97a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-1a"
+  }
+}

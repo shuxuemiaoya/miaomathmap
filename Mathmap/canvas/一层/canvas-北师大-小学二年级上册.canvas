@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "e10f2053b09b2259",
+      "type": "text",
+      "text": "# 北师大-小学二年级上册\n\n全书知识图谱总览",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 120
+    },
+    {
+      "id": "37b646b41b317a5f",
+      "type": "text",
+      "text": "[第一单元 100以内数加与减（二）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20100%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 0,
+      "y": 80,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "162ac8b7c9dc2ad7",
+      "type": "text",
+      "text": "[数学好玩 猜数游戏](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F.canvas)",
+      "x": 400,
+      "y": 80,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "12b634f9b0d44b46",
+      "type": "text",
+      "text": "[第二单元 测量（一）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E6%B5%8B%E9%87%8F%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 800,
+      "y": 80,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "8a5725e081e388d2",
+      "type": "text",
+      "text": "[第三单元 数一数与乘法](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B0%E4%B8%80%E6%95%B0%E4%B8%8E%E4%B9%98%E6%B3%95.canvas)",
+      "x": 0,
+      "y": 220,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "eb62ec06def796fa",
+      "type": "text",
+      "text": "[第四单元 乘法口诀（一）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 400,
+      "y": 220,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "fb70e145af7e786f",
+      "type": "text",
+      "text": "[综合实践 画校园路线图](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E7%94%BB%E6%A0%A1%E5%9B%AD%E8%B7%AF%E7%BA%BF%E5%9B%BE.canvas)",
+      "x": 800,
+      "y": 220,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "19c7f81cf0327472",
+      "type": "text",
+      "text": "[第五单元 分一分与除法](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%88%86%E4%B8%80%E5%88%86%E4%B8%8E%E9%99%A4%E6%B3%95.canvas)",
+      "x": 0,
+      "y": 360,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "f9c84ab710a50a66",
+      "type": "text",
+      "text": "[第六单元 图形的运动（一）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 400,
+      "y": 360,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "c74bd037d782dc27",
+      "type": "text",
+      "text": "[第七单元 乘法口诀（二）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 800,
+      "y": 360,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "d7e4f477c089905b",
+      "type": "text",
+      "text": "[第八单元 乘除法的应用（一）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E4%B9%98%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 0,
+      "y": 500,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "509938887c2b4147",
+      "type": "text",
+      "text": "[综合实践 参加欢乐购物活动](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%8F%82%E5%8A%A0%E6%AC%A2%E4%B9%90%E8%B4%AD%E7%89%A9%E6%B4%BB%E5%8A%A8.canvas)",
+      "x": 400,
+      "y": 500,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "40c92e0c6c1163d7",
+      "type": "text",
+      "text": "[总复习](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 800,
+      "y": 500,
+      "width": 340,
+      "height": 84
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "一层",
+    "scope_key": "一层:北师大-小学二年级上册",
+    "source_id": "bsd-primary-2a"
+  }
+}

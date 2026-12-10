@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "6cbd680f08e8f93c",
+      "type": "text",
+      "text": "# 长颈鹿与小鸟",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8ab636eb1e4a0b5d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E9%A2%88%E9%B9%BF%E4%B8%8E%E5%B0%8F%E9%B8%9F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8e87e12c47a32d0c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用6~9的乘法口诀求商|知识点-用6~9的乘法口诀求商]]\n![[Mathmap/概念或公式/重点/重点-用6~9的乘法口诀求商|重点-用6~9的乘法口诀求商]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "26b0b4c06a450b9b",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-用6~9的乘法口诀求商情境引入|情境引入-用6~9的乘法口诀求商情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fca9f259eba81f54",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-用6~9的乘法口诀求商试一试|思考-用6~9的乘法口诀求商试一试]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "8e19dd9b1058c591",
+      "fromNode": "26b0b4c06a450b9b",
+      "fromSide": "right",
+      "toNode": "8e87e12c47a32d0c",
+      "toSide": "left"
+    },
+    {
+      "id": "d95b837c421ae199",
+      "fromNode": "8e87e12c47a32d0c",
+      "fromSide": "right",
+      "toNode": "fca9f259eba81f54",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

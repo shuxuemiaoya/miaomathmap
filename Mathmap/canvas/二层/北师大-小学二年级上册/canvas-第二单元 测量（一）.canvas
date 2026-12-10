@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "6b2f22579f712fa0",
+      "type": "text",
+      "text": "# 第二单元 测量（一）\n[1米有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-1%E7%B1%B3%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)\n[教室有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%95%99%E5%AE%A4%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)\n[课桌有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E6%A1%8C%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E6%B5%8B%E9%87%8F%EF%BC%88%E4%B8%80%EF%BC%89/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[你知道吗（尺子的演变）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E6%B5%8B%E9%87%8F%EF%BC%88%E4%B8%80%EF%BC%89/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%B0%BA%E5%AD%90%E7%9A%84%E6%BC%94%E5%8F%98%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 208
+    },
+    {
+      "id": "f7aac257afba0e7a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c2d85358c25d28cd",
+      "type": "text",
+      "text": "[1米有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-1%E7%B1%B3%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "fc038e4ea7a3bb45",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长度单位米与米和厘米的换算|长度单位米]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长度单位米与米和厘米的换算.md",
+      "x": 51,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_2_3_1_1"
+    },
+    {
+      "id": "522b2668b9043de8",
+      "type": "text",
+      "text": "[教室有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%95%99%E5%AE%A4%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "60396330be1d75ad",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用不同工具测量物体长度|用不同工具测量物]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用不同工具测量物体长度.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_2_1_1_1"
+    },
+    {
+      "id": "012825a89141b652",
+      "type": "text",
+      "text": "[课桌有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E6%A1%8C%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "3a358edcec525aef",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长度单位厘米与用直尺测量长度|长度单位厘米]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长度单位厘米与用直尺测量长度.md",
+      "x": 522,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_2_2_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5843ad86ba572506",
+      "fromNode": "c2d85358c25d28cd",
+      "fromSide": "bottom",
+      "toNode": "fc038e4ea7a3bb45",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1c345b57e683feaf",
+      "fromNode": "522b2668b9043de8",
+      "fromSide": "bottom",
+      "toNode": "60396330be1d75ad",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "31cb9ff5afa5b4b9",
+      "fromNode": "012825a89141b652",
+      "fromSide": "bottom",
+      "toNode": "3a358edcec525aef",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第二单元 测量（一）",
+    "source_id": "bsd-primary-2a"
+  }
+}

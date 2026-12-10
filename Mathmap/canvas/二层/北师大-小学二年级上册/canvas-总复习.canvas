@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "596da6905d78ea61",
+      "type": "text",
+      "text": "# 总复习\n[总复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6ea9d2b9ccc18b57",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "90f1ddad787e2883",
+      "type": "text",
+      "text": "[总复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 155,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "e02bae7af9f82292",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：数与代数回顾与交流|总复习：数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：数与代数回顾与交流.md",
+      "x": 0,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_zfx_1"
+    },
+    {
+      "id": "ef9c0ac0602a3cf1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：图形与几何回顾与交流|总复习：图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：图形与几何回顾与交流.md",
+      "x": 188,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_zfx_2"
+    },
+    {
+      "id": "34804f122da5822c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：综合与实践回顾与交流|总复习：综合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：综合与实践回顾与交流.md",
+      "x": 394,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_zfx_3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "56daa6883770f70c",
+      "fromNode": "90f1ddad787e2883",
+      "fromSide": "bottom",
+      "toNode": "e02bae7af9f82292",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2b5012ee05816c30",
+      "fromNode": "90f1ddad787e2883",
+      "fromSide": "bottom",
+      "toNode": "ef9c0ac0602a3cf1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3fbb71cc96da4483",
+      "fromNode": "90f1ddad787e2883",
+      "fromSide": "bottom",
+      "toNode": "34804f122da5822c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:总复习",
+    "source_id": "bsd-primary-2a"
+  }
+}

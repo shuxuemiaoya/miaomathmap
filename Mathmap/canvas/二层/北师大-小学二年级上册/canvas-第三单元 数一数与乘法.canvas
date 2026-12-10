@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "f8026ae7cb3ba583",
+      "type": "text",
+      "text": "# 第三单元 数一数与乘法\n[儿童乐园](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%84%BF%E7%AB%A5%E4%B9%90%E5%9B%AD.canvas)\n[动物聚会](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A8%E7%89%A9%E8%81%9A%E4%BC%9A.canvas)\n[小小清点员](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%B8%85%E7%82%B9%E5%91%98.canvas)\n[快乐的动物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BF%AB%E4%B9%90%E7%9A%84%E5%8A%A8%E7%89%A9.canvas)\n[点子图中的乘法](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%82%B9%E5%AD%90%E5%9B%BE%E4%B8%AD%E7%9A%84%E4%B9%98%E6%B3%95.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B0%E4%B8%80%E6%95%B0%E4%B8%8E%E4%B9%98%E6%B3%95/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[你知道吗（乘号的由来）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B0%E4%B8%80%E6%95%B0%E4%B8%8E%E4%B9%98%E6%B3%95/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E4%B9%98%E5%8F%B7%E7%9A%84%E7%94%B1%E6%9D%A5%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 256
+    },
+    {
+      "id": "66575600285be14f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6ffda0060f0443fc",
+      "type": "text",
+      "text": "[儿童乐园](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%84%BF%E7%AB%A5%E4%B9%90%E5%9B%AD.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "f105faaad4149611",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-乘法的意义与读写|乘法的意义与读写]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘法的意义与读写.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_3_2_1_1"
+    },
+    {
+      "id": "1b5c50cef7a8dca7",
+      "type": "text",
+      "text": "[动物聚会](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8A%A8%E7%89%A9%E8%81%9A%E4%BC%9A.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6d74956349e6daef",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法解决生活中的实际问题|用乘法解决生活中]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法解决生活中的实际问题.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_3_4_1_1"
+    },
+    {
+      "id": "68db28c7f7cd033f",
+      "type": "text",
+      "text": "[小小清点员](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%B8%85%E7%82%B9%E5%91%98.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "22f317a5f9b7dc1e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-同数连加与乘法的初步认识|同数连加]]",
+      "mathmap_file": "Mathmap/知识点/知识点-同数连加与乘法的初步认识.md",
+      "x": 540,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_3_1_1_1"
+    },
+    {
+      "id": "1e6ce3b33fe0fe04",
+      "type": "text",
+      "text": "[快乐的动物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BF%AB%E4%B9%90%E7%9A%84%E5%8A%A8%E7%89%A9.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "eb18b472aec3d021",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倍的认识与求一个数是另一个数的几倍|倍的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倍的认识与求一个数是另一个数的几倍.md",
+      "x": 780,
+      "y": 358,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_3_5_1_1"
+    },
+    {
+      "id": "33d2c33d445ea3ee",
+      "type": "text",
+      "text": "[点子图中的乘法](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%82%B9%E5%AD%90%E5%9B%BE%E4%B8%AD%E7%9A%84%E4%B9%98%E6%B3%95.canvas)",
+      "x": 960,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "a48d1b3a646081c2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点子图与乘法交换律的直观理解|点子图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点子图与乘法交换律的直观理解.md",
+      "x": 1025,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_3_3_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "6c1e7ee60a1eee91",
+      "fromNode": "6ffda0060f0443fc",
+      "fromSide": "bottom",
+      "toNode": "f105faaad4149611",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "bfd799764aa2c2de",
+      "fromNode": "1b5c50cef7a8dca7",
+      "fromSide": "bottom",
+      "toNode": "6d74956349e6daef",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "aa44049e3a8276a8",
+      "fromNode": "68db28c7f7cd033f",
+      "fromSide": "bottom",
+      "toNode": "22f317a5f9b7dc1e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "15f82c51ed49675c",
+      "fromNode": "1e6ce3b33fe0fe04",
+      "fromSide": "bottom",
+      "toNode": "eb18b472aec3d021",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3ee811dff6970912",
+      "fromNode": "33d2c33d445ea3ee",
+      "fromSide": "bottom",
+      "toNode": "a48d1b3a646081c2",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第三单元 数一数与乘法",
+    "source_id": "bsd-primary-2a"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "id": "9dcd250527d1ca60",
+      "type": "text",
+      "text": "# 第一单元 生活中的数\n[1.2 玩具与小猫钓鱼](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8E%A9%E5%85%B7%E4%B8%8E%E5%B0%8F%E7%8C%AB%E9%92%93%E9%B1%BC.canvas)\n[1.3 文具与数鸡蛋](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%96%87%E5%85%B7%E4%B8%8E%E6%95%B0%E9%B8%A1%E8%9B%8B.canvas)\n[1.4 快乐的午餐与动物乐园](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BF%AB%E4%B9%90%E7%9A%84%E5%8D%88%E9%A4%90%E4%B8%8E%E5%8A%A8%E7%89%A9%E4%B9%90%E5%9B%AD.canvas)\n[1.1 走进美丽乡村](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B5%B0%E8%BF%9B%E7%BE%8E%E4%B8%BD%E4%B9%A1%E6%9D%91.canvas)\n[整理与复习（生活中的数）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E6%95%B0/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E6%95%B0%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 208
+    },
+    {
+      "id": "05cf49980ce35600",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "22843d99a34a1050",
+      "type": "text",
+      "text": "[1.2 玩具与小猫钓鱼](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8E%A9%E5%85%B7%E4%B8%8E%E5%B0%8F%E7%8C%AB%E9%92%93%E9%B1%BC.canvas)",
+      "x": 60,
+      "y": 130,
+      "width": 246,
+      "height": 64
+    },
+    {
+      "id": "e22e39285f1ed0d9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的写法与规范书写|1~5的写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的写法与规范书写.md",
+      "x": 0,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_2_1"
+    },
+    {
+      "id": "b25f60bdfca9de50",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0的认识与写法|0的认识与写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0的认识与写法.md",
+      "x": 206,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_2_2"
+    },
+    {
+      "id": "fa9e154289d1badb",
+      "type": "text",
+      "text": "[1.3 文具与数鸡蛋](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%96%87%E5%85%B7%E4%B8%8E%E6%95%B0%E9%B8%A1%E8%9B%8B.canvas)",
+      "x": 429,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "9235737ad36ddd1c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-6~9的认识与写法|6~9的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-6~9的认识与写法.md",
+      "x": 366,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_3_1"
+    },
+    {
+      "id": "525d7098a5dfadf1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-10的认识与写法|10的认识与写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-10的认识与写法.md",
+      "x": 572,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_3_2"
+    },
+    {
+      "id": "c79d1ddb1e6cab43",
+      "type": "text",
+      "text": "[1.4 快乐的午餐与动物乐园](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BF%AB%E4%B9%90%E7%9A%84%E5%8D%88%E9%A4%90%E4%B8%8E%E5%8A%A8%E7%89%A9%E4%B9%90%E5%9B%AD.canvas)",
+      "x": 775,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "b051dbec82f5a033",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用一一对应法比较多少|用一一对应法比较]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用一一对应法比较多少.md",
+      "x": 732,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_4_1"
+    },
+    {
+      "id": "587d70261f1d3c21",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等号、小于号与大于号的认识|等号、小于号]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等号、小于号与大于号的认识.md",
+      "x": 942,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_4_2"
+    },
+    {
+      "id": "107b4e3b821e51bc",
+      "type": "text",
+      "text": "[1.1 走进美丽乡村](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B5%B0%E8%BF%9B%E7%BE%8E%E4%B8%BD%E4%B9%A1%E6%9D%91.canvas)",
+      "x": 1136,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "17fa40052b0cc2b8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的认识与基数意义|1~5的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的认识与基数意义.md",
+      "x": 1098,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_1_1"
+    },
+    {
+      "id": "18a13f5d8b96027c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的序数意义（第几）|1~5]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的序数意义（第几）.md",
+      "x": 1304,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_1_1_ord"
+    }
+  ],
+  "edges": [
+    {
+      "id": "c6f8e82b9529e0dc",
+      "fromNode": "22843d99a34a1050",
+      "fromSide": "bottom",
+      "toNode": "e22e39285f1ed0d9",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b39e1300a6ecc9be",
+      "fromNode": "22843d99a34a1050",
+      "fromSide": "bottom",
+      "toNode": "b25f60bdfca9de50",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "16c517ece91a9aab",
+      "fromNode": "fa9e154289d1badb",
+      "fromSide": "bottom",
+      "toNode": "9235737ad36ddd1c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1d45c3f0bc7d640e",
+      "fromNode": "fa9e154289d1badb",
+      "fromSide": "bottom",
+      "toNode": "525d7098a5dfadf1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d1fe1eed5d11b4c1",
+      "fromNode": "c79d1ddb1e6cab43",
+      "fromSide": "bottom",
+      "toNode": "b051dbec82f5a033",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "69acd41b39502e18",
+      "fromNode": "c79d1ddb1e6cab43",
+      "fromSide": "bottom",
+      "toNode": "587d70261f1d3c21",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ee8cd7d93469ca4e",
+      "fromNode": "107b4e3b821e51bc",
+      "fromSide": "bottom",
+      "toNode": "17fa40052b0cc2b8",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1c2ffbc511575973",
+      "fromNode": "107b4e3b821e51bc",
+      "fromSide": "bottom",
+      "toNode": "18a13f5d8b96027c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第一单元 生活中的数",
+    "source_id": "bsd-primary-1a"
+  }
+}

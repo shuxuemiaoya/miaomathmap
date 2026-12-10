@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "11b41ec2b6d91777",
+      "type": "text",
+      "text": "# 1.2 玩具与小猫钓鱼\n[课时详图：玩具（1~5的写法）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8E%A9%E5%85%B7%EF%BC%881~5%E7%9A%84%E5%86%99%E6%B3%95%EF%BC%89.canvas)\n[课时详图：小猫钓鱼（0的认识与写法）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E7%8C%AB%E9%92%93%E9%B1%BC%EF%BC%880%E7%9A%84%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%86%99%E6%B3%95%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7350fc2e444f6f6b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f6d64c8fa5a4742d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学一年级上册/第一单元 生活中的数/练一练（玩具）|练一练（玩具）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "3a1f43b44e56b35c",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%8E%A9%E5%85%B7%E4%B8%AD%E7%9A%84%E6%95%B0.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "ac4859ea329177c1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的写法与规范书写|知识点-1~5的写法与规范书写]]\n![[Mathmap/概念或公式/重点/重点-1~5的写法与规范书写|重点-1~5的写法与规范书写]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的写法与规范书写.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_2_1"
+    },
+    {
+      "id": "26990d7bd55d19f1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0的认识与写法|知识点-0的认识与写法]]\n![[Mathmap/概念或公式/重点/重点-0的认识与写法|重点-0的认识与写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0的认识与写法.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_2_2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "72cce1377b139733",
+      "fromNode": "3a1f43b44e56b35c",
+      "fromSide": "right",
+      "toNode": "ac4859ea329177c1",
+      "toSide": "left"
+    },
+    {
+      "id": "257987bb645991b8",
+      "fromNode": "ac4859ea329177c1",
+      "fromSide": "right",
+      "toNode": "26990d7bd55d19f1",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.2 玩具与小猫钓鱼",
+    "source_id": "bsd-primary-1a"
+  }
+}

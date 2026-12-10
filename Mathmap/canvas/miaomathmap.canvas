@@ -7540,6 +7540,1041 @@
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb92974f91402fc"
+    },
+    {
+      "id": "0298eaa06bd431e8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-游戏中的数数与比较|游戏中的数数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-游戏中的数数与比较.md",
+      "color": "2",
+      "x": 13448,
+      "y": 0,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kecde6b6e40f1c4"
+    },
+    {
+      "id": "a984fa9313cb24b1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用数字介绍自己与家人|用数字介绍自己]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用数字介绍自己与家人.md",
+      "color": "2",
+      "x": 13448,
+      "y": 92,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K8790c8d659d76b"
+    },
+    {
+      "id": "1a2f5becf5c2e1b9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识课程表与校园中的数与形状|认识课程表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识课程表与校园中的数与形状.md",
+      "color": "2",
+      "x": 13448,
+      "y": 184,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kb163e0706bb526"
+    },
+    {
+      "id": "b381ec2799b431c8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0的认识与写法|0的认识与写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0的认识与写法.md",
+      "color": "2",
+      "x": 13448,
+      "y": 276,
+      "width": 168,
+      "height": 54,
+      "mathmap_atom_id": "K0edd8dfa1400fc"
+    },
+    {
+      "id": "d248598b21354ee4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的写法与规范书写|1~5的写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的写法与规范书写.md",
+      "color": "2",
+      "x": 13448,
+      "y": 368,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K0a1f7050493ab9"
+    },
+    {
+      "id": "1731581b9823bc11",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-10的认识与写法|10的认识与写法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-10的认识与写法.md",
+      "color": "2",
+      "x": 13448,
+      "y": 460,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K9b99eefd257225"
+    },
+    {
+      "id": "badddfdc37d17dda",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-6~9的认识与写法|6~9的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-6~9的认识与写法.md",
+      "color": "2",
+      "x": 13448,
+      "y": 552,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K9c2d3efb431fb5"
+    },
+    {
+      "id": "b915ceaa3ad36d36",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等号、小于号与大于号的认识|等号、小于号]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等号、小于号与大于号的认识.md",
+      "color": "2",
+      "x": 13448,
+      "y": 644,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Keb865c2fd9098f"
+    },
+    {
+      "id": "514466d13d601d58",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用一一对应法比较多少|用一一对应法比较]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用一一对应法比较多少.md",
+      "color": "2",
+      "x": 13448,
+      "y": 736,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K06ceaab4f90bbc"
+    },
+    {
+      "id": "4d2cf4289ef86dad",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的认识与基数意义|1~5的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的认识与基数意义.md",
+      "color": "2",
+      "x": 13448,
+      "y": 828,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K790d9ec202499f"
+    },
+    {
+      "id": "0a3403b56861700b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1~5的序数意义（第几）|1~5]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1~5的序数意义（第几）.md",
+      "color": "2",
+      "x": 13448,
+      "y": 920,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K2925b70bd06ac5"
+    },
+    {
+      "id": "0711d8ac523574a8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按不同标准进行分类|按不同标准进行分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按不同标准进行分类.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1012,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb0314c7fa5f13c"
+    },
+    {
+      "id": "3e0a4f5b1ddc6a8c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按一定标准进行分类|按一定标准进行分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按一定标准进行分类.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K61f1b6b241a979"
+    },
+    {
+      "id": "9fea9b306192c0b8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-加法的意义与5以内数的加法|加法的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-加法的意义与5以内数的加法.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1196,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K4673c5e7a725b8"
+    },
+    {
+      "id": "43c1f1453d080906",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0的加减法与加减互逆关系|0的加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0的加减法与加减互逆关系.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1288,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K35077eab0b3bff"
+    },
+    {
+      "id": "6d058cc04022f553",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-减法的意义与5以内数的减法|减法的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-减法的意义与5以内数的减法.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1380,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K07df3675626545"
+    },
+    {
+      "id": "441047684c5d2262",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-立体图形拼搭的稳定性规律|立体图形拼搭]]",
+      "mathmap_file": "Mathmap/知识点/知识点-立体图形拼搭的稳定性规律.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1472,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K6368e3f8540539"
+    },
+    {
+      "id": "a8e151b153846b2e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-立体图形的拼摆与特征辨析|立体图形的拼摆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-立体图形的拼摆与特征辨析.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1564,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kcbd49a7302ffe5"
+    },
+    {
+      "id": "212c32141aa8a6a2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识长方体、正方体、圆柱和球|认识长方体、正方]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识长方体、正方体、圆柱和球.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1656,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kfd9112f7a13fe9"
+    },
+    {
+      "id": "f7f5deba0cae2578",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-6的加减法与6的组成|6的加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-6的加减法与6的组成.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1748,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K5730c0d6629bcf"
+    },
+    {
+      "id": "d2e5eac790e8a46e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-7的加减法与7的组成|7的加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-7的加减法与7的组成.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1840,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Ke788b038602e6c"
+    },
+    {
+      "id": "c1daaefdd7856a92",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-10的加减法与10的组成|10的加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-10的加减法与10的组成.md",
+      "color": "2",
+      "x": 13448,
+      "y": 1932,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ka9f81bd878f3c6"
+    },
+    {
+      "id": "ac35e96d64f07d0a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-8的加减法与8的组成|8的加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-8的加减法与8的组成.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2024,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Ke0e488f58eb8b8"
+    },
+    {
+      "id": "a152c17ec3ad2640",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-9的加减法与9的组成|9的加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-9的加减法与9的组成.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2116,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K90796b39ee2d09"
+    },
+    {
+      "id": "39a88e256714cdaf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连加、连减与加减混合运算|连加、连减]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连加、连减与加减混合运算.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2208,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K969c67076459d2"
+    },
+    {
+      "id": "c80e9c97c8f5c273",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-看图理解问号并列式解决问题|看图理解问号并列]]",
+      "mathmap_file": "Mathmap/知识点/知识点-看图理解问号并列式解决问题.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2300,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kca929d9e8478c6"
+    },
+    {
+      "id": "aa0b7f97312cabd0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用加减法解决“同样多”问题|用加减法解决“同]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用加减法解决“同样多”问题.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2392,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K380467de4841df"
+    },
+    {
+      "id": "ad78be7dfd6e5ac9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-10以内减法表与规律整理|10以内减法表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-10以内减法表与规律整理.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2484,
+      "width": 160,
+      "height": 54,
+      "mathmap_atom_id": "K37b50e591468e2"
+    },
+    {
+      "id": "96d90b0c07fd0a91",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-10以内加法表与规律整理|10以内加法表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-10以内加法表与规律整理.md",
+      "color": "2",
+      "x": 13448,
+      "y": 2576,
+      "width": 160,
+      "height": 54,
+      "mathmap_atom_id": "Ke5e4f943fced1b"
+    },
+    {
+      "id": "980220b39f7ca254",
+      "type": "group",
+      "label": "【学科一】数理逻辑与预备基础 · 延续",
+      "mathmap_extension_of": "382c798dcb581d88",
+      "x": 14160,
+      "y": 0,
+      "width": 1532,
+      "height": 554
+    },
+    {
+      "id": "a7791bfe8cfc7169",
+      "type": "group",
+      "label": "人民币、方向与推理实践（小学二上）",
+      "x": 14248,
+      "y": 96,
+      "width": 1356,
+      "height": 386
+    },
+    {
+      "id": "8f99f346bef3c254",
+      "type": "group",
+      "label": "人民币、方向与推理实践",
+      "x": 14316,
+      "y": 172,
+      "width": 1220,
+      "height": 254
+    },
+    {
+      "id": "642af6821599484c",
+      "type": "group",
+      "label": "【学科二】代数与函数分析 · 延续",
+      "mathmap_extension_of": "8423bf8372eda18c",
+      "x": 14160,
+      "y": 914,
+      "width": 2268,
+      "height": 2107
+    },
+    {
+      "id": "10dde6a75c6eadba",
+      "type": "group",
+      "label": "100以内加减法与策略（小学二上）",
+      "x": 14248,
+      "y": 1010,
+      "width": 1712,
+      "height": 386
+    },
+    {
+      "id": "c58de1fcc8b73754",
+      "type": "group",
+      "label": "100以内进位加与退位减",
+      "x": 14316,
+      "y": 1086,
+      "width": 1576,
+      "height": 254
+    },
+    {
+      "id": "7c4f4eba72b77298",
+      "type": "group",
+      "label": "乘法意义、口诀与平均分除法（小学二上）",
+      "x": 14248,
+      "y": 1576,
+      "width": 2092,
+      "height": 1373
+    },
+    {
+      "id": "c4b22eebad915d64",
+      "type": "group",
+      "label": "乘法的初步认识与2~9乘法口诀",
+      "x": 14316,
+      "y": 1652,
+      "width": 1680,
+      "height": 515
+    },
+    {
+      "id": "8605127d31bd0109",
+      "type": "group",
+      "label": "平均分、除法与倍的应用",
+      "x": 14316,
+      "y": 2271,
+      "width": 1956,
+      "height": 622
+    },
+    {
+      "id": "39f2ee7aef3415d4",
+      "type": "group",
+      "label": "【学科三】几何与向量 · 延续",
+      "mathmap_extension_of": "b77abe45a3a396fc",
+      "x": 14160,
+      "y": 3381,
+      "width": 1888,
+      "height": 577
+    },
+    {
+      "id": "efc006d6e687729e",
+      "type": "group",
+      "label": "长度测量、轴对称与平移旋转（小学二上）",
+      "x": 14248,
+      "y": 3477,
+      "width": 1712,
+      "height": 409
+    },
+    {
+      "id": "aa7263eedd8d55d7",
+      "type": "group",
+      "label": "长度单位与图形变化",
+      "x": 14316,
+      "y": 3553,
+      "width": 1576,
+      "height": 277
+    },
+    {
+      "id": "08d55ea854157d44",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识人民币与模拟购物|认识人民币]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识人民币与模拟购物.md",
+      "color": "2",
+      "x": 14368,
+      "y": 236,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kb024202a7df16c"
+    },
+    {
+      "id": "e7b7c3bd02fe6271",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识东、南、西、北与画校园路线图|认识东、南、西、]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识东、南、西、北与画校园路线图.md",
+      "color": "2",
+      "x": 14368,
+      "y": 328,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ke0b59d25898464"
+    },
+    {
+      "id": "c817f6ddac50e377",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-猜数游戏中的加减法推理|猜数游戏中]]",
+      "mathmap_file": "Mathmap/知识点/知识点-猜数游戏中的加减法推理.md",
+      "color": "2",
+      "x": 14708,
+      "y": 259,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kb99566803ed500"
+    },
+    {
+      "id": "b6d72cc2c109fc73",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数学好玩你知道吗|数学好玩你知道吗]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数学好玩你知道吗.md",
+      "color": "2",
+      "x": 14992,
+      "y": 259,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kfaaf3ea686144d"
+    },
+    {
+      "id": "258b6c8750437e75",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：综合与实践回顾与交流|总复习：综合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：综合与实践回顾与交流.md",
+      "color": "2",
+      "x": 15332,
+      "y": 294,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K17e2921dfc53f2"
+    },
+    {
+      "id": "6ecdaac2f0ab91d8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数加一位数与两位数加两位数的口算进位加法|两位数加一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数加一位数与两位数加两位数的口算进位加法.md",
+      "color": "2",
+      "x": 14368,
+      "y": 1150,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K0e8a94da58f8b1"
+    },
+    {
+      "id": "fb15dea7e74a368b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数减一位数与两位数减两位数的口算退位减法|两位数减一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数减一位数与两位数减两位数的口算退位减法.md",
+      "color": "2",
+      "x": 14368,
+      "y": 1242,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ka8834f0abbc1bd"
+    },
+    {
+      "id": "eb3b20630fb730bb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数加两位数的竖式进位加法|两位数加两位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数加两位数的竖式进位加法.md",
+      "color": "2",
+      "x": 14692,
+      "y": 1150,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ke73dda692ab491"
+    },
+    {
+      "id": "6667e329e2b1b9a7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数减两位数的竖式退位减法|两位数减两位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数减两位数的竖式退位减法.md",
+      "color": "2",
+      "x": 14692,
+      "y": 1242,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K63be41f2468fea"
+    },
+    {
+      "id": "980ca6ad60248749",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求比一个数多（少）几的数|求比一个数多]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求比一个数多（少）几的数.md",
+      "color": "2",
+      "x": 15016,
+      "y": 1173,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K2cbf6509a52d88"
+    },
+    {
+      "id": "4fd06d0e2a1cb261",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-100以内加减法的综合策略（套圈游戏）|100以内加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-100以内加减法的综合策略（套圈游戏）.md",
+      "color": "2",
+      "x": 15316,
+      "y": 1173,
+      "width": 168,
+      "height": 54,
+      "mathmap_atom_id": "Ke80c75c87e7d5e"
+    },
+    {
+      "id": "22269377218bd2af",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第一单元整理与复习|第一单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第一单元整理与复习.md",
+      "color": "2",
+      "x": 15632,
+      "y": 1173,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K56290d9ed04223"
+    },
+    {
+      "id": "7359a459eab77411",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-乘号的由来（你知道吗）|乘号的由来（你知道吗）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘号的由来（你知道吗）.md",
+      "color": "2",
+      "x": 14368,
+      "y": 1716,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ke82c268f9013c5"
+    },
+    {
+      "id": "00df77d001ed9b62",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-乘法的意义与读写|乘法的意义与读写]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘法的意义与读写.md",
+      "color": "2",
+      "x": 14368,
+      "y": 1808,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd84d82fca2f5de"
+    },
+    {
+      "id": "fb0e2a663efc9680",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-同数连加与乘法的初步认识|同数连加]]",
+      "mathmap_file": "Mathmap/知识点/知识点-同数连加与乘法的初步认识.md",
+      "color": "2",
+      "x": 14368,
+      "y": 1900,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K0a77974b3ac2f0"
+    },
+    {
+      "id": "4bb8ccb41a3a932b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-点子图与乘法交换律的直观理解|点子图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-点子图与乘法交换律的直观理解.md",
+      "color": "2",
+      "x": 14368,
+      "y": 1992,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kd19c450170c0f5"
+    },
+    {
+      "id": "63f189b489a15f3f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-2的乘法口诀|2的乘法口诀]]",
+      "mathmap_file": "Mathmap/知识点/知识点-2的乘法口诀.md",
+      "color": "2",
+      "x": 14764,
+      "y": 1718,
+      "width": 144,
+      "height": 54,
+      "mathmap_atom_id": "K1de8d495f35c1c"
+    },
+    {
+      "id": "1256526eb4bbe3cd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法解决方阵与分组问题|用乘法解决方阵]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法解决方阵与分组问题.md",
+      "color": "2",
+      "x": 14764,
+      "y": 1977,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kd00110c32d521c"
+    },
+    {
+      "id": "04139bab9670069b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-5的乘法口诀|5的乘法口诀]]",
+      "mathmap_file": "Mathmap/知识点/知识点-5的乘法口诀.md",
+      "color": "2",
+      "x": 14764,
+      "y": 2069,
+      "width": 144,
+      "height": 54,
+      "mathmap_atom_id": "Kf191f32d831b8c"
+    },
+    {
+      "id": "d932f20343c1c87c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-3和4的乘法口诀|3和4的乘法口诀]]",
+      "mathmap_file": "Mathmap/知识点/知识点-3和4的乘法口诀.md",
+      "color": "2",
+      "x": 15088,
+      "y": 1718,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kd039bb3b4fc009"
+    },
+    {
+      "id": "c2dfa1befd980dff",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-2~5的乘法口诀综合应用|2~5]]",
+      "mathmap_file": "Mathmap/知识点/知识点-2~5的乘法口诀综合应用.md",
+      "color": "2",
+      "x": 15088,
+      "y": 1871,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K8ea133408588ca"
+    },
+    {
+      "id": "b1fe2da491b1956f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-7、8、9的乘法口诀|7、8、9]]",
+      "mathmap_file": "Mathmap/知识点/知识点-7、8、9的乘法口诀.md",
+      "color": "2",
+      "x": 15412,
+      "y": 1718,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K82c257bed3c835"
+    },
+    {
+      "id": "1f2bc25ac6225e27",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-6的乘法口诀|6的乘法口诀]]",
+      "mathmap_file": "Mathmap/知识点/知识点-6的乘法口诀.md",
+      "color": "2",
+      "x": 15412,
+      "y": 1856,
+      "width": 144,
+      "height": 54,
+      "mathmap_atom_id": "Kf946565374f5c7"
+    },
+    {
+      "id": "dbf4f2fc33a4783f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法解决生活中的实际问题|用乘法解决生活中]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法解决生活中的实际问题.md",
+      "color": "2",
+      "x": 15412,
+      "y": 1948,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K3f7c3e4cccd6df"
+    },
+    {
+      "id": "c86deaca7545a05f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-九九乘法表的整理与规律|九九乘法表的整理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-九九乘法表的整理与规律.md",
+      "color": "2",
+      "x": 15752,
+      "y": 1718,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd2a8cb9f01dc83"
+    },
+    {
+      "id": "e1ad9a64f72a0ade",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第七单元整理与复习|第七单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第七单元整理与复习.md",
+      "color": "2",
+      "x": 14368,
+      "y": 2335,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K13fb15cb63e051"
+    },
+    {
+      "id": "1d121ed9a1c95231",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第三单元整理与复习|第三单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第三单元整理与复习.md",
+      "color": "2",
+      "x": 14368,
+      "y": 2427,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K07dbd4141d8e4a"
+    },
+    {
+      "id": "c1ed8180ae978b3a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第五单元整理与复习|第五单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第五单元整理与复习.md",
+      "color": "2",
+      "x": 14368,
+      "y": 2519,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kcdcd5fb323f6f3"
+    },
+    {
+      "id": "8ebed074e3ee9c5c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均分的两种分法（分水果）|平均分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均分的两种分法（分水果）.md",
+      "color": "2",
+      "x": 14368,
+      "y": 2611,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kd910b4cc14a1c6"
+    },
+    {
+      "id": "f3a0ffb3721a464b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均分的初步认识（分物游戏）|平均分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均分的初步认识（分物游戏）.md",
+      "color": "2",
+      "x": 14368,
+      "y": 2703,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kddb34332dfa364"
+    },
+    {
+      "id": "b8e8ff31aa1f2160",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-大数目的平均分与表格记录（分糖果）|大数目的平均分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-大数目的平均分与表格记录（分糖果）.md",
+      "color": "2",
+      "x": 14368,
+      "y": 2795,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ke6a753bac16a38"
+    },
+    {
+      "id": "3747944518385887",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第四单元整理与复习|第四单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第四单元整理与复习.md",
+      "color": "2",
+      "x": 14724,
+      "y": 2427,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kc6111b54455f48"
+    },
+    {
+      "id": "5a5c2211525ddd45",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法口诀求商|用乘法口诀求商]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法口诀求商.md",
+      "color": "2",
+      "x": 15080,
+      "y": 2441,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K26a9984c0fb3d8"
+    },
+    {
+      "id": "4a8941ad3f902f14",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除法的意义与除法算式各部分名称|除法的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-除法的意义与除法算式各部分名称.md",
+      "color": "2",
+      "x": 15080,
+      "y": 2795,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ka1b3e16d2355ec"
+    },
+    {
+      "id": "688b631506fcd832",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倍的认识与求一个数是另一个数的几倍|倍的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倍的认识与求一个数是另一个数的几倍.md",
+      "color": "2",
+      "x": 15404,
+      "y": 2417,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kf4e9f5d6a46752"
+    },
+    {
+      "id": "79bee9a00cd8a6cb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘除法解决倍的实际问题（花园）|用乘除法解决倍]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘除法解决倍的实际问题（花园）.md",
+      "color": "2",
+      "x": 15404,
+      "y": 2509,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K36faff881b321b"
+    },
+    {
+      "id": "ca21cf434e8690e0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用6~9的乘法口诀求商|用6~9]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用6~9的乘法口诀求商.md",
+      "color": "2",
+      "x": 15404,
+      "y": 2601,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K8461100a0df7cb"
+    },
+    {
+      "id": "f788189c87034113",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第八单元整理与复习|第八单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第八单元整理与复习.md",
+      "color": "2",
+      "x": 15728,
+      "y": 2384,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K2a39d5ab41f802"
+    },
+    {
+      "id": "9b191b1737efa6df",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-乘除法综合应用（农家小院）|乘除法综合应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘除法综合应用（农家小院）.md",
+      "color": "2",
+      "x": 15728,
+      "y": 2555,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K9c3351e6399dd9"
+    },
+    {
+      "id": "cde824201ce05363",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：数与代数回顾与交流|总复习：数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：数与代数回顾与交流.md",
+      "color": "2",
+      "x": 16084,
+      "y": 2413,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ke51cbeb4cfedad"
+    },
+    {
+      "id": "86304703cfeb9e86",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用不同工具测量物体长度|用不同工具测量物]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用不同工具测量物体长度.md",
+      "color": "2",
+      "x": 14368,
+      "y": 3640,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K61bc0e8c596fda"
+    },
+    {
+      "id": "320b7a92ebbd02f5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-轴对称图形的初步认识|轴对称图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-轴对称图形的初步认识.md",
+      "color": "2",
+      "x": 14368,
+      "y": 3732,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K6af184e6452552"
+    },
+    {
+      "id": "f6cbeadc62b7bd6b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长度单位厘米与用直尺测量长度|长度单位厘米]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长度单位厘米与用直尺测量长度.md",
+      "color": "2",
+      "x": 14708,
+      "y": 3640,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kd85dc097a4c9cf"
+    },
+    {
+      "id": "d75e1da971ca1237",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平移与旋转的初步认识（华容道）|平移]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平移与旋转的初步认识（华容道）.md",
+      "color": "2",
+      "x": 14708,
+      "y": 3732,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K11f3aceb62a062"
+    },
+    {
+      "id": "89964f9f7b81191b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长度单位米与米和厘米的换算|长度单位米]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长度单位米与米和厘米的换算.md",
+      "color": "2",
+      "x": 15008,
+      "y": 3675,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K9cd20b70bea4ff"
+    },
+    {
+      "id": "8b9dd4eb2770e2ad",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第二单元整理与复习|第二单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第二单元整理与复习.md",
+      "color": "2",
+      "x": 15292,
+      "y": 3617,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K6a561b0bd92469"
+    },
+    {
+      "id": "339b7376bf627aae",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-尺子的演变（你知道吗）|尺子的演变（你知道吗）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-尺子的演变（你知道吗）.md",
+      "color": "2",
+      "x": 15292,
+      "y": 3709,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kdd54735645754c"
+    },
+    {
+      "id": "a4fc093aae6c276f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：图形与几何回顾与交流|总复习：图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：图形与几何回顾与交流.md",
+      "color": "2",
+      "x": 15688,
+      "y": 3675,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K9d703f32c14635"
     }
   ],
   "edges": [
@@ -11116,6 +12151,446 @@
       "toSide": "top",
       "color": "2",
       "label": "点子图直观"
+    },
+    {
+      "id": "9c3cc15c932f7a91",
+      "fromNode": "d248598b21354ee4",
+      "fromSide": "top",
+      "toNode": "b381ec2799b431c8",
+      "toSide": "bottom"
+    },
+    {
+      "id": "c3294fc308be435c",
+      "fromNode": "4d2cf4289ef86dad",
+      "fromSide": "bottom",
+      "toNode": "0a3403b56861700b",
+      "toSide": "top"
+    },
+    {
+      "id": "fb27446aef61c8fc",
+      "fromNode": "badddfdc37d17dda",
+      "fromSide": "top",
+      "toNode": "1731581b9823bc11",
+      "toSide": "bottom"
+    },
+    {
+      "id": "9c3c6bcddf813d7e",
+      "fromNode": "f7f5deba0cae2578",
+      "fromSide": "bottom",
+      "toNode": "d2e5eac790e8a46e",
+      "toSide": "top"
+    },
+    {
+      "id": "efe242ed71fdc37f",
+      "fromNode": "ac35e96d64f07d0a",
+      "fromSide": "bottom",
+      "toNode": "a152c17ec3ad2640",
+      "toSide": "top"
+    },
+    {
+      "id": "45c33ac7dd7583df",
+      "fromNode": "a152c17ec3ad2640",
+      "fromSide": "top",
+      "toNode": "c1daaefdd7856a92",
+      "toSide": "bottom"
+    },
+    {
+      "id": "9b359f7104e393bb",
+      "fromNode": "514466d13d601d58",
+      "fromSide": "top",
+      "toNode": "b915ceaa3ad36d36",
+      "toSide": "bottom"
+    },
+    {
+      "id": "944d87766ea9bfd3",
+      "fromNode": "a8e151b153846b2e",
+      "fromSide": "top",
+      "toNode": "441047684c5d2262",
+      "toSide": "bottom"
+    },
+    {
+      "id": "2809988b930dc4f8",
+      "fromNode": "96d90b0c07fd0a91",
+      "fromSide": "top",
+      "toNode": "ad78be7dfd6e5ac9",
+      "toSide": "bottom"
+    },
+    {
+      "id": "2e46e08b9e89deb7",
+      "fromNode": "0298eaa06bd431e8",
+      "fromSide": "bottom",
+      "toNode": "1a2f5becf5c2e1b9",
+      "toSide": "top"
+    },
+    {
+      "id": "0ff7056c32ab786d",
+      "fromNode": "a984fa9313cb24b1",
+      "fromSide": "top",
+      "toNode": "0298eaa06bd431e8",
+      "toSide": "bottom"
+    },
+    {
+      "id": "d8f697f75de13621",
+      "fromNode": "c80e9c97c8f5c273",
+      "fromSide": "top",
+      "toNode": "39a88e256714cdaf",
+      "toSide": "bottom"
+    },
+    {
+      "id": "2dc426b71de35579",
+      "fromNode": "39a88e256714cdaf",
+      "fromSide": "bottom",
+      "toNode": "aa0b7f97312cabd0",
+      "toSide": "top"
+    },
+    {
+      "id": "37c89a0c0ce8df6d",
+      "fromNode": "43c1f1453d080906",
+      "fromSide": "top",
+      "toNode": "9fea9b306192c0b8",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "3121b76e7494155b",
+      "fromNode": "9fea9b306192c0b8",
+      "fromSide": "bottom",
+      "toNode": "6d058cc04022f553",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c3d54d0d0fbccbd0",
+      "fromNode": "3e0a4f5b1ddc6a8c",
+      "fromSide": "top",
+      "toNode": "0711d8ac523574a8",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "7afcf225c390e895",
+      "fromNode": "441047684c5d2262",
+      "fromSide": "bottom",
+      "toNode": "212c32141aa8a6a2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "4e411134fd6f8163",
+      "fromNode": "4fd06d0e2a1cb261",
+      "fromSide": "right",
+      "toNode": "22269377218bd2af",
+      "toSide": "left"
+    },
+    {
+      "id": "625af5ae28ee0bbe",
+      "fromNode": "c2dfa1befd980dff",
+      "fromSide": "right",
+      "toNode": "1f2bc25ac6225e27",
+      "toSide": "left"
+    },
+    {
+      "id": "6e4d30e189a7b934",
+      "fromNode": "c2dfa1befd980dff",
+      "fromSide": "right",
+      "toNode": "dbf4f2fc33a4783f",
+      "toSide": "left"
+    },
+    {
+      "id": "667ed234e70549fb",
+      "fromNode": "63f189b489a15f3f",
+      "fromSide": "right",
+      "toNode": "d932f20343c1c87c",
+      "toSide": "left"
+    },
+    {
+      "id": "9f3964fd32473b7c",
+      "fromNode": "d932f20343c1c87c",
+      "fromSide": "bottom",
+      "toNode": "c2dfa1befd980dff",
+      "toSide": "top"
+    },
+    {
+      "id": "6bbc9c63d771d86f",
+      "fromNode": "04139bab9670069b",
+      "fromSide": "top",
+      "toNode": "63f189b489a15f3f",
+      "toSide": "bottom"
+    },
+    {
+      "id": "6f551f4006f2c14d",
+      "fromNode": "1f2bc25ac6225e27",
+      "fromSide": "top",
+      "toNode": "b1fe2da491b1956f",
+      "toSide": "bottom"
+    },
+    {
+      "id": "d3f635a1ab6496f5",
+      "fromNode": "b1fe2da491b1956f",
+      "fromSide": "right",
+      "toNode": "c86deaca7545a05f",
+      "toSide": "left"
+    },
+    {
+      "id": "b6771e4ee09f9808",
+      "fromNode": "fb15dea7e74a368b",
+      "fromSide": "right",
+      "toNode": "6667e329e2b1b9a7",
+      "toSide": "left"
+    },
+    {
+      "id": "b0d580cd09d39c04",
+      "fromNode": "6667e329e2b1b9a7",
+      "fromSide": "right",
+      "toNode": "980ca6ad60248749",
+      "toSide": "left"
+    },
+    {
+      "id": "e283eccd67d31a03",
+      "fromNode": "6ecdaac2f0ab91d8",
+      "fromSide": "right",
+      "toNode": "eb3b20630fb730bb",
+      "toSide": "left"
+    },
+    {
+      "id": "c2ef9c760d936084",
+      "fromNode": "eb3b20630fb730bb",
+      "fromSide": "right",
+      "toNode": "980ca6ad60248749",
+      "toSide": "left"
+    },
+    {
+      "id": "36e8ae4702a1f551",
+      "fromNode": "00df77d001ed9b62",
+      "fromSide": "top",
+      "toNode": "7359a459eab77411",
+      "toSide": "bottom"
+    },
+    {
+      "id": "5ce833ca71c2f27c",
+      "fromNode": "00df77d001ed9b62",
+      "fromSide": "bottom",
+      "toNode": "4bb8ccb41a3a932b",
+      "toSide": "top"
+    },
+    {
+      "id": "af609d965857396d",
+      "fromNode": "9b191b1737efa6df",
+      "fromSide": "top",
+      "toNode": "f788189c87034113",
+      "toSide": "bottom"
+    },
+    {
+      "id": "7b13617fec3a64e8",
+      "fromNode": "688b631506fcd832",
+      "fromSide": "bottom",
+      "toNode": "79bee9a00cd8a6cb",
+      "toSide": "top"
+    },
+    {
+      "id": "24629ed3a291b449",
+      "fromNode": "fb0e2a663efc9680",
+      "fromSide": "top",
+      "toNode": "00df77d001ed9b62",
+      "toSide": "bottom"
+    },
+    {
+      "id": "83b3e45faff460be",
+      "fromNode": "b8e8ff31aa1f2160",
+      "fromSide": "right",
+      "toNode": "4a8941ad3f902f14",
+      "toSide": "left"
+    },
+    {
+      "id": "978e46ece7f83f8e",
+      "fromNode": "8ebed074e3ee9c5c",
+      "fromSide": "bottom",
+      "toNode": "b8e8ff31aa1f2160",
+      "toSide": "top"
+    },
+    {
+      "id": "2e592aba820038e3",
+      "fromNode": "f3a0ffb3721a464b",
+      "fromSide": "top",
+      "toNode": "8ebed074e3ee9c5c",
+      "toSide": "bottom"
+    },
+    {
+      "id": "ab4b9992cb7a35bb",
+      "fromNode": "d75e1da971ca1237",
+      "fromSide": "right",
+      "toNode": "a4fc093aae6c276f",
+      "toSide": "left"
+    },
+    {
+      "id": "79e0c6cb416d3bb5",
+      "fromNode": "b6d72cc2c109fc73",
+      "fromSide": "right",
+      "toNode": "258b6c8750437e75",
+      "toSide": "left"
+    },
+    {
+      "id": "8dc92fa4500f5a16",
+      "fromNode": "980ca6ad60248749",
+      "fromSide": "right",
+      "toNode": "4fd06d0e2a1cb261",
+      "toSide": "left"
+    },
+    {
+      "id": "fb84679b7772155d",
+      "fromNode": "4bb8ccb41a3a932b",
+      "fromSide": "right",
+      "toNode": "04139bab9670069b",
+      "toSide": "left"
+    },
+    {
+      "id": "dc8bf56d70a11908",
+      "fromNode": "4bb8ccb41a3a932b",
+      "fromSide": "right",
+      "toNode": "1256526eb4bbe3cd",
+      "toSide": "left"
+    },
+    {
+      "id": "682bbe07f717cb90",
+      "fromNode": "c817f6ddac50e377",
+      "fromSide": "right",
+      "toNode": "b6d72cc2c109fc73",
+      "toSide": "left"
+    },
+    {
+      "id": "c344067565bef1a5",
+      "fromNode": "ca21cf434e8690e0",
+      "fromSide": "right",
+      "toNode": "9b191b1737efa6df",
+      "toSide": "left"
+    },
+    {
+      "id": "a97508aa090a9ef6",
+      "fromNode": "86304703cfeb9e86",
+      "fromSide": "right",
+      "toNode": "f6cbeadc62b7bd6b",
+      "toSide": "left"
+    },
+    {
+      "id": "1cdae3a5e7491fb2",
+      "fromNode": "5a5c2211525ddd45",
+      "fromSide": "right",
+      "toNode": "688b631506fcd832",
+      "toSide": "left"
+    },
+    {
+      "id": "53a2ea34fda52e47",
+      "fromNode": "5a5c2211525ddd45",
+      "fromSide": "right",
+      "toNode": "ca21cf434e8690e0",
+      "toSide": "left"
+    },
+    {
+      "id": "d533599d6301d978",
+      "fromNode": "79bee9a00cd8a6cb",
+      "fromSide": "right",
+      "toNode": "9b191b1737efa6df",
+      "toSide": "left"
+    },
+    {
+      "id": "11bd9ad43ceed854",
+      "fromNode": "e1ad9a64f72a0ade",
+      "fromSide": "right",
+      "toNode": "cde824201ce05363",
+      "toSide": "left"
+    },
+    {
+      "id": "af9193a9ab6eb1d6",
+      "fromNode": "1d121ed9a1c95231",
+      "fromSide": "right",
+      "toNode": "3747944518385887",
+      "toSide": "left"
+    },
+    {
+      "id": "524946438ccce1a4",
+      "fromNode": "8b9dd4eb2770e2ad",
+      "fromSide": "right",
+      "toNode": "a4fc093aae6c276f",
+      "toSide": "left"
+    },
+    {
+      "id": "7c77602000b6a411",
+      "fromNode": "c1ed8180ae978b3a",
+      "fromSide": "right",
+      "toNode": "cde824201ce05363",
+      "toSide": "left"
+    },
+    {
+      "id": "9faa00a7ec0b4d94",
+      "fromNode": "f788189c87034113",
+      "fromSide": "right",
+      "toNode": "cde824201ce05363",
+      "toSide": "left"
+    },
+    {
+      "id": "1f24eef2844fa19b",
+      "fromNode": "3747944518385887",
+      "fromSide": "left",
+      "toNode": "c1ed8180ae978b3a",
+      "toSide": "right"
+    },
+    {
+      "id": "b1bbbc85b7096734",
+      "fromNode": "e7b7c3bd02fe6271",
+      "fromSide": "right",
+      "toNode": "258b6c8750437e75",
+      "toSide": "left"
+    },
+    {
+      "id": "f026bc1cd4b6e948",
+      "fromNode": "08d55ea854157d44",
+      "fromSide": "right",
+      "toNode": "c817f6ddac50e377",
+      "toSide": "left"
+    },
+    {
+      "id": "1e8f6fc7e67309bc",
+      "fromNode": "320b7a92ebbd02f5",
+      "fromSide": "right",
+      "toNode": "d75e1da971ca1237",
+      "toSide": "left"
+    },
+    {
+      "id": "845d6bb0b235f604",
+      "fromNode": "f6cbeadc62b7bd6b",
+      "fromSide": "right",
+      "toNode": "89964f9f7b81191b",
+      "toSide": "left"
+    },
+    {
+      "id": "5a6864cf2d50c9f6",
+      "fromNode": "89964f9f7b81191b",
+      "fromSide": "right",
+      "toNode": "339b7376bf627aae",
+      "toSide": "left"
+    },
+    {
+      "id": "f28250b624b72deb",
+      "fromNode": "89964f9f7b81191b",
+      "fromSide": "right",
+      "toNode": "8b9dd4eb2770e2ad",
+      "toSide": "left"
+    },
+    {
+      "id": "3cf603ae6361417d",
+      "fromNode": "4a8941ad3f902f14",
+      "fromSide": "top",
+      "toNode": "5a5c2211525ddd45",
+      "toSide": "bottom"
+    },
+    {
+      "id": "d693b521e1f72f88",
+      "fromNode": "c4b22eebad915d64",
+      "fromSide": "bottom",
+      "toNode": "8605127d31bd0109",
+      "toSide": "top",
+      "color": "2",
+      "label": "单元梳理"
     }
   ],
   "mathmap": {
@@ -11128,9 +12603,11 @@
       "人教A-必修第一册",
       "人教A-必修第二册",
       "人教A-选择性必修第一册",
+      "北师大-小学一年级上册",
+      "北师大-小学二年级上册",
       "北师大-小学四年级上册"
     ],
-    "discipline_count": 4,
-    "kp_count": 518
+    "discipline_count": 5,
+    "kp_count": 595
   }
 }

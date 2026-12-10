@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "b8920dfdb46aaba7",
+      "type": "text",
+      "text": "# 2.2 还剩下多少\n[课时详图：还剩下多少（5以内数的减法）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%98%E5%89%A9%E4%B8%8B%E5%A4%9A%E5%B0%91%EF%BC%885%E4%BB%A5%E5%86%85%E6%95%B0%E7%9A%84%E5%87%8F%E6%B3%95%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "981a0d0f70b24564",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%205%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6bde10d7ac9df263",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学一年级上册/第二单元 5以内数加与减/练一练（还剩下多少）|练一练（还剩下多少）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "c91d3dbb3d8ba6ac",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%BF%98%E5%89%A9%E4%B8%8B%E5%A4%9A%E5%B0%91.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "5d0a107cff8aad90",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-减法的意义与5以内数的减法|知识点-减法的意义与5以内数的减法]]\n![[Mathmap/概念或公式/重点/重点-减法的意义与5以内数的减法|重点-减法的意义与5以内数的减法]]\n![[Mathmap/概念或公式/公式/公式-减法算式|公式-减法算式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-减法的意义与5以内数的减法.md",
+      "x": 350,
+      "y": 168,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_2_2_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b65542b3ce0f896d",
+      "fromNode": "c91d3dbb3d8ba6ac",
+      "fromSide": "right",
+      "toNode": "5d0a107cff8aad90",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.2 还剩下多少",
+    "source_id": "bsd-primary-1a"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "b1690122a18edc1c",
+      "type": "text",
+      "text": "# 猜数游戏（6的加减法）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2487f86da46e746c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F%E4%B8%8E%E8%83%8C%E5%9C%9F%E8%B1%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "23537830af6e1856",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-6的加减法与6的组成|知识点-6的加减法与6的组成]]\n![[Mathmap/概念或公式/重点/重点-6的加减法与6的组成|重点-6的加减法与6的组成]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2e1c35840faa322f",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-猜数游戏|情境引入-猜数游戏]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb72eb228903ed99",
+      "fromNode": "2e1c35840faa322f",
+      "fromSide": "right",
+      "toNode": "23537830af6e1856",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-1a"
+  }
+}

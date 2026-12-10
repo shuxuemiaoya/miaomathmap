@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "id": "a0375cc569eb593a",
+      "type": "text",
+      "text": "# 4.3 乘车、挖红薯与可爱的企鹅\n[课时详图：乘车（连加、连减与加减混合）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E8%BD%A6%EF%BC%88%E8%BF%9E%E5%8A%A0%E3%80%81%E8%BF%9E%E5%87%8F%E4%B8%8E%E5%8A%A0%E5%87%8F%E6%B7%B7%E5%90%88%EF%BC%89.canvas)\n[课时详图：挖红薯（10以内数的加减对比）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8C%96%E7%BA%A2%E8%96%AF%EF%BC%8810%E4%BB%A5%E5%86%85%E6%95%B0%E7%9A%84%E5%8A%A0%E5%87%8F%E5%AF%B9%E6%AF%94%EF%BC%89.canvas)\n[课时详图：可爱的企鹅（解决问题）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E4%BC%81%E9%B9%85%EF%BC%88%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 152
+    },
+    {
+      "id": "b66e75c8df9c027b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%2010%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "67c7a8fb3fe99ac1",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学一年级上册/第四单元 10以内数加与减/练一练（乘车）|练一练（乘车）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "ae3ff7661ddbd01b",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B9%98%E8%BD%A6%E6%83%85%E5%A2%83.md)",
+      "x": -220,
+      "y": 380,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "b48c9a085832020f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连加、连减与加减混合运算|知识点-连加、连减与加减混合运算]]\n![[Mathmap/概念或公式/重点/重点-连加、连减与加减混合运算|重点-连加、连减与加减混合运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连加、连减与加减混合运算.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_3_1"
+    },
+    {
+      "id": "4c1f161388a27291",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用加减法解决“同样多”问题|知识点-用加减法解决“同样多”问题]]\n![[Mathmap/概念或公式/重点/重点-用加减法解决“同样多”问题|重点-用加减法解决“同样多”问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用加减法解决“同样多”问题.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_3_2"
+    },
+    {
+      "id": "c9a86c20b43dc84b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-看图理解问号并列式解决问题|知识点-看图理解问号并列式解决问题]]\n![[Mathmap/概念或公式/重点/重点-看图理解问号并列式解决问题|重点-看图理解问号并列式解决问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-看图理解问号并列式解决问题.md",
+      "x": 350,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_3_3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f9fc59dc0e88f982",
+      "fromNode": "ae3ff7661ddbd01b",
+      "fromSide": "right",
+      "toNode": "b48c9a085832020f",
+      "toSide": "left"
+    },
+    {
+      "id": "eec60ab3c013863c",
+      "fromNode": "ae3ff7661ddbd01b",
+      "fromSide": "right",
+      "toNode": "4c1f161388a27291",
+      "toSide": "left"
+    },
+    {
+      "id": "6bf8f29da9394af9",
+      "fromNode": "ae3ff7661ddbd01b",
+      "fromSide": "right",
+      "toNode": "c9a86c20b43dc84b",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.3 乘车、挖红薯与可爱的企鹅",
+    "source_id": "bsd-primary-1a"
+  }
+}

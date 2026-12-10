@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "e48334b6d7a33e3f",
+      "type": "text",
+      "text": "# 需要几个轮子\n[课时详图：需要几个轮子](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9C%80%E8%A6%81%E5%87%A0%E4%B8%AA%E8%BD%AE%E5%AD%90.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ed21effb9a32c1f8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a8e24eb50dff808a",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学二年级上册/第四单元 乘法口诀（一）/练一练（需要几个轮子）|练一练（需要几个轮子）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "7f78224aebe5a75f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-3%E5%92%8C4%E7%9A%84%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "ec9ac30cb4847db8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-3和4的乘法口诀|知识点-3和4的乘法口诀]]\n![[Mathmap/概念或公式/重点/重点-3和4的乘法口诀|重点-3和4的乘法口诀]]",
+      "mathmap_file": "Mathmap/知识点/知识点-3和4的乘法口诀.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson_4_3_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9ca0357dd00eb2e9",
+      "fromNode": "7f78224aebe5a75f",
+      "fromSide": "right",
+      "toNode": "ec9ac30cb4847db8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:需要几个轮子",
+    "source_id": "bsd-primary-2a"
+  }
+}

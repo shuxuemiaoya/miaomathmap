@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "2bcef237d6f89ecc",
+      "type": "text",
+      "text": "# 图书角",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3bc226ecabbe9803",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BE%E4%B9%A6%E8%A7%92.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bfd21be22273e236",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数加一位数与两位数加两位数的口算进位加法|知识点-两位数加一位数与两位数加两位数的口算进位加法]]\n![[Mathmap/概念或公式/重点/重点-两位数加一位数与两位数加两位数的口算进位加法|重点-两位数加一位数与两位数加两位数的口算进位加法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ac5077bd4e614124",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-两位数加一位数与两位数加两位数的口算进位加法情境引入|情境引入-两位数加一位数与两位数加两位数的口算进位加法情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e21ea9c3e6505998",
+      "fromNode": "ac5077bd4e614124",
+      "fromSide": "right",
+      "toNode": "bfd21be22273e236",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

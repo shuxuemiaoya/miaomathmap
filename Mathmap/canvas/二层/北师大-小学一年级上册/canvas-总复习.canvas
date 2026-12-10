@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "57755a9b1cf66c0a",
+      "type": "text",
+      "text": "# 总复习\n[总复习（数与代数：回顾与交流）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E6%80%BB%E5%A4%8D%E4%B9%A0/%E6%80%BB%E5%A4%8D%E4%B9%A0%EF%BC%88%E6%95%B0%E4%B8%8E%E4%BB%A3%E6%95%B0%EF%BC%9A%E5%9B%9E%E9%A1%BE%E4%B8%8E%E4%BA%A4%E6%B5%81%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[总复习（图形与几何：回顾与交流）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E6%80%BB%E5%A4%8D%E4%B9%A0/%E6%80%BB%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%9B%BE%E5%BD%A2%E4%B8%8E%E5%87%A0%E4%BD%95%EF%BC%9A%E5%9B%9E%E9%A1%BE%E4%B8%8E%E4%BA%A4%E6%B5%81%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[总复习（统计与概率：回顾与交流）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E6%80%BB%E5%A4%8D%E4%B9%A0/%E6%80%BB%E5%A4%8D%E4%B9%A0%EF%BC%88%E7%BB%9F%E8%AE%A1%E4%B8%8E%E6%A6%82%E7%8E%87%EF%BC%9A%E5%9B%9E%E9%A1%BE%E4%B8%8E%E4%BA%A4%E6%B5%81%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[总复习（综合与实践：回顾与交流）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E6%80%BB%E5%A4%8D%E4%B9%A0/%E6%80%BB%E5%A4%8D%E4%B9%A0%EF%BC%88%E7%BB%BC%E5%90%88%E4%B8%8E%E5%AE%9E%E8%B7%B5%EF%BC%9A%E5%9B%9E%E9%A1%BE%E4%B8%8E%E4%BA%A4%E6%B5%81%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 184
+    },
+    {
+      "id": "ab31290c4a747ab4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:总复习",
+    "source_id": "bsd-primary-1a"
+  }
+}
