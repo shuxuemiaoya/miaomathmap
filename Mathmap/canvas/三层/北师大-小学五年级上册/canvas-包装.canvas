@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "33c94e7781872a42",
+      "type": "text",
+      "text": "# 3.3 包装\n[课时详图：包装](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8C%85%E8%A3%85.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a7b1773268dfcd0b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "52b6d58ff77efac9",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级上册/第三单元 小数乘法/包装练一练|包装练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "f536d6567323e47f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%8C%85%E8%A3%85%E7%A4%BC%E5%93%81%E7%9B%92%E8%B4%B9%E7%94%A8%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "e1a557b3a0aae398",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法的竖式计算与小数位数|知识点-小数乘法的竖式计算与小数位数]]\n![[Mathmap/概念或公式/重点/重点-小数乘法的竖式计算与小数位数|重点-小数乘法的竖式计算与小数位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法的竖式计算与小数位数.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_3_vert"
+    }
+  ],
+  "edges": [
+    {
+      "id": "17b9932684295373",
+      "fromNode": "f536d6567323e47f",
+      "fromSide": "right",
+      "toNode": "e1a557b3a0aae398",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:3.3 包装",
+    "source_id": "bsd-primary-5a"
+  }
+}

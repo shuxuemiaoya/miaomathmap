@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "86f2ec4a76837a45",
+      "type": "text",
+      "text": "# 蚕丝",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "13f461d66c7ccd89",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%9A%95%E4%B8%9D.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "5701e08a3b233367",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法竖式要点与积的大小规律|知识点-小数乘法竖式要点与积的大小规律]]\n![[Mathmap/概念或公式/重点/重点-小数乘法竖式要点与积的大小规律|重点-小数乘法竖式要点与积的大小规律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ee14ae86daa8867c",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-秋蚕与春蚕吐丝问题|情境引入-秋蚕与春蚕吐丝问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "1b61080078b089c0",
+      "fromNode": "ee14ae86daa8867c",
+      "fromSide": "right",
+      "toNode": "5701e08a3b233367",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "7a33147d31e166c7",
+			"type": "text",
+			"text": "# 数学好玩\n[课时详图：“象征性”长跑（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E2%80%9C%E8%B1%A1%E5%BE%81%E6%80%A7%E2%80%9D%E9%95%BF%E8%B7%91%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)\n[课时详图：有趣的折叠（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%8A%98%E5%8F%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)\n[课时详图：包装的学问（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8C%85%E8%A3%85%E7%9A%84%E5%AD%A6%E9%97%AE%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 152
+		},
+		{
+			"id": "ac3f96b65b03d98a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "632a3500609429c7",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E7%BB%BC%E5%90%88%E4%B8%8E%E5%AE%9E%E8%B7%B5-%E2%80%9C%E8%B1%A1%E5%BE%81%E6%80%A7%E2%80%9D%E9%95%BF%E8%B7%91%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%E6%B4%BB%E5%8A%A8.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:数学好玩",
+		"source_id": "bsd-primary-5b"
+	}
+}

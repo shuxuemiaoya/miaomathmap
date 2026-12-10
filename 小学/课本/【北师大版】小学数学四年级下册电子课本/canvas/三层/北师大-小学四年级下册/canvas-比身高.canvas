@@ -1,0 +1,59 @@
+{
+	"nodes": [
+		{
+			"id": "b6c64925e0b6ae11",
+			"type": "text",
+			"text": "# 比身高\n[课时详图：比身高](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E8%BA%AB%E9%AB%98.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b6fe7d60635dcb51",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%80%20%E5%B0%8F%E6%95%B0%E7%9A%84%E6%84%8F%E4%B9%89%E5%92%8C%E5%8A%A0%E5%87%8F%E6%B3%95.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2386b6491591b4ce",
+			"type": "text",
+			"text": "[[知识点/知识点-小数进位加法与退位减法|知识点-小数进位加法与退位减法]]\n![[概念或公式/重点/重点-小数进位加法与退位减法|重点-小数进位加法与退位减法]]",
+			"mathmap_file": "知识点/知识点-小数进位加法与退位减法.md",
+			"x": 260,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_6_decimal_add_carry"
+		},
+		{
+			"id": "72850054ee9dd3f6",
+			"type": "text",
+			"text": "[[知识点/知识点-小数加减法易错点辨析与实际应用|知识点-小数加减法易错点辨析与实际应用]]\n![[概念或公式/重点/重点-小数加减法易错点辨析与实际应用|重点-小数加减法易错点辨析与实际应用]]",
+			"mathmap_file": "知识点/知识点-小数加减法易错点辨析与实际应用.md",
+			"x": 840,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_6_decimal_add_sub_practice"
+		}
+	],
+	"edges": [
+		{
+			"id": "0083d433161b1358",
+			"fromNode": "2386b6491591b4ce",
+			"fromSide": "right",
+			"toNode": "72850054ee9dd3f6",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:比身高",
+		"source_id": "bsd-primary-4b"
+	}
+}

@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "1d59bccc98df1063",
+      "type": "text",
+      "text": "# 植树（两位数除以一位数口算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7fbf42362f493eba",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%A4%8D%E6%A0%91.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7a3fe9c705cb778f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数除以一位数的口算|知识点-两位数除以一位数的口算]]\n![[Mathmap/概念或公式/重点/重点-两位数除以一位数的口算|重点-两位数除以一位数的口算]]\n![[Mathmap/概念或公式/公式/公式-两位数除以一位数拆位口算法|公式-两位数除以一位数拆位口算法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "84d32bc6c975ef55",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-植树|情境引入-植树]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8747678c0c9b22c6",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/尝试·思考-试一试（植树）|尝试·思考-试一试（植树）]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "db3f116fe5e17784",
+      "fromNode": "84d32bc6c975ef55",
+      "fromSide": "right",
+      "toNode": "7a3fe9c705cb778f",
+      "toSide": "left"
+    },
+    {
+      "id": "6ddadda4002d5b17",
+      "fromNode": "7a3fe9c705cb778f",
+      "fromSide": "right",
+      "toNode": "8747678c0c9b22c6",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

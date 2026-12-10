@@ -1,0 +1,148 @@
+{
+  "nodes": [
+    {
+      "id": "de97eeb7443b6e9e",
+      "type": "text",
+      "text": "# 第四单元 分数的应用\n[分数的应用（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[分数的应用（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 160
+    },
+    {
+      "id": "43a23b9404ac76b6",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "063286c84e857e4b",
+      "type": "text",
+      "text": "[分数的应用（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 63,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "73e69cc4d609b1ee",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连续求一个数的几分之几是多少|连续求一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连续求一个数的几分之几是多少.md",
+      "x": 0,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_k1"
+    },
+    {
+      "id": "e35be01eed5feb57",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数混合运算顺序|分数混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数混合运算顺序.md",
+      "x": 206,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_k2"
+    },
+    {
+      "id": "2908204c44aa3fd1",
+      "type": "text",
+      "text": "[分数的应用（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 534,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "155ebe1f044b909f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数比另一个数增加或减少几分之几|求一个数比另一个]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数比另一个数增加或减少几分之几.md",
+      "x": 366,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_k1"
+    },
+    {
+      "id": "247d2f48bc15bc03",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求比一个数多（少）几分之几的数|求比一个数多]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求比一个数多（少）几分之几的数.md",
+      "x": 576,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_k2"
+    },
+    {
+      "id": "a5505dd6fe77f47d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数运算律在分数运算中的推广|整数运算律在分数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数运算律在分数运算中的推广.md",
+      "x": 782,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_k3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3e97dd88d780b65b",
+      "fromNode": "063286c84e857e4b",
+      "fromSide": "bottom",
+      "toNode": "73e69cc4d609b1ee",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "9af57a69d7b7b524",
+      "fromNode": "063286c84e857e4b",
+      "fromSide": "bottom",
+      "toNode": "e35be01eed5feb57",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5fbd23082aff4ff5",
+      "fromNode": "2908204c44aa3fd1",
+      "fromSide": "bottom",
+      "toNode": "155ebe1f044b909f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1116079d5f887ca3",
+      "fromNode": "2908204c44aa3fd1",
+      "fromSide": "bottom",
+      "toNode": "247d2f48bc15bc03",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3babd4a7ca73093e",
+      "fromNode": "2908204c44aa3fd1",
+      "fromSide": "bottom",
+      "toNode": "a5505dd6fe77f47d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第四单元 分数的应用",
+    "source_id": "bsd-primary-6a"
+  }
+}

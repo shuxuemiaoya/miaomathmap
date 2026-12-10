@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "ce92631f3bef591a",
+      "type": "text",
+      "text": "# 总复习\n[总复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a8ad1f4ae95ee7dd",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e75c6ab569e516ff",
+      "type": "text",
+      "text": "[总复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 222,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "34af9e624846c498",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习数与代数回顾与交流|总复习数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习数与代数回顾与交流.md",
+      "x": 0,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_rev_1"
+    },
+    {
+      "id": "3d591d1ae3529023",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习图形与几何回顾与交流|总复习图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习图形与几何回顾与交流.md",
+      "x": 170,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_rev_2"
+    },
+    {
+      "id": "1844258c1c13950d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习统计与概率回顾与交流|总复习统计]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习统计与概率回顾与交流.md",
+      "x": 358,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_rev_3"
+    },
+    {
+      "id": "97e7c83ba7aced0c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习综合与实践回顾与交流|总复习综合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习综合与实践回顾与交流.md",
+      "x": 546,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_rev_4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "48a3646f96082844",
+      "fromNode": "e75c6ab569e516ff",
+      "fromSide": "bottom",
+      "toNode": "34af9e624846c498",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "08a1393673e9465a",
+      "fromNode": "e75c6ab569e516ff",
+      "fromSide": "bottom",
+      "toNode": "3d591d1ae3529023",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "c8919fe3ce117e85",
+      "fromNode": "e75c6ab569e516ff",
+      "fromSide": "bottom",
+      "toNode": "1844258c1c13950d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8c6078acf0a8df99",
+      "fromNode": "e75c6ab569e516ff",
+      "fromSide": "bottom",
+      "toNode": "97e7c83ba7aced0c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:总复习",
+    "source_id": "bsd-primary-3b"
+  }
+}

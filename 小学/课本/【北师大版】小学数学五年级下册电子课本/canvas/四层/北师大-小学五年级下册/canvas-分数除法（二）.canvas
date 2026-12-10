@@ -1,0 +1,96 @@
+{
+	"nodes": [
+		{
+			"id": "b2d59c4922f8e767",
+			"type": "text",
+			"text": "# 分数除法（二）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "3c5ad69f8a541610",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%94%20%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "731ecf670370caa8",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级下册/五 分数除法/分数除法（二）练习|分数除法（二）练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "dcfc1b2897a86538",
+			"type": "text",
+			"text": "[[知识点/知识点-一个数除以分数的计算法则|知识点-一个数除以分数的计算法则]]\n![[概念或公式/重点/重点-一个数除以分数的计算法则|重点-一个数除以分数的计算法则]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "b8602757fe3769aa",
+			"type": "text",
+			"text": "[[问题袋/情境引入-分饼中的分数除法问题|情境引入-分饼中的分数除法问题]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a3da7a02238cbbe1",
+			"type": "text",
+			"text": "[[知识点/知识点-商与被除数的大小关系|知识点-商与被除数的大小关系]]\n![[概念或公式/重点/重点-商与被除数的大小关系|重点-商与被除数的大小关系]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "023737c86d6c7a34",
+			"type": "text",
+			"text": "[[问题袋/做一做-分数除法商与被除数大小关系试一试|做一做-分数除法商与被除数大小关系试一试]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "b7806f3a551c5db3",
+			"fromNode": "b8602757fe3769aa",
+			"fromSide": "right",
+			"toNode": "dcfc1b2897a86538",
+			"toSide": "left"
+		},
+		{
+			"id": "45459fb1f5c8c9cb",
+			"fromNode": "023737c86d6c7a34",
+			"fromSide": "right",
+			"toNode": "a3da7a02238cbbe1",
+			"toSide": "left"
+		},
+		{
+			"id": "20ec168f46792a8d",
+			"fromNode": "dcfc1b2897a86538",
+			"fromSide": "bottom",
+			"toNode": "a3da7a02238cbbe1",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-5b"
+	}
+}

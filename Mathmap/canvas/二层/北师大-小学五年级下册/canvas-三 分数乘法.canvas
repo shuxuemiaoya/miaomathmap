@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "f9e2838e2eab8da6",
+      "type": "text",
+      "text": "# 三 分数乘法\n[三 分数乘法](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95.canvas)\n[你知道吗：埃及金字塔](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E4%B8%89%20%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%9A%E5%9F%83%E5%8F%8A%E9%87%91%E5%AD%97%E5%A1%94%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 136
+    },
+    {
+      "id": "fa3bd477b465e916",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d80cd0a5e34419f3",
+      "type": "text",
+      "text": "[三 分数乘法](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+      "x": 233,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6100b5687206ac01",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数乘整数的意义与计算方法|分数乘整数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数乘整数的意义与计算方法.md",
+      "x": 0,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_1_frac_int"
+    },
+    {
+      "id": "4675542fec31a988",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0没有倒数|0没有倒数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0没有倒数.md",
+      "x": 210,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_4_zero"
+    },
+    {
+      "id": "da9779d8f876fd8e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数的几分之几是多少|求一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数的几分之几是多少.md",
+      "x": 398,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_2_part_of_whole"
+    },
+    {
+      "id": "c8afb177030c6432",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数乘整数的先约分技巧|分数乘整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数乘整数的先约分技巧.md",
+      "x": 568,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_1_simplify"
+    }
+  ],
+  "edges": [
+    {
+      "id": "17702de31f045048",
+      "fromNode": "d80cd0a5e34419f3",
+      "fromSide": "bottom",
+      "toNode": "6100b5687206ac01",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3d6b2fa2e49a6727",
+      "fromNode": "d80cd0a5e34419f3",
+      "fromSide": "bottom",
+      "toNode": "4675542fec31a988",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "33628bd96f28666e",
+      "fromNode": "d80cd0a5e34419f3",
+      "fromSide": "bottom",
+      "toNode": "da9779d8f876fd8e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a39c3d90c86e079d",
+      "fromNode": "d80cd0a5e34419f3",
+      "fromSide": "bottom",
+      "toNode": "c8afb177030c6432",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:三 分数乘法",
+    "source_id": "bsd-primary-5b"
+  }
+}

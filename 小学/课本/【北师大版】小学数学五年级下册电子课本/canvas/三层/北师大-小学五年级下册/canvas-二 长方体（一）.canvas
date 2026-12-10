@@ -1,0 +1,129 @@
+{
+	"nodes": [
+		{
+			"id": "5fad281815ebf028",
+			"type": "text",
+			"text": "# 二 长方体（一）\n[课时详图：长方体的认识](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E4%BD%93%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)\n[课时详图：展开与折叠](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B1%95%E5%BC%80%E4%B8%8E%E6%8A%98%E5%8F%A0.canvas)\n[课时详图：长方体的表面积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E4%BD%93%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF.canvas)\n[课时详图：露在外面的面](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9C%B2%E5%9C%A8%E5%A4%96%E9%9D%A2%E7%9A%84%E9%9D%A2.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 178
+		},
+		{
+			"id": "836ee1fffabeb34d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E9%95%BF%E6%96%B9%E4%BD%93%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "9d886ebcc8ee5861",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AE%A4%E8%AF%86%E9%95%BF%E6%96%B9%E4%BD%93%E5%92%8C%E6%AD%A3%E6%96%B9%E4%BD%93%E7%9A%84%E7%89%B9%E5%BE%81%E9%97%AE%E9%A2%98.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "97abaea52c56c180",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体和正方体的顶点、面、棱特征|知识点-长方体和正方体的顶点、面、棱特征]]\n![[概念或公式/重点/重点-长方体和正方体的顶点、面、棱特征|重点-长方体和正方体的顶点、面、棱特征]]",
+			"mathmap_file": "知识点/知识点-长方体和正方体的顶点、面、棱特征.md",
+			"x": 350,
+			"y": 308,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_1_features"
+		},
+		{
+			"id": "c78f55721d7473f6",
+			"type": "text",
+			"text": "[[知识点/知识点-正方体与长方体展开图及相对面判断|知识点-正方体与长方体展开图及相对面判断]]\n![[概念或公式/重点/重点-正方体与长方体展开图及相对面判断|重点-正方体与长方体展开图及相对面判断]]",
+			"mathmap_file": "知识点/知识点-正方体与长方体展开图及相对面判断.md",
+			"x": 930,
+			"y": 145,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_2_nets"
+		},
+		{
+			"id": "5b7f71b563616ed1",
+			"type": "text",
+			"text": "[[知识点/知识点-根据相对面特征拼组长方体|知识点-根据相对面特征拼组长方体]]\n![[概念或公式/重点/重点-根据相对面特征拼组长方体|重点-根据相对面特征拼组长方体]]",
+			"mathmap_file": "知识点/知识点-根据相对面特征拼组长方体.md",
+			"x": 930,
+			"y": 405,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_1_faces_match"
+		},
+		{
+			"id": "a2a34562d8d5317c",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体和正方体表面积的意义与计算|知识点-长方体和正方体表面积的意义与计算]]\n![[概念或公式/重点/重点-长方体和正方体表面积的意义与计算|重点-长方体和正方体表面积的意义与计算]]\n![[概念或公式/公式/公式-长方体和正方体表面积公式|公式-长方体和正方体表面积公式]]",
+			"mathmap_file": "知识点/知识点-长方体和正方体表面积的意义与计算.md",
+			"x": 1510,
+			"y": 178,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK_2_3_surface_area"
+		},
+		{
+			"id": "cc1a21e75da62d07",
+			"type": "text",
+			"text": "[[知识点/知识点-露在外面的面的计数方法与堆放规律|知识点-露在外面的面的计数方法与堆放规律]]\n![[概念或公式/重点/重点-露在外面的面的计数方法与堆放规律|重点-露在外面的面的计数方法与堆放规律]]",
+			"mathmap_file": "知识点/知识点-露在外面的面的计数方法与堆放规律.md",
+			"x": 2090,
+			"y": 210,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_4_exposed"
+		}
+	],
+	"edges": [
+		{
+			"id": "bd298e4a6d6f7e37",
+			"fromNode": "9d886ebcc8ee5861",
+			"fromSide": "right",
+			"toNode": "97abaea52c56c180",
+			"toSide": "left"
+		},
+		{
+			"id": "e2e115a59b5f709e",
+			"fromNode": "97abaea52c56c180",
+			"fromSide": "right",
+			"toNode": "5b7f71b563616ed1",
+			"toSide": "left"
+		},
+		{
+			"id": "6d67367b673efd49",
+			"fromNode": "97abaea52c56c180",
+			"fromSide": "right",
+			"toNode": "c78f55721d7473f6",
+			"toSide": "left"
+		},
+		{
+			"id": "76e862c1603e023d",
+			"fromNode": "c78f55721d7473f6",
+			"fromSide": "right",
+			"toNode": "a2a34562d8d5317c",
+			"toSide": "left"
+		},
+		{
+			"id": "38807aff60dc702d",
+			"fromNode": "a2a34562d8d5317c",
+			"fromSide": "right",
+			"toNode": "cc1a21e75da62d07",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:二 长方体（一）",
+		"source_id": "bsd-primary-5b"
+	}
+}

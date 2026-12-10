@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "20858ecb3bf2e9d1",
+      "type": "text",
+      "text": "# 去军营（连减运算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "bf3c72fd7ff9fcf8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8E%BB%E5%86%9B%E8%90%A5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c347e666eb9f02a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-100以内数的连减运算|知识点-100以内数的连减运算]]\n![[Mathmap/概念或公式/重点/重点-100以内数的连减运算|重点-100以内数的连减运算]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b0ebe7c239ca3580",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-去军营（连减运算）情境引入|情境引入-去军营（连减运算）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "3eac9e650f0b36e1",
+      "fromNode": "b0ebe7c239ca3580",
+      "fromSide": "right",
+      "toNode": "c347e666eb9f02a0",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2b"
+  }
+}

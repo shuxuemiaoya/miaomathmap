@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "be1b62468502bfe3",
+      "type": "text",
+      "text": "# 分松果",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "95c5d0ce67056ec0",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%9D%BE%E6%9E%9C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b74f276fb6448b0d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数除以一位数分物记录与除法竖式|知识点-两位数除以一位数分物记录与除法竖式]]\n![[Mathmap/概念或公式/重点/重点-两位数除以一位数分物记录与除法竖式|重点-两位数除以一位数分物记录与除法竖式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "58dc5669abee9d33",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-87个松果平均分给2只松鼠|情境引入-87个松果平均分给2只松鼠]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a6705219a42b0580",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/探究-849个松果平均分给4只松鼠|探究-849个松果平均分给4只松鼠]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d575684b7a7c2c46",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数除以一位数分物记录与除法竖式|知识点-三位数除以一位数分物记录与除法竖式]]\n![[Mathmap/概念或公式/重点/重点-三位数除以一位数分物记录与除法竖式|重点-三位数除以一位数分物记录与除法竖式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "7de4f60a07754fea",
+      "fromNode": "58dc5669abee9d33",
+      "fromSide": "right",
+      "toNode": "b74f276fb6448b0d",
+      "toSide": "left"
+    },
+    {
+      "id": "ae287d1e53438671",
+      "fromNode": "b74f276fb6448b0d",
+      "fromSide": "right",
+      "toNode": "a6705219a42b0580",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

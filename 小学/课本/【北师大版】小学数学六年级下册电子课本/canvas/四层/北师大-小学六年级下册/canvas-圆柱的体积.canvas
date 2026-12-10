@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "ea131add1fc218c5",
+			"type": "text",
+			"text": "# 圆柱的体积",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "f559ea3df58b706f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "84b785f91fa74fbb",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱的体积公式推导与应用|知识点-圆柱的体积公式推导与应用]]\n![[概念或公式/重点/重点-圆柱的体积公式推导与应用|重点-圆柱的体积公式推导与应用]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "72917f4774dfad51",
+			"type": "text",
+			"text": "[[问题袋/情境引入-如何求圆柱形柱子的体积与杯子的容积|情境引入-如何求圆柱形柱子的体积与杯子的容积]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "58ec47e7392dbe3e",
+			"type": "text",
+			"text": "[[问题袋/尝试·思考-已知底面周长和高求金箍棒体积与质量|尝试·思考-已知底面周长和高求金箍棒体积与质量]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "0f870c0aa77a0df9",
+			"fromNode": "72917f4774dfad51",
+			"fromSide": "right",
+			"toNode": "84b785f91fa74fbb",
+			"toSide": "left"
+		},
+		{
+			"id": "476525882e36eb9a",
+			"fromNode": "84b785f91fa74fbb",
+			"fromSide": "right",
+			"toNode": "58ec47e7392dbe3e",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6b"
+	}
+}

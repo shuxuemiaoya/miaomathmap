@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "a04945bb201acb70",
+      "type": "text",
+      "text": "# 搭配中的学问（有序搭配与连线计数）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "b1442c0263545edc",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E9%85%8D%E4%B8%AD%E7%9A%84%E5%AD%A6%E9%97%AE.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "31a36625482a9fd2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有序搭配与连线计数方法|知识点-有序搭配与连线计数方法]]\n![[Mathmap/概念或公式/重点/重点-有序搭配与连线计数方法|重点-有序搭配与连线计数方法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f77dfbdaad0081a5",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-搭配中的学问|情境引入-搭配中的学问]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "79a671a4234f82d9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/回顾·反思-回顾反思（搭配中的学问）|回顾·反思-回顾反思（搭配中的学问）]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "0de4a2ec3d319577",
+      "fromNode": "f77dfbdaad0081a5",
+      "fromSide": "right",
+      "toNode": "31a36625482a9fd2",
+      "toSide": "left"
+    },
+    {
+      "id": "26fa7fe0a1f551b8",
+      "fromNode": "31a36625482a9fd2",
+      "fromSide": "right",
+      "toNode": "79a671a4234f82d9",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

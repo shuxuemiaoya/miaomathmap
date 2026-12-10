@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "9a9da54899664b51",
+      "type": "text",
+      "text": "# 家庭阅读",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "bbf9accf9f83f3a1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AE%B6%E5%BA%AD%E9%98%85%E8%AF%BB.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "00854de614baf610",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两三位数除以一位数的标准除法竖式|知识点-两三位数除以一位数的标准除法竖式]]\n![[Mathmap/概念或公式/重点/重点-两三位数除以一位数的标准除法竖式|重点-两三位数除以一位数的标准除法竖式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c33c7d605d17ee69",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-家庭阅读平均每天读多少页|情境引入-家庭阅读平均每天读多少页]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a3be75913c2512f1",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-为什么除法竖式要从高位算起|思考-为什么除法竖式要从高位算起]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "812316e89d615eaa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除法竖式从高位算起的算理|知识点-除法竖式从高位算起的算理]]\n![[Mathmap/概念或公式/重点/重点-除法竖式从高位算起的算理|重点-除法竖式从高位算起的算理]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "bdd1e8f1542c7379",
+      "fromNode": "c33c7d605d17ee69",
+      "fromSide": "right",
+      "toNode": "00854de614baf610",
+      "toSide": "left"
+    },
+    {
+      "id": "34405e4e888e3436",
+      "fromNode": "00854de614baf610",
+      "fromSide": "right",
+      "toNode": "a3be75913c2512f1",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

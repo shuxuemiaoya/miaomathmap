@@ -1,0 +1,137 @@
+{
+	"nodes": [
+		{
+			"id": "c4c55a13b1a4527d",
+			"type": "text",
+			"text": "# 第六单元 确定位置\n[象群北迁（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[象群北迁（三）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%B8%89%EF%BC%89.canvas)\n[象群北迁（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "413a8aca75e1c906",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d23798d284161daf",
+			"type": "text",
+			"text": "[象群北迁（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "00eb4617a2f843c7",
+			"type": "text",
+			"text": "[[知识点/知识点-用方向和距离确定物体位置|用方向和距离确定]]",
+			"mathmap_file": "知识点/知识点-用方向和距离确定物体位置.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_1_k1"
+		},
+		{
+			"id": "68d4ea45f16d63fc",
+			"type": "text",
+			"text": "[象群北迁（三）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%B8%89%EF%BC%89.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "bd0b2f71ca6af1d0",
+			"type": "text",
+			"text": "[[知识点/知识点-位置的相对性与路线描述|位置的相对性]]",
+			"mathmap_file": "知识点/知识点-位置的相对性与路线描述.md",
+			"x": 282,
+			"y": 358,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_3_k1"
+		},
+		{
+			"id": "fe4d7dcceae80152",
+			"type": "text",
+			"text": "[象群北迁（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 543,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "9b081186e83b7e24",
+			"type": "text",
+			"text": "[[知识点/知识点-以观测点用方向距离或数对确定位置|以观测点用方向距]]",
+			"mathmap_file": "知识点/知识点-以观测点用方向距离或数对确定位置.md",
+			"x": 480,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_2_k1"
+		},
+		{
+			"id": "976fafd15c843d07",
+			"type": "text",
+			"text": "[[知识点/知识点-确定位置方法的共同点|确定位置方法]]",
+			"mathmap_file": "知识点/知识点-确定位置方法的共同点.md",
+			"x": 690,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_2_k2"
+		}
+	],
+	"edges": [
+		{
+			"id": "29c09f19fd91b602",
+			"fromNode": "d23798d284161daf",
+			"fromSide": "bottom",
+			"toNode": "00eb4617a2f843c7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "36a78f394d50b4ed",
+			"fromNode": "68d4ea45f16d63fc",
+			"fromSide": "bottom",
+			"toNode": "bd0b2f71ca6af1d0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "cce9c787912425a7",
+			"fromNode": "fe4d7dcceae80152",
+			"fromSide": "bottom",
+			"toNode": "9b081186e83b7e24",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "85c501dceca99108",
+			"fromNode": "fe4d7dcceae80152",
+			"fromSide": "bottom",
+			"toNode": "976fafd15c843d07",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第六单元 确定位置",
+		"source_id": "bsd-primary-6a"
+	}
+}

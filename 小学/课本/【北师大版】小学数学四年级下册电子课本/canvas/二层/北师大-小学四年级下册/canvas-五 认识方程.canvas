@@ -1,0 +1,224 @@
+{
+	"nodes": [
+		{
+			"id": "1c4aa4f1f27c4fc2",
+			"type": "text",
+			"text": "# 五 认识方程\n[字母表示数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0.canvas)\n[方程](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%96%B9%E7%A8%8B.canvas)\n[猜数游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F.canvas)\n[等量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AD%89%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)\n[解方程(一)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A7%A3%E6%96%B9%E7%A8%8B%28%E4%B8%80%29.canvas)\n[解方程(二)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A7%A3%E6%96%B9%E7%A8%8B%28%E4%BA%8C%29.canvas)\n[你知道吗：方程的历史](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E4%BA%94%20%E8%AE%A4%E8%AF%86%E6%96%B9%E7%A8%8B/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%9A%E6%96%B9%E7%A8%8B%E7%9A%84%E5%8E%86%E5%8F%B2%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 256
+		},
+		{
+			"id": "0769eaaf00eb1af7",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c77d87ae81ad8173",
+			"type": "text",
+			"text": "[字母表示数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0.canvas)",
+			"x": 63,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "d6acd98232a75698",
+			"type": "text",
+			"text": "[[知识点/知识点-用字母表示数与数量关系|用字母表示数]]",
+			"mathmap_file": "知识点/知识点-用字母表示数与数量关系.md",
+			"x": 0,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_1_letters_for_numbers"
+		},
+		{
+			"id": "4e3ea13d2edf203c",
+			"type": "text",
+			"text": "[[知识点/知识点-用字母表示计算公式与运算律|用字母表示计算公]]",
+			"mathmap_file": "知识点/知识点-用字母表示计算公式与运算律.md",
+			"x": 206,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_1_letters_for_formulas"
+		},
+		{
+			"id": "3e2cde1b83e72410",
+			"type": "text",
+			"text": "[方程](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%96%B9%E7%A8%8B.canvas)",
+			"x": 366,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "f6fae167d7af5596",
+			"type": "text",
+			"text": "[[知识点/知识点-认识方程|认识方程]]",
+			"mathmap_file": "知识点/知识点-认识方程.md",
+			"x": 426,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_3_equation_meaning"
+		},
+		{
+			"id": "9c02fe3c21d2ded1",
+			"type": "text",
+			"text": "[猜数游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F.canvas)",
+			"x": 606,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "ea435cfcab6f3a1c",
+			"type": "text",
+			"text": "[[知识点/知识点-解形如ax±b=c的两步方程|解形如ax±b=]]",
+			"mathmap_file": "知识点/知识点-解形如ax±b=c的两步方程.md",
+			"x": 646,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_6_solve_eq_two_step"
+		},
+		{
+			"id": "d8c2e9061dc2c554",
+			"type": "text",
+			"text": "[等量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AD%89%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 846,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "ec5c9429e6be6f8b",
+			"type": "text",
+			"text": "[[知识点/知识点-认识等量关系|认识等量关系]]",
+			"mathmap_file": "知识点/知识点-认识等量关系.md",
+			"x": 888,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_2_equality_relation"
+		},
+		{
+			"id": "05459564d4999b3d",
+			"type": "text",
+			"text": "[解方程(一)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A7%A3%E6%96%B9%E7%A8%8B%28%E4%B8%80%29.canvas)",
+			"x": 1086,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "846575cbed939599",
+			"type": "text",
+			"text": "[[知识点/知识点-利用等式性质一解加减方程|利用等式性质一解]]",
+			"mathmap_file": "知识点/知识点-利用等式性质一解加减方程.md",
+			"x": 1126,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_4_solve_eq_add_sub"
+		},
+		{
+			"id": "b28d322ac8103837",
+			"type": "text",
+			"text": "[解方程(二)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A7%A3%E6%96%B9%E7%A8%8B%28%E4%BA%8C%29.canvas)",
+			"x": 1326,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "651a467f5a1bda44",
+			"type": "text",
+			"text": "[[知识点/知识点-利用等式性质二解乘除方程|利用等式性质二解]]",
+			"mathmap_file": "知识点/知识点-利用等式性质二解乘除方程.md",
+			"x": 1366,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_5_solve_eq_mul_div"
+		}
+	],
+	"edges": [
+		{
+			"id": "a9eaea91e197be8f",
+			"fromNode": "c77d87ae81ad8173",
+			"fromSide": "bottom",
+			"toNode": "d6acd98232a75698",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "22d86589711b3d60",
+			"fromNode": "c77d87ae81ad8173",
+			"fromSide": "bottom",
+			"toNode": "4e3ea13d2edf203c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "21e71ebc48d935b6",
+			"fromNode": "3e2cde1b83e72410",
+			"fromSide": "bottom",
+			"toNode": "f6fae167d7af5596",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e95c0aefdab1153a",
+			"fromNode": "9c02fe3c21d2ded1",
+			"fromSide": "bottom",
+			"toNode": "ea435cfcab6f3a1c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "bcdff4613251ee41",
+			"fromNode": "d8c2e9061dc2c554",
+			"fromSide": "bottom",
+			"toNode": "ec5c9429e6be6f8b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2c7583d117a66907",
+			"fromNode": "05459564d4999b3d",
+			"fromSide": "bottom",
+			"toNode": "846575cbed939599",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5b7834ebb430d608",
+			"fromNode": "b28d322ac8103837",
+			"fromSide": "bottom",
+			"toNode": "651a467f5a1bda44",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:五 认识方程",
+		"source_id": "bsd-primary-4b"
+	}
+}

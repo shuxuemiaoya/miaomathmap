@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "44996f0043a3d90e",
+			"type": "text",
+			"text": "# 2.4 探索内角和的奥秘\n[课时详图：探索内角和的奥秘](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%86%85%E8%A7%92%E5%92%8C%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "2c1e350d99110163",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E5%86%8D%E8%AE%A4%E8%AF%86.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "78eaf5fab4a2326e",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9B%9B%E8%BE%B9%E5%BD%A2%E5%86%85%E8%A7%92%E5%92%8C%E6%8E%A2%E7%B4%A2.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "f302110ea0884f25",
+			"type": "text",
+			"text": "[[知识点/知识点-四边形内角和等于360°|知识点-四边形内角和等于360°]]\n![[概念或公式/重点/重点-四边形内角和等于360°|重点-四边形内角和等于360°]]\n![[概念或公式/公式/公式-四边形内角和|公式-四边形内角和]]",
+			"mathmap_file": "知识点/知识点-四边形内角和等于360°.md",
+			"x": 350,
+			"y": 168,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK_2_4_quad"
+		}
+	],
+	"edges": [
+		{
+			"id": "203ad0dc84202578",
+			"fromNode": "78eaf5fab4a2326e",
+			"fromSide": "right",
+			"toNode": "f302110ea0884f25",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:2.4 探索内角和的奥秘",
+		"source_id": "bsd-primary-5a"
+	}
+}

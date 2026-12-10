@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "b7a6dc7606855a70",
+      "type": "text",
+      "text": "# 整理与复习\n[整理与复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "fd66fee5f1b8c2ee",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cad0cd2ee7849f3d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/整理与复习/巩固应用（整理与复习）|巩固应用（整理与复习）]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "895ac97b34d0c4fd",
+      "type": "text",
+      "text": "[整理与复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:整理与复习",
+    "source_id": "bsd-primary-6b"
+  }
+}

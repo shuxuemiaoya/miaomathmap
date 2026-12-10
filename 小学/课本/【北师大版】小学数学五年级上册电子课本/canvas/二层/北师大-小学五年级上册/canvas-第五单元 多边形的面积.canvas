@@ -1,0 +1,282 @@
+{
+	"nodes": [
+		{
+			"id": "44fbb8f781e66bc6",
+			"type": "text",
+			"text": "# 第五单元 多边形的面积\n[5.1 比较图形的面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E8%BE%83%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)\n[5.2 认识底和高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E5%BA%95%E5%92%8C%E9%AB%98.canvas)\n[5.3 探索平行四边形面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)\n[5.4 探索三角形面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)\n[5.5 探索梯形面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E6%A2%AF%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)\n[5.6 组合图形的面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%84%E5%90%88%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)\n[5.7 公顷、平方千米](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%85%AC%E9%A1%B7%E3%80%81%E5%B9%B3%E6%96%B9%E5%8D%83%E7%B1%B3.canvas)\n[5.8 成长的脚印](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%90%E9%95%BF%E7%9A%84%E8%84%9A%E5%8D%B0.canvas)\n[你知道吗（以盈补虚）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E4%BB%A5%E7%9B%88%E8%A1%A5%E8%99%9A%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第五单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 320
+		},
+		{
+			"id": "866d6b0629098ae3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "a379676bdf6b99ad",
+			"type": "text",
+			"text": "[5.1 比较图形的面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E8%BE%83%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 0,
+			"y": 170,
+			"width": 246,
+			"height": 64
+		},
+		{
+			"id": "67c73cff5d11255d",
+			"type": "text",
+			"text": "[[知识点/知识点-图形面积比较与出入相补原理|图形面积比较]]",
+			"mathmap_file": "知识点/知识点-图形面积比较与出入相补原理.md",
+			"x": 45,
+			"y": 324,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_1_io"
+		},
+		{
+			"id": "3bd3aaa60e7d176e",
+			"type": "text",
+			"text": "[5.2 认识底和高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E5%BA%95%E5%92%8C%E9%AB%98.canvas)",
+			"x": 246,
+			"y": 318,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "fcd3e2323299a75f",
+			"type": "text",
+			"text": "[[知识点/知识点-平行四边形、梯形与三角形的底和高|平行四边形、梯形]]",
+			"mathmap_file": "知识点/知识点-平行四边形、梯形与三角形的底和高.md",
+			"x": 286,
+			"y": 398,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_2_bh"
+		},
+		{
+			"id": "b86e14cfae2d669e",
+			"type": "text",
+			"text": "[5.3 探索平行四边形面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 486,
+			"y": 170,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "f73bf116950699b8",
+			"type": "text",
+			"text": "[[知识点/知识点-平行四边形的面积公式|平行四边形]]",
+			"mathmap_file": "知识点/知识点-平行四边形的面积公式.md",
+			"x": 557,
+			"y": 324,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_3_area"
+		},
+		{
+			"id": "9ef8c1d235f5b4f4",
+			"type": "text",
+			"text": "[5.4 探索三角形面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 828,
+			"y": 170,
+			"width": 246,
+			"height": 64
+		},
+		{
+			"id": "5bfa825c9d280aab",
+			"type": "text",
+			"text": "[[知识点/知识点-三角形的面积公式|三角形的面积公式]]",
+			"mathmap_file": "知识点/知识点-三角形的面积公式.md",
+			"x": 766,
+			"y": 324,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_4_area"
+		},
+		{
+			"id": "1854f246ae7eba14",
+			"type": "text",
+			"text": "[[知识点/知识点-已知三角形面积和底求高|已知三角形面积和]]",
+			"mathmap_file": "知识点/知识点-已知三角形面积和底求高.md",
+			"x": 976,
+			"y": 324,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_4_inv"
+		},
+		{
+			"id": "d6e5136306fbfa35",
+			"type": "text",
+			"text": "[5.5 探索梯形面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E6%A2%AF%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 1136,
+			"y": 170,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "977290efaf491dd6",
+			"type": "text",
+			"text": "[[知识点/知识点-梯形的面积公式|梯形的面积公式]]",
+			"mathmap_file": "知识点/知识点-梯形的面积公式.md",
+			"x": 1176,
+			"y": 324,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_5_area"
+		},
+		{
+			"id": "8849651aad4cbde7",
+			"type": "text",
+			"text": "[5.6 组合图形的面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%84%E5%90%88%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 1376,
+			"y": 318,
+			"width": 246,
+			"height": 64
+		},
+		{
+			"id": "1a74c97f925fab90",
+			"type": "text",
+			"text": "[[知识点/知识点-组合图形的面积计算|组合图形]]",
+			"mathmap_file": "知识点/知识点-组合图形的面积计算.md",
+			"x": 1439,
+			"y": 398,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_6_area"
+		},
+		{
+			"id": "9ad59aa23b46f6cc",
+			"type": "text",
+			"text": "[5.7 公顷、平方千米](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%85%AC%E9%A1%B7%E3%80%81%E5%B9%B3%E6%96%B9%E5%8D%83%E7%B1%B3.canvas)",
+			"x": 1622,
+			"y": 170,
+			"width": 246,
+			"height": 64
+		},
+		{
+			"id": "991151a850be0910",
+			"type": "text",
+			"text": "[[知识点/知识点-公顷与平方千米及面积单位进率|公顷]]",
+			"mathmap_file": "知识点/知识点-公顷与平方千米及面积单位进率.md",
+			"x": 1690,
+			"y": 324,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_7_unit"
+		},
+		{
+			"id": "46b909abf7fd57c6",
+			"type": "text",
+			"text": "[5.8 成长的脚印](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%90%E9%95%BF%E7%9A%84%E8%84%9A%E5%8D%B0.canvas)",
+			"x": 1868,
+			"y": 318,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "d9ff275ffd1ea214",
+			"type": "text",
+			"text": "[[知识点/知识点-不规则图形面积的估算方法|不规则图形面积]]",
+			"mathmap_file": "知识点/知识点-不规则图形面积的估算方法.md",
+			"x": 1908,
+			"y": 398,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_8_est"
+		}
+	],
+	"edges": [
+		{
+			"id": "9562d8c930dfdf49",
+			"fromNode": "a379676bdf6b99ad",
+			"fromSide": "bottom",
+			"toNode": "67c73cff5d11255d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ed8c86486a5d6fe4",
+			"fromNode": "3bd3aaa60e7d176e",
+			"fromSide": "bottom",
+			"toNode": "fcd3e2323299a75f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "be422d664a51032f",
+			"fromNode": "b86e14cfae2d669e",
+			"fromSide": "bottom",
+			"toNode": "f73bf116950699b8",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "6a74d377617414b8",
+			"fromNode": "9ef8c1d235f5b4f4",
+			"fromSide": "bottom",
+			"toNode": "5bfa825c9d280aab",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "b380ac2659ecc7f4",
+			"fromNode": "9ef8c1d235f5b4f4",
+			"fromSide": "bottom",
+			"toNode": "1854f246ae7eba14",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "6bba947ac39101f9",
+			"fromNode": "d6e5136306fbfa35",
+			"fromSide": "bottom",
+			"toNode": "977290efaf491dd6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "85e9f09eaef2e50f",
+			"fromNode": "8849651aad4cbde7",
+			"fromSide": "bottom",
+			"toNode": "1a74c97f925fab90",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "a2fb9fbcad9482da",
+			"fromNode": "9ad59aa23b46f6cc",
+			"fromSide": "bottom",
+			"toNode": "991151a850be0910",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "4298238f277a0500",
+			"fromNode": "46b909abf7fd57c6",
+			"fromSide": "bottom",
+			"toNode": "d9ff275ffd1ea214",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第五单元 多边形的面积",
+		"source_id": "bsd-primary-5a"
+	}
+}

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "64bfe4f03caa3308",
+      "type": "text",
+      "text": "# 动手做（二）（用平面图形设计图案）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "45d44f7d948ae980",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8A%A8%E6%89%8B%E5%81%9A%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1328c73e939f713e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-七巧板的组成与绘制|知识点-七巧板的组成与绘制]]\n![[Mathmap/概念或公式/重点/重点-七巧板的组成与绘制|重点-七巧板的组成与绘制]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "bbfe5148baf3c0cb",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-动手做（二）（用平面图形设计图案）情境引入|情境引入-动手做（二）（用平面图形设计图案）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "ca7831541b63c811",
+      "fromNode": "bbfe5148baf3c0cb",
+      "fromSide": "right",
+      "toNode": "1328c73e939f713e",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2b"
+  }
+}

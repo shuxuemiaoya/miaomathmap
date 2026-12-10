@@ -1,0 +1,183 @@
+{
+	"nodes": [
+		{
+			"id": "44aac330c2fd851c",
+			"type": "text",
+			"text": "# 四 长方体（二）\n[课时详图：体积与容积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BD%93%E7%A7%AF%E4%B8%8E%E5%AE%B9%E7%A7%AF.canvas)\n[课时详图：体积单位](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BD%93%E7%A7%AF%E5%8D%95%E4%BD%8D.canvas)\n[课时详图：长方体的体积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E4%BD%93%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)\n[课时详图：体积单位的换算](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BD%93%E7%A7%AF%E5%8D%95%E4%BD%8D%E7%9A%84%E6%8D%A2%E7%AE%97.canvas)\n[课时详图：有趣的测量](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%B5%8B%E9%87%8F.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 204
+		},
+		{
+			"id": "ceb3e901bf75e5b9",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E9%95%BF%E6%96%B9%E4%BD%93%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "7fd7ca4e52d4ab22",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%89%A9%E4%BD%93%E5%8D%A0%E7%A9%BA%E9%97%B4%E4%B8%8E%E5%AE%B9%E5%99%A8%E8%A3%85%E4%B8%9C%E8%A5%BF%E7%9A%84%E6%AF%94%E8%BE%83.md)",
+			"x": -220,
+			"y": 380,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "bc35ea8f09bef977",
+			"type": "text",
+			"text": "[[知识点/知识点-体积的意义|知识点-体积的意义]]\n![[概念或公式/重点/重点-体积的意义|重点-体积的意义]]",
+			"mathmap_file": "知识点/知识点-体积的意义.md",
+			"x": 350,
+			"y": 392,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_1_volume"
+		},
+		{
+			"id": "2919e585bd232810",
+			"type": "text",
+			"text": "[[知识点/知识点-体积单位：立方厘米、立方分米、立方米|知识点-体积单位：立方厘米、立方分米、立方米]]\n![[概念或公式/重点/重点-体积单位：立方厘米、立方分米、立方米|重点-体积单位：立方厘米、立方分米、立方米]]",
+			"mathmap_file": "知识点/知识点-体积单位：立方厘米、立方分米、立方米.md",
+			"x": 930,
+			"y": 230,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_2_vol_units"
+		},
+		{
+			"id": "6a365c1fdb15b59c",
+			"type": "text",
+			"text": "[[知识点/知识点-容积的意义|知识点-容积的意义]]\n![[概念或公式/重点/重点-容积的意义|重点-容积的意义]]",
+			"mathmap_file": "知识点/知识点-容积的意义.md",
+			"x": 930,
+			"y": 490,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_1_capacity"
+		},
+		{
+			"id": "6f9b2c92f4685337",
+			"type": "text",
+			"text": "[[知识点/知识点-容积单位：升与毫升|知识点-容积单位：升与毫升]]\n![[概念或公式/重点/重点-容积单位：升与毫升|重点-容积单位：升与毫升]]\n![[概念或公式/公式/公式-升、毫升与立方分米、立方厘米的关系|公式-升、毫升与立方分米、立方厘米的关系]]",
+			"mathmap_file": "知识点/知识点-容积单位：升与毫升.md",
+			"x": 1510,
+			"y": 51,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK_4_2_cap_units"
+		},
+		{
+			"id": "8fa5752edeb6aa07",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体和正方体的体积公式|知识点-长方体和正方体的体积公式]]\n![[概念或公式/重点/重点-长方体和正方体的体积公式|重点-长方体和正方体的体积公式]]",
+			"mathmap_file": "知识点/知识点-长方体和正方体的体积公式.md",
+			"x": 1510,
+			"y": 473,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_3_cuboid_cube_vol"
+		},
+		{
+			"id": "e46f9a876dc50550",
+			"type": "text",
+			"text": "[[知识点/知识点-体积与容积单位的换算及进率|知识点-体积与容积单位的换算及进率]]\n![[概念或公式/重点/重点-体积与容积单位的换算及进率|重点-体积与容积单位的换算及进率]]",
+			"mathmap_file": "知识点/知识点-体积与容积单位的换算及进率.md",
+			"x": 2090,
+			"y": 40,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_4_conversion"
+		},
+		{
+			"id": "cd0ba1e34e56ae61",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体（正方体）体积的统一公式：底面积×高|知识点-长方体（正方体）体积的统一公式：底面积×高]]\n![[概念或公式/重点/重点-长方体（正方体）体积的统一公式：底面积×高|重点-长方体（正方体）体积的统一公式：底面积×高]]",
+			"mathmap_file": "知识点/知识点-长方体（正方体）体积的统一公式：底面积×高.md",
+			"x": 2090,
+			"y": 430,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_3_base_area"
+		},
+		{
+			"id": "1477fe74e71feb4b",
+			"type": "text",
+			"text": "[[知识点/知识点-用排水法测量不规则物体的体积|知识点-用排水法测量不规则物体的体积]]\n![[概念或公式/重点/重点-用排水法测量不规则物体的体积|重点-用排水法测量不规则物体的体积]]",
+			"mathmap_file": "知识点/知识点-用排水法测量不规则物体的体积.md",
+			"x": 2090,
+			"y": 690,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_5_irregular"
+		}
+	],
+	"edges": [
+		{
+			"id": "d09b3e351d73b16c",
+			"fromNode": "7fd7ca4e52d4ab22",
+			"fromSide": "right",
+			"toNode": "bc35ea8f09bef977",
+			"toSide": "left"
+		},
+		{
+			"id": "4feba41be1303e93",
+			"fromNode": "bc35ea8f09bef977",
+			"fromSide": "right",
+			"toNode": "6a365c1fdb15b59c",
+			"toSide": "left"
+		},
+		{
+			"id": "7ab1e821bcfa403d",
+			"fromNode": "bc35ea8f09bef977",
+			"fromSide": "right",
+			"toNode": "2919e585bd232810",
+			"toSide": "left"
+		},
+		{
+			"id": "199854783155b110",
+			"fromNode": "2919e585bd232810",
+			"fromSide": "right",
+			"toNode": "6f9b2c92f4685337",
+			"toSide": "left"
+		},
+		{
+			"id": "9a085e806e5192a1",
+			"fromNode": "2919e585bd232810",
+			"fromSide": "right",
+			"toNode": "8fa5752edeb6aa07",
+			"toSide": "left"
+		},
+		{
+			"id": "63e2302efe7161cb",
+			"fromNode": "8fa5752edeb6aa07",
+			"fromSide": "right",
+			"toNode": "cd0ba1e34e56ae61",
+			"toSide": "left"
+		},
+		{
+			"id": "a7adff88cb545997",
+			"fromNode": "6f9b2c92f4685337",
+			"fromSide": "right",
+			"toNode": "e46f9a876dc50550",
+			"toSide": "left"
+		},
+		{
+			"id": "5bfe6957b2d3acfb",
+			"fromNode": "8fa5752edeb6aa07",
+			"fromSide": "right",
+			"toNode": "1477fe74e71feb4b",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:四 长方体（二）",
+		"source_id": "bsd-primary-5b"
+	}
+}

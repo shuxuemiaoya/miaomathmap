@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "id": "516e70a338e59294",
+      "type": "text",
+      "text": "# 六 确定位置\n[六 确定位置](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%85%AD%20%E7%A1%AE%E5%AE%9A%E4%BD%8D%E7%BD%AE.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "aaa68cc8d961a026",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ae723b46490f4e9d",
+      "type": "text",
+      "text": "[六 确定位置](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%85%AD%20%E7%A1%AE%E5%AE%9A%E4%BD%8D%E7%BD%AE.canvas)",
+      "x": 20,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "320412d4a9f706da",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方向（角度）和距离确定位置|用方向]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方向（角度）和距离确定位置.md",
+      "x": 0,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_1_dir_dist"
+    },
+    {
+      "id": "10d20050fc69cba8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定位置的两种方法与平面路线描述|确定位置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定位置的两种方法与平面路线描述.md",
+      "x": 160,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_2_grid_dir"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3dbeee3aa562a367",
+      "fromNode": "ae723b46490f4e9d",
+      "fromSide": "bottom",
+      "toNode": "320412d4a9f706da",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "df64ea85d53e7e87",
+      "fromNode": "ae723b46490f4e9d",
+      "fromSide": "bottom",
+      "toNode": "10d20050fc69cba8",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:六 确定位置",
+    "source_id": "bsd-primary-5b"
+  }
+}

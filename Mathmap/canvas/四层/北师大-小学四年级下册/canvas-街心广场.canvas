@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "147dbe03aab2cd66",
+      "type": "text",
+      "text": "# 街心广场",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "72d7cd08b7332e16",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e109bd70485b2b5f",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级下册/三 小数乘法/街心广场练习|街心广场练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "17d28a1284815931",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-积的小数位数与乘数小数位数的关系|知识点-积的小数位数与乘数小数位数的关系]]\n![[Mathmap/概念或公式/重点/重点-积的小数位数与乘数小数位数的关系|重点-积的小数位数与乘数小数位数的关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4b"
+  }
+}

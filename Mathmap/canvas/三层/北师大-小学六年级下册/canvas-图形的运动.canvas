@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "d1ebba2ecb9aedeb",
+      "type": "text",
+      "text": "# 3.3 图形的运动\n[课时详图：图形的运动](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "81101d7a4aaa9da7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4e502181301e724d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/三 图形的运动/练一练（图形的运动）|练一练（图形的运动）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "a7649b3d89b3ee85",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%80%9A%E8%BF%87%E5%B9%B3%E7%A7%BB%E5%92%8C%E6%97%8B%E8%BD%AC%E5%B0%86%E4%B8%83%E5%B7%A7%E6%9D%BF%E7%A7%BB%E5%85%A5%E7%9B%B8%E5%BA%94%E4%BD%8D%E7%BD%AE.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "c0c6e345e8995a2a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形的平移与旋转的综合运用及过程记录|知识点-图形的平移与旋转的综合运用及过程记录]]\n![[Mathmap/概念或公式/重点/重点-图形的平移与旋转的综合运用及过程记录|重点-图形的平移与旋转的综合运用及过程记录]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形的平移与旋转的综合运用及过程记录.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_3_motion"
+    }
+  ],
+  "edges": [
+    {
+      "id": "c5d207c518eb3cf3",
+      "fromNode": "a7649b3d89b3ee85",
+      "fromSide": "right",
+      "toNode": "c0c6e345e8995a2a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:3.3 图形的运动",
+    "source_id": "bsd-primary-6b"
+  }
+}

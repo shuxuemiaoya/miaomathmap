@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "1a6678319b56bdfb",
+			"type": "text",
+			"text": "# 4.2 回声测距离\n[课时详图：回声测距离](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%9E%E5%A3%B0%E6%B5%8B%E8%B7%9D%E7%A6%BB.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "22e9e0cd6573bdef",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "71b62df617a1e5ea",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级上册/第四单元 用字母表示（一）/回声测距离练一练|回声测距离练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "2bb0faf134825a7c",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9B%9E%E5%A3%B0%E4%BC%B0%E6%B5%8B%E8%B7%9D%E7%A6%BB%E6%83%85%E5%A2%83.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "9199453ec4839339",
+			"type": "text",
+			"text": "[[知识点/知识点-用含字母的式子表示路程与时间|知识点-用含字母的式子表示路程与时间]]\n![[概念或公式/重点/重点-用含字母的式子表示路程与时间|重点-用含字母的式子表示路程与时间]]",
+			"mathmap_file": "知识点/知识点-用含字母的式子表示路程与时间.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_2_echo"
+		}
+	],
+	"edges": [
+		{
+			"id": "bee8d7d6ca7f2bf7",
+			"fromNode": "2bb0faf134825a7c",
+			"fromSide": "right",
+			"toNode": "9199453ec4839339",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.2 回声测距离",
+		"source_id": "bsd-primary-5a"
+	}
+}

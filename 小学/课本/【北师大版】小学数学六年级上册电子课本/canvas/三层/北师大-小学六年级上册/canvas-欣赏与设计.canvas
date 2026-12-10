@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "8419561196e8a3ed",
+			"type": "text",
+			"text": "# 欣赏与设计\n[课时详图：欣赏与设计](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "cc56d3d789880209",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f400a2da4c89d748",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学六年级上册/第二单元 圆/欣赏与设计 练一练|欣赏与设计 练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "f3ca44e0ea4ccd69",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%AC%A3%E8%B5%8F%E9%A3%8E%E8%BD%A6%E5%9B%BE%E5%A4%AA%E6%9E%81%E5%9B%BE%E7%AD%89%E5%9C%86%E5%9B%BE%E6%A1%88.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "d27d5c9ff65f4026",
+			"type": "text",
+			"text": "[[知识点/知识点-用圆与半圆组合设计图案|知识点-用圆与半圆组合设计图案]]\n![[概念或公式/重点/重点-用圆与半圆组合设计图案|重点-用圆与半圆组合设计图案]]",
+			"mathmap_file": "知识点/知识点-用圆与半圆组合设计图案.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_5_k1"
+		}
+	],
+	"edges": [
+		{
+			"id": "4c3a533bd916e99b",
+			"fromNode": "f3ca44e0ea4ccd69",
+			"fromSide": "right",
+			"toNode": "d27d5c9ff65f4026",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:欣赏与设计",
+		"source_id": "bsd-primary-6a"
+	}
+}

@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "5299498c70cde130",
+			"type": "text",
+			"text": "# 1.2 圆柱的表面积\n[课时详图：圆柱的表面积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "acfd4590222254e5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%80%20%E5%9C%86%E6%9F%B1%E4%B8%8E%E5%9C%86%E9%94%A5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ad7b940bc2fe0b8a",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学六年级下册/一 圆柱与圆锥/练一练（圆柱的表面积）|练一练（圆柱的表面积）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "12e669dce76e208b",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%B6%E4%BD%9C%E5%9C%86%E6%9F%B1%E5%BD%A2%E7%BA%B8%E7%9B%92%E8%87%B3%E5%B0%91%E9%9C%80%E8%A6%81%E5%A4%9A%E5%A4%A7%E9%9D%A2%E7%A7%AF%E7%9A%84%E7%BA%B8%E6%9D%BF.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "3a3c3dceae0df377",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱的侧面积与表面积计算公式|知识点-圆柱的侧面积与表面积计算公式]]\n![[概念或公式/重点/重点-圆柱的侧面积与表面积计算公式|重点-圆柱的侧面积与表面积计算公式]]",
+			"mathmap_file": "知识点/知识点-圆柱的侧面积与表面积计算公式.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_2_surface"
+		},
+		{
+			"id": "57a815f815de83cb",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱表面积的实际应用（无盖水桶与商标纸）|知识点-圆柱表面积的实际应用（无盖水桶与商标纸）]]\n![[概念或公式/重点/重点-圆柱表面积的实际应用（无盖水桶与商标纸）|重点-圆柱表面积的实际应用（无盖水桶与商标纸）]]",
+			"mathmap_file": "知识点/知识点-圆柱表面积的实际应用（无盖水桶与商标纸）.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_2_apply"
+		}
+	],
+	"edges": [
+		{
+			"id": "77af0b454e2352fe",
+			"fromNode": "12e669dce76e208b",
+			"fromSide": "right",
+			"toNode": "3a3c3dceae0df377",
+			"toSide": "left"
+		},
+		{
+			"id": "e94aa830367d5f7b",
+			"fromNode": "12e669dce76e208b",
+			"fromSide": "right",
+			"toNode": "57a815f815de83cb",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.2 圆柱的表面积",
+		"source_id": "bsd-primary-6b"
+	}
+}

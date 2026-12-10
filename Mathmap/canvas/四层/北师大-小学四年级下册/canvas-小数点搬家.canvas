@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "f3088758e4d88ccf",
+      "type": "text",
+      "text": "# 小数点搬家",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1cb0f657c5d051f1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E6%95%B0%E7%82%B9%E6%90%AC%E5%AE%B6.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "87da78157bca67ae",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级下册/三 小数乘法/小数点搬家练习|小数点搬家练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "96c8a034222f7b21",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数点移动引起小数大小变化的规律|知识点-小数点移动引起小数大小变化的规律]]\n![[Mathmap/概念或公式/重点/重点-小数点移动引起小数大小变化的规律|重点-小数点移动引起小数大小变化的规律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "036be4b26ef5105e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用小数点移动规律计算乘除10与100|知识点-利用小数点移动规律计算乘除10与100]]\n![[Mathmap/概念或公式/重点/重点-利用小数点移动规律计算乘除10与100|重点-利用小数点移动规律计算乘除10与100]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "df6aa81d8b847b62",
+      "fromNode": "96c8a034222f7b21",
+      "fromSide": "bottom",
+      "toNode": "036be4b26ef5105e",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4b"
+  }
+}

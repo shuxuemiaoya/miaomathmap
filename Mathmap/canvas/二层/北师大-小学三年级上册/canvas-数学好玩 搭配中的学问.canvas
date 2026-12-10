@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "f08b7b6c8de10532",
+      "type": "text",
+      "text": "# 数学好玩 搭配中的学问\n[搭配中的学问](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E9%85%8D%E4%B8%AD%E7%9A%84%E5%AD%A6%E9%97%AE.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "813741b9f46f6b0d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cdd5d6f677870ef3",
+      "type": "text",
+      "text": "[搭配中的学问](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E9%85%8D%E4%B8%AD%E7%9A%84%E5%AD%A6%E9%97%AE.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "ca0de43a3a91ff97",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有序搭配与连线计数方法|有序搭配]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有序搭配与连线计数方法.md",
+      "x": 60,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5f3a1ad5ae499109",
+      "fromNode": "cdd5d6f677870ef3",
+      "fromSide": "bottom",
+      "toNode": "ca0de43a3a91ff97",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:数学好玩 搭配中的学问",
+    "source_id": "bsd-primary-3a"
+  }
+}

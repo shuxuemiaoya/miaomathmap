@@ -1,0 +1,146 @@
+{
+	"nodes": [
+		{
+			"id": "85ab7ec09a3d9284",
+			"type": "text",
+			"text": "# 三 图形的运动\n[3.1 图形的旋转（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%97%8B%E8%BD%AC%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[3.2 图形的旋转（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%97%8B%E8%BD%AC%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[3.3 图形的运动](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8.canvas)\n[3.4 欣赏与设计](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 184
+		},
+		{
+			"id": "2f29920d111e8c1f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f0bd7979bdb1b881",
+			"type": "text",
+			"text": "[3.1 图形的旋转（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%97%8B%E8%BD%AC%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "ed419b915147f1be",
+			"type": "text",
+			"text": "[[知识点/知识点-旋转三要素（中心点、方向、角度）与线段旋转画法|旋转三要素]]",
+			"mathmap_file": "知识点/知识点-旋转三要素（中心点、方向、角度）与线段旋转画法.md",
+			"x": 63,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_1_rot1"
+		},
+		{
+			"id": "622c8dd46c8c6519",
+			"type": "text",
+			"text": "[3.2 图形的旋转（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%97%8B%E8%BD%AC%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 264,
+			"y": 278,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "5369098a3932e982",
+			"type": "text",
+			"text": "[[知识点/知识点-简单平面图形绕指定点旋转90°的画法|简单平面图形绕指]]",
+			"mathmap_file": "知识点/知识点-简单平面图形绕指定点旋转90°的画法.md",
+			"x": 316,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_2_rot2"
+		},
+		{
+			"id": "760f7668fb4ef268",
+			"type": "text",
+			"text": "[3.3 图形的运动](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8.canvas)",
+			"x": 528,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "709d1664ef51dc6f",
+			"type": "text",
+			"text": "[[知识点/知识点-图形的平移与旋转的综合运用及过程记录|图形的平移]]",
+			"mathmap_file": "知识点/知识点-图形的平移与旋转的综合运用及过程记录.md",
+			"x": 579,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_3_motion"
+		},
+		{
+			"id": "ac3aca7d5317164f",
+			"type": "text",
+			"text": "[3.4 欣赏与设计](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)",
+			"x": 768,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "b0019a97ed296b58",
+			"type": "text",
+			"text": "[[知识点/知识点-运用平移、旋转和轴对称欣赏与设计图案|运用平移、旋转和]]",
+			"mathmap_file": "知识点/知识点-运用平移、旋转和轴对称欣赏与设计图案.md",
+			"x": 808,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_4_design"
+		}
+	],
+	"edges": [
+		{
+			"id": "f0017d81c33ce7cb",
+			"fromNode": "f0bd7979bdb1b881",
+			"fromSide": "bottom",
+			"toNode": "ed419b915147f1be",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8d763d17513cf003",
+			"fromNode": "622c8dd46c8c6519",
+			"fromSide": "bottom",
+			"toNode": "5369098a3932e982",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "17fb8d4d4ed35982",
+			"fromNode": "760f7668fb4ef268",
+			"fromSide": "bottom",
+			"toNode": "709d1664ef51dc6f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "28632f8e895d9489",
+			"fromNode": "ac3aca7d5317164f",
+			"fromSide": "bottom",
+			"toNode": "b0019a97ed296b58",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:三 图形的运动",
+		"source_id": "bsd-primary-6b"
+	}
+}

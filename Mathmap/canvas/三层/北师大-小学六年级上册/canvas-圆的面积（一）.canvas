@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "caa704f96c81f960",
+      "type": "text",
+      "text": "# 圆的面积（一）\n[课时详图：圆的面积（一）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E9%9D%A2%E7%A7%AF%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5c622dc1e268ae46",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7ea7d81ed069eb1b",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级上册/第二单元 圆/圆的面积（一） 练一练|圆的面积（一） 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "f7c4677f2890b057",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A6%82%E4%BD%95%E5%BE%97%E5%88%B0%E5%9C%86%E7%9A%84%E9%9D%A2%E7%A7%AF.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "01b68421961c6be5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的面积公式推导|知识点-圆的面积公式推导]]\n![[Mathmap/概念或公式/重点/重点-圆的面积公式推导|重点-圆的面积公式推导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的面积公式推导.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_7_k1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9847d645fd3651fa",
+      "fromNode": "f7c4677f2890b057",
+      "fromSide": "right",
+      "toNode": "01b68421961c6be5",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:圆的面积（一）",
+    "source_id": "bsd-primary-6a"
+  }
+}

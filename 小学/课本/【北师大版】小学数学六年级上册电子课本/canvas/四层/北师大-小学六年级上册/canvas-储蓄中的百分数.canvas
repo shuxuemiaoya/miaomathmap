@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "6b74bb6124c0aee3",
+			"type": "text",
+			"text": "# 储蓄中的百分数",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "23172e22729d0397",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%82%A8%E8%93%84%E4%B8%AD%E7%9A%84%E7%99%BE%E5%88%86%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c73fbdd4a465482b",
+			"type": "text",
+			"text": "[[知识点/知识点-本金、利息与利率的计算比较|知识点-本金、利息与利率的计算比较]]\n![[概念或公式/重点/重点-本金、利息与利率的计算比较|重点-本金、利息与利率的计算比较]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "f9c338e9304a86bc",
+			"type": "text",
+			"text": "[[问题袋/情境引入-银行存款利率与储蓄方案阅读理解与制订计划|情境引入-银行存款利率与储蓄方案阅读理解与制订计划]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f87a4677340f4e4c",
+			"type": "text",
+			"text": "[[问题袋/回顾·反思-回顾反思储蓄方案选择|回顾·反思-回顾反思储蓄方案选择]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "0e004be91c9b61e4",
+			"fromNode": "f9c338e9304a86bc",
+			"fromSide": "right",
+			"toNode": "c73fbdd4a465482b",
+			"toSide": "left"
+		},
+		{
+			"id": "8f1c1110f9f45cf2",
+			"fromNode": "c73fbdd4a465482b",
+			"fromSide": "right",
+			"toNode": "f87a4677340f4e4c",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6a"
+	}
+}

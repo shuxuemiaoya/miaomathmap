@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "eb22d15b53e35321",
+      "type": "text",
+      "text": "# 买文具（除加、除减混合运算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6d2d81682e09b9d1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2ed46f113553186e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除加、除减混合运算的运算顺序|知识点-除加、除减混合运算的运算顺序]]\n![[Mathmap/概念或公式/重点/重点-除加、除减混合运算的运算顺序|重点-除加、除减混合运算的运算顺序]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "73d345b6a6cfc5c4",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-买文具|情境引入-买文具]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b85242ab10d84b91",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/尝试·思考-试一试（买文具）|尝试·思考-试一试（买文具）]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "73c5b0cfdb787cf7",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-脱式计算抄写不参加运算的部分|小提示-脱式计算抄写不参加运算的部分]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "9f39190c3ee14cc0",
+      "fromNode": "73d345b6a6cfc5c4",
+      "fromSide": "right",
+      "toNode": "2ed46f113553186e",
+      "toSide": "left"
+    },
+    {
+      "id": "7a6fb6c09f7b7232",
+      "fromNode": "2ed46f113553186e",
+      "fromSide": "right",
+      "toNode": "b85242ab10d84b91",
+      "toSide": "left"
+    },
+    {
+      "id": "2a0ac471c631ad97",
+      "fromNode": "2ed46f113553186e",
+      "fromSide": "right",
+      "toNode": "73c5b0cfdb787cf7",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

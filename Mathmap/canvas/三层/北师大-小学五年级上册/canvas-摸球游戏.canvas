@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "6b6099f78b82c224",
+      "type": "text",
+      "text": "# 8.3 摸球游戏\n[课时详图：摸球游戏](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%B8%E7%90%83%E6%B8%B8%E6%88%8F.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f902e87b763690b5",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E5%8F%AF%E8%83%BD%E6%80%A7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "5ef781627ad440ce",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级上册/第八单元 可能性/摸球游戏练一练|摸球游戏练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "2fc32b5339a5bfac",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%91%B8%E7%90%83%E7%8C%9C%E7%9B%92%E5%AD%90%E9%87%8C%E5%93%AA%E7%A7%8D%E7%90%83%E5%A4%9A.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "995a649541f243c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据摸球数据推测数量多少|知识点-根据摸球数据推测数量多少]]\n![[Mathmap/概念或公式/重点/重点-根据摸球数据推测数量多少|重点-根据摸球数据推测数量多少]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据摸球数据推测数量多少.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_8_3_infer"
+    }
+  ],
+  "edges": [
+    {
+      "id": "eed01665e83cef6c",
+      "fromNode": "2fc32b5339a5bfac",
+      "fromSide": "right",
+      "toNode": "995a649541f243c4",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:8.3 摸球游戏",
+    "source_id": "bsd-primary-5a"
+  }
+}

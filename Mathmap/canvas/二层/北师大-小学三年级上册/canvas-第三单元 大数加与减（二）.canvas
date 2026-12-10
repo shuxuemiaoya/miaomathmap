@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "efdf02fcc87f0a69",
+      "type": "text",
+      "text": "# 第三单元 大数加与减（二）\n[小小养殖场](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E5%85%BB%E6%AE%96%E5%9C%BA.canvas)\n[捐书](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8D%90%E4%B9%A6.canvas)\n[节余多少钱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8A%82%E4%BD%99%E5%A4%9A%E5%B0%91%E9%92%B1.canvas)\n[身高的增长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E5%A2%9E%E9%95%BF.canvas)\n[里程表](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%87%8C%E7%A8%8B%E8%A1%A8.canvas)\n[第三单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%A4%A7%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "56c9001d10e8e397",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c6b3f09b41c8c3e9",
+      "type": "text",
+      "text": "[小小养殖场](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E5%85%BB%E6%AE%96%E5%9C%BA.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "3efb0f6982d5b984",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连减运算|三位数连减运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数连减运算.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_1"
+    },
+    {
+      "id": "abf3f515cf7f5c3d",
+      "type": "text",
+      "text": "[捐书](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8D%90%E4%B9%A6.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "f867c8cc6efe31ce",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连加运算与估算|三位数连加运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数连加运算与估算.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_1"
+    },
+    {
+      "id": "b3fb1e8f93061806",
+      "type": "text",
+      "text": "[节余多少钱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8A%82%E4%BD%99%E5%A4%9A%E5%B0%91%E9%92%B1.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "f4e2224a7d541812",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数加减混合运算|三位数加减混合运]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数加减混合运算.md",
+      "x": 520,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_3_1"
+    },
+    {
+      "id": "6a8c19cdfc0ca860",
+      "type": "text",
+      "text": "[身高的增长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E5%A2%9E%E9%95%BF.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "7a4054dec47ab5c9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-起点非零的差值计算与线段图分析|起点非零]]",
+      "mathmap_file": "Mathmap/知识点/知识点-起点非零的差值计算与线段图分析.md",
+      "x": 780,
+      "y": 358,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_4_1"
+    },
+    {
+      "id": "04d12f2419911b9c",
+      "type": "text",
+      "text": "[里程表](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%87%8C%E7%A8%8B%E8%A1%A8.canvas)",
+      "x": 960,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "31beb9ead1f5e864",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用铁路里程表解决路程问题|利用铁路里程表解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用铁路里程表解决路程问题.md",
+      "x": 1000,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_5_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "4983350a77b96231",
+      "fromNode": "c6b3f09b41c8c3e9",
+      "fromSide": "bottom",
+      "toNode": "3efb0f6982d5b984",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a47209325e1eef32",
+      "fromNode": "abf3f515cf7f5c3d",
+      "fromSide": "bottom",
+      "toNode": "f867c8cc6efe31ce",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "595f4e5c193eba25",
+      "fromNode": "b3fb1e8f93061806",
+      "fromSide": "bottom",
+      "toNode": "f4e2224a7d541812",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "07f22591ef06e3a9",
+      "fromNode": "6a8c19cdfc0ca860",
+      "fromSide": "bottom",
+      "toNode": "7a4054dec47ab5c9",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "9072f5d5cdd20e03",
+      "fromNode": "04d12f2419911b9c",
+      "fromSide": "bottom",
+      "toNode": "31beb9ead1f5e864",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第三单元 大数加与减（二）",
+    "source_id": "bsd-primary-3a"
+  }
+}

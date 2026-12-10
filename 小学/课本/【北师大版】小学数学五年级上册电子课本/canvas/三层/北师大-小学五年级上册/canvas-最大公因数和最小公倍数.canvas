@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "d9b4fbf96510fbcf",
+			"type": "text",
+			"text": "# 7.4 最大公因数和最小公倍数\n[课时详图：最大公因数和最小公倍数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B0%E5%92%8C%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4d81cd24497a9afe",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1a8e5f123d60be03",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级上册/第七单元 倍数与因数/最大公因数和最小公倍数练一练|最大公因数和最小公倍数练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "9b0df81d7d86b109",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%AF%86%E7%A0%81%E7%AE%B1%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B0%E4%B8%8E%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "073d7458efa9c0a5",
+			"type": "text",
+			"text": "[[知识点/知识点-最大公因数与最小公倍数|知识点-最大公因数与最小公倍数]]\n![[概念或公式/重点/重点-最大公因数与最小公倍数|重点-最大公因数与最小公倍数]]",
+			"mathmap_file": "知识点/知识点-最大公因数与最小公倍数.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_7_4_gl"
+		}
+	],
+	"edges": [
+		{
+			"id": "b87aa13e96843f1b",
+			"fromNode": "9b0df81d7d86b109",
+			"fromSide": "right",
+			"toNode": "073d7458efa9c0a5",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:7.4 最大公因数和最小公倍数",
+		"source_id": "bsd-primary-5a"
+	}
+}

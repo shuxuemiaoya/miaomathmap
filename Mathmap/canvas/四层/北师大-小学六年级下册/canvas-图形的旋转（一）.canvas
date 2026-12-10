@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "6fa54a2750e3de8d",
+      "type": "text",
+      "text": "# 图形的旋转（一）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e3b8b34943e0ec98",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%97%8B%E8%BD%AC%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "562e365f77632c9e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-旋转三要素（中心点、方向、角度）与线段旋转画法|知识点-旋转三要素（中心点、方向、角度）与线段旋转画法]]\n![[Mathmap/概念或公式/重点/重点-旋转三要素（中心点、方向、角度）与线段旋转画法|重点-旋转三要素（中心点、方向、角度）与线段旋转画法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "a976b75a1cd87ae0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-观察钟面指针与收费站横杆的旋转|情境引入-观察钟面指针与收费站横杆的旋转]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "2d24d41369716e22",
+      "fromNode": "a976b75a1cd87ae0",
+      "fromSide": "right",
+      "toNode": "562e365f77632c9e",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6b"
+  }
+}

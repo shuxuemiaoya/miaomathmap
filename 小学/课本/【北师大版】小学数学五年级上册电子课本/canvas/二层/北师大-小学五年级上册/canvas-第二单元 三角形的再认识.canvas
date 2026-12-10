@@ -1,0 +1,186 @@
+{
+	"nodes": [
+		{
+			"id": "588663e952469197",
+			"type": "text",
+			"text": "# 第二单元 三角形的再认识\n[2.1 探索三角形内角和](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E5%86%85%E8%A7%92%E5%92%8C.canvas)\n[2.2 了解尺规作图](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%86%E8%A7%A3%E5%B0%BA%E8%A7%84%E4%BD%9C%E5%9B%BE.canvas)\n[2.3 探索三角形三边关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E4%B8%89%E8%BE%B9%E5%85%B3%E7%B3%BB.canvas)\n[2.4 探索内角和的奥秘](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%86%85%E8%A7%92%E5%92%8C%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 184
+		},
+		{
+			"id": "4749037a10977ca5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ac09f680fe2f1a93",
+			"type": "text",
+			"text": "[2.1 探索三角形内角和](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E5%86%85%E8%A7%92%E5%92%8C.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "1c7dccb71205f1b2",
+			"type": "text",
+			"text": "[[知识点/知识点-三角形内角和等于180°|三角形内角和等于]]",
+			"mathmap_file": "知识点/知识点-三角形内角和等于180°.md",
+			"x": 52,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_1_sum"
+		},
+		{
+			"id": "a37475138cdddb3b",
+			"type": "text",
+			"text": "[2.2 了解尺规作图](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%86%E8%A7%A3%E5%B0%BA%E8%A7%84%E4%BD%9C%E5%9B%BE.canvas)",
+			"x": 327,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "6e9efcf45112a13a",
+			"type": "text",
+			"text": "[[知识点/知识点-尺规作图规则与圆规画圆|尺规作图规则]]",
+			"mathmap_file": "知识点/知识点-尺规作图规则与圆规画圆.md",
+			"x": 264,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_2_tools"
+		},
+		{
+			"id": "8c98d0772d3389a0",
+			"type": "text",
+			"text": "[[知识点/知识点-用尺规作等长线段的方法|用尺规作等长线段]]",
+			"mathmap_file": "知识点/知识点-用尺规作等长线段的方法.md",
+			"x": 470,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_2_seg"
+		},
+		{
+			"id": "1e66c3327e32da55",
+			"type": "text",
+			"text": "[2.3 探索三角形三边关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E4%B8%89%E8%BE%B9%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 673,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "5175df836ebf3d87",
+			"type": "text",
+			"text": "[[知识点/知识点-用尺规作等边与等腰三角形|用尺规作等边]]",
+			"mathmap_file": "知识点/知识点-用尺规作等边与等腰三角形.md",
+			"x": 630,
+			"y": 358,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_3_iso"
+		},
+		{
+			"id": "26836d50ef71cba0",
+			"type": "text",
+			"text": "[[知识点/知识点-三角形三边关系|三角形三边关系]]",
+			"mathmap_file": "知识点/知识点-三角形三边关系.md",
+			"x": 836,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_3_ineq"
+		},
+		{
+			"id": "4cba753e55a55bb1",
+			"type": "text",
+			"text": "[2.4 探索内角和的奥秘](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%86%85%E8%A7%92%E5%92%8C%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
+			"x": 996,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "62e9e935f3ef59b7",
+			"type": "text",
+			"text": "[[知识点/知识点-四边形内角和等于360°|四边形内角和等于]]",
+			"mathmap_file": "知识点/知识点-四边形内角和等于360°.md",
+			"x": 1048,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_4_quad"
+		}
+	],
+	"edges": [
+		{
+			"id": "6eee38cf291aba7e",
+			"fromNode": "ac09f680fe2f1a93",
+			"fromSide": "bottom",
+			"toNode": "1c7dccb71205f1b2",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "74c3720b96432885",
+			"fromNode": "a37475138cdddb3b",
+			"fromSide": "bottom",
+			"toNode": "6e9efcf45112a13a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7ed80a56708cede5",
+			"fromNode": "a37475138cdddb3b",
+			"fromSide": "bottom",
+			"toNode": "8c98d0772d3389a0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "f1f115b457119d12",
+			"fromNode": "1e66c3327e32da55",
+			"fromSide": "bottom",
+			"toNode": "5175df836ebf3d87",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5d9088414b465f45",
+			"fromNode": "1e66c3327e32da55",
+			"fromSide": "bottom",
+			"toNode": "26836d50ef71cba0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "193ac4564ef38e5e",
+			"fromNode": "4cba753e55a55bb1",
+			"fromSide": "bottom",
+			"toNode": "62e9e935f3ef59b7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第二单元 三角形的再认识",
+		"source_id": "bsd-primary-5a"
+	}
+}

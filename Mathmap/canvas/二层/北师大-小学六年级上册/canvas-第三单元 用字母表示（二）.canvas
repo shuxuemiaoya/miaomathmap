@@ -1,0 +1,195 @@
+{
+  "nodes": [
+    {
+      "id": "acbe7dd093c2b13e",
+      "type": "text",
+      "text": "# 第三单元 用字母表示（二）\n[探索规律（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E8%A7%84%E5%BE%8B%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[探索规律（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E8%A7%84%E5%BE%8B%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[日历中的数量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%A5%E5%8E%86%E4%B8%AD%E7%9A%84%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)\n[用字母表示数量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)\n[花坛的周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8A%B1%E5%9D%9B%E7%9A%84%E5%91%A8%E9%95%BF.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 208
+    },
+    {
+      "id": "c2d0f488d484a5c4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "66ea2ad540e621af",
+      "type": "text",
+      "text": "[探索规律（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E8%A7%84%E5%BE%8B%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 25,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "668fc852f5eb827b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用含字母的式子表示图形规律|用含字母]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用含字母的式子表示图形规律.md",
+      "x": 0,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_2_k1"
+    },
+    {
+      "id": "a9253db6d6ad92a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-代入求值与用等式性质反求项数|代入求值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-代入求值与用等式性质反求项数.md",
+      "x": 170,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_2_k2"
+    },
+    {
+      "id": "812b0eb75c66d473",
+      "type": "text",
+      "text": "[探索规律（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E8%A7%84%E5%BE%8B%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 290,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "af0d05c1aeb52277",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-多角度用含字母的式子表示拼桌规律|多角度用含字母]]",
+      "mathmap_file": "Mathmap/知识点/知识点-多角度用含字母的式子表示拼桌规律.md",
+      "x": 330,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_3_k1"
+    },
+    {
+      "id": "3d0281fcadb1b3fb",
+      "type": "text",
+      "text": "[日历中的数量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%A5%E5%8E%86%E4%B8%AD%E7%9A%84%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 530,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "483ef4f98644d51d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示日历中的数量关系|用字母表示日历中]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示日历中的数量关系.md",
+      "x": 570,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_4_k1"
+    },
+    {
+      "id": "e7824bfe9c3dd866",
+      "type": "text",
+      "text": "[用字母表示数量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 770,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "b2bec98383eed405",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用不同字母表示不同数量的关系|用不同字母表示不]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用不同字母表示不同数量的关系.md",
+      "x": 810,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_1_k1"
+    },
+    {
+      "id": "9a14b3cfc78a51df",
+      "type": "text",
+      "text": "[花坛的周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8A%B1%E5%9D%9B%E7%9A%84%E5%91%A8%E9%95%BF.canvas)",
+      "x": 1010,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "64e1688b82603c96",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母推导正方形扩建周长增加量|用字母推导正方形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母推导正方形扩建周长增加量.md",
+      "x": 1050,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_5_k1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5042a409164b6d03",
+      "fromNode": "66ea2ad540e621af",
+      "fromSide": "bottom",
+      "toNode": "668fc852f5eb827b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5cd2892171a1fdd5",
+      "fromNode": "66ea2ad540e621af",
+      "fromSide": "bottom",
+      "toNode": "a9253db6d6ad92a0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a9f5c299d3db188a",
+      "fromNode": "812b0eb75c66d473",
+      "fromSide": "bottom",
+      "toNode": "af0d05c1aeb52277",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "acf51464732e7716",
+      "fromNode": "3d0281fcadb1b3fb",
+      "fromSide": "bottom",
+      "toNode": "483ef4f98644d51d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3c9e0e1ec6d5cd07",
+      "fromNode": "e7824bfe9c3dd866",
+      "fromSide": "bottom",
+      "toNode": "b2bec98383eed405",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "82fe2a7121327898",
+      "fromNode": "9a14b3cfc78a51df",
+      "fromSide": "bottom",
+      "toNode": "64e1688b82603c96",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第三单元 用字母表示（二）",
+    "source_id": "bsd-primary-6a"
+  }
+}

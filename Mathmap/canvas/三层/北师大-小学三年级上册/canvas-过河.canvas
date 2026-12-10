@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "c5b5eb46858527e4",
+      "type": "text",
+      "text": "# 过河\n[课时详图：过河（带有小括号的混合运算）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%87%E6%B2%B3%EF%BC%88%E5%B8%A6%E6%9C%89%E5%B0%8F%E6%8B%AC%E5%8F%B7%E7%9A%84%E6%B7%B7%E5%90%88%E8%BF%90%E7%AE%97%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3e2a9645b5b821f4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%B7%B7%E5%90%88%E8%BF%90%E7%AE%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "fb035e384eed853b",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学三年级上册/第一单元 混合运算/练一练（过河）|练一练（过河）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "4cb7686ba367dfa9",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%BF%87%E6%B2%B3.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "ffecd91de700df05",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-带有小括号的混合运算顺序|知识点-带有小括号的混合运算顺序]]\n![[Mathmap/概念或公式/重点/重点-带有小括号的混合运算顺序|重点-带有小括号的混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-带有小括号的混合运算顺序.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_3_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "ba978f2188eb1422",
+      "fromNode": "4cb7686ba367dfa9",
+      "fromSide": "right",
+      "toNode": "ffecd91de700df05",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:过河",
+    "source_id": "bsd-primary-3a"
+  }
+}

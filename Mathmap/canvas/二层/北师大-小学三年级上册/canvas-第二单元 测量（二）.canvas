@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "eec7a7bd0df73cbe",
+      "type": "text",
+      "text": "# 第二单元 测量（二）\n[1千米有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-1%E5%8D%83%E7%B1%B3%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)\n[旗杆有多高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%97%E6%9D%86%E6%9C%89%E5%A4%9A%E9%AB%98.canvas)\n[铅笔有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%93%85%E7%AC%94%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)\n[第二单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E6%B5%8B%E9%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89/%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 184
+    },
+    {
+      "id": "ffe6ce2d76723412",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6581d1b419ce7c25",
+      "type": "text",
+      "text": "[1千米有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-1%E5%8D%83%E7%B1%B3%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "e2b6ec1b3a26d64f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-千米的认识与单位换算|千米的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-千米的认识与单位换算.md",
+      "x": 51,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_2_1"
+    },
+    {
+      "id": "05369a1360bf65a1",
+      "type": "text",
+      "text": "[旗杆有多高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%97%E6%9D%86%E6%9C%89%E5%A4%9A%E9%AB%98.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "46b5fb16247f5ae1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法|测量旗杆高度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法.md",
+      "x": 282,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_1"
+    },
+    {
+      "id": "512e75e40b256410",
+      "type": "text",
+      "text": "[铅笔有多长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%93%85%E7%AC%94%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "c4dbe31b9b3bb164",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分米与毫米的认识及长度单位换算|分米]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分米与毫米的认识及长度单位换算.md",
+      "x": 545,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "07a6fc18e0848ebe",
+      "fromNode": "6581d1b419ce7c25",
+      "fromSide": "bottom",
+      "toNode": "e2b6ec1b3a26d64f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "c680d81b2ebb787e",
+      "fromNode": "05369a1360bf65a1",
+      "fromSide": "bottom",
+      "toNode": "46b5fb16247f5ae1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "70db5e5ac80192ba",
+      "fromNode": "512e75e40b256410",
+      "fromSide": "bottom",
+      "toNode": "c4dbe31b9b3bb164",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第二单元 测量（二）",
+    "source_id": "bsd-primary-3a"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "80a88c85e0bb11cc",
+      "type": "text",
+      "text": "# 小小养殖场（三位数连减运算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c4938c3c64a10a77",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E5%85%BB%E6%AE%96%E5%9C%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "402d087b1039dc4c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连减运算|知识点-三位数连减运算]]\n![[Mathmap/概念或公式/重点/重点-三位数连减运算|重点-三位数连减运算]]\n![[Mathmap/概念或公式/公式/公式-连减运算的性质|公式-连减运算的性质]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "a6c01116fc6ce67c",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-小小养殖场|情境引入-小小养殖场]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "c424a31ce10de681",
+      "fromNode": "a6c01116fc6ce67c",
+      "fromSide": "right",
+      "toNode": "402d087b1039dc4c",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

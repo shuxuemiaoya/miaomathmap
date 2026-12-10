@@ -1,0 +1,79 @@
+{
+	"nodes": [
+		{
+			"id": "71c395ffdf899074",
+			"type": "text",
+			"text": "# 七 用方程解决问题\n[七 用方程解决问题](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%83%20%E7%94%A8%E6%96%B9%E7%A8%8B%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "eba1d485c80af43b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "000975d468f432b3",
+			"type": "text",
+			"text": "[七 用方程解决问题](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%83%20%E7%94%A8%E6%96%B9%E7%A8%8B%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.canvas)",
+			"x": 65,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "ca3f0ffdedaa378f",
+			"type": "text",
+			"text": "[[知识点/知识点-形如 ax±bx=c 的方程及和倍、差倍问题|形如 ax±bx]]",
+			"mathmap_file": "知识点/知识点-形如 ax±bx=c 的方程及和倍、差倍问题.md",
+			"x": 0,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_1_ax_bx"
+		},
+		{
+			"id": "b6237e69ff826c41",
+			"type": "text",
+			"text": "[[知识点/知识点-用方程解决相遇问题|用方程解决相遇问]]",
+			"mathmap_file": "知识点/知识点-用方程解决相遇问题.md",
+			"x": 210,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_2_meeting"
+		}
+	],
+	"edges": [
+		{
+			"id": "e37eaf0009fd36a1",
+			"fromNode": "000975d468f432b3",
+			"fromSide": "bottom",
+			"toNode": "ca3f0ffdedaa378f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "35d57ff866c66e7c",
+			"fromNode": "000975d468f432b3",
+			"fromSide": "bottom",
+			"toNode": "b6237e69ff826c41",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:七 用方程解决问题",
+		"source_id": "bsd-primary-5b"
+	}
+}

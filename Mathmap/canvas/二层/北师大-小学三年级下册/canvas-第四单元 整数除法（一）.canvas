@@ -1,0 +1,322 @@
+{
+  "nodes": [
+    {
+      "id": "9fdb5f424f5e7eb3",
+      "type": "text",
+      "text": "# 第四单元 整数除法（一）\n[4.1 分松果](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%9D%BE%E6%9E%9C.canvas)\n[4.2 家庭阅读](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AE%B6%E5%BA%AD%E9%98%85%E8%AF%BB.canvas)\n[4.3 猴子的烦恼](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%8C%B4%E5%AD%90%E7%9A%84%E7%83%A6%E6%81%BC.canvas)\n[4.4 集邮](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9B%86%E9%82%AE.canvas)\n[4.5 算得对吗](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)\n[4.6 买新书](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B9%B0%E6%96%B0%E4%B9%A6.canvas)\n[4.7 讲故事](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%AE%B2%E6%95%85%E4%BA%8B.canvas)\n[整理与复习·我的收获与我的问题](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%C2%B7%E6%88%91%E7%9A%84%E6%94%B6%E8%8E%B7%E4%B8%8E%E6%88%91%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 280
+    },
+    {
+      "id": "582f23d3f1e1083a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1b623a3c0be1488e",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学三年级下册/第四单元 整数除法（一）/整理与复习·巩固与应用|整理与复习·巩固与应用]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "f593ab8ec777e439",
+      "type": "text",
+      "text": "[4.1 分松果](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%9D%BE%E6%9E%9C.canvas)",
+      "x": 65,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "4b591245e3ed94bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数除以一位数分物记录与除法竖式|两位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数除以一位数分物记录与除法竖式.md",
+      "x": 0,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_1"
+    },
+    {
+      "id": "306322fa38b1a90f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数除以一位数分物记录与除法竖式|三位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数除以一位数分物记录与除法竖式.md",
+      "x": 210,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_2"
+    },
+    {
+      "id": "2a92510dc5cbec8e",
+      "type": "text",
+      "text": "[4.2 家庭阅读](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AE%B6%E5%BA%AD%E9%98%85%E8%AF%BB.canvas)",
+      "x": 435,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5d67d7578b329ad3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两三位数除以一位数的标准除法竖式|两三位数除以一位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两三位数除以一位数的标准除法竖式.md",
+      "x": 370,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_1"
+    },
+    {
+      "id": "18cb756ce4d83a4e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除法竖式从高位算起的算理|除法竖式从高位算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-除法竖式从高位算起的算理.md",
+      "x": 580,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_2"
+    },
+    {
+      "id": "516568bec29a714c",
+      "type": "text",
+      "text": "[4.3 猴子的烦恼](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%8C%B4%E5%AD%90%E7%9A%84%E7%83%A6%E6%81%BC.canvas)",
+      "x": 805,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "ef5ab349b87ec23b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0除以任何不是0的数都得0|0除以任何不是0]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0除以任何不是0的数都得0.md",
+      "x": 740,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_3_1"
+    },
+    {
+      "id": "f280a5c732fe80e3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-被除数中间有0或不够商1时商0的除法|被除数中间有0或]]",
+      "mathmap_file": "Mathmap/知识点/知识点-被除数中间有0或不够商1时商0的除法.md",
+      "x": 950,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_3_2"
+    },
+    {
+      "id": "5fd6e2bb481dcc74",
+      "type": "text",
+      "text": "[4.4 集邮](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9B%86%E9%82%AE.canvas)",
+      "x": 1110,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "3126db1ee8f383fd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数除以一位数首位不够商1的除法|三位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数除以一位数首位不够商1的除法.md",
+      "x": 1150,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_4_1"
+    },
+    {
+      "id": "384474968b2990b6",
+      "type": "text",
+      "text": "[4.5 算得对吗](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)",
+      "x": 1415,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "0efc9a447f90d943",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法验算没有余数的除法|用乘法验算没有余]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法验算没有余数的除法.md",
+      "x": 1350,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_5_1"
+    },
+    {
+      "id": "97edad1c5d93ea04",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法和加法验算有余数的除法|用乘法和加法验算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法和加法验算有余数的除法.md",
+      "x": 1560,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_5_2"
+    },
+    {
+      "id": "f25edc0bac04426d",
+      "type": "text",
+      "text": "[4.6 买新书](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B9%B0%E6%96%B0%E4%B9%A6.canvas)",
+      "x": 1720,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "9e5a386725c427e7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用连除和乘除混合运算解决实际问题|用连除和乘除混合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用连除和乘除混合运算解决实际问题.md",
+      "x": 1760,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_6_1"
+    },
+    {
+      "id": "08c4326acb5e04ca",
+      "type": "text",
+      "text": "[4.7 讲故事](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%AE%B2%E6%95%85%E4%BA%8B.canvas)",
+      "x": 1960,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "f594edc5f66b68f0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用列表画图与乘除混合运算解决归一归总问题|用列表画图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用列表画图与乘除混合运算解决归一归总问题.md",
+      "x": 2011,
+      "y": 358,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_7_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "8dc9b37f2436c9c2",
+      "fromNode": "f593ab8ec777e439",
+      "fromSide": "bottom",
+      "toNode": "4b591245e3ed94bf",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8948f714cb163738",
+      "fromNode": "f593ab8ec777e439",
+      "fromSide": "bottom",
+      "toNode": "306322fa38b1a90f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "69a3e8d6d1c39e4b",
+      "fromNode": "2a92510dc5cbec8e",
+      "fromSide": "bottom",
+      "toNode": "5d67d7578b329ad3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "bb4877d58a99632c",
+      "fromNode": "2a92510dc5cbec8e",
+      "fromSide": "bottom",
+      "toNode": "18cb756ce4d83a4e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "edf1f23eb20250ad",
+      "fromNode": "516568bec29a714c",
+      "fromSide": "bottom",
+      "toNode": "ef5ab349b87ec23b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "6375cc9651ffa081",
+      "fromNode": "516568bec29a714c",
+      "fromSide": "bottom",
+      "toNode": "f280a5c732fe80e3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "38e1e69b9982654c",
+      "fromNode": "5fd6e2bb481dcc74",
+      "fromSide": "bottom",
+      "toNode": "3126db1ee8f383fd",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "084495c498430c22",
+      "fromNode": "384474968b2990b6",
+      "fromSide": "bottom",
+      "toNode": "0efc9a447f90d943",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4e9c4e57215a7d57",
+      "fromNode": "384474968b2990b6",
+      "fromSide": "bottom",
+      "toNode": "97edad1c5d93ea04",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "392eb4d4b2a89e01",
+      "fromNode": "f25edc0bac04426d",
+      "fromSide": "bottom",
+      "toNode": "9e5a386725c427e7",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2f0c163b9a9cd1ad",
+      "fromNode": "08c4326acb5e04ca",
+      "fromSide": "bottom",
+      "toNode": "f594edc5f66b68f0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第四单元 整数除法（一）",
+    "source_id": "bsd-primary-3b"
+  }
+}

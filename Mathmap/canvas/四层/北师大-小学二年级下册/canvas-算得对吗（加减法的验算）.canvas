@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "0568877590c3b273",
+      "type": "text",
+      "text": "# 算得对吗（加减法的验算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3568830a30142e93",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "69193e125e9d153d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-加减法的验算|知识点-加减法的验算]]\n![[Mathmap/概念或公式/重点/重点-加减法的验算|重点-加减法的验算]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "15b92f3880305647",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-算得对吗（加减法的验算）情境引入|情境引入-算得对吗（加减法的验算）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8e79ba71618ea7d8",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-算得对吗（加减法的验算）试一试|思考-算得对吗（加减法的验算）试一试]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5da603cf988fa950",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-加减法验算减少计算错误|小提示-加减法验算减少计算错误]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "3626f1afde56a04b",
+      "fromNode": "15b92f3880305647",
+      "fromSide": "right",
+      "toNode": "69193e125e9d153d",
+      "toSide": "left"
+    },
+    {
+      "id": "1433b14604b13642",
+      "fromNode": "69193e125e9d153d",
+      "fromSide": "right",
+      "toNode": "8e79ba71618ea7d8",
+      "toSide": "left"
+    },
+    {
+      "id": "963d2e84f6c2e9b6",
+      "fromNode": "69193e125e9d153d",
+      "fromSide": "right",
+      "toNode": "5da603cf988fa950",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2b"
+  }
+}

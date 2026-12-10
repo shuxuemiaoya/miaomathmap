@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "17f74f46261c4856",
+      "type": "text",
+      "text": "# 数学好玩\n[课时详图：密铺（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AF%86%E9%93%BA%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)\n[课时详图：奥运中的数学（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%A5%A5%E8%BF%90%E4%B8%AD%E7%9A%84%E6%95%B0%E5%AD%A6%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)\n[课时详图：优化（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BC%98%E5%8C%96%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 152
+    },
+    {
+      "id": "aa4e58cf1b8af1c3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "05e62d85c457a0a1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-密铺|知识点-密铺]]\n![[Mathmap/概念或公式/重点/重点-密铺|重点-密铺]]",
+      "mathmap_file": "Mathmap/知识点/知识点-密铺.md",
+      "x": 260,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ext_fun_1"
+    },
+    {
+      "id": "107339a831fd40db",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-奥运中的数学|知识点-奥运中的数学]]\n![[Mathmap/概念或公式/重点/重点-奥运中的数学|重点-奥运中的数学]]",
+      "mathmap_file": "Mathmap/知识点/知识点-奥运中的数学.md",
+      "x": 260,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ext_fun_2"
+    },
+    {
+      "id": "c8d6609cd9eff870",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-优化|知识点-优化]]\n![[Mathmap/概念或公式/重点/重点-优化|重点-优化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-优化.md",
+      "x": 260,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ext_fun_3"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:数学好玩",
+    "source_id": "bsd-primary-4b"
+  }
+}

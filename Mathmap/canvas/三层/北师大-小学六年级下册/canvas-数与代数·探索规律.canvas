@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "a39d7a8d18625281",
+      "type": "text",
+      "text": "# 数与代数·探索规律\n[课时详图：探索规律](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E8%A7%84%E5%BE%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "088b8343d8718d61",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "41a946cf97892f25",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（探索规律）|巩固与应用（探索规律）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "57278f78652fc492",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：探索规律|知识点-总复习：探索规律]]\n![[Mathmap/概念或公式/重点/重点-总复习：探索规律|重点-总复习：探索规律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：探索规律.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_6_1"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:数与代数·探索规律",
+    "source_id": "bsd-primary-6b"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "f408bc14ce316398",
+      "type": "text",
+      "text": "# 2.2 了解尺规作图\n[课时详图：了解尺规作图](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%86%E8%A7%A3%E5%B0%BA%E8%A7%84%E4%BD%9C%E5%9B%BE.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6576697b457adf9e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E5%86%8D%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "89e5569ecfb21a59",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级上册/第二单元 三角形的再认识/了解尺规作图练一练|了解尺规作图练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d6c4e4224e988014",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%80%9D%E8%80%83-%E8%AF%95%E4%B8%80%E8%AF%95-%E7%94%A8%E5%B0%BA%E8%A7%84%E4%BD%9C%E7%AD%89%E9%95%BF%E7%BA%BF%E6%AE%B5.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "3196edd4b7832eeb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-尺规作图规则与圆规画圆|知识点-尺规作图规则与圆规画圆]]\n![[Mathmap/概念或公式/重点/重点-尺规作图规则与圆规画圆|重点-尺规作图规则与圆规画圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-尺规作图规则与圆规画圆.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_2_tools"
+    },
+    {
+      "id": "2e7779bd4f06fd96",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用尺规作等长线段的方法|知识点-用尺规作等长线段的方法]]\n![[Mathmap/概念或公式/重点/重点-用尺规作等长线段的方法|重点-用尺规作等长线段的方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用尺规作等长线段的方法.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_2_seg"
+    }
+  ],
+  "edges": [
+    {
+      "id": "843bc21f582caac6",
+      "fromNode": "d6c4e4224e988014",
+      "fromSide": "right",
+      "toNode": "3196edd4b7832eeb",
+      "toSide": "left"
+    },
+    {
+      "id": "3b410ca82b83b482",
+      "fromNode": "d6c4e4224e988014",
+      "fromSide": "right",
+      "toNode": "2e7779bd4f06fd96",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.2 了解尺规作图",
+    "source_id": "bsd-primary-5a"
+  }
+}

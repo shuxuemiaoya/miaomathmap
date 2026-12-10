@@ -5393,30 +5393,6 @@
       "height": 162
     },
     {
-      "id": "bb85b63611a6b1d3",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-从几何向量推广到多维向量|从几何向量推广到多维向量]]",
-      "mathmap_file": "Mathmap/知识点/知识点-从几何向量推广到多维向量.md",
-      "color": "5",
-      "x": 8464,
-      "y": 236,
-      "width": 248,
-      "height": 54,
-      "mathmap_atom_id": "Kee360bfbd0d5b0"
-    },
-    {
-      "id": "0aa6a4f1899438fc",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-多维向量运算与欧氏距离|多维向量运算与欧氏距离]]",
-      "mathmap_file": "Mathmap/知识点/知识点-多维向量运算与欧氏距离.md",
-      "color": "5",
-      "x": 8464,
-      "y": 502,
-      "width": 248,
-      "height": 54,
-      "mathmap_atom_id": "Kb9f4dcb7bd5d89"
-    },
-    {
       "id": "b6ba0e1af111f189",
       "type": "text",
       "text": "[[Mathmap/知识点/知识点-三角形外接圆的圆心|三角形外接圆的圆心]]",
@@ -6711,18 +6687,6 @@
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kacdaa67af35eab"
-    },
-    {
-      "id": "ac9f25367a3058c2",
-      "type": "text",
-      "text": "[[Mathmap/知识点/知识点-多维向量在数据分析中的应用|多维向量在数据分析中的应用]]",
-      "mathmap_file": "Mathmap/知识点/知识点-多维向量在数据分析中的应用.md",
-      "color": "2",
-      "x": 8464,
-      "y": 17234,
-      "width": 248,
-      "height": 54,
-      "mathmap_atom_id": "K3b4a336b7b9536"
     },
     {
       "id": "d8b73af673bde270",
@@ -8575,6 +8539,4230 @@
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K9d703f32c14635"
+    },
+    {
+      "id": "3d6f8c72b677b78f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-100以内数的连减运算|100以内数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-100以内数的连减运算.md",
+      "color": "2",
+      "x": 16948,
+      "y": 0,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kd331e2d2809f6f"
+    },
+    {
+      "id": "59b710d0da867869",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-100以内数的加减混合运算|100以内数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-100以内数的加减混合运算.md",
+      "color": "2",
+      "x": 16948,
+      "y": 92,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K6e6820ae8904f1"
+    },
+    {
+      "id": "2a11471cce1df1f7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-100以内数的连加运算|100以内数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-100以内数的连加运算.md",
+      "color": "2",
+      "x": 16948,
+      "y": 184,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kccbc33866813b2"
+    },
+    {
+      "id": "e528efab4a11e203",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按不同标准分类|按不同标准分类]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按不同标准分类.md",
+      "color": "2",
+      "x": 16948,
+      "y": 276,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K9b48fad86e231b"
+    },
+    {
+      "id": "799ebd40ae29ca6d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连续分类与分类结果记录|连续分类]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连续分类与分类结果记录.md",
+      "color": "2",
+      "x": 16948,
+      "y": 368,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K2516e986f2b065"
+    },
+    {
+      "id": "8a1b0eba641fd372",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按单一标准分类|按单一标准分类]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按单一标准分类.md",
+      "color": "2",
+      "x": 16948,
+      "y": 460,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K41dfaae530d012"
+    },
+    {
+      "id": "08a8718246d872ba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有余数除法的试商|有余数除法的试商]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有余数除法的试商.md",
+      "color": "2",
+      "x": 16948,
+      "y": 552,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K0eabc884659417"
+    },
+    {
+      "id": "bb6562b778994693",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识有余数的除法|认识有余数的除法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识有余数的除法.md",
+      "color": "2",
+      "x": 16948,
+      "y": 644,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K136f49bbb52710"
+    },
+    {
+      "id": "82477eb6fbeac908",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-余数与除数的关系|余数与除数的关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-余数与除数的关系.md",
+      "color": "2",
+      "x": 16948,
+      "y": 736,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K898762d69ad638"
+    },
+    {
+      "id": "6732d738cf3046bc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）|用有余数除法解决]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）.md",
+      "color": "2",
+      "x": 16948,
+      "y": 828,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kf0d10bfeb8ed8d"
+    },
+    {
+      "id": "087cf4d9e13b9433",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用长方形纸条卷圆柱|用长方形纸条卷圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用长方形纸条卷圆柱.md",
+      "color": "2",
+      "x": 16948,
+      "y": 920,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K20473162de24f8"
+    },
+    {
+      "id": "0caac91a34f54b18",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-立体图形的折叠与展开|立体图形的折叠]]",
+      "mathmap_file": "Mathmap/知识点/知识点-立体图形的折叠与展开.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1012,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K42ec050d6d3551"
+    },
+    {
+      "id": "88b1874d80b047c1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体盒子的展开与翻新|长方体盒子的展开]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体盒子的展开与翻新.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd0c83e5345a0ba"
+    },
+    {
+      "id": "2d16babae289d847",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平行四边形的不稳定性与长方形的变换|平行四边形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平行四边形的不稳定性与长方形的变换.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1196,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kf70226c0a2ba90"
+    },
+    {
+      "id": "0101e3b763db1564",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-七巧板的组成与绘制|七巧板的组成]]",
+      "mathmap_file": "Mathmap/知识点/知识点-七巧板的组成与绘制.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1288,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K5ead6a70674a2f"
+    },
+    {
+      "id": "ebaac8395780f526",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识平行四边形|认识平行四边形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识平行四边形.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1380,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K04d66d48869dde"
+    },
+    {
+      "id": "793873d356355325",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-七巧板的拼组|七巧板的拼组]]",
+      "mathmap_file": "Mathmap/知识点/知识点-七巧板的拼组.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1472,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kde114de105a033"
+    },
+    {
+      "id": "a4f7ca71d022e91c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连续进位加法|三位数连续进位加]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数连续进位加法.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1564,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K3de13d8c895aa9"
+    },
+    {
+      "id": "1b09f2276e3bdf7c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数加减法（不进位、不退位与一次进位）|三位数加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数加减法（不进位、不退位与一次进位）.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1656,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K9a4b72144aa133"
+    },
+    {
+      "id": "df1c3c9f06f79ab9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-加减法的验算|加减法的验算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-加减法的验算.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1748,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K817b04d5f5d7fc"
+    },
+    {
+      "id": "d166b8f83c511b36",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数减法（退位与连续退位）|三位数减法（退位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数减法（退位与连续退位）.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1840,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kdd38785bfc4ea7"
+    },
+    {
+      "id": "d5ee8510f7e074c2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整十、整百数的口算加减法|整十、整百数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整十、整百数的口算加减法.md",
+      "color": "2",
+      "x": 16948,
+      "y": 1932,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K0b0b5aaa503eac"
+    },
+    {
+      "id": "7b1c6648e202e3a7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-万以内数的大小比较|万以内数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-万以内数的大小比较.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2024,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K4eb0ae1ad28410"
+    },
+    {
+      "id": "662208de97a94902",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识计数单位“千”|认识计数单位“千]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识计数单位“千”.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2116,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kecd1b11fb5121a"
+    },
+    {
+      "id": "a7187add82d55bec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识计数单位“万”|认识计数单位“万]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识计数单位“万”.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2208,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kcbca7ded05a337"
+    },
+    {
+      "id": "d415104e34515186",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-万以内数的读写、组成与数位顺序表|万以内数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-万以内数的读写、组成与数位顺序表.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2300,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K0aedc88e235f88"
+    },
+    {
+      "id": "5e20b0d6b5476509",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识算盘与用算盘记数|认识算盘]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识算盘与用算盘记数.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2392,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K516b08edabde9e"
+    },
+    {
+      "id": "e06e421a9c2c8b1d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-大数的估计|大数的估计]]",
+      "mathmap_file": "Mathmap/知识点/知识点-大数的估计.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2484,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ke6d89db37dd21b"
+    },
+    {
+      "id": "50a0b23ff953673b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识千以内的数|认识千以内的数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识千以内的数.md",
+      "color": "2",
+      "x": 16948,
+      "y": 2576,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K3e719424505d6e"
+    },
+    {
+      "id": "7e7ebafe41100563",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-有序搭配与连线计数方法|有序搭配]]",
+      "mathmap_file": "Mathmap/知识点/知识点-有序搭配与连线计数方法.md",
+      "color": "2",
+      "x": 17660,
+      "y": 0,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kf5f04dd421e532"
+    },
+    {
+      "id": "59f4834bf18af0fc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除加、除减混合运算的运算顺序|除加、除减混合运]]",
+      "mathmap_file": "Mathmap/知识点/知识点-除加、除减混合运算的运算顺序.md",
+      "color": "2",
+      "x": 17660,
+      "y": 92,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd4d4d1d595e5a0"
+    },
+    {
+      "id": "3956e3602f21ee90",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-乘加、乘减混合运算的运算顺序|乘加、乘减混合运]]",
+      "mathmap_file": "Mathmap/知识点/知识点-乘加、乘减混合运算的运算顺序.md",
+      "color": "2",
+      "x": 17660,
+      "y": 184,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd8f5aee32dcdfc"
+    },
+    {
+      "id": "3d46aac73cdf5a50",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-带有小括号的混合运算顺序|带有小括号]]",
+      "mathmap_file": "Mathmap/知识点/知识点-带有小括号的混合运算顺序.md",
+      "color": "2",
+      "x": 17660,
+      "y": 276,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K70f2cb192e981b"
+    },
+    {
+      "id": "23b8451a1af257b4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的不进位加法与不退位减法|小数的不进位加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的不进位加法与不退位减法.md",
+      "color": "2",
+      "x": 17660,
+      "y": 368,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K9fea824dc62bf9"
+    },
+    {
+      "id": "b3486dbb08c4f954",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的初步认识与元角分转换|小数的初步认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的初步认识与元角分转换.md",
+      "color": "2",
+      "x": 17660,
+      "y": 460,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ke1a50b96bab6bf"
+    },
+    {
+      "id": "929595348eba7d95",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的十进关系（0.1与0.01）|小数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的十进关系（0.1与0.01）.md",
+      "color": "2",
+      "x": 17660,
+      "y": 552,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Ke7bab8186070ea"
+    },
+    {
+      "id": "e9553a207ea9fdf1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的进位加法与退位减法|小数的进位加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的进位加法与退位减法.md",
+      "color": "2",
+      "x": 17660,
+      "y": 644,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kf0473c4b25e75f"
+    },
+    {
+      "id": "fe7d389f1bebb275",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的大小比较|小数的大小比较]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的大小比较.md",
+      "color": "2",
+      "x": 17660,
+      "y": 736,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K66fde1f018ddac"
+    },
+    {
+      "id": "aaae93c701d23d1f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以米为单位的小数意义|以米为单位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以米为单位的小数意义.md",
+      "color": "2",
+      "x": 17660,
+      "y": 828,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K32708ebfe99fca"
+    },
+    {
+      "id": "f66c76d4813baf72",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连减运算|三位数连减运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数连减运算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 920,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K454a5bb7dc5c6c"
+    },
+    {
+      "id": "b9182de5147ec79a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连加运算与估算|三位数连加运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数连加运算与估算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1012,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kd07a573baf9244"
+    },
+    {
+      "id": "eff17f675ba3d413",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数加减混合运算|三位数加减混合运]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数加减混合运算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K6864a47b7a1cde"
+    },
+    {
+      "id": "d7498fb3dad53895",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-起点非零的差值计算与线段图分析|起点非零]]",
+      "mathmap_file": "Mathmap/知识点/知识点-起点非零的差值计算与线段图分析.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1196,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb133da18d42f00"
+    },
+    {
+      "id": "79afaf5a2d3e06df",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用铁路里程表解决路程问题|利用铁路里程表解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用铁路里程表解决路程问题.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1288,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K03e4e8cf3dc0ee"
+    },
+    {
+      "id": "ac1e847096fa46eb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-千米的认识与单位换算|千米的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-千米的认识与单位换算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1380,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K0443af580e402b"
+    },
+    {
+      "id": "a3cabbbe6452f371",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法|测量旗杆高度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1472,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kf9b38bb1f59921"
+    },
+    {
+      "id": "61dac7fe04b43c59",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分米与毫米的认识及长度单位换算|分米]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分米与毫米的认识及长度单位换算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1564,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kdf23dea490ff90"
+    },
+    {
+      "id": "b27980fd944714d4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用基本图形欣赏与设计图案|用基本图形欣赏]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用基本图形欣赏与设计图案.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1656,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ka708ccb53cfee2"
+    },
+    {
+      "id": "e1359eb203378a81",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-角的大小比较方法|角的大小比较方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-角的大小比较方法.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1748,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kc776574abb1708"
+    },
+    {
+      "id": "bda583b9c5ac7765",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-直角、锐角与钝角的认识|直角、锐角]]",
+      "mathmap_file": "Mathmap/知识点/知识点-直角、锐角与钝角的认识.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1840,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Keb72b8c38d1533"
+    },
+    {
+      "id": "6ca4983e7212da62",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-角的认识与各部分名称|角的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-角的认识与各部分名称.md",
+      "color": "2",
+      "x": 17660,
+      "y": 1932,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K6c924e80b187e1"
+    },
+    {
+      "id": "f86f8c69898c5d41",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方形与正方形的特征|长方形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方形与正方形的特征.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2024,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb91b14a3dba64b"
+    },
+    {
+      "id": "5b74825c28422ec7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-收集与整理调查数据|收集]]",
+      "mathmap_file": "Mathmap/知识点/知识点-收集与整理调查数据.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2116,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kb4a4d6bca224d6"
+    },
+    {
+      "id": "b290a815569b22a1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用多种符号记录数据与统计分析|用多种符号记录数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用多种符号记录数据与统计分析.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2208,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K68aa25174b8be4"
+    },
+    {
+      "id": "3204dc429a69265b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整十、整百数除以一位数的口算|整十、整百数除以]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整十、整百数除以一位数的口算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2300,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kabd6664a3242f2"
+    },
+    {
+      "id": "0fe98b4bbcbcac84",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整十、整百数乘一位数的口算|整十、整百数乘一]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整十、整百数乘一位数的口算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2392,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K6ae5aa08989e63"
+    },
+    {
+      "id": "70ae3bfa89fa25bb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数除以一位数的口算|两位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数除以一位数的口算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2484,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kcf9f47e2d912a9"
+    },
+    {
+      "id": "bcb0b6447c8c7551",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数乘一位数的口算|两位数乘一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数乘一位数的口算.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2576,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K517957481c69e2"
+    },
+    {
+      "id": "322086fb9c41b6d4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从不同位置观察单个物体|从不同位置观察单]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从不同位置观察单个物体.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2668,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kcd2e93dd18487c"
+    },
+    {
+      "id": "f0ab5d476d3b98e8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-观察多个物体及遮挡关系|观察多个物体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-观察多个物体及遮挡关系.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2760,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K7975474d9fec88"
+    },
+    {
+      "id": "4f2fb14f58aa02d6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从相对位置观察物体|从相对位置观察物]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从相对位置观察物体.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2852,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kaa2e995922fe44"
+    },
+    {
+      "id": "496f61085ccb3ebc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据照片判断拍摄位置与顺序|根据照片判断拍摄]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据照片判断拍摄位置与顺序.md",
+      "color": "2",
+      "x": 17660,
+      "y": 2944,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kba107030170e26"
+    },
+    {
+      "id": "ee59c7ee937ea4da",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-12时记时法与24时记时法|12时记时法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-12时记时法与24时记时法.md",
+      "color": "2",
+      "x": 17660,
+      "y": 3036,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K14538e9bcb03bb"
+    },
+    {
+      "id": "530adfd8302f2d8e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-年、月、日与大小月、平闰年|年、月、日]]",
+      "mathmap_file": "Mathmap/知识点/知识点-年、月、日与大小月、平闰年.md",
+      "color": "2",
+      "x": 17660,
+      "y": 3128,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K7d246d130ace1c"
+    },
+    {
+      "id": "4f546addbf9b293c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-八个方向与几点钟方向|八个方向]]",
+      "mathmap_file": "Mathmap/知识点/知识点-八个方向与几点钟方向.md",
+      "color": "2",
+      "x": 17660,
+      "y": 3220,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7c828702945d2d"
+    },
+    {
+      "id": "96b1ddaaf6347dba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习图形与几何回顾与交流|总复习图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习图形与几何回顾与交流.md",
+      "color": "2",
+      "x": 18372,
+      "y": 0,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K155553a41a7dda"
+    },
+    {
+      "id": "c85009fb44b681e9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习数与代数回顾与交流|总复习数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习数与代数回顾与交流.md",
+      "color": "2",
+      "x": 18372,
+      "y": 92,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K94cea01db541d7"
+    },
+    {
+      "id": "1b63fc2e51305e76",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习统计与概率回顾与交流|总复习统计]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习统计与概率回顾与交流.md",
+      "color": "2",
+      "x": 18372,
+      "y": 184,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kd1adc5954d8c50"
+    },
+    {
+      "id": "4bc87a885ce11952",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习综合与实践回顾与交流|总复习综合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习综合与实践回顾与交流.md",
+      "color": "2",
+      "x": 18372,
+      "y": 276,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K38f110357933e7"
+    },
+    {
+      "id": "faee05178f87c665",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-音序排列法与有序排序策略|音序排列法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-音序排列法与有序排序策略.md",
+      "color": "2",
+      "x": 18372,
+      "y": 368,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K0fc9a30f0ca149"
+    },
+    {
+      "id": "a881c8f14b5120cf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两三位数乘一位数进位的口算与竖式计算|两三位数乘一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两三位数乘一位数进位的口算与竖式计算.md",
+      "color": "2",
+      "x": 18372,
+      "y": 460,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd2ed670db45804"
+    },
+    {
+      "id": "10b8ad1336d98ab2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-多位数乘一位数连续进位与验算习惯|多位数乘一位数连]]",
+      "mathmap_file": "Mathmap/知识点/知识点-多位数乘一位数连续进位与验算习惯.md",
+      "color": "2",
+      "x": 18372,
+      "y": 552,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K084e05c0693192"
+    },
+    {
+      "id": "58d72f15174a355b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-画线段图分析并解决分段路程乘法问题|画线段图分析并解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-画线段图分析并解决分段路程乘法问题.md",
+      "color": "2",
+      "x": 18372,
+      "y": 644,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K72d22beea8fedd"
+    },
+    {
+      "id": "0e772b406d7ab257",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用有序列举与列表策略解决最省钱问题|用有序列举]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用有序列举与列表策略解决最省钱问题.md",
+      "color": "2",
+      "x": 18372,
+      "y": 736,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K639164de1d09fd"
+    },
+    {
+      "id": "68b6adcf4ab28552",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数乘法一单元整理与复习|整数乘法一单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数乘法一单元整理与复习.md",
+      "color": "2",
+      "x": 18372,
+      "y": 828,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K7b31b8229fdc37"
+    },
+    {
+      "id": "45b351f8ff962052",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用先分后乘的方法估算大数|用先分后乘]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用先分后乘的方法估算大数.md",
+      "color": "2",
+      "x": 18372,
+      "y": 920,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kc4f86a031e3510"
+    },
+    {
+      "id": "80d0f8c5bdd7eb27",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数乘一位数不进位的口算与竖式计算|两位数乘一位数不]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数乘一位数不进位的口算与竖式计算.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1012,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K513f9d73a02361"
+    },
+    {
+      "id": "7f91426a43ed83fd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数乘一位数不进位的口算与竖式计算|三位数乘一位数不]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数乘一位数不进位的口算与竖式计算.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K14b63efb9d00b8"
+    },
+    {
+      "id": "b200dbb037b24325",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0乘任何数都得0及含0乘法的竖式计算|0乘任何数都得0]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0乘任何数都得0及含0乘法的竖式计算.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1196,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K4db97451b2fbdb"
+    },
+    {
+      "id": "0bdc40191dcf8295",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0加任何数与任何数减0的规律|0加任何数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0加任何数与任何数减0的规律.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1288,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K5fc30dc1c2d585"
+    },
+    {
+      "id": "7b83fbd10aee42a8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连乘运算解决实际问题|连乘运算解决实际]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连乘运算解决实际问题.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1380,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb4dc42b40610e5"
+    },
+    {
+      "id": "eed8f0703a8b7a36",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小学生每天应保持10小时睡眠|小学生每天应保持10小时睡眠]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小学生每天应保持10小时睡眠.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1472,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K1cc65c52c4c3d8"
+    },
+    {
+      "id": "898ffcf67ef9111f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整理身高数据并按集中趋势制定选拔方案|整理身高数据并按]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整理身高数据并按集中趋势制定选拔方案.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1578,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K4f0dd0a8fadc7c"
+    },
+    {
+      "id": "18584e14617b13f9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用分类整理与点线图表示数据并作出决策|用分类整理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用分类整理与点线图表示数据并作出决策.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1670,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K9d6eaf699856fd"
+    },
+    {
+      "id": "8ac5bb01f8a7238b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-记录游戏实验数据并用表格和图整理分析|记录游戏实验数据]]",
+      "mathmap_file": "Mathmap/知识点/知识点-记录游戏实验数据并用表格和图整理分析.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1762,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K2b536f2da7ca18"
+    },
+    {
+      "id": "b4ab63c49032b74a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-周长的含义与测量方法|周长的含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-周长的含义与测量方法.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1854,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kc8a90cb838c2ac"
+    },
+    {
+      "id": "41f3b2ad483d06cc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-沿边线数格与多边形周长累加计算|沿边线数格]]",
+      "mathmap_file": "Mathmap/知识点/知识点-沿边线数格与多边形周长累加计算.md",
+      "color": "2",
+      "x": 18372,
+      "y": 1946,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ke516bc2c577e05"
+    },
+    {
+      "id": "031318bfbc3fe2bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-周长单元整理与复习|周长单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-周长单元整理与复习.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2038,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K84e4c26b30e3c9"
+    },
+    {
+      "id": "4cd5d1ebec2a843e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-周长相等的长方形与图形特征|周长相等的长方形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-周长相等的长方形与图形特征.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2130,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K8ea254ca3bc41c"
+    },
+    {
+      "id": "3fbd32b236da9d6d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方形与正方形周长的计算方法|长方形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方形与正方形周长的计算方法.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2222,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kf88c4d50e3f942"
+    },
+    {
+      "id": "e9d004d8f04cef7a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-北朝对马剪纸复原与对称美|北朝对马剪纸复原与对称美]]",
+      "mathmap_file": "Mathmap/知识点/知识点-北朝对马剪纸复原与对称美.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2314,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K2f8ec6d2c382aa"
+    },
+    {
+      "id": "369f4181240d8af2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-运用轴对称设计主题徽标|运用轴对称设计主]]",
+      "mathmap_file": "Mathmap/知识点/知识点-运用轴对称设计主题徽标.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2406,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ke7dfa1ed5ac18d"
+    },
+    {
+      "id": "43ffeadaab12086e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平移和旋转现象的认识|平移和旋转现象]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平移和旋转现象的认识.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2498,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kf8e1b1762b7996"
+    },
+    {
+      "id": "964182796c42b99c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-在方格纸上描述与实现简单平移|在方格纸上描述]]",
+      "mathmap_file": "Mathmap/知识点/知识点-在方格纸上描述与实现简单平移.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2590,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K96d7172c72c6ce"
+    },
+    {
+      "id": "158315530c3ac6c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形的运动二单元整理与复习|图形的运动二单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形的运动二单元整理与复习.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2682,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K3abcebea19b5ac"
+    },
+    {
+      "id": "dc6c6dbe82f93d02",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方向和格数描述并记录两次平移路线|用方向和格数描述]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方向和格数描述并记录两次平移路线.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2774,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb495df1134cb0f"
+    },
+    {
+      "id": "914dc40701db0e8e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-轴对称图形与对称轴的认识|轴对称图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-轴对称图形与对称轴的认识.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2866,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K189e0ee34db400"
+    },
+    {
+      "id": "5a2443f9e8fd1080",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-轴对称图形的制作与特征推理|轴对称图形的制作]]",
+      "mathmap_file": "Mathmap/知识点/知识点-轴对称图形的制作与特征推理.md",
+      "color": "2",
+      "x": 18372,
+      "y": 2958,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5dab9fe2c3b3b6"
+    },
+    {
+      "id": "177ba036e0823217",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据展开图折叠还原长方体与立体图形|根据展开图折叠还]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据展开图折叠还原长方体与立体图形.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3050,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K06967ae3aa365d"
+    },
+    {
+      "id": "70c9d06a275859af",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体盒子的展开图剪法与特征|长方体盒子]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体盒子的展开图剪法与特征.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3142,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K953decbc17bbba"
+    },
+    {
+      "id": "a0919d5542358e0a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正方体及多种立体图形展开图的多样性|正方体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正方体及多种立体图形展开图的多样性.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3234,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7446913bcb0dd8"
+    },
+    {
+      "id": "349d9f3017ea3ed9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用加法算式中的大小关系不计算直接比较|利用加法算式中]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用加法算式中的大小关系不计算直接比较.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3326,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ka9c61824266f27"
+    },
+    {
+      "id": "8dd55e8f30f3e7ef",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用符号表示周期规律并推算第几个图形|用符号表示周期规]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用符号表示周期规律并推算第几个图形.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3418,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K027c079b83fc36"
+    },
+    {
+      "id": "4c8f124078d51b38",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-和相等算式中两个加数之间的差不变规律|和相等算式中两个]]",
+      "mathmap_file": "Mathmap/知识点/知识点-和相等算式中两个加数之间的差不变规律.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3510,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K2b2f6e73d6f9aa"
+    },
+    {
+      "id": "7e00eb0a8645f2a5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用连除和乘除混合运算解决实际问题|用连除和乘除混合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用连除和乘除混合运算解决实际问题.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3602,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K4520200e8523a7"
+    },
+    {
+      "id": "b075420391691521",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两位数除以一位数分物记录与除法竖式|两位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两位数除以一位数分物记录与除法竖式.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3694,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K00d6006fe104f8"
+    },
+    {
+      "id": "96b877344e0dacab",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数除以一位数分物记录与除法竖式|三位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数除以一位数分物记录与除法竖式.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3786,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K102a5c98fccc3f"
+    },
+    {
+      "id": "08ac2042d24959c3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两三位数除以一位数的标准除法竖式|两三位数除以一位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两三位数除以一位数的标准除法竖式.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3878,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K93f0500c9aeeb5"
+    },
+    {
+      "id": "3b9852e44615c0fd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除法竖式从高位算起的算理|除法竖式从高位算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-除法竖式从高位算起的算理.md",
+      "color": "2",
+      "x": 18372,
+      "y": 3970,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K3fff35cd022a84"
+    },
+    {
+      "id": "b1d8f1c54351ff5e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数除法一单元整理与复习|整数除法一单元整理与复习]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数除法一单元整理与复习.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4062,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ke37ce05d2883e5"
+    },
+    {
+      "id": "f896945c68b0199e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0除以任何不是0的数都得0|0除以任何不是0]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0除以任何不是0的数都得0.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4154,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K8c0b67794614ab"
+    },
+    {
+      "id": "8e0c56eebfc6e85b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-被除数中间有0或不够商1时商0的除法|被除数中间有0或]]",
+      "mathmap_file": "Mathmap/知识点/知识点-被除数中间有0或不够商1时商0的除法.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4246,
+      "width": 184,
+      "height": 54,
+      "mathmap_atom_id": "K1187f56a5a2016"
+    },
+    {
+      "id": "72cc13d926f96a0d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法验算没有余数的除法|用乘法验算没有余]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法验算没有余数的除法.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4338,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5df71ee961aee3"
+    },
+    {
+      "id": "b6afb28c8bc170f9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法和加法验算有余数的除法|用乘法和加法验算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法和加法验算有余数的除法.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4430,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K39db3c5c8e6299"
+    },
+    {
+      "id": "109a6dee08ec0544",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用列表画图与乘除混合运算解决归一归总问题|用列表画图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用列表画图与乘除混合运算解决归一归总问题.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4522,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kb7fdc4e54250b2"
+    },
+    {
+      "id": "298056c56edbb13b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数除以一位数首位不够商1的除法|三位数除以一位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数除以一位数首位不够商1的除法.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4614,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kf190719396b85e"
+    },
+    {
+      "id": "d1d0ac343e360e6c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-克与千克的认识及换算关系|克与千克]]",
+      "mathmap_file": "Mathmap/知识点/知识点-克与千克的认识及换算关系.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4706,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K418b6bf7cea588"
+    },
+    {
+      "id": "7090e2a3f9f0403a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-吨的认识及吨与千克的换算关系|吨的认识及吨]]",
+      "mathmap_file": "Mathmap/知识点/知识点-吨的认识及吨与千克的换算关系.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4798,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Ke49c4d3d889449"
+    },
+    {
+      "id": "350d874eba58c9b5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-曹冲称象实验与体重说明书交流|曹冲称象实验]]",
+      "mathmap_file": "Mathmap/知识点/知识点-曹冲称象实验与体重说明书交流.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4890,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K35efff9398a78d"
+    },
+    {
+      "id": "aec5728e097acbef",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-收集信息并制订家庭旅行计划|收集信息并制订家]]",
+      "mathmap_file": "Mathmap/知识点/知识点-收集信息并制订家庭旅行计划.md",
+      "color": "2",
+      "x": 18372,
+      "y": 4982,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K9f47741fb76e1e"
+    },
+    {
+      "id": "11cbff3985000b22",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-不进位小数加法与不退位小数减法|不进位小数加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-不进位小数加法与不退位小数减法.md",
+      "color": "2",
+      "x": 19140,
+      "y": 0,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ka5853f37af5fb1"
+    },
+    {
+      "id": "442fb80428ebd0b9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-你知道吗：刘徽与小数记法|你知道吗：刘徽与小数记法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-你知道吗：刘徽与小数记法.md",
+      "color": "2",
+      "x": 19140,
+      "y": 92,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ke1454d846a3a96"
+    },
+    {
+      "id": "9373fd3fb7609ba9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的意义与十进分数表示|小数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的意义与十进分数表示.md",
+      "color": "2",
+      "x": 19140,
+      "y": 184,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K8e1992553a6b60"
+    },
+    {
+      "id": "133bab26abdeb60c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的数位顺序表与计数单位|小数的数位顺序表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的数位顺序表与计数单位.md",
+      "color": "2",
+      "x": 19140,
+      "y": 276,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K358fb17ee64f31"
+    },
+    {
+      "id": "f311775d26001ec3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的性质（末尾添0或去0）|小数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的性质（末尾添0或去0）.md",
+      "color": "2",
+      "x": 19140,
+      "y": 368,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kc7367b3a712366"
+    },
+    {
+      "id": "648dca1b7a06527b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用小数表示长度与质量单位|用小数表示长度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用小数表示长度与质量单位.md",
+      "color": "2",
+      "x": 19140,
+      "y": 460,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kafa30fc6f44b48"
+    },
+    {
+      "id": "c91a6eda6aa056a1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数加减混合运算|小数加减混合运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数加减混合运算.md",
+      "color": "2",
+      "x": 19140,
+      "y": 552,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kfeb3ad6ef08ded"
+    },
+    {
+      "id": "8f0c39267a31e4d5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一般小数的大小比较|一般小数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一般小数的大小比较.md",
+      "color": "2",
+      "x": 19140,
+      "y": 644,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K494b948c4d8e52"
+    },
+    {
+      "id": "d53ab5dcc07fd416",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数进位加法与退位减法|小数进位加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数进位加法与退位减法.md",
+      "color": "2",
+      "x": 19140,
+      "y": 736,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K9bb30428e6653f"
+    },
+    {
+      "id": "7a92f4ac16aae58b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数加减法易错点辨析与实际应用|小数加减法易错点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数加减法易错点辨析与实际应用.md",
+      "color": "2",
+      "x": 19140,
+      "y": 828,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K8b3aeb7a1d08fa"
+    },
+    {
+      "id": "13cf1ec901d5a4cd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘整数的意义与口算|小数乘整数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘整数的意义与口算.md",
+      "color": "2",
+      "x": 19140,
+      "y": 920,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K0ba1b241ebb992"
+    },
+    {
+      "id": "a79d5e6022df398d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘小数的竖式计算|小数乘小数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘小数的竖式计算.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1012,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K9009b2b9888d1b"
+    },
+    {
+      "id": "7981540cdb98ec40",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数点移动引起小数大小变化的规律|小数点移动引起小]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数点移动引起小数大小变化的规律.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kcdb65ba5198710"
+    },
+    {
+      "id": "66b342bdf959fa56",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用小数点移动规律计算乘除10与100|利用小数点移动规]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用小数点移动规律计算乘除10与100.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1196,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ka42e6dddfd7b7e"
+    },
+    {
+      "id": "01bea0ecd9beeef8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数混合运算顺序与整数运算律的推广|小数混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数混合运算顺序与整数运算律的推广.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1288,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K317de482dfe298"
+    },
+    {
+      "id": "0777475ccbeae317",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法末尾有0与积与乘数的大小关系|小数乘法末尾有0]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法末尾有0与积与乘数的大小关系.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1380,
+      "width": 184,
+      "height": 54,
+      "mathmap_atom_id": "K67d31a5c6874c4"
+    },
+    {
+      "id": "a8e4cb864a2a069b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-积的小数位数与乘数小数位数的关系|积的小数位数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-积的小数位数与乘数小数位数的关系.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1472,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K4a01429fe0326a"
+    },
+    {
+      "id": "d57ad500287be799",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形的分类（按角与按边）|三角形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形的分类（按角与按边）.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1564,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K163c1b986bf96e"
+    },
+    {
+      "id": "b145eac7e5aa3ec3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-你知道吗：建筑物中的图形|你知道吗：建筑物中的图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-你知道吗：建筑物中的图形.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1656,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K5df656403cff3a"
+    },
+    {
+      "id": "3a3a556c6a6337c2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-四边形的分类（平行四边形与梯形）|四边形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-四边形的分类（平行四边形与梯形）.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1748,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K8a588c9ebb8a32"
+    },
+    {
+      "id": "61a78e69a79c8a60",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面图形与立体图形的分类及三角形稳定性|平面图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面图形与立体图形的分类及三角形稳定性.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1840,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kf41c5bacdaf8fd"
+    },
+    {
+      "id": "af1aecb0c2a3ab80",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形内角和等于180度|三角形内角和等于]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形内角和等于180度.md",
+      "color": "2",
+      "x": 19140,
+      "y": 1932,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd0a8e43e4df8aa"
+    },
+    {
+      "id": "f3436dd8c151cb8e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-应用三角形内角和求未知角|应用三角形内角和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-应用三角形内角和求未知角.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2024,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K205f70a0662ad4"
+    },
+    {
+      "id": "021b3fae1f31dd24",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形任意两边之和大于第三边|三角形任意两边之]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形任意两边之和大于第三边.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2116,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K0e69d64285901a"
+    },
+    {
+      "id": "321497126d3ff799",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-你知道吗：方程的历史|你知道吗：方程的历史]]",
+      "mathmap_file": "Mathmap/知识点/知识点-你知道吗：方程的历史.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2208,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "Kf268caf45c70ec"
+    },
+    {
+      "id": "4ff9cf71bc610458",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示数与数量关系|用字母表示数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示数与数量关系.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2300,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Ka40544f99bf2ad"
+    },
+    {
+      "id": "4c7a88c4a49c1197",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示计算公式与运算律|用字母表示计算公]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示计算公式与运算律.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2392,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K2dee2c65cab889"
+    },
+    {
+      "id": "a0c8a40bde5e36d2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识方程|认识方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识方程.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2484,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kec4b3424f02d48"
+    },
+    {
+      "id": "57e3327edcadca8b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-解形如ax±b=c的两步方程|解形如ax±b=]]",
+      "mathmap_file": "Mathmap/知识点/知识点-解形如ax±b=c的两步方程.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2576,
+      "width": 160,
+      "height": 54,
+      "mathmap_atom_id": "K0dd999801be46e"
+    },
+    {
+      "id": "b266588c94938761",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识等量关系|认识等量关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识等量关系.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2668,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kd17a8076e30475"
+    },
+    {
+      "id": "320f3d50b165124d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用等式性质一解加减方程|利用等式性质一解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用等式性质一解加减方程.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2760,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K7110919964974e"
+    },
+    {
+      "id": "0970c75524d00346",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用等式性质二解乘除方程|利用等式性质二解]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用等式性质二解乘除方程.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2852,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K4a9e394020b3bc"
+    },
+    {
+      "id": "5b4ddf438cbb7708",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均数的意义与求法|平均数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均数的意义与求法.md",
+      "color": "2",
+      "x": 19140,
+      "y": 2944,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kf0cfeb165cd348"
+    },
+    {
+      "id": "6db907fedee251ba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均数的应用与估计|平均数的应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均数的应用与估计.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3036,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kf2c312b53b7a5d"
+    },
+    {
+      "id": "066e1156df781288",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-1格表示多个单位的条形统计图|1格表示多个单位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-1格表示多个单位的条形统计图.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3128,
+      "width": 184,
+      "height": 54,
+      "mathmap_atom_id": "Kb1b9124c49afd4"
+    },
+    {
+      "id": "ce5ded31ec46ffbc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-折线统计图的特点与绘制|折线统计图的特点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-折线统计图的特点与绘制.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3220,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K1ce606c5fcbe41"
+    },
+    {
+      "id": "22227e7331b697a6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数据的收集整理与条形统计图初步|数据的收集整理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数据的收集整理与条形统计图初步.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3312,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kc3ab6f6d5fa0e9"
+    },
+    {
+      "id": "eb40ffe5daa994df",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按方位指令搭建立体图形|按方位指令搭建立]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按方位指令搭建立体图形.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3404,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K639105b5663f67"
+    },
+    {
+      "id": "caa2f2bb86a4aec7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据三视图还原立体图形|根据三视图还原立]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据三视图还原立体图形.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3496,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kbdb7ead0fb9b5e"
+    },
+    {
+      "id": "53fc40dabf092cdd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从不同方向观察立体图形|从不同方向观察立]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从不同方向观察立体图形.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3588,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K58dfe763d40ccc"
+    },
+    {
+      "id": "bf257492a550ad84",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-回顾与交流|回顾与交流]]",
+      "mathmap_file": "Mathmap/知识点/知识点-回顾与交流.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3680,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K79383871493d32"
+    },
+    {
+      "id": "c27ac4779dae1f63",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-优化|优化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-优化.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3772,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7b64a3b187d8ba"
+    },
+    {
+      "id": "3771765c93ecad54",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-奥运中的数学|奥运中的数学]]",
+      "mathmap_file": "Mathmap/知识点/知识点-奥运中的数学.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3864,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K25af9b701382d2"
+    },
+    {
+      "id": "ed793c555d34b060",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-密铺|密铺]]",
+      "mathmap_file": "Mathmap/知识点/知识点-密铺.md",
+      "color": "2",
+      "x": 19140,
+      "y": 3956,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kfcb14983d563d4"
+    },
+    {
+      "id": "2bea8dcf14482cde",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整理与复习：我学到了什么|整理与复习：我学到了什么]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整理与复习：我学到了什么.md",
+      "color": "2",
+      "x": 19140,
+      "y": 4048,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K1e9bd05aac8953"
+    },
+    {
+      "id": "6e1ee3958c2edf48",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数除以整数商是小数的计算|整数除以整数商是]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数除以整数商是小数的计算.md",
+      "color": "2",
+      "x": 19908,
+      "y": 0,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K54449eaf403cc1"
+    },
+    {
+      "id": "1315297bce2953e1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-不进位不退位小数加减法|不进位不退位小数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-不进位不退位小数加减法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 92,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ked20d78f0e4ed7"
+    },
+    {
+      "id": "f47f3e6ef577a8e6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的历史（刘徽微数）|小数的历史（刘徽微数）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的历史（刘徽微数）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 184,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb111c9117d83e9"
+    },
+    {
+      "id": "5b85b768559bf6ce",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的意义与十进分数|小数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的意义与十进分数.md",
+      "color": "2",
+      "x": 19908,
+      "y": 276,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K0bb1de40784614"
+    },
+    {
+      "id": "628e5fb0e23a5b15",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的数位顺序表与计数单位（五年级上册）|小数的数位顺序表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的数位顺序表与计数单位（五年级上册）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 368,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K1a6783727da888"
+    },
+    {
+      "id": "37d528efe6e0a657",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的性质与计数单位十进关系|小数的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的性质与计数单位十进关系.md",
+      "color": "2",
+      "x": 19908,
+      "y": 460,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K1e89ee0ba20ea8"
+    },
+    {
+      "id": "b36ad51f36dd7da5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数加减混合运算（五年级上册）|小数加减混合运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数加减混合运算（五年级上册）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 552,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K0bfbdc2469e108"
+    },
+    {
+      "id": "c94324006e3418e3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数比较大小的方法|小数比较大小]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数比较大小的方法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 644,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K80d789760ed132"
+    },
+    {
+      "id": "652186f8740f620f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-进位与退位小数加减法|进位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-进位与退位小数加减法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 736,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K2f27224e2c6a47"
+    },
+    {
+      "id": "55320b2e2ac8b3a5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第一单元整理与复习（五年级上册）|第一单元整理与复习（五年级上册）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第一单元整理与复习（五年级上册）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 828,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kc7b5303320c7ea"
+    },
+    {
+      "id": "aa73ce4f46bb488f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-短除法求最大公因数与最小公倍数|短除法求最大公因数与最小公倍数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-短除法求最大公因数与最小公倍数.md",
+      "color": "2",
+      "x": 19908,
+      "y": 934,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K0a63c952537de1"
+    },
+    {
+      "id": "440eead64aefa609",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-埃拉托色尼筛法|埃拉托色尼筛法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-埃拉托色尼筛法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1040,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K10225ce774618d"
+    },
+    {
+      "id": "2be579c6e85888b7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-质因数分解与质数应用|质因数分解与质数应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-质因数分解与质数应用.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1132,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K31133325dd2d19"
+    },
+    {
+      "id": "247fbe6b70b6b9dd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倍数与因数的意义及求法|倍数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倍数与因数的意义及求法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1224,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K74f787a903942d"
+    },
+    {
+      "id": "b95414f0f0844d15",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用筛法寻找100以内的质数|用筛法寻找100]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用筛法寻找100以内的质数.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1316,
+      "width": 168,
+      "height": 54,
+      "mathmap_atom_id": "K6811a6272dbd85"
+    },
+    {
+      "id": "281a1904a4a11ebb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-2和5的倍数特征与奇数偶数|2和5的倍数特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-2和5的倍数特征与奇数偶数.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1408,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K5988d20e3319ce"
+    },
+    {
+      "id": "c732b80634c0cadd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-3的倍数特征|3的倍数特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-3的倍数特征.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1500,
+      "width": 144,
+      "height": 54,
+      "mathmap_atom_id": "K29ec8535b0fe3a"
+    },
+    {
+      "id": "4a12c3b712254310",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-最大公因数与最小公倍数|最大公因数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-最大公因数与最小公倍数.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1592,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K300bd6cdb0c188"
+    },
+    {
+      "id": "bf0375409aa1986e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第七单元整理与复习（五年级上册）|第七单元整理与复习（五年级上册）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第七单元整理与复习（五年级上册）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1684,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K53d185c20be8b4"
+    },
+    {
+      "id": "13d898d6a5fe9a38",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-质数与合数的意义|质数与合数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-质数与合数的意义.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1790,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K913eecdfec9dbe"
+    },
+    {
+      "id": "aed5d1d09ef09788",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘整数的意义与计算|小数乘整数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘整数的意义与计算.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1882,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K26257626aa06f6"
+    },
+    {
+      "id": "880cb61357f05e69",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法的竖式计算与小数位数|小数乘法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法的竖式计算与小数位数.md",
+      "color": "2",
+      "x": 19908,
+      "y": 1974,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K1330a43e4ada11"
+    },
+    {
+      "id": "b5011bc4ceeb18ad",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数混合运算顺序与运算律|小数混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数混合运算顺序与运算律.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2066,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K48bb38c886d69d"
+    },
+    {
+      "id": "20ed6aab7c561576",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第三单元整理与复习（五年级上册）|第三单元整理与复习（五年级上册）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第三单元整理与复习（五年级上册）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2158,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kc3d24ae4c377ba"
+    },
+    {
+      "id": "9384f0a8562f9d9b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法竖式要点与积的大小规律|小数乘法竖式要点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法竖式要点与积的大小规律.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2264,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5e5c5fefdd18ad"
+    },
+    {
+      "id": "8177369b5e8db551",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘小数的算理|小数乘小数的算理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘小数的算理.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2356,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K76f2cbc71a38bd"
+    },
+    {
+      "id": "e953e4f1e9d51098",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法估算策略|小数乘法估算策略]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法估算策略.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2448,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kee9aadf0a4b4e8"
+    },
+    {
+      "id": "26fd252ba858dbd0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-尺规作图规则与圆规画圆|尺规作图规则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-尺规作图规则与圆规画圆.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2540,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Ka0b812b440cbda"
+    },
+    {
+      "id": "51ad5aee64d9a75c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用尺规作等长线段的方法|用尺规作等长线段]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用尺规作等长线段的方法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2632,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K39600003e0da55"
+    },
+    {
+      "id": "74861b1a29c9e668",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用尺规作等边与等腰三角形|用尺规作等边]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用尺规作等边与等腰三角形.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2724,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K88e6b73618a6f5"
+    },
+    {
+      "id": "8e4fbfa03d6f0148",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形三边关系|三角形三边关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形三边关系.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2816,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kab922c4435fcbb"
+    },
+    {
+      "id": "aa9aeb4f0ad9d364",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形内角和等于180°|三角形内角和等于]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形内角和等于180°.md",
+      "color": "2",
+      "x": 19908,
+      "y": 2908,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K36b523feb71e5e"
+    },
+    {
+      "id": "82a45e543dc1d124",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-四边形内角和等于360°|四边形内角和等于]]",
+      "mathmap_file": "Mathmap/知识点/知识点-四边形内角和等于360°.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3000,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K9612613225b406"
+    },
+    {
+      "id": "58cb9962c834c0f3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以盈补虚与三角形面积|以盈补虚与三角形面积]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以盈补虚与三角形面积.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3092,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K5306f6aca34327"
+    },
+    {
+      "id": "7ebbb4a5e7558c61",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-公顷与平方千米及面积单位进率|公顷]]",
+      "mathmap_file": "Mathmap/知识点/知识点-公顷与平方千米及面积单位进率.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3184,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kc6027327d38d9e"
+    },
+    {
+      "id": "ec8c71db4d56f326",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-不规则图形面积的估算方法|不规则图形面积]]",
+      "mathmap_file": "Mathmap/知识点/知识点-不规则图形面积的估算方法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3276,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K4ad2488c237249"
+    },
+    {
+      "id": "34e6ec73ddfdbbc7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形的面积公式|三角形的面积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形的面积公式.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3368,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5b210127282432"
+    },
+    {
+      "id": "2ba8e527abd7c883",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-已知三角形面积和底求高|已知三角形面积和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-已知三角形面积和底求高.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3460,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K26c0212e6f0945"
+    },
+    {
+      "id": "31185ebb815c66a1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平行四边形的面积公式|平行四边形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平行四边形的面积公式.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3552,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K0bfb577d17a1cd"
+    },
+    {
+      "id": "ddf92fe7f38aaa3a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-梯形的面积公式|梯形的面积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-梯形的面积公式.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3644,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K60367471026a61"
+    },
+    {
+      "id": "e96e2be014ff2474",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形面积比较与出入相补原理|图形面积比较]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形面积比较与出入相补原理.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3736,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K4ee9c45f0775cb"
+    },
+    {
+      "id": "b23237948f72449e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-第五单元整理与复习（五年级上册）|第五单元整理与复习（五年级上册）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-第五单元整理与复习（五年级上册）.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3828,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K0ac7a99e59a306"
+    },
+    {
+      "id": "646ee2b08887b448",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-组合图形的面积计算|组合图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-组合图形的面积计算.md",
+      "color": "2",
+      "x": 19908,
+      "y": 3934,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K405ee65471b019"
+    },
+    {
+      "id": "f81f7a2bf6167d27",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平行四边形、梯形与三角形的底和高|平行四边形、梯形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平行四边形、梯形与三角形的底和高.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4026,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K8eb361e0a04bd0"
+    },
+    {
+      "id": "e1fcd264eb02e800",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-事件的不确定性与可能性大小|事件的不确定性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-事件的不确定性与可能性大小.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4118,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K3de9d5cffdb7eb"
+    },
+    {
+      "id": "8760e8a2dbbae1c2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据摸球数据推测数量多少|根据摸球数据推测]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据摸球数据推测数量多少.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4210,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K855165443bad66"
+    },
+    {
+      "id": "4253e786f98e11ae",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-游戏规则的公平性|游戏规则的公平性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-游戏规则的公平性.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4302,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K6e947bb449e650"
+    },
+    {
+      "id": "1889bab8f3bd91a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数对倍数变化与图形相似|数对倍数变化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数对倍数变化与图形相似.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4394,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K135802592690e1"
+    },
+    {
+      "id": "38086844e87a7536",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方格纸上图形的平移画法|方格纸上图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方格纸上图形的平移画法.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4486,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K815c299090fa84"
+    },
+    {
+      "id": "e956109bc92b8533",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-同行同列数对特征与平移变化|同行同列数对特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-同行同列数对特征与平移变化.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4578,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K88ce8a7c537d00"
+    },
+    {
+      "id": "9b2c7ff6b1096666",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用数对确定位置|用数对确定位置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用数对确定位置.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4670,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K8878701222c5e7"
+    },
+    {
+      "id": "297263e25efc026d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示未知数的历史|用字母表示未知数的历史]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示未知数的历史.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4762,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kf02f55e22e6566"
+    },
+    {
+      "id": "85a15d377356266e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用含字母的式子表示路程与时间|用含字母]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用含字母的式子表示路程与时间.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4854,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7363f5c4b9d69a"
+    },
+    {
+      "id": "aa58352ef8de2b53",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示公式与运算律|用字母表示公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示公式与运算律.md",
+      "color": "2",
+      "x": 19908,
+      "y": 4946,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kdaa1bfc8e986f7"
+    },
+    {
+      "id": "d7286019eb9b3321",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示图形变化规律|用字母表示图形变]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示图形变化规律.md",
+      "color": "2",
+      "x": 19908,
+      "y": 5038,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K328084f57a370b"
+    },
+    {
+      "id": "9568da3f1b0aed8f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等式的性质|等式的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等式的性质.md",
+      "color": "2",
+      "x": 19908,
+      "y": 5130,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K2d5435504fb69f"
+    },
+    {
+      "id": "483d176e2ff59fb8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示数与倍数关系|用字母表示数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示数与倍数关系.md",
+      "color": "2",
+      "x": 19908,
+      "y": 5222,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K73c05f0e6c3eef"
+    },
+    {
+      "id": "d96d9491829fa782",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数与小数比较大小的方法|分数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数与小数比较大小的方法.md",
+      "color": "2",
+      "x": 20676,
+      "y": 0,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K017a32f7faae36"
+    },
+    {
+      "id": "2fa5c79c6031ea70",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数与小数互化的方法|分数与小数互化的方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数与小数互化的方法.md",
+      "color": "2",
+      "x": 20676,
+      "y": 92,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "Kbfc718ccefaea9"
+    },
+    {
+      "id": "a29914f344a7ffb2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-异分母分数加减法的算理与通分方法|异分母分数加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-异分母分数加减法的算理与通分方法.md",
+      "color": "2",
+      "x": 20676,
+      "y": 184,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K491c672a6cfb38"
+    },
+    {
+      "id": "0a2237d8b3bae87a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用最小公倍数作分母通分与结果约分|用最小公倍数作分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用最小公倍数作分母通分与结果约分.md",
+      "color": "2",
+      "x": 20676,
+      "y": 276,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K327a57c860a102"
+    },
+    {
+      "id": "c4d83d4fc9d1737d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数加减混合运算的运算顺序|分数加减混合运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数加减混合运算的运算顺序.md",
+      "color": "2",
+      "x": 20676,
+      "y": 368,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K7ab79e36a32896"
+    },
+    {
+      "id": "b98da84f1c08677d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数加法的交换律与结合律|分数加法的交换律与结合律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数加法的交换律与结合律.md",
+      "color": "2",
+      "x": 20676,
+      "y": 460,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K070769b4b5e0f3"
+    },
+    {
+      "id": "c9b84d6a06b84474",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方程解决相遇问题|用方程解决相遇问]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方程解决相遇问题.md",
+      "color": "2",
+      "x": 20676,
+      "y": 552,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K926b839c0aa06d"
+    },
+    {
+      "id": "66ac479b85c8e46d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-形如 ax±bx=c 的方程及和倍、差倍问题|形如 ax±bx]]",
+      "mathmap_file": "Mathmap/知识点/知识点-形如 ax±bx=c 的方程及和倍、差倍问题.md",
+      "color": "2",
+      "x": 20676,
+      "y": 644,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K38ad773e4b26ae"
+    },
+    {
+      "id": "15535b708aebaffa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倒数的意义与1的倒数|倒数的意义与1的倒数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倒数的意义与1的倒数.md",
+      "color": "2",
+      "x": 20676,
+      "y": 736,
+      "width": 216,
+      "height": 54,
+      "mathmap_atom_id": "Ka0f3421436b6b9"
+    },
+    {
+      "id": "4ba873a0fac8e39c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0没有倒数|0没有倒数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-0没有倒数.md",
+      "color": "2",
+      "x": 20676,
+      "y": 828,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K52cd05fc0fe2f6"
+    },
+    {
+      "id": "0f681a28e0ce9e0d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数乘整数的意义与计算方法|分数乘整数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数乘整数的意义与计算方法.md",
+      "color": "2",
+      "x": 20676,
+      "y": 920,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K175af9eebcfd97"
+    },
+    {
+      "id": "3b549f2327457a98",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数乘整数的先约分技巧|分数乘整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数乘整数的先约分技巧.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1012,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kfd0571e339270a"
+    },
+    {
+      "id": "76da7611eb09e7bb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数乘分数的意义与计算法则|分数乘分数的意义与计算法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数乘分数的意义与计算法则.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1104,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K46131586e190f3"
+    },
+    {
+      "id": "0044a45fd254a652",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一个数乘分数时积与原数的大小关系|一个数乘分数时积与原数的大小关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一个数乘分数时积与原数的大小关系.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1196,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K0af9249622e3d5"
+    },
+    {
+      "id": "d0554f70d995c888",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数的几分之几是多少|求一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数的几分之几是多少.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1302,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K63438d5d135cdd"
+    },
+    {
+      "id": "6f2d99cf2ace460a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求比一个数多（或少）几分之几的量|求比一个数多（或少）几分之几的量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求比一个数多（或少）几分之几的量.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1394,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K6293f3fc0e03f6"
+    },
+    {
+      "id": "9e435d3b11876877",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正方体与长方体展开图及相对面判断|正方体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正方体与长方体展开图及相对面判断.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1500,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K51d46c7057aa4b"
+    },
+    {
+      "id": "c53a3511f72612c1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体和正方体表面积的意义与计算|长方体和正方体表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体和正方体表面积的意义与计算.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1592,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K2c9e58d94d9292"
+    },
+    {
+      "id": "8349451c8857d2ab",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体和正方体的顶点、面、棱特征|长方体和正方体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体和正方体的顶点、面、棱特征.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1684,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ked0ba14b6f17f5"
+    },
+    {
+      "id": "d33f585699ad7720",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据相对面特征拼组长方体|根据相对面特征拼]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据相对面特征拼组长方体.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1776,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K78c4968c194c76"
+    },
+    {
+      "id": "9377e2b43534f134",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-露在外面的面的计数方法与堆放规律|露在外面的面的计数方法与堆放规律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-露在外面的面的计数方法与堆放规律.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1868,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K7b8d47a84c4b95"
+    },
+    {
+      "id": "d50ffa1297db0de2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的意义与计算方法|分数除以整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的意义与计算方法.md",
+      "color": "2",
+      "x": 20676,
+      "y": 1974,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K77bb88f70a12af"
+    },
+    {
+      "id": "d4f4d3154cc82c20",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方程解决分数除法实际问题|用方程解决分数除法实际问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方程解决分数除法实际问题.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2066,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K7796c68f409feb"
+    },
+    {
+      "id": "7106c95b691a5fc0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-写出等量关系与用方程解决问题的步骤|写出等量关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-写出等量关系与用方程解决问题的步骤.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2158,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K0c5f9c8ca52789"
+    },
+    {
+      "id": "fb8cd36c420c6903",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一个数除以分数的计算法则|一个数除以分数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一个数除以分数的计算法则.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2250,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kd7e24735d1f5b0"
+    },
+    {
+      "id": "038e4f61f3028b57",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-商与被除数的大小关系|商与被除数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-商与被除数的大小关系.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2342,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kf2c7a891807f28"
+    },
+    {
+      "id": "1a586a9d05f137f3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复式折线统计图的特点、绘制与分析|复式折线统计图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复式折线统计图的特点、绘制与分析.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2434,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K478db69ee6d5ad"
+    },
+    {
+      "id": "413ac0c3b53d804b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复式条形统计图的认识与分析|复式条形统计图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复式条形统计图的认识与分析.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2526,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kc6f591f4cbe195"
+    },
+    {
+      "id": "6af001cc05088dd3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均数的代表性与灵敏性|平均数的代表性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均数的代表性与灵敏性.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2618,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K1e329d84f4c4f5"
+    },
+    {
+      "id": "b6652487db3f15c6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方向（角度）和距离确定位置|用方向]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方向（角度）和距离确定位置.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2710,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7869aea9e88686"
+    },
+    {
+      "id": "6a16f2a9017b5ed8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定位置的两种方法与平面路线描述|确定位置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定位置的两种方法与平面路线描述.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2802,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K21aa60bcbbd2b7"
+    },
+    {
+      "id": "17811beb11f80cd4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-体积的意义|体积的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-体积的意义.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2894,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K190b068ae251ba"
+    },
+    {
+      "id": "298d65075b8176e7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-容积的意义|容积的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-容积的意义.md",
+      "color": "2",
+      "x": 20676,
+      "y": 2986,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ke2d7ee5f0b2e72"
+    },
+    {
+      "id": "e56e865723aa4624",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-体积单位：立方厘米、立方分米、立方米|体积单位：立方厘]]",
+      "mathmap_file": "Mathmap/知识点/知识点-体积单位：立方厘米、立方分米、立方米.md",
+      "color": "2",
+      "x": 20676,
+      "y": 3078,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ka6bfa730d41afc"
+    },
+    {
+      "id": "df44992931b69aa7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-容积单位：升与毫升|容积单位：升]]",
+      "mathmap_file": "Mathmap/知识点/知识点-容积单位：升与毫升.md",
+      "color": "2",
+      "x": 20676,
+      "y": 3170,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K338b9a071da4d9"
+    },
+    {
+      "id": "cffeaaa77626e7ce",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-体积与容积单位的换算及进率|体积与容积单位的换算及进率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-体积与容积单位的换算及进率.md",
+      "color": "2",
+      "x": 20676,
+      "y": 3262,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K35658da313cbf2"
+    },
+    {
+      "id": "23323949284de8b7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用排水法测量不规则物体的体积|用排水法测量不规则物体的体积]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用排水法测量不规则物体的体积.md",
+      "color": "2",
+      "x": 20676,
+      "y": 3354,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K1ab9f5db977b30"
+    },
+    {
+      "id": "3000157b088c2d27",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体和正方体的体积公式|长方体和正方体的体积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体和正方体的体积公式.md",
+      "color": "2",
+      "x": 20676,
+      "y": 3460,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K2ace83a8e8775e"
+    },
+    {
+      "id": "32fa7dc480cd7a1d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体（正方体）体积的统一公式：底面积×高|长方体（正方体）体积的统一公式：底面积×高]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体（正方体）体积的统一公式：底面积×高.md",
+      "color": "2",
+      "x": 20676,
+      "y": 3552,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K5f33379d559dbd"
+    },
+    {
+      "id": "a785acfa6dcb481b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的意义与算理|分数除以整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的意义与算理.md",
+      "color": "2",
+      "x": 21444,
+      "y": 0,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K58bbe19034fec4"
+    },
+    {
+      "id": "0e992e91ba2dbee0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的计算法则|分数除以整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的计算法则.md",
+      "color": "2",
+      "x": 21444,
+      "y": 92,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K295b4b6b6ab2b5"
+    },
+    {
+      "id": "dcfe4af788d289d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-已知一个数的几分之几是多少求这个数|已知一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-已知一个数的几分之几是多少求这个数.md",
+      "color": "2",
+      "x": 21444,
+      "y": 184,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K3e0c012d1ce38d"
+    },
+    {
+      "id": "292d3d8305ffcbec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数除以几分之一推导分数除法法则|整数除以几分之一]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数除以几分之一推导分数除法法则.md",
+      "color": "2",
+      "x": 21444,
+      "y": 276,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb9f0a53f8d78c6"
+    },
+    {
+      "id": "b938b848dd915adf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除法计算的注意事项|分数除法计算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除法计算的注意事项.md",
+      "color": "2",
+      "x": 21444,
+      "y": 368,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K33794fbb4524e2"
+    },
+    {
+      "id": "edf8ddc3947c340b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用等式性质推导分数除法法则|用等式性质推导分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用等式性质推导分数除法法则.md",
+      "color": "2",
+      "x": 21444,
+      "y": 460,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K4ef32330b614ba"
+    },
+    {
+      "id": "8d9b66fd4caa4967",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除法转化为乘法的统一规律|除法转化为乘法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-除法转化为乘法的统一规律.md",
+      "color": "2",
+      "x": 21444,
+      "y": 552,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K62557891cba07a"
+    },
+    {
+      "id": "1ff56427586f2451",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-本金、利息与利率的计算比较|本金、利息]]",
+      "mathmap_file": "Mathmap/知识点/知识点-本金、利息与利率的计算比较.md",
+      "color": "2",
+      "x": 21444,
+      "y": 644,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kefbea38f47b47f"
+    },
+    {
+      "id": "5f6ccd772c5d7843",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-合格率的意义与计算|合格率的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-合格率的意义与计算.md",
+      "color": "2",
+      "x": 21444,
+      "y": 736,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K20a0a6adc067ba"
+    },
+    {
+      "id": "536e379d57dd0c30",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数、分数化成百分数的方法|小数、分数化成百]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数、分数化成百分数的方法.md",
+      "color": "2",
+      "x": 21444,
+      "y": 828,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K290271dd4e0007"
+    },
+    {
+      "id": "5769bc507a00673e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-百分数的意义与读写|百分数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-百分数的意义与读写.md",
+      "color": "2",
+      "x": 21444,
+      "y": 920,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kc5e868eeb578d7"
+    },
+    {
+      "id": "01a4e93adb0f2e48",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数的百分之几是多少|求一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数的百分之几是多少.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1012,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K59f9a12976665b"
+    },
+    {
+      "id": "7e35d5b9ccce51c4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-百分数化成小数和分数的方法|百分数化成小数和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-百分数化成小数和分数的方法.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K7551cc860bfa64"
+    },
+    {
+      "id": "b2091da479d7fd92",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用含字母的式子表示图形规律|用含字母]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用含字母的式子表示图形规律.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1196,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K9f3fc5d539106b"
+    },
+    {
+      "id": "c24e0de83952f5f9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-代入求值与用等式性质反求项数|代入求值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-代入求值与用等式性质反求项数.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1288,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kddc1fe46defe9c"
+    },
+    {
+      "id": "b71e099fd030a4a1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-多角度用含字母的式子表示拼桌规律|多角度用含字母]]",
+      "mathmap_file": "Mathmap/知识点/知识点-多角度用含字母的式子表示拼桌规律.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1380,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K8159afa2c41317"
+    },
+    {
+      "id": "ca1c5b7c4ea55f63",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示日历中的数量关系|用字母表示日历中]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示日历中的数量关系.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1472,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K7934faab4b74cf"
+    },
+    {
+      "id": "8bec45a312e34458",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用不同字母表示不同数量的关系|用不同字母表示不]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用不同字母表示不同数量的关系.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1564,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K77da4533f8f157"
+    },
+    {
+      "id": "a4b4b5da8b922d7f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母推导正方形扩建周长增加量|用字母推导正方形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母推导正方形扩建周长增加量.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1656,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kced45c2a09aaf4"
+    },
+    {
+      "id": "ea70d2f2818cbf9f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分段整理与分析人口普查数据|分段整理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分段整理与分析人口普查数据.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1748,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kbbd5eb3ca8f442"
+    },
+    {
+      "id": "acc522473418f992",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-条形、折线、扇形统计图的特点比较|条形、折线、扇形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-条形、折线、扇形统计图的特点比较.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1840,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K61f7ee3fdbd63f"
+    },
+    {
+      "id": "290ca701f3d81130",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用复式折线统计图分析变化趋势与合理预测|用复式折线统计图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用复式折线统计图分析变化趋势与合理预测.md",
+      "color": "2",
+      "x": 21444,
+      "y": 1932,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K3fad51b172fe66"
+    },
+    {
+      "id": "aa2323a850715b8b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分段整理数据并合理选择分段标准|分段整理数据并合]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分段整理数据并合理选择分段标准.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2024,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K0d88b79a80def8"
+    },
+    {
+      "id": "1ed0be181862a815",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定圆心和半径修复圆的方法|确定圆心和半径修]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定圆心和半径修复圆的方法.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2116,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K381b828f1f0ef9"
+    },
+    {
+      "id": "7bac640fef9d7e03",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的周长意义与测量方法|圆的周长意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的周长意义与测量方法.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2208,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kfbba777665adc7"
+    },
+    {
+      "id": "914a32defd8f931d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆周率的意义与近似值|圆周率的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆周率的意义与近似值.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2300,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kb4a2b329ba22ac"
+    },
+    {
+      "id": "c3de362fd62dd2b7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的周长公式|圆的周长公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的周长公式.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2392,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kdeea9bb5616517"
+    },
+    {
+      "id": "55cf16b44370c45c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的基本特征与一中同长|圆的基本特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的基本特征与一中同长.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2484,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kb95fbc2bda3477"
+    },
+    {
+      "id": "197aac662df34ba1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆心、半径、直径及同圆中的关系|圆心、半径、直径]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆心、半径、直径及同圆中的关系.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2576,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K48842b7ec91be6"
+    },
+    {
+      "id": "4f9e8c51ee927fe1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的轴对称性与无数条对称轴|圆的轴对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的轴对称性与无数条对称轴.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2668,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kae16c4a0fddc39"
+    },
+    {
+      "id": "f59d185f551e71b6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的旋转对称性|圆的旋转对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的旋转对称性.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2760,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kddbd300e11590f"
+    },
+    {
+      "id": "cb0b2e8c50708f9b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-扇形的初步认识|扇形的初步认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-扇形的初步认识.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2852,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kbac4e768963e1f"
+    },
+    {
+      "id": "0dc1ac45cf7c41fb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的面积公式推导|圆的面积公式推导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的面积公式推导.md",
+      "color": "2",
+      "x": 21444,
+      "y": 2944,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5ce148855df8a2"
+    },
+    {
+      "id": "2bc087a535c332bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-已知半径求圆的面积|已知半径求圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-已知半径求圆的面积.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3036,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K581385e076bb73"
+    },
+    {
+      "id": "173e4c16dedeeece",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用圆与半圆组合设计图案|用圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用圆与半圆组合设计图案.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3128,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Ke8bb0af6556d1b"
+    },
+    {
+      "id": "6c6cc6efdc256497",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的滚动特征与一中同长初探|圆的滚动特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的滚动特征与一中同长初探.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3220,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K7ee8406db25f7c"
+    },
+    {
+      "id": "5893415bd0969bf3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例的意义|比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例的意义.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3312,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kde393737d71235"
+    },
+    {
+      "id": "31dfd6c885a78cbb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比的基本性质|比的基本性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比的基本性质.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3404,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K164d12828ff658"
+    },
+    {
+      "id": "a4a587fea894a897",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比的化简方法|比的化简方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比的化简方法.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3496,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kc81f7b2fc2de46"
+    },
+    {
+      "id": "71627a20c3a68d47",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比的意义与各部分名称|比的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比的意义与各部分名称.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3588,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K226b29025283e4"
+    },
+    {
+      "id": "6ebb0687581070b7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用比刻画速度、单价等复合量|用比刻画速度、单]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用比刻画速度、单价等复合量.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3680,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K2cc6ad64c80deb"
+    },
+    {
+      "id": "5a16743eab022376",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比与分数、除法的关系|比与分数、除法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比与分数、除法的关系.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3772,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K95e41ab8525bc8"
+    },
+    {
+      "id": "4f82dea853c6483d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从正面、上面、左面观察立体图形|从正面、上面、左]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从正面、上面、左面观察立体图形.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3864,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K62da528f5b3cfc"
+    },
+    {
+      "id": "7c154030819281a5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-中心投影与影子长度变化规律|中心投影]]",
+      "mathmap_file": "Mathmap/知识点/知识点-中心投影与影子长度变化规律.md",
+      "color": "2",
+      "x": 21444,
+      "y": 3956,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K7dc03245636234"
+    },
+    {
+      "id": "e16ac3202e8bbdb3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方向和距离确定物体位置|用方向和距离确定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方向和距离确定物体位置.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4048,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K1793eb84e01e37"
+    },
+    {
+      "id": "a3f70f24793b5de0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-位置的相对性与路线描述|位置的相对性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-位置的相对性与路线描述.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4140,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kfcc3649cffa13f"
+    },
+    {
+      "id": "8ae072445bff9b88",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以观测点用方向距离或数对确定位置|以观测点用方向距]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以观测点用方向距离或数对确定位置.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4232,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K834e3e9296769f"
+    },
+    {
+      "id": "66d0d45f75d9aafb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定位置方法的共同点|确定位置方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定位置方法的共同点.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4324,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kf5197d4ab33f3f"
+    },
+    {
+      "id": "ea29f2be0f6af4a9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连续求一个数的几分之几是多少|连续求一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连续求一个数的几分之几是多少.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4416,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K7f0b58a8f2b6b6"
+    },
+    {
+      "id": "2016e01385f8132d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数混合运算顺序|分数混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数混合运算顺序.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4508,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kcab4505b2f3917"
+    },
+    {
+      "id": "330989b408df17cf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数比另一个数增加或减少几分之几|求一个数比另一个]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数比另一个数增加或减少几分之几.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4600,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K205c33da22469c"
+    },
+    {
+      "id": "b35b75c971ebf6bc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求比一个数多（少）几分之几的数|求比一个数多]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求比一个数多（少）几分之几的数.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4692,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K2fea159473807b"
+    },
+    {
+      "id": "7af69a539dd60ab8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数运算律在分数运算中的推广|整数运算律在分数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数运算律在分数运算中的推广.md",
+      "color": "2",
+      "x": 21444,
+      "y": 4784,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kaa6c91667cf05f"
+    },
+    {
+      "id": "25df943053a7d54c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱的体积公式推导与应用|圆柱]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱的体积公式推导与应用.md",
+      "color": "2",
+      "x": 22156,
+      "y": 0,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K45714bd4d9e0a2"
+    },
+    {
+      "id": "91cfd78f0bfd176e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱的侧面积与表面积计算公式|圆柱的侧面积]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱的侧面积与表面积计算公式.md",
+      "color": "2",
+      "x": 22156,
+      "y": 92,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K84f1a890cad5c5"
+    },
+    {
+      "id": "2cb8e75986017a09",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱表面积的实际应用（无盖水桶与商标纸）|圆柱表面积]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱表面积的实际应用（无盖水桶与商标纸）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 184,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K8c106511692780"
+    },
+    {
+      "id": "a7fa8138bd7f4f77",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆锥的体积公式推导与应用|圆锥]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆锥的体积公式推导与应用.md",
+      "color": "2",
+      "x": 22156,
+      "y": 276,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K4ab32804f7309f"
+    },
+    {
+      "id": "d25fa6326378c75c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）|面动成体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 368,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kedd89ece992103"
+    },
+    {
+      "id": "ece1ed8cb29786fd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量|圆柱]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量.md",
+      "color": "2",
+      "x": 22156,
+      "y": 460,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kd267555a224336"
+    },
+    {
+      "id": "4a29024870b091c1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-旋转三要素（中心点、方向、角度）与线段旋转画法|旋转三要素]]",
+      "mathmap_file": "Mathmap/知识点/知识点-旋转三要素（中心点、方向、角度）与线段旋转画法.md",
+      "color": "2",
+      "x": 22156,
+      "y": 552,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Ke7d0c557ad27c1"
+    },
+    {
+      "id": "f4d094e5355b7e32",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-简单平面图形绕指定点旋转90°的画法|简单平面图形绕指]]",
+      "mathmap_file": "Mathmap/知识点/知识点-简单平面图形绕指定点旋转90°的画法.md",
+      "color": "2",
+      "x": 22156,
+      "y": 644,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K8634fff64a51d0"
+    },
+    {
+      "id": "00fdf6d66970922f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形的平移与旋转的综合运用及过程记录|图形的平移]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形的平移与旋转的综合运用及过程记录.md",
+      "color": "2",
+      "x": 22156,
+      "y": 736,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K090e20c48d52d7"
+    },
+    {
+      "id": "63cd8dfb5848f5e5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-运用平移、旋转和轴对称欣赏与设计图案|运用平移、旋转和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-运用平移、旋转和轴对称欣赏与设计图案.md",
+      "color": "2",
+      "x": 22156,
+      "y": 828,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K25e2fda42c206f"
+    },
+    {
+      "id": "c42662a1028f1862",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形的放大和缩小的方法与特征|图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形的放大和缩小的方法与特征.md",
+      "color": "2",
+      "x": 22156,
+      "y": 920,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K00b9d5a67a1bf4"
+    },
+    {
+      "id": "2f565dcb824190ba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）|比例尺]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1012,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K5aca1b62410ca3"
+    },
+    {
+      "id": "14cca6ac17798dd5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用比例尺求实际距离|利用比例尺求实际]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用比例尺求实际距离.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1104,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K0178e3dde50f7e"
+    },
+    {
+      "id": "225bece4f3d468d2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-解比例的方法与应用|解比例的方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-解比例的方法与应用.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1196,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K2e5376372314ae"
+    },
+    {
+      "id": "258e2bc30948ec94",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例的意义与各部分名称（内项、外项）|比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例的意义与各部分名称（内项、外项）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1288,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K8f394d9f1260eb"
+    },
+    {
+      "id": "cf8d25ca5ae89ef9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例的基本性质（内项积等于外项积）|比例]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例的基本性质（内项积等于外项积）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1380,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kae349b541b8281"
+    },
+    {
+      "id": "89c7bf7d349e79d7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-反比例的意义与判断方法|反比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-反比例的意义与判断方法.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1472,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K442f1f6ea70203"
+    },
+    {
+      "id": "bd4e427dd46d8f95",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-互相依存的变化的量及其表示（表格与图象）|互相依存]]",
+      "mathmap_file": "Mathmap/知识点/知识点-互相依存的变化的量及其表示（表格与图象）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1564,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K48b0b92dd36f72"
+    },
+    {
+      "id": "cba47d7c395f3a43",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正比例的意义与判断方法|正比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正比例的意义与判断方法.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1656,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kf1ddd0559a9d99"
+    },
+    {
+      "id": "db0b0aff7cebe509",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正比例图象的画法与特征（一条直线）|正比例图象的画法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正比例图象的画法与特征（一条直线）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1748,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K3b762c69993bf2"
+    },
+    {
+      "id": "0f7d11343fc2695d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：图形与位置|总复习：图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：图形与位置.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1840,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K5b5da76b9b66ad"
+    },
+    {
+      "id": "081213a755fcb684",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：图形与测量|总复习：图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：图形与测量.md",
+      "color": "2",
+      "x": 22156,
+      "y": 1932,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K9c9250ccadb26a"
+    },
+    {
+      "id": "08cb6edc19833529",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：图形的认识|总复习：图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：图形的认识.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2024,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Keebffe082da230"
+    },
+    {
+      "id": "26a32d2300bb4613",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：图形的运动（总复习）|总复习：图形的运动（总复习）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：图形的运动（总复习）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2116,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K3b94c4e2ed888c"
+    },
+    {
+      "id": "a270d5499561e840",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：常见的量|总复习：常见的量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：常见的量.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2222,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kc035715d35ed0a"
+    },
+    {
+      "id": "19e8772c71cbbdce",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：式与方程|总复习：式与方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：式与方程.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2314,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K47609bbef8018c"
+    },
+    {
+      "id": "39530711258b39f3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：探索规律|总复习：探索规律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：探索规律.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2406,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K76d73c46c62d12"
+    },
+    {
+      "id": "6f4c9354d2cdd2f2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：小数、分数、百分数|总复习：小数、分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：小数、分数、百分数.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2498,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb03c8d466862bc"
+    },
+    {
+      "id": "d01c41ff169b0a76",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：数的认识（总览与扩充）|总复习：数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：数的认识（总览与扩充）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2590,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K7355d101ad5be1"
+    },
+    {
+      "id": "a6dbcd4f409ef961",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：整数|总复习：整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：整数.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2682,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K4563808f7d7c3c"
+    },
+    {
+      "id": "489d4d1461f59fd7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：估算|总复习：估算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：估算.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2774,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K4215658ad97257"
+    },
+    {
+      "id": "60917129c6802d86",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：计算与应用|总复习：计算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：计算与应用.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2866,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K0116775888a943"
+    },
+    {
+      "id": "f15695859e38b44f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：运算律|总复习：运算律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：运算律.md",
+      "color": "2",
+      "x": 22156,
+      "y": 2958,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K70779056fe4c20"
+    },
+    {
+      "id": "9d7c4eafb9339a47",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：运算的意义|总复习：运算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：运算的意义.md",
+      "color": "2",
+      "x": 22156,
+      "y": 3050,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K7c617a7457edfb"
+    },
+    {
+      "id": "2df41714ff71d2b6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：正比例与反比例（总复习）|总复习：正比例与反比例（总复习）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：正比例与反比例（总复习）.md",
+      "color": "2",
+      "x": 22156,
+      "y": 3142,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Ka449660cb2d721"
+    },
+    {
+      "id": "c6712c7345982dbf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：可能性|总复习：可能性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：可能性.md",
+      "color": "2",
+      "x": 22156,
+      "y": 3248,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K38d5f1624f4747"
+    },
+    {
+      "id": "b55ed327edf29c2c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：统计|总复习：统计]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：统计.md",
+      "color": "2",
+      "x": 22156,
+      "y": 3340,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kaac98343de575d"
+    },
+    {
+      "id": "8ec56d32e063559e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：解决问题的策略|总复习：解决问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：解决问题的策略.md",
+      "color": "2",
+      "x": 22156,
+      "y": 3432,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K8e77f49fddd764"
     }
   ],
   "edges": [
@@ -11560,14 +15748,6 @@
       "label": "椭圆一类"
     },
     {
-      "id": "f80527fe4d14fb73",
-      "fromNode": "0aa6a4f1899438fc",
-      "fromSide": "bottom",
-      "toNode": "ac9f25367a3058c2",
-      "toSide": "top",
-      "color": "2"
-    },
-    {
       "id": "54aa972b9d467d04",
       "fromNode": "4735436a22a70a45",
       "fromSide": "left",
@@ -11670,14 +15850,6 @@
       "fromNode": "6563ee3333e83eb8",
       "fromSide": "top",
       "toNode": "7471aedbd6e53b24",
-      "toSide": "bottom",
-      "color": "2"
-    },
-    {
-      "id": "5e1bbd4ac136a445",
-      "fromNode": "66835c9b0e7542f5",
-      "fromSide": "top",
-      "toNode": "bb85b63611a6b1d3",
       "toSide": "bottom",
       "color": "2"
     },
@@ -12591,6 +16763,2157 @@
       "toSide": "top",
       "color": "2",
       "label": "单元梳理"
+    },
+    {
+      "id": "a2d93a7f94d1ef1b",
+      "fromNode": "d415104e34515186",
+      "fromSide": "bottom",
+      "toNode": "5e20b0d6b5476509",
+      "toSide": "top"
+    },
+    {
+      "id": "797a60955497895b",
+      "fromNode": "59b710d0da867869",
+      "fromSide": "top",
+      "toNode": "3d6f8c72b677b78f",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "2b26cfa41f36b3fe",
+      "fromNode": "3d6f8c72b677b78f",
+      "fromSide": "bottom",
+      "toNode": "2a11471cce1df1f7",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a63afbfd795f1ba1",
+      "fromNode": "0101e3b763db1564",
+      "fromSide": "top",
+      "toNode": "2d16babae289d847",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "20564a9731e96fbb",
+      "fromNode": "7b1c6648e202e3a7",
+      "fromSide": "bottom",
+      "toNode": "e06e421a9c2c8b1d",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "b7b000e714978141",
+      "fromNode": "7b1c6648e202e3a7",
+      "fromSide": "bottom",
+      "toNode": "50a0b23ff953673b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "6b42f5e1bdca3069",
+      "fromNode": "7b1c6648e202e3a7",
+      "fromSide": "bottom",
+      "toNode": "a7187add82d55bec",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a0e70ec14565bd03",
+      "fromNode": "1b09f2276e3bdf7c",
+      "fromSide": "top",
+      "toNode": "a4f7ca71d022e91c",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "969326f998fca78e",
+      "fromNode": "a4f7ca71d022e91c",
+      "fromSide": "bottom",
+      "toNode": "d166b8f83c511b36",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "8e1d7c2623b9e2f7",
+      "fromNode": "a4f7ca71d022e91c",
+      "fromSide": "bottom",
+      "toNode": "df1c3c9f06f79ab9",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7a915722e2050e24",
+      "fromNode": "a4f7ca71d022e91c",
+      "fromSide": "bottom",
+      "toNode": "d5ee8510f7e074c2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "dff000b6000cd8e5",
+      "fromNode": "2d16babae289d847",
+      "fromSide": "bottom",
+      "toNode": "793873d356355325",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "4e363b383548d701",
+      "fromNode": "2d16babae289d847",
+      "fromSide": "bottom",
+      "toNode": "ebaac8395780f526",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c90700988f857ade",
+      "fromNode": "e528efab4a11e203",
+      "fromSide": "bottom",
+      "toNode": "8a1b0eba641fd372",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9a7e689d6716cb12",
+      "fromNode": "08a8718246d872ba",
+      "fromSide": "bottom",
+      "toNode": "82477eb6fbeac908",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "6eaac843b70cd9d1",
+      "fromNode": "08a8718246d872ba",
+      "fromSide": "bottom",
+      "toNode": "6732d738cf3046bc",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "8653324b48584201",
+      "fromNode": "087cf4d9e13b9433",
+      "fromSide": "bottom",
+      "toNode": "88b1874d80b047c1",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d540a713a88aeb80",
+      "fromNode": "0caac91a34f54b18",
+      "fromSide": "top",
+      "toNode": "087cf4d9e13b9433",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "1e8ef2ee673492ae",
+      "fromNode": "bb6562b778994693",
+      "fromSide": "top",
+      "toNode": "08a8718246d872ba",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "4e034db7a81a512d",
+      "fromNode": "662208de97a94902",
+      "fromSide": "top",
+      "toNode": "7b1c6648e202e3a7",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "0b662ef48b06a7ee",
+      "fromNode": "799ebd40ae29ca6d",
+      "fromSide": "top",
+      "toNode": "e528efab4a11e203",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "8e4637c7c5204cf6",
+      "fromNode": "f66c76d4813baf72",
+      "fromSide": "bottom",
+      "toNode": "eff17f675ba3d413",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "dab585e282cb0ecc",
+      "fromNode": "f66c76d4813baf72",
+      "fromSide": "bottom",
+      "toNode": "79afaf5a2d3e06df",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d8ae519728b56891",
+      "fromNode": "f66c76d4813baf72",
+      "fromSide": "bottom",
+      "toNode": "d7498fb3dad53895",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d033235d256e3ecf",
+      "fromNode": "b9182de5147ec79a",
+      "fromSide": "top",
+      "toNode": "f66c76d4813baf72",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "4e4b514cb92cfb0f",
+      "fromNode": "3956e3602f21ee90",
+      "fromSide": "top",
+      "toNode": "59f4834bf18af0fc",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "358b3b9d404b6171",
+      "fromNode": "322086fb9c41b6d4",
+      "fromSide": "bottom",
+      "toNode": "4f2fb14f58aa02d6",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "56cf89e40687757c",
+      "fromNode": "322086fb9c41b6d4",
+      "fromSide": "bottom",
+      "toNode": "496f61085ccb3ebc",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9150cfb3780cc7a1",
+      "fromNode": "a6195242eba509d0",
+      "fromSide": "right",
+      "toNode": "b290a815569b22a1",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "aec20aaf744af2ce",
+      "fromNode": "ac1e847096fa46eb",
+      "fromSide": "bottom",
+      "toNode": "61dac7fe04b43c59",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "5570b6560eb2717f",
+      "fromNode": "23b8451a1af257b4",
+      "fromSide": "bottom",
+      "toNode": "aaae93c701d23d1f",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9ccb02006a505601",
+      "fromNode": "23b8451a1af257b4",
+      "fromSide": "bottom",
+      "toNode": "929595348eba7d95",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "e6706d83297f9733",
+      "fromNode": "23b8451a1af257b4",
+      "fromSide": "bottom",
+      "toNode": "fe7d389f1bebb275",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7a223ef0f2146612",
+      "fromNode": "23b8451a1af257b4",
+      "fromSide": "bottom",
+      "toNode": "e9553a207ea9fdf1",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "718a6263f8fb4fc6",
+      "fromNode": "b3486dbb08c4f954",
+      "fromSide": "top",
+      "toNode": "23b8451a1af257b4",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "49129061fc40b160",
+      "fromNode": "530adfd8302f2d8e",
+      "fromSide": "top",
+      "toNode": "ee59c7ee937ea4da",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "6168b8c3ac1fc0ec",
+      "fromNode": "0fe98b4bbcbcac84",
+      "fromSide": "top",
+      "toNode": "3204dc429a69265b",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "8235159b1f2211c8",
+      "fromNode": "3204dc429a69265b",
+      "fromSide": "bottom",
+      "toNode": "bcb0b6447c8c7551",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "f42963179dfebe05",
+      "fromNode": "3204dc429a69265b",
+      "fromSide": "bottom",
+      "toNode": "70ae3bfa89fa25bb",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "2e7574f337a8e0c6",
+      "fromNode": "a3cabbbe6452f371",
+      "fromSide": "top",
+      "toNode": "ac1e847096fa46eb",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "a330fa5e39abd7b0",
+      "fromNode": "b27980fd944714d4",
+      "fromSide": "bottom",
+      "toNode": "bda583b9c5ac7765",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "60c7d7370303cad8",
+      "fromNode": "b27980fd944714d4",
+      "fromSide": "bottom",
+      "toNode": "6ca4983e7212da62",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "8dd07a0b5d2feac7",
+      "fromNode": "b27980fd944714d4",
+      "fromSide": "bottom",
+      "toNode": "f86f8c69898c5d41",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "68756cadb5ad2646",
+      "fromNode": "f0ab5d476d3b98e8",
+      "fromSide": "top",
+      "toNode": "322086fb9c41b6d4",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "591a5476c723f38d",
+      "fromNode": "e1359eb203378a81",
+      "fromSide": "top",
+      "toNode": "b27980fd944714d4",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "8a6884f865da6b89",
+      "fromNode": "59f4834bf18af0fc",
+      "fromSide": "bottom",
+      "toNode": "3d46aac73cdf5a50",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d3f3d136fb803ca0",
+      "fromNode": "0298eaa06bd431e8",
+      "fromSide": "right",
+      "toNode": "4f546addbf9b293c",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "fba65d6ed41c9bd8",
+      "fromNode": "0298eaa06bd431e8",
+      "fromSide": "right",
+      "toNode": "5b74825c28422ec7",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "160c105530d81a80",
+      "fromNode": "0298eaa06bd431e8",
+      "fromSide": "right",
+      "toNode": "7e7ebafe41100563",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "8d807ff08db69a08",
+      "fromNode": "b200dbb037b24325",
+      "fromSide": "bottom",
+      "toNode": "0bdc40191dcf8295",
+      "toSide": "top"
+    },
+    {
+      "id": "950958e128cb53dd",
+      "fromNode": "f896945c68b0199e",
+      "fromSide": "bottom",
+      "toNode": "8e0c56eebfc6e85b",
+      "toSide": "top"
+    },
+    {
+      "id": "8269d7e29ac5978f",
+      "fromNode": "08ac2042d24959c3",
+      "fromSide": "bottom",
+      "toNode": "3b9852e44615c0fd",
+      "toSide": "top"
+    },
+    {
+      "id": "479460d457b9bb13",
+      "fromNode": "80d0f8c5bdd7eb27",
+      "fromSide": "bottom",
+      "toNode": "7f91426a43ed83fd",
+      "toSide": "top"
+    },
+    {
+      "id": "21a4d32649308aa4",
+      "fromNode": "b075420391691521",
+      "fromSide": "bottom",
+      "toNode": "96b877344e0dacab",
+      "toSide": "top"
+    },
+    {
+      "id": "f31a0c1c0dc56fd8",
+      "fromNode": "d1d0ac343e360e6c",
+      "fromSide": "bottom",
+      "toNode": "7090e2a3f9f0403a",
+      "toSide": "top"
+    },
+    {
+      "id": "bfe7169cd7321ce4",
+      "fromNode": "7090e2a3f9f0403a",
+      "fromSide": "bottom",
+      "toNode": "350d874eba58c9b5",
+      "toSide": "top"
+    },
+    {
+      "id": "db1aebd3b0bde1ad",
+      "fromNode": "b4ab63c49032b74a",
+      "fromSide": "bottom",
+      "toNode": "41f3b2ad483d06cc",
+      "toSide": "top"
+    },
+    {
+      "id": "0b84ab1c6192991e",
+      "fromNode": "43ffeadaab12086e",
+      "fromSide": "bottom",
+      "toNode": "964182796c42b99c",
+      "toSide": "top"
+    },
+    {
+      "id": "0f809e33678ea997",
+      "fromNode": "72cc13d926f96a0d",
+      "fromSide": "bottom",
+      "toNode": "b6afb28c8bc170f9",
+      "toSide": "top"
+    },
+    {
+      "id": "ab501d140ef6970a",
+      "fromNode": "70c9d06a275859af",
+      "fromSide": "bottom",
+      "toNode": "a0919d5542358e0a",
+      "toSide": "top"
+    },
+    {
+      "id": "ab815c41bd5668af",
+      "fromNode": "10b8ad1336d98ab2",
+      "fromSide": "top",
+      "toNode": "a881c8f14b5120cf",
+      "toSide": "bottom"
+    },
+    {
+      "id": "1f080266b4c7ee59",
+      "fromNode": "a881c8f14b5120cf",
+      "fromSide": "bottom",
+      "toNode": "68b6adcf4ab28552",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "24db58ec9eff9074",
+      "fromNode": "a881c8f14b5120cf",
+      "fromSide": "bottom",
+      "toNode": "45b351f8ff962052",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "1e124a70a7b9e9bb",
+      "fromNode": "a881c8f14b5120cf",
+      "fromSide": "bottom",
+      "toNode": "0e772b406d7ab257",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "f1c7a18ff2104c24",
+      "fromNode": "a881c8f14b5120cf",
+      "fromSide": "bottom",
+      "toNode": "58d72f15174a355b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "828dfad349deea4f",
+      "fromNode": "a881c8f14b5120cf",
+      "fromSide": "bottom",
+      "toNode": "7b83fbd10aee42a8",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "1e54a843bb9cb441",
+      "fromNode": "b075420391691521",
+      "fromSide": "top",
+      "toNode": "7e00eb0a8645f2a5",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "23e984456db495ce",
+      "fromNode": "349d9f3017ea3ed9",
+      "fromSide": "bottom",
+      "toNode": "4c8f124078d51b38",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "bd0d439d58a2fcd8",
+      "fromNode": "e9d004d8f04cef7a",
+      "fromSide": "bottom",
+      "toNode": "158315530c3ac6c4",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "faaf06d17ce0887d",
+      "fromNode": "e9d004d8f04cef7a",
+      "fromSide": "bottom",
+      "toNode": "dc6c6dbe82f93d02",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "dd2bbe041da863f5",
+      "fromNode": "e9d004d8f04cef7a",
+      "fromSide": "bottom",
+      "toNode": "914dc40701db0e8e",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "2ac03a299c2328a6",
+      "fromNode": "e9d004d8f04cef7a",
+      "fromSide": "bottom",
+      "toNode": "5a2443f9e8fd1080",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "eb386d10ac3a1759",
+      "fromNode": "b4ab63c49032b74a",
+      "fromSide": "bottom",
+      "toNode": "031318bfbc3fe2bf",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c092275e898616c4",
+      "fromNode": "b4ab63c49032b74a",
+      "fromSide": "bottom",
+      "toNode": "4cd5d1ebec2a843e",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "fa39008ecd80d5fe",
+      "fromNode": "b4ab63c49032b74a",
+      "fromSide": "bottom",
+      "toNode": "3fbd32b236da9d6d",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c5f77cda7dc17b81",
+      "fromNode": "eed8f0703a8b7a36",
+      "fromSide": "bottom",
+      "toNode": "18584e14617b13f9",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "f3a63148fc782516",
+      "fromNode": "eed8f0703a8b7a36",
+      "fromSide": "bottom",
+      "toNode": "8ac5bb01f8a7238b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "ee573dfe438f230b",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "bottom",
+      "toNode": "4bc87a885ce11952",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "5136ffc60348702b",
+      "fromNode": "c85009fb44b681e9",
+      "fromSide": "top",
+      "toNode": "96b1ddaaf6347dba",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "1b6c15d568147870",
+      "fromNode": "898ffcf67ef9111f",
+      "fromSide": "top",
+      "toNode": "eed8f0703a8b7a36",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "73c5469fbe45a69b",
+      "fromNode": "8dd55e8f30f3e7ef",
+      "fromSide": "top",
+      "toNode": "349d9f3017ea3ed9",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "42a2f75fef34f227",
+      "fromNode": "7e00eb0a8645f2a5",
+      "fromSide": "bottom",
+      "toNode": "298056c56edbb13b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "20126d978393daef",
+      "fromNode": "7e00eb0a8645f2a5",
+      "fromSide": "bottom",
+      "toNode": "b1d8f1c54351ff5e",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d64f27f8cbebb328",
+      "fromNode": "7e00eb0a8645f2a5",
+      "fromSide": "bottom",
+      "toNode": "109a6dee08ec0544",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "575d136b3a5b358b",
+      "fromNode": "369f4181240d8af2",
+      "fromSide": "top",
+      "toNode": "e9d004d8f04cef7a",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "ef29e017b2f155b2",
+      "fromNode": "70c9d06a275859af",
+      "fromSide": "top",
+      "toNode": "177ba036e0823217",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "b59786a4a6a670eb",
+      "fromNode": "e0841f5c874d35d8",
+      "fromSide": "right",
+      "toNode": "1b63fc2e51305e76",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "872a1dcaf169ed69",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "left",
+      "toNode": "4f546addbf9b293c",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "a852b3e88627981b",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "left",
+      "toNode": "5b74825c28422ec7",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "76de429d34a8ef00",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "bottom",
+      "toNode": "aec5728e097acbef",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "87bff6bb10b355d7",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "left",
+      "toNode": "7e7ebafe41100563",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "3cea6587fdfa91df",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "bottom",
+      "toNode": "faee05178f87c665",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "bd5799d62fbeaf24",
+      "fromNode": "af1aecb0c2a3ab80",
+      "fromSide": "bottom",
+      "toNode": "f3436dd8c151cb8e",
+      "toSide": "top"
+    },
+    {
+      "id": "cdc2c230c41ee95a",
+      "fromNode": "7981540cdb98ec40",
+      "fromSide": "bottom",
+      "toNode": "66b342bdf959fa56",
+      "toSide": "top"
+    },
+    {
+      "id": "9ee40e8a200666a5",
+      "fromNode": "133bab26abdeb60c",
+      "fromSide": "bottom",
+      "toNode": "f311775d26001ec3",
+      "toSide": "top"
+    },
+    {
+      "id": "2008c85ff5ed0da9",
+      "fromNode": "d53ab5dcc07fd416",
+      "fromSide": "bottom",
+      "toNode": "7a92f4ac16aae58b",
+      "toSide": "top"
+    },
+    {
+      "id": "a4031e35dd9e29ea",
+      "fromNode": "5b4ddf438cbb7708",
+      "fromSide": "bottom",
+      "toNode": "6db907fedee251ba",
+      "toSide": "top"
+    },
+    {
+      "id": "087e45748ee218f9",
+      "fromNode": "4ff9cf71bc610458",
+      "fromSide": "bottom",
+      "toNode": "4c7a88c4a49c1197",
+      "toSide": "top"
+    },
+    {
+      "id": "c2989435c88e4e1f",
+      "fromNode": "d57ad500287be799",
+      "fromSide": "bottom",
+      "toNode": "021b3fae1f31dd24",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "2a8eaf0d17dd90f0",
+      "fromNode": "d57ad500287be799",
+      "fromSide": "bottom",
+      "toNode": "3a3a556c6a6337c2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "840799e46f8c29d8",
+      "fromNode": "d57ad500287be799",
+      "fromSide": "bottom",
+      "toNode": "61a78e69a79c8a60",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "5d192dbdf84857b5",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "bottom",
+      "toNode": "8f0c39267a31e4d5",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "1101753f4126f12e",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "bottom",
+      "toNode": "c91a6eda6aa056a1",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "cb6e4671c59a0ba1",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "bottom",
+      "toNode": "9373fd3fb7609ba9",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "3233d3cab3d44bef",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "bottom",
+      "toNode": "648dca1b7a06527b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "ec0ecc4a47337a83",
+      "fromNode": "c27ac4779dae1f63",
+      "fromSide": "bottom",
+      "toNode": "ed793c555d34b060",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "5b2465e35428f3d3",
+      "fromNode": "442fb80428ebd0b9",
+      "fromSide": "top",
+      "toNode": "11cbff3985000b22",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "1e19a48fe9b43a90",
+      "fromNode": "b145eac7e5aa3ec3",
+      "fromSide": "top",
+      "toNode": "d57ad500287be799",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "c4792a3685a7eb8a",
+      "fromNode": "321497126d3ff799",
+      "fromSide": "bottom",
+      "toNode": "320f3d50b165124d",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "eb5f588d3caee1d6",
+      "fromNode": "321497126d3ff799",
+      "fromSide": "bottom",
+      "toNode": "0970c75524d00346",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9d83fe55e83308e0",
+      "fromNode": "321497126d3ff799",
+      "fromSide": "bottom",
+      "toNode": "57e3327edcadca8b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7d40d1daff5fb7b1",
+      "fromNode": "321497126d3ff799",
+      "fromSide": "bottom",
+      "toNode": "a0c8a40bde5e36d2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "21b9967b3d00565e",
+      "fromNode": "321497126d3ff799",
+      "fromSide": "bottom",
+      "toNode": "b266588c94938761",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "e81c4ff9280f5ca9",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "left",
+      "toNode": "c85009fb44b681e9",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "a110ec1dd1bcb119",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "left",
+      "toNode": "4bc87a885ce11952",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "96972ed0711fe53c",
+      "fromNode": "3771765c93ecad54",
+      "fromSide": "top",
+      "toNode": "c27ac4779dae1f63",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "df4516bc06775643",
+      "fromNode": "a79d5e6022df398d",
+      "fromSide": "top",
+      "toNode": "13cf1ec901d5a4cd",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "f53dd05c98f9bc06",
+      "fromNode": "13cf1ec901d5a4cd",
+      "fromSide": "bottom",
+      "toNode": "0777475ccbeae317",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d689ebd376a71020",
+      "fromNode": "13cf1ec901d5a4cd",
+      "fromSide": "bottom",
+      "toNode": "01bea0ecd9beeef8",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "bda6e7303eb92793",
+      "fromNode": "13cf1ec901d5a4cd",
+      "fromSide": "bottom",
+      "toNode": "a8e4cb864a2a069b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "429cff45738be036",
+      "fromNode": "5b4ddf438cbb7708",
+      "fromSide": "bottom",
+      "toNode": "066e1156df781288",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "65fa4ecd1dcb1493",
+      "fromNode": "5b4ddf438cbb7708",
+      "fromSide": "bottom",
+      "toNode": "ce5ded31ec46ffbc",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "f49731302d925284",
+      "fromNode": "5b4ddf438cbb7708",
+      "fromSide": "bottom",
+      "toNode": "22227e7331b697a6",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "4aff46728ed426c5",
+      "fromNode": "96b1ddaaf6347dba",
+      "fromSide": "right",
+      "toNode": "bf257492a550ad84",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "066c4640ce7cdb3b",
+      "fromNode": "eb40ffe5daa994df",
+      "fromSide": "bottom",
+      "toNode": "53fc40dabf092cdd",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "4d59253325ff2503",
+      "fromNode": "caa2f2bb86a4aec7",
+      "fromSide": "top",
+      "toNode": "eb40ffe5daa994df",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "5bba3930d7f8887d",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "left",
+      "toNode": "4f546addbf9b293c",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "0f408993cb095953",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "left",
+      "toNode": "5b74825c28422ec7",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "5dfb190d03ca33b4",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "left",
+      "toNode": "aec5728e097acbef",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "818d57bfe79bad0f",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "bottom",
+      "toNode": "2bea8dcf14482cde",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "17904e0427289020",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "left",
+      "toNode": "7e7ebafe41100563",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "db19c40f1778bbc5",
+      "fromNode": "11cbff3985000b22",
+      "fromSide": "left",
+      "toNode": "faee05178f87c665",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "ab10c24d825eb6cf",
+      "fromNode": "34e6ec73ddfdbbc7",
+      "fromSide": "bottom",
+      "toNode": "2ba8e527abd7c883",
+      "toSide": "top"
+    },
+    {
+      "id": "fed15983848d068a",
+      "fromNode": "628e5fb0e23a5b15",
+      "fromSide": "bottom",
+      "toNode": "37d528efe6e0a657",
+      "toSide": "top"
+    },
+    {
+      "id": "c95a26eb2fc22b22",
+      "fromNode": "26fd252ba858dbd0",
+      "fromSide": "bottom",
+      "toNode": "51ad5aee64d9a75c",
+      "toSide": "top"
+    },
+    {
+      "id": "8cea5dc97fb4cdc4",
+      "fromNode": "74861b1a29c9e668",
+      "fromSide": "bottom",
+      "toNode": "8e4fbfa03d6f0148",
+      "toSide": "top"
+    },
+    {
+      "id": "7d95cb5e9be79320",
+      "fromNode": "1315297bce2953e1",
+      "fromSide": "top",
+      "toNode": "6e1ee3958c2edf48",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "dcde8aebd3792578",
+      "fromNode": "e1fcd264eb02e800",
+      "fromSide": "bottom",
+      "toNode": "4253e786f98e11ae",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "bf0b5dcadefd21c5",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "ec8c71db4d56f326",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "8ea41f99e1f2d27a",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "e96e2be014ff2474",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9fdeb53e3c7f062e",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "f81f7a2bf6167d27",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "3d76008f1b7403e9",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "31185ebb815c66a1",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c1e92dbda2fbf944",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "ddf92fe7f38aaa3a",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "495a46a7bbd56f60",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "b23237948f72449e",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d15e22a32d2f8143",
+      "fromNode": "58cb9962c834c0f3",
+      "fromSide": "bottom",
+      "toNode": "646ee2b08887b448",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d5645bbd17547062",
+      "fromNode": "7ebbb4a5e7558c61",
+      "fromSide": "top",
+      "toNode": "58cb9962c834c0f3",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "7721de14c800f1db",
+      "fromNode": "440eead64aefa609",
+      "fromSide": "top",
+      "toNode": "aa73ce4f46bb488f",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "1fd84fc84cf0c0f9",
+      "fromNode": "aed5d1d09ef09788",
+      "fromSide": "bottom",
+      "toNode": "8177369b5e8db551",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "90c7f7fbec07534e",
+      "fromNode": "aed5d1d09ef09788",
+      "fromSide": "bottom",
+      "toNode": "e953e4f1e9d51098",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "dc690fbb844221ad",
+      "fromNode": "aed5d1d09ef09788",
+      "fromSide": "bottom",
+      "toNode": "9384f0a8562f9d9b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "acb6cec2997791a6",
+      "fromNode": "aed5d1d09ef09788",
+      "fromSide": "bottom",
+      "toNode": "b5011bc4ceeb18ad",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "41f8e933067d5d63",
+      "fromNode": "aed5d1d09ef09788",
+      "fromSide": "bottom",
+      "toNode": "20ed6aab7c561576",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c490fa7a6b58f611",
+      "fromNode": "880cb61357f05e69",
+      "fromSide": "top",
+      "toNode": "aed5d1d09ef09788",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "459d835227bd8d99",
+      "fromNode": "26fd252ba858dbd0",
+      "fromSide": "bottom",
+      "toNode": "aa9aeb4f0ad9d364",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "3f3114d73ef21fec",
+      "fromNode": "26fd252ba858dbd0",
+      "fromSide": "bottom",
+      "toNode": "82a45e543dc1d124",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d7926ad764d8e2ed",
+      "fromNode": "1889bab8f3bd91a0",
+      "fromSide": "bottom",
+      "toNode": "e956109bc92b8533",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "6d28c1e51ada62c1",
+      "fromNode": "1889bab8f3bd91a0",
+      "fromSide": "bottom",
+      "toNode": "9b2c7ff6b1096666",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a8ee831abf4f0852",
+      "fromNode": "6e1ee3958c2edf48",
+      "fromSide": "bottom",
+      "toNode": "b36ad51f36dd7da5",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "937c5481dea0bfd7",
+      "fromNode": "6e1ee3958c2edf48",
+      "fromSide": "bottom",
+      "toNode": "c94324006e3418e3",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7df3f5ca89b24003",
+      "fromNode": "6e1ee3958c2edf48",
+      "fromSide": "bottom",
+      "toNode": "f47f3e6ef577a8e6",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9a1bec712e97c0a4",
+      "fromNode": "6e1ee3958c2edf48",
+      "fromSide": "bottom",
+      "toNode": "5b85b768559bf6ce",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "584811a71a77a746",
+      "fromNode": "6e1ee3958c2edf48",
+      "fromSide": "bottom",
+      "toNode": "55320b2e2ac8b3a5",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7f861c76fa4f2be0",
+      "fromNode": "6e1ee3958c2edf48",
+      "fromSide": "bottom",
+      "toNode": "652186f8740f620f",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "55a26526a4ad0681",
+      "fromNode": "38086844e87a7536",
+      "fromSide": "top",
+      "toNode": "1889bab8f3bd91a0",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "1ef6cd5d70b58d05",
+      "fromNode": "8760e8a2dbbae1c2",
+      "fromSide": "top",
+      "toNode": "e1fcd264eb02e800",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "4b9dcc2d5985f248",
+      "fromNode": "85a15d377356266e",
+      "fromSide": "top",
+      "toNode": "297263e25efc026d",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "0df91ad385c6e7ad",
+      "fromNode": "297263e25efc026d",
+      "fromSide": "bottom",
+      "toNode": "aa58352ef8de2b53",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "be0b5b60e42d93e1",
+      "fromNode": "297263e25efc026d",
+      "fromSide": "bottom",
+      "toNode": "d7286019eb9b3321",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a7159ef09aa27dff",
+      "fromNode": "297263e25efc026d",
+      "fromSide": "bottom",
+      "toNode": "483d176e2ff59fb8",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "b32e0535b3ad8ae1",
+      "fromNode": "297263e25efc026d",
+      "fromSide": "bottom",
+      "toNode": "9568da3f1b0aed8f",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "bf8822e731a00631",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "281a1904a4a11ebb",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "cddad3ca115be9ec",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "c732b80634c0cadd",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "ccafb53fc5c98ab7",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "247fbe6b70b6b9dd",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "28c96f6d7420de41",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "4a12c3b712254310",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "526b8e15839f972a",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "b95414f0f0844d15",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "3be2bf0ae0f5a084",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "bf0375409aa1986e",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "be1f95d083022c23",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "2be579c6e85888b7",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7b97666a5ffa143a",
+      "fromNode": "aa73ce4f46bb488f",
+      "fromSide": "bottom",
+      "toNode": "13d898d6a5fe9a38",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "05bdf24ab4e8994a",
+      "fromNode": "fb8cd36c420c6903",
+      "fromSide": "bottom",
+      "toNode": "038e4f61f3028b57",
+      "toSide": "top"
+    },
+    {
+      "id": "989c87ccf50d1fda",
+      "fromNode": "fb8cd36c420c6903",
+      "fromSide": "top",
+      "toNode": "d4f4d3154cc82c20",
+      "toSide": "bottom"
+    },
+    {
+      "id": "5bd2e62cab8685be",
+      "fromNode": "e56e865723aa4624",
+      "fromSide": "bottom",
+      "toNode": "df44992931b69aa7",
+      "toSide": "top"
+    },
+    {
+      "id": "7a70a4fa38978566",
+      "fromNode": "e56e865723aa4624",
+      "fromSide": "bottom",
+      "toNode": "3000157b088c2d27",
+      "toSide": "top"
+    },
+    {
+      "id": "33c3ebbda31277ce",
+      "fromNode": "17811beb11f80cd4",
+      "fromSide": "bottom",
+      "toNode": "e56e865723aa4624",
+      "toSide": "top"
+    },
+    {
+      "id": "3dfb31931a3fe1d1",
+      "fromNode": "17811beb11f80cd4",
+      "fromSide": "bottom",
+      "toNode": "298d65075b8176e7",
+      "toSide": "top"
+    },
+    {
+      "id": "70f68c6566f5bcd7",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "bottom",
+      "toNode": "2fa5c79c6031ea70",
+      "toSide": "top"
+    },
+    {
+      "id": "b477c064b50e0393",
+      "fromNode": "76da7611eb09e7bb",
+      "fromSide": "bottom",
+      "toNode": "0044a45fd254a652",
+      "toSide": "top"
+    },
+    {
+      "id": "a590ff8779e276ee",
+      "fromNode": "76da7611eb09e7bb",
+      "fromSide": "top",
+      "toNode": "15535b708aebaffa",
+      "toSide": "bottom"
+    },
+    {
+      "id": "84f93e7284c15913",
+      "fromNode": "0f681a28e0ce9e0d",
+      "fromSide": "bottom",
+      "toNode": "3b549f2327457a98",
+      "toSide": "top"
+    },
+    {
+      "id": "ff7afa578ee93863",
+      "fromNode": "0f681a28e0ce9e0d",
+      "fromSide": "bottom",
+      "toNode": "d0554f70d995c888",
+      "toSide": "top"
+    },
+    {
+      "id": "a50bd6779172ec1d",
+      "fromNode": "c4d83d4fc9d1737d",
+      "fromSide": "bottom",
+      "toNode": "b98da84f1c08677d",
+      "toSide": "top"
+    },
+    {
+      "id": "a26920a082f41ce5",
+      "fromNode": "d50ffa1297db0de2",
+      "fromSide": "bottom",
+      "toNode": "fb8cd36c420c6903",
+      "toSide": "top"
+    },
+    {
+      "id": "6b3da760058da581",
+      "fromNode": "413ac0c3b53d804b",
+      "fromSide": "top",
+      "toNode": "1a586a9d05f137f3",
+      "toSide": "bottom"
+    },
+    {
+      "id": "8ebc20143a7765f7",
+      "fromNode": "df44992931b69aa7",
+      "fromSide": "bottom",
+      "toNode": "cffeaaa77626e7ce",
+      "toSide": "top"
+    },
+    {
+      "id": "a22e238efffcdf93",
+      "fromNode": "a29914f344a7ffb2",
+      "fromSide": "bottom",
+      "toNode": "c4d83d4fc9d1737d",
+      "toSide": "top"
+    },
+    {
+      "id": "293adab27cacacba",
+      "fromNode": "a29914f344a7ffb2",
+      "fromSide": "bottom",
+      "toNode": "0a2237d8b3bae87a",
+      "toSide": "top"
+    },
+    {
+      "id": "14c43704de9556ed",
+      "fromNode": "66ac479b85c8e46d",
+      "fromSide": "top",
+      "toNode": "c9b84d6a06b84474",
+      "toSide": "bottom"
+    },
+    {
+      "id": "db79cf138abaea36",
+      "fromNode": "9e435d3b11876877",
+      "fromSide": "bottom",
+      "toNode": "c53a3511f72612c1",
+      "toSide": "top"
+    },
+    {
+      "id": "705cf9b51d678049",
+      "fromNode": "d0554f70d995c888",
+      "fromSide": "top",
+      "toNode": "76da7611eb09e7bb",
+      "toSide": "bottom"
+    },
+    {
+      "id": "fefc8313cb36e73d",
+      "fromNode": "d0554f70d995c888",
+      "fromSide": "bottom",
+      "toNode": "6f2d99cf2ace460a",
+      "toSide": "top"
+    },
+    {
+      "id": "ef618d0690dbd81f",
+      "fromNode": "b6652487db3f15c6",
+      "fromSide": "bottom",
+      "toNode": "6a16f2a9017b5ed8",
+      "toSide": "top"
+    },
+    {
+      "id": "f115b3e0f2b3cf62",
+      "fromNode": "3000157b088c2d27",
+      "fromSide": "top",
+      "toNode": "23323949284de8b7",
+      "toSide": "bottom"
+    },
+    {
+      "id": "d13fc5c8b803cc37",
+      "fromNode": "3000157b088c2d27",
+      "fromSide": "bottom",
+      "toNode": "32fa7dc480cd7a1d",
+      "toSide": "top"
+    },
+    {
+      "id": "f2b1988e23203a56",
+      "fromNode": "8349451c8857d2ab",
+      "fromSide": "bottom",
+      "toNode": "d33f585699ad7720",
+      "toSide": "top"
+    },
+    {
+      "id": "cef7458a574ef33e",
+      "fromNode": "8349451c8857d2ab",
+      "fromSide": "top",
+      "toNode": "9e435d3b11876877",
+      "toSide": "bottom"
+    },
+    {
+      "id": "0ccccf3f80b77d6c",
+      "fromNode": "c53a3511f72612c1",
+      "fromSide": "bottom",
+      "toNode": "9377e2b43534f134",
+      "toSide": "top"
+    },
+    {
+      "id": "7d7f4c80dfde06aa",
+      "fromNode": "15535b708aebaffa",
+      "fromSide": "bottom",
+      "toNode": "4ba873a0fac8e39c",
+      "toSide": "top"
+    },
+    {
+      "id": "c03f9d92ff9b4632",
+      "fromNode": "d4f4d3154cc82c20",
+      "fromSide": "bottom",
+      "toNode": "7106c95b691a5fc0",
+      "toSide": "top"
+    },
+    {
+      "id": "bfb08a04d5aee1c3",
+      "fromNode": "1a586a9d05f137f3",
+      "fromSide": "bottom",
+      "toNode": "6af001cc05088dd3",
+      "toSide": "top"
+    },
+    {
+      "id": "a72d726d8ec952b6",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "left",
+      "toNode": "4f546addbf9b293c",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "2b13f6b6ad090c63",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "left",
+      "toNode": "5b74825c28422ec7",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "7baf90497d95dcec",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "left",
+      "toNode": "aec5728e097acbef",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "23b7455e4b1b7ab3",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "left",
+      "toNode": "2bea8dcf14482cde",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "ee37bbe1ef71bc67",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "left",
+      "toNode": "7e7ebafe41100563",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "529ae5186f29f6f8",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "left",
+      "toNode": "faee05178f87c665",
+      "toSide": "right",
+      "color": "4"
+    },
+    {
+      "id": "524e8588672943be",
+      "fromNode": "8ae072445bff9b88",
+      "fromSide": "bottom",
+      "toNode": "66d0d45f75d9aafb",
+      "toSide": "top"
+    },
+    {
+      "id": "bb1a38e11e48fc00",
+      "fromNode": "a785acfa6dcb481b",
+      "fromSide": "bottom",
+      "toNode": "0e992e91ba2dbee0",
+      "toSide": "top"
+    },
+    {
+      "id": "8c6d07e9d66d1563",
+      "fromNode": "b938b848dd915adf",
+      "fromSide": "bottom",
+      "toNode": "edf8ddc3947c340b",
+      "toSide": "top"
+    },
+    {
+      "id": "449ff84483f66bd7",
+      "fromNode": "5f6ccd772c5d7843",
+      "fromSide": "bottom",
+      "toNode": "536e379d57dd0c30",
+      "toSide": "top"
+    },
+    {
+      "id": "cc45697f89952eb0",
+      "fromNode": "914a32defd8f931d",
+      "fromSide": "bottom",
+      "toNode": "c3de362fd62dd2b7",
+      "toSide": "top"
+    },
+    {
+      "id": "8cb9045e6717208e",
+      "fromNode": "7bac640fef9d7e03",
+      "fromSide": "bottom",
+      "toNode": "914a32defd8f931d",
+      "toSide": "top"
+    },
+    {
+      "id": "eaba117f542cdf24",
+      "fromNode": "55cf16b44370c45c",
+      "fromSide": "bottom",
+      "toNode": "197aac662df34ba1",
+      "toSide": "top"
+    },
+    {
+      "id": "129bf3cb44e9590b",
+      "fromNode": "f59d185f551e71b6",
+      "fromSide": "bottom",
+      "toNode": "cb0b2e8c50708f9b",
+      "toSide": "top"
+    },
+    {
+      "id": "878a8efca551fd76",
+      "fromNode": "4f9e8c51ee927fe1",
+      "fromSide": "bottom",
+      "toNode": "f59d185f551e71b6",
+      "toSide": "top"
+    },
+    {
+      "id": "9a8ff1d82f9c89c7",
+      "fromNode": "292d3d8305ffcbec",
+      "fromSide": "bottom",
+      "toNode": "b938b848dd915adf",
+      "toSide": "top"
+    },
+    {
+      "id": "73e5a0774eca580b",
+      "fromNode": "31dfd6c885a78cbb",
+      "fromSide": "bottom",
+      "toNode": "a4a587fea894a897",
+      "toSide": "top"
+    },
+    {
+      "id": "8d3f1b5085c41f31",
+      "fromNode": "330989b408df17cf",
+      "fromSide": "bottom",
+      "toNode": "b35b75c971ebf6bc",
+      "toSide": "top"
+    },
+    {
+      "id": "f777e9c8775eb5fc",
+      "fromNode": "01a4e93adb0f2e48",
+      "fromSide": "bottom",
+      "toNode": "7e35d5b9ccce51c4",
+      "toSide": "top"
+    },
+    {
+      "id": "5fbe84ef97f82dc8",
+      "fromNode": "b35b75c971ebf6bc",
+      "fromSide": "bottom",
+      "toNode": "7af69a539dd60ab8",
+      "toSide": "top"
+    },
+    {
+      "id": "ef80fb3de7024890",
+      "fromNode": "b2091da479d7fd92",
+      "fromSide": "bottom",
+      "toNode": "c24e0de83952f5f9",
+      "toSide": "top"
+    },
+    {
+      "id": "fd2f5e1f42871c2b",
+      "fromNode": "6ebb0687581070b7",
+      "fromSide": "bottom",
+      "toNode": "5a16743eab022376",
+      "toSide": "top"
+    },
+    {
+      "id": "285b0ebdf03fbb97",
+      "fromNode": "edf8ddc3947c340b",
+      "fromSide": "bottom",
+      "toNode": "8d9b66fd4caa4967",
+      "toSide": "top"
+    },
+    {
+      "id": "69745be3fc77a700",
+      "fromNode": "ea29f2be0f6af4a9",
+      "fromSide": "bottom",
+      "toNode": "2016e01385f8132d",
+      "toSide": "top"
+    },
+    {
+      "id": "c93125e7548a9e0a",
+      "fromNode": "7c154030819281a5",
+      "fromSide": "top",
+      "toNode": "4f82dea853c6483d",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "20330a61b1fda3a8",
+      "fromNode": "a3f70f24793b5de0",
+      "fromSide": "top",
+      "toNode": "e16ac3202e8bbdb3",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "2667cabfc58d18a1",
+      "fromNode": "a785acfa6dcb481b",
+      "fromSide": "bottom",
+      "toNode": "dcfe4af788d289d3",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a4fd26670e86d4a4",
+      "fromNode": "ea70d2f2818cbf9f",
+      "fromSide": "bottom",
+      "toNode": "aa2323a850715b8b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "04a011fd5b8f4305",
+      "fromNode": "ea70d2f2818cbf9f",
+      "fromSide": "bottom",
+      "toNode": "290ca701f3d81130",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "72fcfc1bd0763422",
+      "fromNode": "5f6ccd772c5d7843",
+      "fromSide": "top",
+      "toNode": "1ff56427586f2451",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "4c627f6a2dba55cb",
+      "fromNode": "7bac640fef9d7e03",
+      "fromSide": "top",
+      "toNode": "1ed0be181862a815",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "cc0be1a2928f490d",
+      "fromNode": "1ff56427586f2451",
+      "fromSide": "bottom",
+      "toNode": "5769bc507a00673e",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "132b6c2da6e7f9c5",
+      "fromNode": "acc522473418f992",
+      "fromSide": "top",
+      "toNode": "ea70d2f2818cbf9f",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "7a12bf92a1afe2c4",
+      "fromNode": "5893415bd0969bf3",
+      "fromSide": "bottom",
+      "toNode": "71627a20c3a68d47",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "b2b08f1fa6923e52",
+      "fromNode": "b2091da479d7fd92",
+      "fromSide": "bottom",
+      "toNode": "b71e099fd030a4a1",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "36a1406b5222e3dc",
+      "fromNode": "b2091da479d7fd92",
+      "fromSide": "bottom",
+      "toNode": "8bec45a312e34458",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "8a5fbb935f14788b",
+      "fromNode": "b2091da479d7fd92",
+      "fromSide": "bottom",
+      "toNode": "a4b4b5da8b922d7f",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "b812b9c0826cb75e",
+      "fromNode": "b2091da479d7fd92",
+      "fromSide": "bottom",
+      "toNode": "ca1c5b7c4ea55f63",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "c83be14fb255c4be",
+      "fromNode": "1ed0be181862a815",
+      "fromSide": "bottom",
+      "toNode": "6c6cc6efdc256497",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "67196f0272b527b5",
+      "fromNode": "1ed0be181862a815",
+      "fromSide": "bottom",
+      "toNode": "0dc1ac45cf7c41fb",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "67d5215f1474ec07",
+      "fromNode": "1ed0be181862a815",
+      "fromSide": "bottom",
+      "toNode": "2bc087a535c332bf",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "1063a486b6ca7497",
+      "fromNode": "1ed0be181862a815",
+      "fromSide": "bottom",
+      "toNode": "173e4c16dedeeece",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "643dc604beb74106",
+      "fromNode": "91cfd78f0bfd176e",
+      "fromSide": "bottom",
+      "toNode": "2cb8e75986017a09",
+      "toSide": "top"
+    },
+    {
+      "id": "b442434b8e43070b",
+      "fromNode": "2f565dcb824190ba",
+      "fromSide": "bottom",
+      "toNode": "14cca6ac17798dd5",
+      "toSide": "top"
+    },
+    {
+      "id": "ba666872d55cb333",
+      "fromNode": "258e2bc30948ec94",
+      "fromSide": "bottom",
+      "toNode": "cf8d25ca5ae89ef9",
+      "toSide": "top"
+    },
+    {
+      "id": "d487a2dca71dfea7",
+      "fromNode": "d25fa6326378c75c",
+      "fromSide": "bottom",
+      "toNode": "ece1ed8cb29786fd",
+      "toSide": "top"
+    },
+    {
+      "id": "8ac5b633535316da",
+      "fromNode": "489d4d1461f59fd7",
+      "fromSide": "bottom",
+      "toNode": "f15695859e38b44f",
+      "toSide": "top"
+    },
+    {
+      "id": "474f32ed43bfeb7c",
+      "fromNode": "489d4d1461f59fd7",
+      "fromSide": "bottom",
+      "toNode": "9d7c4eafb9339a47",
+      "toSide": "top"
+    },
+    {
+      "id": "4a57318e6f60dfa2",
+      "fromNode": "6f4c9354d2cdd2f2",
+      "fromSide": "bottom",
+      "toNode": "a6dbcd4f409ef961",
+      "toSide": "top"
+    },
+    {
+      "id": "812288fede5b294f",
+      "fromNode": "d01c41ff169b0a76",
+      "fromSide": "top",
+      "toNode": "6f4c9354d2cdd2f2",
+      "toSide": "bottom"
+    },
+    {
+      "id": "614fbd7faf29bde6",
+      "fromNode": "b55ed327edf29c2c",
+      "fromSide": "top",
+      "toNode": "c6712c7345982dbf",
+      "toSide": "bottom"
+    },
+    {
+      "id": "7ab662c48b7aed7c",
+      "fromNode": "60917129c6802d86",
+      "fromSide": "top",
+      "toNode": "489d4d1461f59fd7",
+      "toSide": "bottom"
+    },
+    {
+      "id": "f93b2141dd2622ec",
+      "fromNode": "bd4e427dd46d8f95",
+      "fromSide": "top",
+      "toNode": "89c7bf7d349e79d7",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "c3cb67c601cd66cb",
+      "fromNode": "89c7bf7d349e79d7",
+      "fromSide": "bottom",
+      "toNode": "db0b0aff7cebe509",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "f2762923ffae9b6b",
+      "fromNode": "89c7bf7d349e79d7",
+      "fromSide": "bottom",
+      "toNode": "cba47d7c395f3a43",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "3cee9d25f974bae5",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "left",
+      "toNode": "96b1ddaaf6347dba",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "a3fa9a15abb7af42",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "081213a755fcb684",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "d54b31a9c2e401ac",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "08cb6edc19833529",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "26725b935c0f4e34",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "26a32d2300bb4613",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "335df3d3fcfa68e7",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "a270d5499561e840",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "dc036569db17e98f",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "19e8772c71cbbdce",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "42986988d0d6a558",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "39530711258b39f3",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f066053457ecab04",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "2df41714ff71d2b6",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "6cf54f5911e8e3cd",
+      "fromNode": "bf257492a550ad84",
+      "fromSide": "right",
+      "toNode": "8ec56d32e063559e",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "152991456b07aec6",
+      "fromNode": "c42662a1028f1862",
+      "fromSide": "bottom",
+      "toNode": "225bece4f3d468d2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7052a9894538abd3",
+      "fromNode": "25df943053a7d54c",
+      "fromSide": "bottom",
+      "toNode": "a7fa8138bd7f4f77",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a179f2fc1e65af35",
+      "fromNode": "c6712c7345982dbf",
+      "fromSide": "left",
+      "toNode": "1b63fc2e51305e76",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "e09205481248a025",
+      "fromNode": "0f7d11343fc2695d",
+      "fromSide": "left",
+      "toNode": "bf257492a550ad84",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "873e8e32126a3844",
+      "fromNode": "4a29024870b091c1",
+      "fromSide": "bottom",
+      "toNode": "00fdf6d66970922f",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "80de56bd68be18d9",
+      "fromNode": "4a29024870b091c1",
+      "fromSide": "bottom",
+      "toNode": "63cd8dfb5848f5e5",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7f2ada0848f3d781",
+      "fromNode": "f4d094e5355b7e32",
+      "fromSide": "top",
+      "toNode": "4a29024870b091c1",
+      "toSide": "bottom",
+      "color": "2"
     }
   ],
   "mathmap": {
@@ -12604,10 +18927,18 @@
       "人教A-必修第二册",
       "人教A-选择性必修第一册",
       "北师大-小学一年级上册",
+      "北师大-小学三年级上册",
+      "北师大-小学三年级下册",
       "北师大-小学二年级上册",
-      "北师大-小学四年级上册"
+      "北师大-小学二年级下册",
+      "北师大-小学五年级上册",
+      "北师大-小学五年级下册",
+      "北师大-小学六年级上册",
+      "北师大-小学六年级下册",
+      "北师大-小学四年级上册",
+      "北师大-小学四年级下册"
     ],
     "discipline_count": 5,
-    "kp_count": 595
+    "kp_count": 944
   }
 }

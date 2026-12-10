@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "ac1f4f7694525951",
+			"type": "text",
+			"text": "# 第八单元 可能性\n[8.1 不确定性](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7.canvas)\n[8.2 谁先走](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B0%81%E5%85%88%E8%B5%B0.canvas)\n[8.3 摸球游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%B8%E7%90%83%E6%B8%B8%E6%88%8F.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "2e6d144c18189458",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "db60628cea345528",
+			"type": "text",
+			"text": "[8.1 不确定性](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "77c6f6078e8dfef2",
+			"type": "text",
+			"text": "[[知识点/知识点-事件的不确定性与可能性大小|事件的不确定性]]",
+			"mathmap_file": "知识点/知识点-事件的不确定性与可能性大小.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_1_prob"
+		},
+		{
+			"id": "464ea37c4b909260",
+			"type": "text",
+			"text": "[8.2 谁先走](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B0%81%E5%85%88%E8%B5%B0.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "8570df6a73062df2",
+			"type": "text",
+			"text": "[[知识点/知识点-游戏规则的公平性|游戏规则的公平性]]",
+			"mathmap_file": "知识点/知识点-游戏规则的公平性.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_2_fair"
+		},
+		{
+			"id": "ee152cf8ff2da8f5",
+			"type": "text",
+			"text": "[8.3 摸球游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%B8%E7%90%83%E6%B8%B8%E6%88%8F.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "21d5fa6c66123108",
+			"type": "text",
+			"text": "[[知识点/知识点-根据摸球数据推测数量多少|根据摸球数据推测]]",
+			"mathmap_file": "知识点/知识点-根据摸球数据推测数量多少.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_3_infer"
+		}
+	],
+	"edges": [
+		{
+			"id": "40753dfba9ee3c10",
+			"fromNode": "db60628cea345528",
+			"fromSide": "bottom",
+			"toNode": "77c6f6078e8dfef2",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "3c1aaefe40017c8b",
+			"fromNode": "464ea37c4b909260",
+			"fromSide": "bottom",
+			"toNode": "8570df6a73062df2",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0c30afee9a4213f4",
+			"fromNode": "ee152cf8ff2da8f5",
+			"fromSide": "bottom",
+			"toNode": "21d5fa6c66123108",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第八单元 可能性",
+		"source_id": "bsd-primary-5a"
+	}
+}

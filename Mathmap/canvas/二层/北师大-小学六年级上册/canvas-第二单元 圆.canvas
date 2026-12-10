@@ -1,0 +1,371 @@
+{
+  "nodes": [
+    {
+      "id": "3779f35fca671419",
+      "type": "text",
+      "text": "# 第二单元 圆\n[修复铜镜](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BF%AE%E5%A4%8D%E9%93%9C%E9%95%9C.canvas)\n[圆的周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E5%91%A8%E9%95%BF.canvas)\n[圆的认识（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[圆的认识（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[圆的面积（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E9%9D%A2%E7%A7%AF%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[圆的面积（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E9%9D%A2%E7%A7%AF%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[欣赏与设计](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)\n[第二单元 圆](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)\n[车轮为什么是圆的](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BD%A6%E8%BD%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%9C%86%E7%9A%84.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 320
+    },
+    {
+      "id": "7275a3d9612243e7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f6ba5c95d2bc5958",
+      "type": "text",
+      "text": "[修复铜镜](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BF%AE%E5%A4%8D%E9%93%9C%E9%95%9C.canvas)",
+      "x": 0,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6d61cae9f1e7c182",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定圆心和半径修复圆的方法|确定圆心和半径修]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定圆心和半径修复圆的方法.md",
+      "x": 40,
+      "y": 324,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_4_k1"
+    },
+    {
+      "id": "4cca7df2bef4752f",
+      "type": "text",
+      "text": "[圆的周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E5%91%A8%E9%95%BF.canvas)",
+      "x": 404,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "34fa50b30a6736de",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的周长意义与测量方法|圆的周长意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的周长意义与测量方法.md",
+      "x": 240,
+      "y": 324,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_6_k1"
+    },
+    {
+      "id": "2baedde92df2061b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆周率的意义与近似值|圆周率的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆周率的意义与近似值.md",
+      "x": 446,
+      "y": 324,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_6_k2"
+    },
+    {
+      "id": "d6e6702e67c4b12b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的周长公式|圆的周长公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的周长公式.md",
+      "x": 652,
+      "y": 324,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_6_k3"
+    },
+    {
+      "id": "c8678af72f9c8972",
+      "type": "text",
+      "text": "[圆的认识（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 871,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "f611ba27173ddced",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的基本特征与一中同长|圆的基本特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的基本特征与一中同长.md",
+      "x": 808,
+      "y": 398,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_2_k1"
+    },
+    {
+      "id": "0c5c0c9eb72a8de6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆心、半径、直径及同圆中的关系|圆心、半径、直径]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆心、半径、直径及同圆中的关系.md",
+      "x": 1014,
+      "y": 324,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_2_k2"
+    },
+    {
+      "id": "180592a45e2852e3",
+      "type": "text",
+      "text": "[圆的认识（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 1342,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "0f3ccf558d1eb57d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的轴对称性与无数条对称轴|圆的轴对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的轴对称性与无数条对称轴.md",
+      "x": 1174,
+      "y": 398,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_k1"
+    },
+    {
+      "id": "1b4f6a5c40e67b88",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的旋转对称性|圆的旋转对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的旋转对称性.md",
+      "x": 1380,
+      "y": 324,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_k2"
+    },
+    {
+      "id": "9e6cc0bee6ad6896",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-扇形的初步认识|扇形的初步认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-扇形的初步认识.md",
+      "x": 1590,
+      "y": 324,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_k3"
+    },
+    {
+      "id": "b1bbc055031327f4",
+      "type": "text",
+      "text": "[圆的面积（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E9%9D%A2%E7%A7%AF%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 1750,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "1fbbdb6db32df3ed",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的面积公式推导|圆的面积公式推导]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的面积公式推导.md",
+      "x": 1790,
+      "y": 324,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_7_k1"
+    },
+    {
+      "id": "f8a4964a4a0e20e6",
+      "type": "text",
+      "text": "[圆的面积（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E9%9D%A2%E7%A7%AF%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 1990,
+      "y": 318,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "3082ba95d3b33221",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-已知半径求圆的面积|已知半径求圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-已知半径求圆的面积.md",
+      "x": 2032,
+      "y": 398,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_8_k1"
+    },
+    {
+      "id": "5d9d662f08737ccc",
+      "type": "text",
+      "text": "[欣赏与设计](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)",
+      "x": 2230,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "872b157c862a1a87",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用圆与半圆组合设计图案|用圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用圆与半圆组合设计图案.md",
+      "x": 2295,
+      "y": 324,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_5_k1"
+    },
+    {
+      "id": "5fa49ac81cf26a78",
+      "type": "text",
+      "text": "[第二单元 圆](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
+      "x": 2470,
+      "y": 318,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "1a8c2a8596f523d3",
+      "type": "text",
+      "text": "[车轮为什么是圆的](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BD%A6%E8%BD%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%9C%86%E7%9A%84.canvas)",
+      "x": 2710,
+      "y": 170,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "2255a73c10091938",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的滚动特征与一中同长初探|圆的滚动特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-圆的滚动特征与一中同长初探.md",
+      "x": 2752,
+      "y": 324,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_1_k1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b4a409bee68f89c3",
+      "fromNode": "f6ba5c95d2bc5958",
+      "fromSide": "bottom",
+      "toNode": "6d61cae9f1e7c182",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2bcb396bb23efc05",
+      "fromNode": "4cca7df2bef4752f",
+      "fromSide": "bottom",
+      "toNode": "34fa50b30a6736de",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1d587a7aa5ce79ff",
+      "fromNode": "4cca7df2bef4752f",
+      "fromSide": "bottom",
+      "toNode": "2baedde92df2061b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "95d40eff71bfd362",
+      "fromNode": "4cca7df2bef4752f",
+      "fromSide": "bottom",
+      "toNode": "d6e6702e67c4b12b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "cc8057200e9c7270",
+      "fromNode": "c8678af72f9c8972",
+      "fromSide": "bottom",
+      "toNode": "f611ba27173ddced",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "fb37481e25aaaedc",
+      "fromNode": "c8678af72f9c8972",
+      "fromSide": "bottom",
+      "toNode": "0c5c0c9eb72a8de6",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "0f81ebc50ea19574",
+      "fromNode": "180592a45e2852e3",
+      "fromSide": "bottom",
+      "toNode": "0f3ccf558d1eb57d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8ff39a5a5968029e",
+      "fromNode": "180592a45e2852e3",
+      "fromSide": "bottom",
+      "toNode": "1b4f6a5c40e67b88",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2143dc9e7bf7f100",
+      "fromNode": "180592a45e2852e3",
+      "fromSide": "bottom",
+      "toNode": "9e6cc0bee6ad6896",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "f098054cde1d6532",
+      "fromNode": "b1bbc055031327f4",
+      "fromSide": "bottom",
+      "toNode": "1fbbdb6db32df3ed",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "76f42eb287810986",
+      "fromNode": "f8a4964a4a0e20e6",
+      "fromSide": "bottom",
+      "toNode": "3082ba95d3b33221",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "7ad4c9b7f08a50be",
+      "fromNode": "5d9d662f08737ccc",
+      "fromSide": "bottom",
+      "toNode": "872b157c862a1a87",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e81368c952676038",
+      "fromNode": "1a8c2a8596f523d3",
+      "fromSide": "bottom",
+      "toNode": "2255a73c10091938",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第二单元 圆",
+    "source_id": "bsd-primary-6a"
+  }
+}

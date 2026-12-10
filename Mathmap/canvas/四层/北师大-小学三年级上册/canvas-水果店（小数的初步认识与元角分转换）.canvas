@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "bcd19bfff3ac3354",
+      "type": "text",
+      "text": "# 水果店（小数的初步认识与元角分转换）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ff38bc8e228ec1cb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%B0%B4%E6%9E%9C%E5%BA%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "425a2f109ffcb9aa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的初步认识与元角分转换|知识点-小数的初步认识与元角分转换]]\n![[Mathmap/概念或公式/重点/重点-小数的初步认识与元角分转换|重点-小数的初步认识与元角分转换]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b03790b609851142",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-水果店|情境引入-水果店]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d54f97c2eb5d36a4",
+      "fromNode": "b03790b609851142",
+      "fromSide": "right",
+      "toNode": "425a2f109ffcb9aa",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

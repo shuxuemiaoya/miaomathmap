@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "68982afce9c0fcc2",
+			"type": "text",
+			"text": "# 搭积木\n[课时详图：搭积木](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E7%A7%AF%E6%9C%A8.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "6eddc354c005e554",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "692d9e73ad29726c",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学六年级上册/第八单元 观察物体（二）/搭积木 练一练|搭积木 练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "65158dc78f7ee167",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%BB%8E%E4%B8%8D%E5%90%8C%E6%96%B9%E5%90%91%E8%A7%82%E5%AF%9F%E6%90%AD%E7%A7%AF%E6%9C%A8%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "26c160f91104caad",
+			"type": "text",
+			"text": "[[知识点/知识点-从正面、上面、左面观察立体图形|知识点-从正面、上面、左面观察立体图形]]\n![[概念或公式/重点/重点-从正面、上面、左面观察立体图形|重点-从正面、上面、左面观察立体图形]]",
+			"mathmap_file": "知识点/知识点-从正面、上面、左面观察立体图形.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_8_2_k1"
+		}
+	],
+	"edges": [
+		{
+			"id": "47ec48deadb11f99",
+			"fromNode": "65158dc78f7ee167",
+			"fromSide": "right",
+			"toNode": "26c160f91104caad",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:搭积木",
+		"source_id": "bsd-primary-6a"
+	}
+}

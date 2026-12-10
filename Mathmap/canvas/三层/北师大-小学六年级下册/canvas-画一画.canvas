@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "1af33878db7cbe2c",
+      "type": "text",
+      "text": "# 4.3 画一画\n[课时详图：画一画](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%94%BB%E4%B8%80%E7%94%BB.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6dd3fb98c1f1448f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7c2348e2cd1ba932",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/四 正比例与反比例/练一练（画一画）|练一练（画一画）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d3b8f7328f65026a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正比例图象的画法与特征（一条直线）|知识点-正比例图象的画法与特征（一条直线）]]\n![[Mathmap/概念或公式/重点/重点-正比例图象的画法与特征（一条直线）|重点-正比例图象的画法与特征（一条直线）]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正比例图象的画法与特征（一条直线）.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_3_graph"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.3 画一画",
+    "source_id": "bsd-primary-6b"
+  }
+}

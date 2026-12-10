@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "414f9d3d2931a2a1",
+			"type": "text",
+			"text": "# 综合实践 小小设计师\n[课时详图：小小设计师（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E8%AE%BE%E8%AE%A1%E5%B8%88%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "6093bf3f96ed462b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%B0%8F%E5%B0%8F%E8%AE%BE%E8%AE%A1%E5%B8%88.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2caa99e4d9193ba2",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%8E%A2%E7%A9%B6-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5-%E5%B0%8F%E5%B0%8F%E8%AE%BE%E8%AE%A1%E5%B8%88%EF%BC%88%E5%AF%86%E9%93%BA%EF%BC%89.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:综合实践 小小设计师",
+		"source_id": "bsd-primary-5a"
+	}
+}

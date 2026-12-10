@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "c922d35656835d05",
+      "type": "text",
+      "text": "# 第七单元 认识小数\n[存零用钱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%AD%98%E9%9B%B6%E7%94%A8%E9%92%B1.canvas)\n[水果店](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%B0%B4%E6%9E%9C%E5%BA%97.canvas)\n[生活中的小数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%B0%8F%E6%95%B0.canvas)\n[竹子的生长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AB%B9%E5%AD%90%E7%9A%84%E7%94%9F%E9%95%BF.canvas)\n[货比三家](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%A7%E6%AF%94%E4%B8%89%E5%AE%B6.canvas)\n[量身高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%87%8F%E8%BA%AB%E9%AB%98.canvas)\n[第七单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%B0%8F%E6%95%B0/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 256
+    },
+    {
+      "id": "44f0ee7372d9f067",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "caec21860174c259",
+      "type": "text",
+      "text": "[存零用钱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%AD%98%E9%9B%B6%E7%94%A8%E9%92%B1.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "ab4aa4666f3d93eb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的不进位加法与不退位减法|小数的不进位加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的不进位加法与不退位减法.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_9_4_1"
+    },
+    {
+      "id": "25680b8c8013aa24",
+      "type": "text",
+      "text": "[水果店](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%B0%B4%E6%9E%9C%E5%BA%97.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "eb17b45b2cdd0a9e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的初步认识与元角分转换|小数的初步认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的初步认识与元角分转换.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_9_1_1"
+    },
+    {
+      "id": "fa06b0182838407b",
+      "type": "text",
+      "text": "[生活中的小数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%B0%8F%E6%95%B0.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "f6a4e5ca5c60c974",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的十进关系（0.1与0.01）|小数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的十进关系（0.1与0.01）.md",
+      "x": 545,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_9_6_1"
+    },
+    {
+      "id": "5df9b857d63556e6",
+      "type": "text",
+      "text": "[竹子的生长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AB%B9%E5%AD%90%E7%9A%84%E7%94%9F%E9%95%BF.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "99fcc5e49a18ca0f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的进位加法与退位减法|小数的进位加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的进位加法与退位减法.md",
+      "x": 760,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_9_5_1"
+    },
+    {
+      "id": "868012412fb7ae37",
+      "type": "text",
+      "text": "[货比三家](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%A7%E6%AF%94%E4%B8%89%E5%AE%B6.canvas)",
+      "x": 960,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5203fa6758cc4bfc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数的大小比较|小数的大小比较]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数的大小比较.md",
+      "x": 1000,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_9_3_1"
+    },
+    {
+      "id": "575123880d153212",
+      "type": "text",
+      "text": "[量身高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%87%8F%E8%BA%AB%E9%AB%98.canvas)",
+      "x": 1200,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "8d69f4bdc8d8dfbf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以米为单位的小数意义|以米为单位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以米为单位的小数意义.md",
+      "x": 1251,
+      "y": 358,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_9_2_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "da7e156fec4c002d",
+      "fromNode": "caec21860174c259",
+      "fromSide": "bottom",
+      "toNode": "ab4aa4666f3d93eb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "cb2878a5382c0366",
+      "fromNode": "25680b8c8013aa24",
+      "fromSide": "bottom",
+      "toNode": "eb17b45b2cdd0a9e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "46a19663c2837356",
+      "fromNode": "fa06b0182838407b",
+      "fromSide": "bottom",
+      "toNode": "f6a4e5ca5c60c974",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4ee80cf90a586097",
+      "fromNode": "5df9b857d63556e6",
+      "fromSide": "bottom",
+      "toNode": "99fcc5e49a18ca0f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "65f6e629e7c4fe9c",
+      "fromNode": "868012412fb7ae37",
+      "fromSide": "bottom",
+      "toNode": "5203fa6758cc4bfc",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5783426320a4e309",
+      "fromNode": "575123880d153212",
+      "fromSide": "bottom",
+      "toNode": "8d69f4bdc8d8dfbf",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第七单元 认识小数",
+    "source_id": "bsd-primary-3a"
+  }
+}

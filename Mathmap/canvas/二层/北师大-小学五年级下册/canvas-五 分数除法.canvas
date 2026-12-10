@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "ba6f39fa29533f60",
+      "type": "text",
+      "text": "# 五 分数除法\n[五 分数除法](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%94%20%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "b30199473209bc21",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c2af7b0d1d532de0",
+      "type": "text",
+      "text": "[五 分数除法](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%94%20%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95.canvas)",
+      "x": 260,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "22a4fa3e79307d5b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的意义与计算方法|分数除以整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的意义与计算方法.md",
+      "x": 0,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_1_div_int"
+    },
+    {
+      "id": "e7bde209107a1be9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-写出等量关系与用方程解决问题的步骤|写出等量关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-写出等量关系与用方程解决问题的步骤.md",
+      "x": 206,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_3_steps"
+    },
+    {
+      "id": "63a06dd5de769524",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一个数除以分数的计算法则|一个数除以分数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一个数除以分数的计算法则.md",
+      "x": 412,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_2_div_frac"
+    },
+    {
+      "id": "05605316ef433f66",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-商与被除数的大小关系|商与被除数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-商与被除数的大小关系.md",
+      "x": 622,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_2_quotient_size"
+    }
+  ],
+  "edges": [
+    {
+      "id": "df7fa362e109e929",
+      "fromNode": "c2af7b0d1d532de0",
+      "fromSide": "bottom",
+      "toNode": "22a4fa3e79307d5b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "6bc16dfe0d2064ac",
+      "fromNode": "c2af7b0d1d532de0",
+      "fromSide": "bottom",
+      "toNode": "e7bde209107a1be9",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8fc4c7690b7191f9",
+      "fromNode": "c2af7b0d1d532de0",
+      "fromSide": "bottom",
+      "toNode": "63a06dd5de769524",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "c2d550c652769156",
+      "fromNode": "c2af7b0d1d532de0",
+      "fromSide": "bottom",
+      "toNode": "05605316ef433f66",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:五 分数除法",
+    "source_id": "bsd-primary-5b"
+  }
+}

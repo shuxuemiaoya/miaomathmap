@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "d0e5fe0aecc6c175",
+      "type": "text",
+      "text": "# 七 用方程解决问题\n[课时详图：邮票的张数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%82%AE%E7%A5%A8%E7%9A%84%E5%BC%A0%E6%95%B0.canvas)\n[课时详图：相遇问题](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9B%B8%E9%81%87%E9%97%AE%E9%A2%98.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2871751a4975269d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%83%20%E7%94%A8%E6%96%B9%E7%A8%8B%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "24f490314c7e3257",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A7%90%E5%BC%9F%E9%82%AE%E7%A5%A8%E5%BC%A0%E6%95%B0%E7%9A%84%E6%96%B9%E7%A8%8B%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "2a1814f41b495927",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-形如 ax±bx=c 的方程及和倍、差倍问题|知识点-形如 ax±bx=c 的方程及和倍、差倍问题]]\n![[Mathmap/概念或公式/重点/重点-形如 ax±bx=c 的方程及和倍、差倍问题|重点-形如 ax±bx=c 的方程及和倍、差倍问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-形如 ax±bx=c 的方程及和倍、差倍问题.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_7_1_ax_bx"
+    },
+    {
+      "id": "eb5025f12205f857",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用方程解决相遇问题|知识点-用方程解决相遇问题]]\n![[Mathmap/概念或公式/重点/重点-用方程解决相遇问题|重点-用方程解决相遇问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用方程解决相遇问题.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_7_2_meeting"
+    }
+  ],
+  "edges": [
+    {
+      "id": "13f7b431f6cd9525",
+      "fromNode": "24f490314c7e3257",
+      "fromSide": "right",
+      "toNode": "2a1814f41b495927",
+      "toSide": "left"
+    },
+    {
+      "id": "b7937a8f84bfc5d6",
+      "fromNode": "2a1814f41b495927",
+      "fromSide": "right",
+      "toNode": "eb5025f12205f857",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:七 用方程解决问题",
+    "source_id": "bsd-primary-5b"
+  }
+}

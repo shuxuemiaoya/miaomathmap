@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "c8f19f48a3273ac9",
+      "type": "text",
+      "text": "# 长方形与正方形（边与角的特征）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7f59206ed8d1ba39",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E5%BD%A2%E4%B8%8E%E6%AD%A3%E6%96%B9%E5%BD%A2.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ba46abd8f10f3544",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方形与正方形的特征|知识点-长方形与正方形的特征]]\n![[Mathmap/概念或公式/重点/重点-长方形与正方形的特征|重点-长方形与正方形的特征]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "28ae563f77fa8211",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-长方形与正方形|情境引入-长方形与正方形]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "b4eeae9fe7bfdd3a",
+      "fromNode": "28ae563f77fa8211",
+      "fromSide": "right",
+      "toNode": "ba46abd8f10f3544",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

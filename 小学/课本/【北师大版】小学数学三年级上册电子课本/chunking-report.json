@@ -101,14 +101,14 @@
     "source_file": "/Users/oven/Downloads/中小学智慧平台资源/小学/新教材/北师大版/三年级上册/（根据2022年版课程标准修订）义务教育教科书•数学三年级上册.pdf",
     "source_sha256": "b247809a7a453c5d00b7daf5acd28049c90aa699ebf94bfe0295304f3d11e3bb",
     "raw_markdown_sha256": "d6c62245ff9a159aed17745cb45f2e7efe4db2fb5b1bcc729f8873b5c54765a2",
-    "inventory_sha256": "f259bbb384f62127a407829f04804bced1d82525b59b10da6166f8d38de8c4f3"
+    "inventory_sha256": "91e4b7eb6f420fcd0b8a684b16dee9267c99eb1d4658f716b3628524c5ab4ac1"
   },
   "directory_summary": {
     "知识点": 36,
     "概念或公式/概念": 27,
     "概念或公式/公式": 14,
     "概念或公式/重点": 36,
-    "问题袋": 57,
+    "问题袋": 60,
     "约定与规定": 4,
     "小提示": 4,
     "习题": 197,
@@ -1146,8 +1146,8 @@
       "local_id": "LP_ext_1_1",
       "kind": "problem",
       "subtype": "problem",
-      "title": "回顾与思考-第一单元 整理与复习",
-      "path": "问题袋/回顾与思考-第一单元 整理与复习.md",
+      "title": "回顾与思考-三年级上册第一单元 混合运算整理与复习",
+      "path": "问题袋/回顾与思考-三年级上册第一单元 混合运算整理与复习.md",
       "source_range": [
         676,
         688
@@ -1174,7 +1174,7 @@
       "question_local_id": null,
       "answer_local_ids": null,
       "knowledge_local_ids": null,
-      "file_sha256": "2cabc8b17eb58b250e91982ee01f81fce3440a7a2e440f5ba024154c9c98d31f",
+      "file_sha256": "54a28f6f9200b70f366445ad4495e5d3bd867039d8bb55dac76015c0cc5b99ed",
       "body_sha256": "fbda200b9bad5811ba4d7770a2cc8381dc64756582413e7ef2e01ae11c8677eb",
       "attachments": [
         "问题袋/attachments/98/9873a9832db31ee8a3702dc4051881325f2d6ebe38e343beed581ef4638c5344.jpg"
@@ -3786,8 +3786,8 @@
       "local_id": "LP_ext_4_1",
       "kind": "problem",
       "subtype": "problem",
-      "title": "回顾与思考-第三单元 整理与复习",
-      "path": "问题袋/回顾与思考-第三单元 整理与复习.md",
+      "title": "回顾与思考-三年级上册第三单元 大数加与减（二）整理与复习",
+      "path": "问题袋/回顾与思考-三年级上册第三单元 大数加与减（二）整理与复习.md",
       "source_range": [
         1995,
         2024
@@ -3824,7 +3824,7 @@
       "question_local_id": null,
       "answer_local_ids": null,
       "knowledge_local_ids": null,
-      "file_sha256": "afca637f583cca73c557db40b9cea2ef00c97069203f5fee2773ed9908416387",
+      "file_sha256": "65c5cf44ca82c6c0f720d3b589b44123a8eddd85c02632395c6abc6f5f5f4ea7",
       "body_sha256": "32117d81059f5a0393149694188261afc3eb9f8c5a61c84d59937c59a7b2fbbb",
       "attachments": [
         "问题袋/attachments/53/53006a649be70b2b62d92315f541cf40df4e5e6206f607417587fd4ee2671157.jpg",
@@ -7674,8 +7674,8 @@
       "local_id": "LP_ext_8_1",
       "kind": "problem",
       "subtype": "problem",
-      "title": "回顾与思考-第六单元 整理与复习",
-      "path": "问题袋/回顾与思考-第六单元 整理与复习.md",
+      "title": "回顾与思考-三年级上册第六单元 乘除法的应用（二）整理与复习",
+      "path": "问题袋/回顾与思考-三年级上册第六单元 乘除法的应用（二）整理与复习.md",
       "source_range": [
         3965,
         4000
@@ -7719,7 +7719,7 @@
       "question_local_id": null,
       "answer_local_ids": null,
       "knowledge_local_ids": null,
-      "file_sha256": "cf1cf5466c5acbe82a65e31f5ab3bffbca2b78594be4bb79a3768ed22d06e70b",
+      "file_sha256": "99405532f154dcb395d89b7ee6c94b64b5c13883485a590b4b7cce3455973873",
       "body_sha256": "55ab02c210553cb9f212bf11d567695a9a9d1bff760a6633f6d7c1389cb70aec",
       "attachments": [
         "问题袋/attachments/3b/3b29428dbff96bf41e66efd885e766bf47917b064a72794a13bbcaa629af0f34.jpg",
@@ -13669,6 +13669,11 @@
       "chapter": "第一单元 混合运算",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        675,
+        689
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -13678,8 +13683,8 @@
       ],
       "practice_page_path": null,
       "scope_exercise_paths": [],
-      "file_sha256": "056685ecff963e73a708267ab569ceff262664c939bc54cbfb9fd691b2d7982d",
-      "body_sha256": "2a40e1fd7dd046736adf707c1b465f047bf27efd5fde0e1151463275a3981f7b"
+      "file_sha256": "9f6ad13381dff625e3a0ed2ef2685688bc4fae963b7523e6b7093f937a36fb28",
+      "body_sha256": "644bb63a241cfa27b39558e51e323bf1424045ac4d4a0622192c5b3a220b005a"
     },
     {
       "lesson_key": "lesson-2.1.1",
@@ -13788,6 +13793,11 @@
       "chapter": "第二单元 测量（二）",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        1107,
+        1161
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -13991,6 +14001,11 @@
       "chapter": "第三单元 大数加与减（二）",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        1994,
+        2025
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14000,8 +14015,8 @@
       ],
       "practice_page_path": null,
       "scope_exercise_paths": [],
-      "file_sha256": "36fdd631e63fa97e813bf9f36a061e57bdb6b1bfc10e346160dfa4f5b93b3c44",
-      "body_sha256": "90790dbb965048d5a975859fb7a4e3ebb5a56047ce0417ae46dcfd64678df978"
+      "file_sha256": "465899e21802bbc45e568826a8ad53e3fd91e04638ac91826e78bcd6d0bf6adf",
+      "body_sha256": "ba889ccef5d8e04fac13d146881a213e79ea52d3a0dc369a4176724d0c7ba422"
     },
     {
       "lesson_key": "lesson-5.1.1",
@@ -14284,6 +14299,11 @@
       "chapter": "第五单元 认识图形",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        2986,
+        3036
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14459,6 +14479,11 @@
       "chapter": "第六单元 乘除法的应用（二）",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        3964,
+        4001
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14468,8 +14493,8 @@
       ],
       "practice_page_path": null,
       "scope_exercise_paths": [],
-      "file_sha256": "0a22a65e1671c22677520b69b9d87bfb90a166d083dfaf5d45f65c9f7c5ad330",
-      "body_sha256": "4f973e43aa8fe2d9a458098a008548b8c75b179c48f3760c44baa67d5cd1efb0"
+      "file_sha256": "65c6dc2203a074661a268435e378f9cb19e069166d370bb935b4ec9c833e3aa5",
+      "body_sha256": "671c3a522d5593ba079b171582bf90f80ca3f86423860bbf3ba8236d739bb7ab"
     },
     {
       "lesson_key": "lesson-9.1.1",
@@ -14662,6 +14687,11 @@
       "chapter": "第七单元 认识小数",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        4812,
+        4860
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14799,6 +14829,11 @@
       "chapter": "总复习",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        5386,
+        5446
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14818,6 +14853,11 @@
       "chapter": "总复习",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        5588,
+        5608
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14837,6 +14877,11 @@
       "chapter": "总复习",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        5729,
+        5758
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -14856,6 +14901,11 @@
       "chapter": "总复习",
       "section": null,
       "is_extension": true,
+      "presentation": "atom-embeds",
+      "source_range": [
+        5774,
+        5788
+      ],
       "knowledge_local_ids": [],
       "teaching_sequence": [
         {
@@ -17391,6 +17441,7 @@
     "gleaning_complete": true,
     "unaccounted_concept_count": 0,
     "unaccounted_formula_count": 0,
+    "unaccounted_annotation_count": 0,
     "per_knowledge": [
       {
         "knowledge_local_id": "LK_1_1_1",
@@ -17398,6 +17449,7 @@
         "total_formula_signals": 2,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17406,6 +17458,7 @@
         "total_formula_signals": 6,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17414,6 +17467,7 @@
         "total_formula_signals": 1,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17422,6 +17476,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17430,6 +17485,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17438,6 +17494,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17446,6 +17503,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17454,6 +17512,7 @@
         "total_formula_signals": 8,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17462,6 +17521,7 @@
         "total_formula_signals": 10,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17470,6 +17530,7 @@
         "total_formula_signals": 3,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17478,6 +17539,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17486,6 +17548,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17494,6 +17557,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17502,6 +17566,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17510,6 +17575,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17518,6 +17584,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17526,6 +17593,7 @@
         "total_formula_signals": 1,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17534,6 +17602,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17542,6 +17611,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17550,6 +17620,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17558,6 +17629,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17566,6 +17638,7 @@
         "total_formula_signals": 1,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17574,6 +17647,7 @@
         "total_formula_signals": 11,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17582,6 +17656,7 @@
         "total_formula_signals": 18,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17590,6 +17665,7 @@
         "total_formula_signals": 6,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17598,6 +17674,7 @@
         "total_formula_signals": 14,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17606,6 +17683,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17614,6 +17692,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17622,6 +17701,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17630,6 +17710,7 @@
         "total_formula_signals": 1,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17638,6 +17719,7 @@
         "total_formula_signals": 2,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17646,6 +17728,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17654,6 +17737,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17662,6 +17746,7 @@
         "total_formula_signals": 5,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17670,6 +17755,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       },
       {
@@ -17678,6 +17764,7 @@
         "total_formula_signals": 0,
         "unaccounted_concept_signals": [],
         "unaccounted_formula_signals": [],
+        "unaccounted_annotation_signals": [],
         "gleaning_complete": true
       }
     ]
@@ -18444,7 +18531,7 @@
     "知识串联/北师大-小学三年级上册/数学好玩 搭配中的学问/搭配中的学问（有序搭配与连线计数）.md": "19441ff8f9a02ec12e461788ee6429e061b71c9d0b61ed7e8cea5b23652f27f7",
     "知识串联/北师大-小学三年级上册/第一单元 混合运算/买文具（除加、除减混合运算）.md": "4c7a3a393527379a64b9df35acfc6e00ebcd76ddc8c70b5f2183f7d0d02853fd",
     "知识串联/北师大-小学三年级上册/第一单元 混合运算/小熊购物（乘加、乘减混合运算）.md": "f533f24f2f0771c71997d5690aec056c490d004203540e220de7f1d961ba09b4",
-    "知识串联/北师大-小学三年级上册/第一单元 混合运算/第一单元 整理与复习（学习单元）.md": "056685ecff963e73a708267ab569ceff262664c939bc54cbfb9fd691b2d7982d",
+    "知识串联/北师大-小学三年级上册/第一单元 混合运算/第一单元 整理与复习（学习单元）.md": "9f6ad13381dff625e3a0ed2ef2685688bc4fae963b7523e6b7093f937a36fb28",
     "知识串联/北师大-小学三年级上册/第一单元 混合运算/过河（带有小括号的混合运算）.md": "1e1e29dffed807e903e64d7acc6636945049a7a4a61a6cad894ded1ce26d3ef7",
     "知识串联/北师大-小学三年级上册/第七单元 认识小数/存零用钱（小数的不进位加法与不退位减法）.md": "9fca58275a4a3e700278cb5d88c689a27d8dbd60baa54c5dd8d76d2e5873603b",
     "知识串联/北师大-小学三年级上册/第七单元 认识小数/水果店（小数的初步认识与元角分转换）.md": "6c47ea2f090ca18a285b84ab92c1bd824ecf5cec05d1b2ae77cc332baf9d78b7",
@@ -18455,7 +18542,7 @@
     "知识串联/北师大-小学三年级上册/第七单元 认识小数/量身高（以米为单位的小数意义）.md": "9dc06280767030ad0b4b0b774719cbc8e2334d31887b894c5524c4e25ad15e3b",
     "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/小小养殖场（三位数连减运算）.md": "14128a1eb9dc548c99524bf333b3b7f55e59c15271e70beebe4747f1554a675a",
     "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/捐书（三位数连加运算）.md": "76e17c50cb52a9333e81d4d3825492ebf18fa177da4c298925773c4bae3e8533",
-    "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/第三单元 整理与复习（学习单元）.md": "36fdd631e63fa97e813bf9f36a061e57bdb6b1bfc10e346160dfa4f5b93b3c44",
+    "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/第三单元 整理与复习（学习单元）.md": "465899e21802bbc45e568826a8ad53e3fd91e04638ac91826e78bcd6d0bf6adf",
     "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/节余多少钱（三位数加减混合运算）.md": "46f7b00ff6e4a269ea5897daa589faac1a908e06c268f8e6a177d2962472504f",
     "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/身高的增长（起点非0的里程与差值计算）.md": "f2df9bcacedb516f543470a0d8b64139f81b12d4a75b5ec72a4ec930e9492cde",
     "知识串联/北师大-小学三年级上册/第三单元 大数加与减（二）/里程表（画线段图解决铁路里程问题）.md": "b49c0157083ae0693bc7ba99435738465f543c8a252f3074e826dfbca32e3073",
@@ -18474,7 +18561,7 @@
     "知识串联/北师大-小学三年级上册/第六单元 乘除法的应用（二）/丰收了（整十、整百数除以一位数口算）.md": "64e62a6ea0a0ad9a047f5fc063a88a00c3bdc1f0532764fff67d1b8d1cb4591f",
     "知识串联/北师大-小学三年级上册/第六单元 乘除法的应用（二）/包饺子（整十、整百数乘一位数口算）.md": "d681e08dad9a2f7836dcf655f9fe5018ee39a4f8de1ed57c004979ced021ba16",
     "知识串联/北师大-小学三年级上册/第六单元 乘除法的应用（二）/植树（两位数除以一位数口算）.md": "44b73f01d58cb1857e0b7afa2b24c1eacad43690e160c29495a78ab20b1aa783",
-    "知识串联/北师大-小学三年级上册/第六单元 乘除法的应用（二）/第六单元 整理与复习（学习单元）.md": "0a22a65e1671c22677520b69b9d87bfb90a166d083dfaf5d45f65c9f7c5ad330",
+    "知识串联/北师大-小学三年级上册/第六单元 乘除法的应用（二）/第六单元 整理与复习（学习单元）.md": "65c6dc2203a074661a268435e378f9cb19e069166d370bb935b4ec9c833e3aa5",
     "知识串联/北师大-小学三年级上册/第六单元 乘除法的应用（二）/需要多少钱（两位数乘一位数口算）.md": "fbbcc630f7e1d02ade01ef1cdd0de32830077ad88c734bc05155c003d88fdf76",
     "知识串联/北师大-小学三年级上册/第四单元 我们生活的空间（一）/看一看(一)（从不同位置观察物体）.md": "54dedad38c67bd7676e5bb6fc4ee55bbec1925295f1081ed42de4b11ba5f0be4",
     "知识串联/北师大-小学三年级上册/第四单元 我们生活的空间（一）/看一看(三)（观察多个物体及遮挡关系）.md": "7e4a33cbec8c32f0f81b63835afd3432b32e9177002c0764c1251f1ff00f3624",
@@ -19089,6 +19176,9 @@
     "问题袋/回顾·反思-回顾反思（搭配中的学问）.md": "13aa7a7c3e998f52cdb8c1dc91999cb629e999c87014a120baafe5aa30cbd8d0",
     "问题袋/回顾·反思-回顾反思（旗杆有多高）.md": "375b7dd49c5bb591566542d304897dbb680c6eda7dc01b8a16d80daf02af1e35",
     "问题袋/回顾·反思-回顾反思（里程表）.md": "cd027967bae4c688e5ff87a135e78d904f8acc590e1640a2f13c34c07cab56af",
+    "问题袋/回顾与思考-三年级上册第一单元 混合运算整理与复习.md": "54a28f6f9200b70f366445ad4495e5d3bd867039d8bb55dac76015c0cc5b99ed",
+    "问题袋/回顾与思考-三年级上册第三单元 大数加与减（二）整理与复习.md": "65c5cf44ca82c6c0f720d3b589b44123a8eddd85c02632395c6abc6f5f5f4ea7",
+    "问题袋/回顾与思考-三年级上册第六单元 乘除法的应用（二）整理与复习.md": "99405532f154dcb395d89b7ee6c94b64b5c13883485a590b4b7cce3455973873",
     "问题袋/回顾与思考-总复习·图形与几何（回顾与交流）.md": "9c5ea08182b11a6787141434b5498dbefbab3b2123a2c77e360f3e582b249b6f",
     "问题袋/回顾与思考-总复习·数与代数（回顾与交流）.md": "ba5dacc28775d860495a3fc97c58db27f8e871503904ae83741cb81367174dd6",
     "问题袋/回顾与思考-总复习·统计与概率（回顾与交流）.md": "cce3a91df70c4ea0d0952a83840361f8b355a89dd5394d8636adeca5ba18ec14",
@@ -19191,5 +19281,5 @@
     "canvas_fusion_owner": "mathmap-linker-agent",
     "note": "Consume chunking-report.json directly. Allocate global Mathmap IDs and rewrite relative paths without altering any Markdown body prose. Migrate any single-source canvas/ bundle into Mathmap/canvas/ and fuse all 知识串联 knowledge points into Mathmap/canvas/miaomathmap.canvas."
   },
-  "artifact_sha256": "e5d347af50482733ee70170c4530efaefbac65566ea40fb007a4ed40de234190"
+  "artifact_sha256": "b331d645c88ea5b8187493e2902c5df5c406fbb7f36745a3d143fbf4c1504a71"
 }

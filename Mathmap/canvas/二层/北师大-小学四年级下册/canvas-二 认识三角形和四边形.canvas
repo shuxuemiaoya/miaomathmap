@@ -1,0 +1,195 @@
+{
+  "nodes": [
+    {
+      "id": "94883a04191092c8",
+      "type": "text",
+      "text": "# 二 认识三角形和四边形\n[三角形分类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%BD%A2%E5%88%86%E7%B1%BB.canvas)\n[四边形分类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%E8%BE%B9%E5%BD%A2%E5%88%86%E7%B1%BB.canvas)\n[图形分类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E5%88%86%E7%B1%BB.canvas)\n[探索与发现：三角形内角和](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%8F%91%E7%8E%B0%EF%BC%9A%E4%B8%89%E8%A7%92%E5%BD%A2%E5%86%85%E8%A7%92%E5%92%8C.canvas)\n[探索与发现：三角形边的关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%8F%91%E7%8E%B0%EF%BC%9A%E4%B8%89%E8%A7%92%E5%BD%A2%E8%BE%B9%E7%9A%84%E5%85%B3%E7%B3%BB.canvas)\n[你知道吗：建筑物中的图形](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E4%BA%8C%20%E8%AE%A4%E8%AF%86%E4%B8%89%E8%A7%92%E5%BD%A2%E5%92%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%9A%E5%BB%BA%E7%AD%91%E7%89%A9%E4%B8%AD%E7%9A%84%E5%9B%BE%E5%BD%A2%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "f8534d07933404ca",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c32c03de0860ec91",
+      "type": "text",
+      "text": "[三角形分类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%BD%A2%E5%88%86%E7%B1%BB.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "cb72155b9beb7f09",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形的分类（按角与按边）|三角形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形的分类（按角与按边）.md",
+      "x": 65,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_2_triangle_classification"
+    },
+    {
+      "id": "ab22151803fbd8aa",
+      "type": "text",
+      "text": "[四边形分类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%E8%BE%B9%E5%BD%A2%E5%88%86%E7%B1%BB.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "ab0acd2c4efae26b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-四边形的分类（平行四边形与梯形）|四边形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-四边形的分类（平行四边形与梯形）.md",
+      "x": 305,
+      "y": 358,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_5_quadrilateral_classification"
+    },
+    {
+      "id": "d0e7dd9a00446732",
+      "type": "text",
+      "text": "[图形分类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E5%88%86%E7%B1%BB.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5e367f309eac1575",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平面图形与立体图形的分类及三角形稳定性|平面图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平面图形与立体图形的分类及三角形稳定性.md",
+      "x": 540,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_1_shape_classification"
+    },
+    {
+      "id": "36312e2d0b0a026e",
+      "type": "text",
+      "text": "[探索与发现：三角形内角和](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%8F%91%E7%8E%B0%EF%BC%9A%E4%B8%89%E8%A7%92%E5%BD%A2%E5%86%85%E8%A7%92%E5%92%8C.canvas)",
+      "x": 773,
+      "y": 130,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "1e57841670241dfc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形内角和等于180度|三角形内角和等于]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形内角和等于180度.md",
+      "x": 720,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_triangle_angle_sum"
+    },
+    {
+      "id": "e1c390f467904986",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-应用三角形内角和求未知角|应用三角形内角和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-应用三角形内角和求未知角.md",
+      "x": 930,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_angle_sum_app"
+    },
+    {
+      "id": "0fd3e13bfd70be2e",
+      "type": "text",
+      "text": "[探索与发现：三角形边的关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%8E%E5%8F%91%E7%8E%B0%EF%BC%9A%E4%B8%89%E8%A7%92%E5%BD%A2%E8%BE%B9%E7%9A%84%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 1090,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "b7020c51381ce98b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形任意两边之和大于第三边|三角形任意两边之]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形任意两边之和大于第三边.md",
+      "x": 1150,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_4_triangle_inequality"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1a3c838fdeb180e7",
+      "fromNode": "c32c03de0860ec91",
+      "fromSide": "bottom",
+      "toNode": "cb72155b9beb7f09",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "92d866cb685f1be9",
+      "fromNode": "ab22151803fbd8aa",
+      "fromSide": "bottom",
+      "toNode": "ab0acd2c4efae26b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "63327bd39c85fe19",
+      "fromNode": "d0e7dd9a00446732",
+      "fromSide": "bottom",
+      "toNode": "5e367f309eac1575",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "7573fedfae128147",
+      "fromNode": "36312e2d0b0a026e",
+      "fromSide": "bottom",
+      "toNode": "1e57841670241dfc",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "019de4051b9a301c",
+      "fromNode": "36312e2d0b0a026e",
+      "fromSide": "bottom",
+      "toNode": "e1c390f467904986",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "461df6fc5130c18f",
+      "fromNode": "0fd3e13bfd70be2e",
+      "fromSide": "bottom",
+      "toNode": "b7020c51381ce98b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:二 认识三角形和四边形",
+    "source_id": "bsd-primary-4b"
+  }
+}

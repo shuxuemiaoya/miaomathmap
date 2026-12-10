@@ -1,0 +1,112 @@
+{
+	"nodes": [
+		{
+			"id": "5d7993b309989016",
+			"type": "text",
+			"text": "# 分数乘法（一）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "987d05e0e6f63c9a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "657184aad0d8332f",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级下册/三 分数乘法/分数乘法（一）练习|分数乘法（一）练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "af3afdb00ae6b94a",
+			"type": "text",
+			"text": "[[知识点/知识点-分数乘整数的意义与计算方法|知识点-分数乘整数的意义与计算方法]]\n![[概念或公式/重点/重点-分数乘整数的意义与计算方法|重点-分数乘整数的意义与计算方法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "5ce11d281a1fe8ca",
+			"type": "text",
+			"text": "[[问题袋/情境引入-多个相同分数相加的情境问题|情境引入-多个相同分数相加的情境问题]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "69532fd4f3824998",
+			"type": "text",
+			"text": "[[知识点/知识点-分数乘整数的先约分技巧|知识点-分数乘整数的先约分技巧]]\n![[概念或公式/重点/重点-分数乘整数的先约分技巧|重点-分数乘整数的先约分技巧]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "b8eff5ab16d0b9d6",
+			"type": "text",
+			"text": "[[问题袋/做一做-分数乘整数先约分试一试|做一做-分数乘整数先约分试一试]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c326705beb1d6459",
+			"type": "text",
+			"text": "[[小提示/小提示-分数乘法能约分的先约分|小提示-分数乘法能约分的先约分]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "30505d252641713b",
+			"fromNode": "5ce11d281a1fe8ca",
+			"fromSide": "right",
+			"toNode": "af3afdb00ae6b94a",
+			"toSide": "left"
+		},
+		{
+			"id": "1c95ca26f735f921",
+			"fromNode": "b8eff5ab16d0b9d6",
+			"fromSide": "right",
+			"toNode": "69532fd4f3824998",
+			"toSide": "left"
+		},
+		{
+			"id": "172681effc3c87af",
+			"fromNode": "69532fd4f3824998",
+			"fromSide": "right",
+			"toNode": "c326705beb1d6459",
+			"toSide": "left"
+		},
+		{
+			"id": "085d2d02f610cd68",
+			"fromNode": "af3afdb00ae6b94a",
+			"fromSide": "bottom",
+			"toNode": "69532fd4f3824998",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-5b"
+	}
+}

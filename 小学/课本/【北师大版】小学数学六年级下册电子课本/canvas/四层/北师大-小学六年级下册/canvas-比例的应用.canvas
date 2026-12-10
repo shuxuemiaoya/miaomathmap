@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "3df8c386c35cb72c",
+			"type": "text",
+			"text": "# 比例的应用",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "3b67c458c7e822bb",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "5bdc48c51af80f74",
+			"type": "text",
+			"text": "[[知识点/知识点-解比例的方法与应用|知识点-解比例的方法与应用]]\n![[概念或公式/重点/重点-解比例的方法与应用|重点-解比例的方法与应用]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "b04e51c69da72fca",
+			"type": "text",
+			"text": "[[问题袋/情境引入-“物物交换”中14个玩具汽车可以换多少本小人书|情境引入-“物物交换”中14个玩具汽车可以换多少本小人书]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "3633523f27e3e4f6",
+			"fromNode": "b04e51c69da72fca",
+			"fromSide": "right",
+			"toNode": "5bdc48c51af80f74",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6b"
+	}
+}

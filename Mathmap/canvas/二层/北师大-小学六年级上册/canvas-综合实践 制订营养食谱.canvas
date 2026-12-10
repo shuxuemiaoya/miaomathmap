@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "5de4844ec2a09bd5",
+      "type": "text",
+      "text": "# 综合实践 制订营养食谱\n[综合实践 制订营养食谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E8%AE%A2%E8%90%A5%E5%85%BB%E9%A3%9F%E8%B0%B1.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f9cc6d8d5e7f4134",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bcc352a758178641",
+      "type": "text",
+      "text": "[综合实践 制订营养食谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E8%AE%A2%E8%90%A5%E5%85%BB%E9%A3%9F%E8%B0%B1.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 246,
+      "height": 64
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:综合实践 制订营养食谱",
+    "source_id": "bsd-primary-6a"
+  }
+}

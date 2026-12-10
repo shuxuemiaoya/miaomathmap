@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "2d4fce290167b7c4",
+			"type": "text",
+			"text": "# 7.5 质数与合数\n[课时详图：质数与合数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%A8%E6%95%B0%E4%B8%8E%E5%90%88%E6%95%B0.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "1a96dd6465e0544c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c9cf996f30c533a2",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级上册/第七单元 倍数与因数/质数与合数练一练|质数与合数练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "e89f66bbd0e56d88",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%A8%E5%B0%8F%E6%AD%A3%E6%96%B9%E5%BD%A2%E6%8B%BC%E9%95%BF%E6%96%B9%E5%BD%A2.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "d2d7abb7d61659b6",
+			"type": "text",
+			"text": "[[知识点/知识点-质数与合数的意义|知识点-质数与合数的意义]]\n![[概念或公式/重点/重点-质数与合数的意义|重点-质数与合数的意义]]",
+			"mathmap_file": "知识点/知识点-质数与合数的意义.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_7_5_pc"
+		}
+	],
+	"edges": [
+		{
+			"id": "3703d1dfe5103aa9",
+			"fromNode": "e89f66bbd0e56d88",
+			"fromSide": "right",
+			"toNode": "d2d7abb7d61659b6",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:7.5 质数与合数",
+		"source_id": "bsd-primary-5a"
+	}
+}

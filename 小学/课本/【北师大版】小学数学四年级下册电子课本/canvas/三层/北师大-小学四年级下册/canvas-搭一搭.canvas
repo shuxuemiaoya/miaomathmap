@@ -1,0 +1,40 @@
+{
+	"nodes": [
+		{
+			"id": "9c70eef76fd4ab00",
+			"type": "text",
+			"text": "# 搭一搭\n[课时详图：搭一搭](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "6f8e7624de31ca0a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "5696fd6fc3717954",
+			"type": "text",
+			"text": "[[知识点/知识点-根据三视图还原立体图形|知识点-根据三视图还原立体图形]]\n![[概念或公式/重点/重点-根据三视图还原立体图形|重点-根据三视图还原立体图形]]",
+			"mathmap_file": "知识点/知识点-根据三视图还原立体图形.md",
+			"x": 260,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_3_reconstruct_solid"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:搭一搭",
+		"source_id": "bsd-primary-4b"
+	}
+}

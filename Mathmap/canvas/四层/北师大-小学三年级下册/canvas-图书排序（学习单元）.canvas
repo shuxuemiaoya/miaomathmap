@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "fb1794c50dfa0f95",
+      "type": "text",
+      "text": "# 图书排序",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "fdeaa27d81b1d9a9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E5%9B%BE%E4%B9%A6%E6%8E%92%E5%BA%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "815bf05a5886d299",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-音序排列法与有序排序策略|知识点-音序排列法与有序排序策略]]\n![[Mathmap/概念或公式/重点/重点-音序排列法与有序排序策略|重点-音序排列法与有序排序策略]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7208f7102ad9b434",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-按音序排列法整理班级图书|情境引入-按音序排列法整理班级图书]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "582854901b2fe243",
+      "fromNode": "7208f7102ad9b434",
+      "fromSide": "right",
+      "toNode": "815bf05a5886d299",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

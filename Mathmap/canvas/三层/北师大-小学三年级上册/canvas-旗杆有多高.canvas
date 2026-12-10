@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "186ec4d847524ef9",
+      "type": "text",
+      "text": "# 旗杆有多高\n[课时详图：旗杆有多高（测量策略与实践）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%97%E6%9D%86%E6%9C%89%E5%A4%9A%E9%AB%98%EF%BC%88%E6%B5%8B%E9%87%8F%E7%AD%96%E7%95%A5%E4%B8%8E%E5%AE%9E%E8%B7%B5%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c6998d1304c0d9bf",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E6%B5%8B%E9%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cc514deb27eb473e",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%97%97%E6%9D%86%E6%9C%89%E5%A4%9A%E9%AB%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "546d76740390d6fc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法|知识点-测量旗杆高度的策略与转化方法]]\n![[Mathmap/概念或公式/重点/重点-测量旗杆高度的策略与转化方法|重点-测量旗杆高度的策略与转化方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "10031701122d6adc",
+      "fromNode": "cc514deb27eb473e",
+      "fromSide": "right",
+      "toNode": "546d76740390d6fc",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:旗杆有多高",
+    "source_id": "bsd-primary-3a"
+  }
+}

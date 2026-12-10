@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "4a0e2ec07f9b1426",
+      "type": "text",
+      "text": "# 量身高（以米为单位的小数意义）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1d618c48043adb1b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%87%8F%E8%BA%AB%E9%AB%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4279768c6915ef2a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以米为单位的小数意义|知识点-以米为单位的小数意义]]\n![[Mathmap/概念或公式/重点/重点-以米为单位的小数意义|重点-以米为单位的小数意义]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "68aa784389ba70c0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-量身高|情境引入-量身高]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb74eefb078679eb",
+      "fromNode": "68aa784389ba70c0",
+      "fromSide": "right",
+      "toNode": "4279768c6915ef2a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

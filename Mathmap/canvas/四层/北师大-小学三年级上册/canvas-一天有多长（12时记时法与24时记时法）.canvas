@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "c8c7f47cd4b83204",
+      "type": "text",
+      "text": "# 一天有多长（12时记时法与24时记时法）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0bf9c2a79cd68e0e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%80%E5%A4%A9%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d62392edc3633278",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-12时记时法与24时记时法|知识点-12时记时法与24时记时法]]\n![[Mathmap/概念或公式/重点/重点-12时记时法与24时记时法|重点-12时记时法与24时记时法]]\n![[Mathmap/概念或公式/公式/公式-经过时间计算公式|公式-经过时间计算公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "745503c48818ac95",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/尝试·交流-畅谈年月日（一天有多长）|尝试·交流-畅谈年月日（一天有多长）]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "af3a1b0831cfde0a",
+      "fromNode": "d62392edc3633278",
+      "fromSide": "right",
+      "toNode": "745503c48818ac95",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

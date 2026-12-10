@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "480fa4ffae4046ab",
+			"type": "text",
+			"text": "# 百分数的认识",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "20dc67522108d9af",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e113d9d60842265a",
+			"type": "text",
+			"text": "[[知识点/知识点-百分数的意义与读写|知识点-百分数的意义与读写]]\n![[概念或公式/重点/重点-百分数的意义与读写|重点-百分数的意义与读写]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "48c45b8d2b58be09",
+			"type": "text",
+			"text": "[[问题袋/情境引入-罚点球表现比较情境|情境引入-罚点球表现比较情境]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5df03978299e8c66",
+			"type": "text",
+			"text": "[[问题袋/思考-读出并解释生活中的百分数|思考-读出并解释生活中的百分数]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "5a796e9a87f42ab3",
+			"fromNode": "48c45b8d2b58be09",
+			"fromSide": "right",
+			"toNode": "e113d9d60842265a",
+			"toSide": "left"
+		},
+		{
+			"id": "6720f29559782d65",
+			"fromNode": "e113d9d60842265a",
+			"fromSide": "right",
+			"toNode": "5df03978299e8c66",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6a"
+	}
+}

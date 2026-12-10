@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "9c95ee9f6534324a",
+      "type": "text",
+      "text": "# 北师大-小学三年级下册\n\n全书知识图谱总览",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 120
+    },
+    {
+      "id": "a89a16e9e085c94e",
+      "type": "text",
+      "text": "[第一单元 整数乘法（一）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 0,
+      "y": 80,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "34a98bc715c4e3b8",
+      "type": "text",
+      "text": "[第二单元 图形的运动（二）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 400,
+      "y": 80,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "0c5986a9afd0c607",
+      "type": "text",
+      "text": "[第三单元 周长](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%91%A8%E9%95%BF.canvas)",
+      "x": 800,
+      "y": 80,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "aaa8537f31ad508e",
+      "type": "text",
+      "text": "[综合实践 制作动物体重“说明书”](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D.canvas)",
+      "x": 0,
+      "y": 220,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "f806bae38bf09d11",
+      "type": "text",
+      "text": "[第四单元 整数除法（一）](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 400,
+      "y": 220,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "fd48ee22b3082025",
+      "type": "text",
+      "text": "[第五单元 动手做](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%8A%A8%E6%89%8B%E5%81%9A.canvas)",
+      "x": 800,
+      "y": 220,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "576945b8a39a689a",
+      "type": "text",
+      "text": "[数学好玩 图书排序](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E5%9B%BE%E4%B9%A6%E6%8E%92%E5%BA%8F.canvas)",
+      "x": 0,
+      "y": 360,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "91b46c34100eb9ab",
+      "type": "text",
+      "text": "[第六单元 关系与规律](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%85%B3%E7%B3%BB%E4%B8%8E%E8%A7%84%E5%BE%8B.canvas)",
+      "x": 400,
+      "y": 360,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "5a7d4ece016341c4",
+      "type": "text",
+      "text": "[第七单元 数据的整理与表示](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E6%95%B0%E6%8D%AE%E7%9A%84%E6%95%B4%E7%90%86%E4%B8%8E%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 800,
+      "y": 360,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "90f3b12725b851b1",
+      "type": "text",
+      "text": "[综合实践 制订我的家庭旅行计划](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E8%AE%A2%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E8%AE%A1%E5%88%92.canvas)",
+      "x": 0,
+      "y": 500,
+      "width": 340,
+      "height": 84
+    },
+    {
+      "id": "7cda18b7cb70494e",
+      "type": "text",
+      "text": "[总复习](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 400,
+      "y": 500,
+      "width": 340,
+      "height": 84
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "一层",
+    "scope_key": "一层:北师大-小学三年级下册",
+    "source_id": "bsd-primary-3b"
+  }
+}

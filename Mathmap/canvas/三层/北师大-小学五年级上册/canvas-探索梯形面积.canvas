@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "f42570c179c18970",
+      "type": "text",
+      "text": "# 5.5 探索梯形面积\n[课时详图：探索梯形面积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E6%A2%AF%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "dd04ddcd97e6201c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ee84b6c1580f50a8",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级上册/第五单元 多边形的面积/探索梯形面积练一练|探索梯形面积练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "bad5978ce5359a43",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A4%A7%E5%9D%9D%E6%A8%AA%E6%88%AA%E9%9D%A2%E6%A2%AF%E5%BD%A2%E9%9D%A2%E7%A7%AF%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "8c6742fe0957405f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-梯形的面积公式|知识点-梯形的面积公式]]\n![[Mathmap/概念或公式/重点/重点-梯形的面积公式|重点-梯形的面积公式]]\n![[Mathmap/概念或公式/公式/公式-梯形的面积公式|公式-梯形的面积公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-梯形的面积公式.md",
+      "x": 350,
+      "y": 168,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_5_5_area"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5baa4d9aeaafbc2f",
+      "fromNode": "bad5978ce5359a43",
+      "fromSide": "right",
+      "toNode": "8c6742fe0957405f",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.5 探索梯形面积",
+    "source_id": "bsd-primary-5a"
+  }
+}

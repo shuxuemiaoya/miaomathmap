@@ -1,0 +1,105 @@
+{
+  "nodes": [
+    {
+      "id": "1d783bd748a5b280",
+      "type": "text",
+      "text": "# 圆的认识（二）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "dc3b6af5363b0a1d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6ed02785e05020d0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的轴对称性与无数条对称轴|知识点-圆的轴对称性与无数条对称轴]]\n![[Mathmap/概念或公式/重点/重点-圆的轴对称性与无数条对称轴|重点-圆的轴对称性与无数条对称轴]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ebebf825f4408ff9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/操作·思考-折纸探究圆的对称性|操作·思考-折纸探究圆的对称性]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "87ac03a07bbc0447",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-圆的旋转对称性|知识点-圆的旋转对称性]]\n![[Mathmap/概念或公式/重点/重点-圆的旋转对称性|重点-圆的旋转对称性]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "39254843e2596bd9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/操作·思考-旋转图形重合实验|操作·思考-旋转图形重合实验]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1f43665604faa717",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-扇形的初步认识|知识点-扇形的初步认识]]\n![[Mathmap/概念或公式/重点/重点-扇形的初步认识|重点-扇形的初步认识]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "38999d2ecccf46c1",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-利用圆的特征寻找圆心|思考-利用圆的特征寻找圆心]]",
+      "x": -50,
+      "y": 730,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "27bd49b4d34ac9a9",
+      "fromNode": "ebebf825f4408ff9",
+      "fromSide": "right",
+      "toNode": "6ed02785e05020d0",
+      "toSide": "left"
+    },
+    {
+      "id": "b4a21e0f9d676e34",
+      "fromNode": "39254843e2596bd9",
+      "fromSide": "right",
+      "toNode": "87ac03a07bbc0447",
+      "toSide": "left"
+    },
+    {
+      "id": "932dc67c85edb55b",
+      "fromNode": "38999d2ecccf46c1",
+      "fromSide": "right",
+      "toNode": "1f43665604faa717",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

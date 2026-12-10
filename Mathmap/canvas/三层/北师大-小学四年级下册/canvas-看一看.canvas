@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "2f4f4c8048977424",
+      "type": "text",
+      "text": "# 看一看\n[课时详图：看一看](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e42ad97c4f4766dc",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4e156cdb25f904dc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从不同方向观察立体图形|知识点-从不同方向观察立体图形]]\n![[Mathmap/概念或公式/重点/重点-从不同方向观察立体图形|重点-从不同方向观察立体图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从不同方向观察立体图形.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_1_observe_views"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:看一看",
+    "source_id": "bsd-primary-4b"
+  }
+}

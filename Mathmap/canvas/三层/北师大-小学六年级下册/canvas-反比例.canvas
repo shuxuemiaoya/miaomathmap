@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "c3e3e3c7c411f30d",
+      "type": "text",
+      "text": "# 4.4 反比例\n[课时详图：反比例](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5aa7fcbaf2160840",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "26de9f4f95d917b8",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/四 正比例与反比例/练一练（反比例）|练一练（反比例）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "85a05c1fab4e77e2",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%9D%A2%E7%A7%AF%E4%B8%80%E5%AE%9A%E4%B8%8E%E5%91%A8%E9%95%BF%E4%B8%80%E5%AE%9A%E6%97%B6%EF%BC%8C%E9%95%BF%E6%96%B9%E5%BD%A2%E7%9B%B8%E9%82%BB%E4%B8%A4%E8%BE%B9%E9%95%BF%E7%9A%84%E5%8F%98%E5%8C%96%E8%A7%84%E5%BE%8B.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "25ece6ab1b1e0d14",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-反比例的意义与判断方法|知识点-反比例的意义与判断方法]]\n![[Mathmap/概念或公式/重点/重点-反比例的意义与判断方法|重点-反比例的意义与判断方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-反比例的意义与判断方法.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_4_inverse"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f0db26eb9cfd9ef0",
+      "fromNode": "85a05c1fab4e77e2",
+      "fromSide": "right",
+      "toNode": "25ece6ab1b1e0d14",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.4 反比例",
+    "source_id": "bsd-primary-6b"
+  }
+}

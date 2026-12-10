@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "35f7d713a4644ca5",
+      "type": "text",
+      "text": "# 数与代数·数的运算\n[课时详图：运算的意义](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%BF%90%E7%AE%97%E7%9A%84%E6%84%8F%E4%B9%89.canvas)\n[课时详图：计算与应用](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%AE%A1%E7%AE%97%E4%B8%8E%E5%BA%94%E7%94%A8.canvas)\n[课时详图：估算](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BC%B0%E7%AE%97.canvas)\n[课时详图：运算律](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%BF%90%E7%AE%97%E5%BE%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 178
+    },
+    {
+      "id": "daabf6fb43dce960",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4048ca88886b1d5b",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（运算的意义）|巩固与应用（运算的意义）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "81a7c38703350c1a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：运算的意义|知识点-总复习：运算的意义]]\n![[Mathmap/概念或公式/重点/重点-总复习：运算的意义|重点-总复习：运算的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：运算的意义.md",
+      "x": 260,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_2_1"
+    },
+    {
+      "id": "24e3eaefb5b38622",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：计算与应用|知识点-总复习：计算与应用]]\n![[Mathmap/概念或公式/重点/重点-总复习：计算与应用|重点-总复习：计算与应用]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：计算与应用.md",
+      "x": 260,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_2_2"
+    },
+    {
+      "id": "be9eabe935838d3c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：估算|知识点-总复习：估算]]\n![[Mathmap/概念或公式/重点/重点-总复习：估算|重点-总复习：估算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：估算.md",
+      "x": 260,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_2_3"
+    },
+    {
+      "id": "3cb7b944a66affd0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：运算律|知识点-总复习：运算律]]\n![[Mathmap/概念或公式/重点/重点-总复习：运算律|重点-总复习：运算律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：运算律.md",
+      "x": 260,
+      "y": 860,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_2_4"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:数与代数·数的运算",
+    "source_id": "bsd-primary-6b"
+  }
+}

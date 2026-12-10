@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "0f3b21ac5a8633f8",
+      "type": "text",
+      "text": "# 2.3 平移和旋转\n[课时详图：平移和旋转](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B9%B3%E7%A7%BB%E5%92%8C%E6%97%8B%E8%BD%AC.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7395bea0c9fb300a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e4bfe56f91eb8573",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学三年级下册/第二单元 图形的运动（二）/练一练（平移和旋转）|练一练（平移和旋转）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "087cb964c7f2040f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E7%89%A9%E4%BD%93%E8%BF%90%E5%8A%A8%E5%88%86%E7%B1%BB.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "f41c67b7be4dc8fd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平移和旋转现象的认识|知识点-平移和旋转现象的认识]]\n![[Mathmap/概念或公式/重点/重点-平移和旋转现象的认识|重点-平移和旋转现象的认识]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平移和旋转现象的认识.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_1"
+    },
+    {
+      "id": "98ec96a827217288",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-在方格纸上描述与实现简单平移|知识点-在方格纸上描述与实现简单平移]]\n![[Mathmap/概念或公式/重点/重点-在方格纸上描述与实现简单平移|重点-在方格纸上描述与实现简单平移]]",
+      "mathmap_file": "Mathmap/知识点/知识点-在方格纸上描述与实现简单平移.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b43a8f5e6ef02152",
+      "fromNode": "087cb964c7f2040f",
+      "fromSide": "right",
+      "toNode": "f41c67b7be4dc8fd",
+      "toSide": "left"
+    },
+    {
+      "id": "2ee726e1ba01236c",
+      "fromNode": "087cb964c7f2040f",
+      "fromSide": "right",
+      "toNode": "98ec96a827217288",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.3 平移和旋转",
+    "source_id": "bsd-primary-3b"
+  }
+}

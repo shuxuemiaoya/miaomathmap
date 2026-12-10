@@ -1,0 +1,40 @@
+{
+	"nodes": [
+		{
+			"id": "852c0ab600154222",
+			"type": "text",
+			"text": "# 解决问题的策略\n[课时详图：解决问题的策略](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%E7%9A%84%E7%AD%96%E7%95%A5.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "1ba80630684cd3ed",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3db2b9d20eac52c7",
+			"type": "text",
+			"text": "[[知识点/知识点-总复习：解决问题的策略|知识点-总复习：解决问题的策略]]\n![[概念或公式/重点/重点-总复习：解决问题的策略|重点-总复习：解决问题的策略]]",
+			"mathmap_file": "知识点/知识点-总复习：解决问题的策略.md",
+			"x": 260,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson-7_12_1"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:解决问题的策略",
+		"source_id": "bsd-primary-6b"
+	}
+}

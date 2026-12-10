@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "d75e382e667b4a9e",
+      "type": "text",
+      "text": "# 购买水果\n[课时详图：购买水果（用多种符号记录与统计表）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E4%B9%B0%E6%B0%B4%E6%9E%9C%EF%BC%88%E7%94%A8%E5%A4%9A%E7%A7%8D%E7%AC%A6%E5%8F%B7%E8%AE%B0%E5%BD%95%E4%B8%8E%E7%BB%9F%E8%AE%A1%E8%A1%A8%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "21d05164959a2c0d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E8%B0%83%E6%9F%A5%E4%B8%8E%E8%AE%B0%E5%BD%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "251485fc0e2d275d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学三年级上册/第八单元 调查与记录/练一练（购买水果）|练一练（购买水果）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d251471f57a6839a",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B4%AD%E4%B9%B0%E6%B0%B4%E6%9E%9C.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "da4dd26662dda372",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用多种符号记录数据与统计分析|知识点-用多种符号记录数据与统计分析]]\n![[Mathmap/概念或公式/重点/重点-用多种符号记录数据与统计分析|重点-用多种符号记录数据与统计分析]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用多种符号记录数据与统计分析.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_10_2_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "4fb0200cc2527154",
+      "fromNode": "d251471f57a6839a",
+      "fromSide": "right",
+      "toNode": "da4dd26662dda372",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:购买水果",
+    "source_id": "bsd-primary-3a"
+  }
+}

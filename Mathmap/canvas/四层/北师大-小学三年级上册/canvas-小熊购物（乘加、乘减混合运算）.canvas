@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "cfb49b2e8ff359cf",
+      "type": "text",
+      "text": "# 小熊购物（乘加、乘减混合运算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6c0b499da65b849a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E7%86%8A%E8%B4%AD%E7%89%A9.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2c5368f6a9d1cb9e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-乘加、乘减混合运算的运算顺序|知识点-乘加、乘减混合运算的运算顺序]]\n![[Mathmap/概念或公式/重点/重点-乘加、乘减混合运算的运算顺序|重点-乘加、乘减混合运算的运算顺序]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ac4d3c9d40b984d9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-小熊购物|情境引入-小熊购物]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cdedbddb37be2ab8",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/尝试·思考-试一试（小熊购物）|尝试·思考-试一试（小熊购物）]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "48f676877636e70b",
+      "fromNode": "ac4d3c9d40b984d9",
+      "fromSide": "right",
+      "toNode": "2c5368f6a9d1cb9e",
+      "toSide": "left"
+    },
+    {
+      "id": "48dab99612c4ba8e",
+      "fromNode": "2c5368f6a9d1cb9e",
+      "fromSide": "right",
+      "toNode": "cdedbddb37be2ab8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

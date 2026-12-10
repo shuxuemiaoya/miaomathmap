@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "4b135724fa2913dd",
+      "type": "text",
+      "text": "# 量身高\n[课时详图：量身高（以米为单位的小数意义）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%87%8F%E8%BA%AB%E9%AB%98%EF%BC%88%E4%BB%A5%E7%B1%B3%E4%B8%BA%E5%8D%95%E4%BD%8D%E7%9A%84%E5%B0%8F%E6%95%B0%E6%84%8F%E4%B9%89%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ca559fb50f951d44",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%B0%8F%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "5cb0dfaaef1e611a",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学三年级上册/第七单元 认识小数/练一练（量身高）|练一练（量身高）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "3b7fd0c5ecd1d90f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%87%8F%E8%BA%AB%E9%AB%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "455dc13f96aa39ec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以米为单位的小数意义|知识点-以米为单位的小数意义]]\n![[Mathmap/概念或公式/重点/重点-以米为单位的小数意义|重点-以米为单位的小数意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以米为单位的小数意义.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_9_2_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "d63382927462bf48",
+      "fromNode": "3b7fd0c5ecd1d90f",
+      "fromSide": "right",
+      "toNode": "455dc13f96aa39ec",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:量身高",
+    "source_id": "bsd-primary-3a"
+  }
+}

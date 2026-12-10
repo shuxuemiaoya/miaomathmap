@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "3c97101ef181f53e",
+      "type": "text",
+      "text": "# 7.3 分扣子\n[课时详图：分扣子（连续分类与分类标准）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%89%A3%E5%AD%90%EF%BC%88%E8%BF%9E%E7%BB%AD%E5%88%86%E7%B1%BB%E4%B8%8E%E5%88%86%E7%B1%BB%E6%A0%87%E5%87%86%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0efd07bdcf070389",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%88%86%E7%B1%BB.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1e76ea1708d3591d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学二年级下册/第七单元 分类/分扣子·练一练|分扣子·练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "4c5649d8a1cd0a54",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%86%E6%89%A3%E5%AD%90%EF%BC%88%E8%BF%9E%E7%BB%AD%E5%88%86%E7%B1%BB%E4%B8%8E%E5%88%86%E7%B1%BB%E6%A0%87%E5%87%86%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "3f7b7b7334bb40d6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连续分类与分类结果记录|知识点-连续分类与分类结果记录]]\n![[Mathmap/概念或公式/重点/重点-连续分类与分类结果记录|重点-连续分类与分类结果记录]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连续分类与分类结果记录.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson_9_3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "44fda5f19863534f",
+      "fromNode": "4c5649d8a1cd0a54",
+      "fromSide": "right",
+      "toNode": "3f7b7b7334bb40d6",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:7.3 分扣子",
+    "source_id": "bsd-primary-2b"
+  }
+}

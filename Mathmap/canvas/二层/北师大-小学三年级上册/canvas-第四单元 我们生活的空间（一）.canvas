@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "0729c6ca607861bd",
+      "type": "text",
+      "text": "# 第四单元 我们生活的空间（一）\n[看一看(一)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%80%29.canvas)\n[看一看(三)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%89%29.canvas)\n[看一看(二)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%BA%8C%29.canvas)\n[看一看(四)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E5%9B%9B%29.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 184
+    },
+    {
+      "id": "bd906fac15979c6f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a019ab767f818be4",
+      "type": "text",
+      "text": "[看一看(一)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%80%29.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "b780c0f14d756dd0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从不同位置观察单个物体|从不同位置观察单]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从不同位置观察单个物体.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_1_1"
+    },
+    {
+      "id": "38d6e44f0872ecca",
+      "type": "text",
+      "text": "[看一看(三)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%89%29.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "62ab94dcdb9db21c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-观察多个物体及遮挡关系|观察多个物体]]",
+      "mathmap_file": "Mathmap/知识点/知识点-观察多个物体及遮挡关系.md",
+      "x": 282,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_3_1"
+    },
+    {
+      "id": "f531ba72b9b0c5df",
+      "type": "text",
+      "text": "[看一看(二)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%BA%8C%29.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "d9afec4747d00145",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从相对位置观察物体|从相对位置观察物]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从相对位置观察物体.md",
+      "x": 520,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_2_1"
+    },
+    {
+      "id": "71aa2bcae3bc1750",
+      "type": "text",
+      "text": "[看一看(四)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E5%9B%9B%29.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5416a1dc3e49df03",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据照片判断拍摄位置与顺序|根据照片判断拍摄]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据照片判断拍摄位置与顺序.md",
+      "x": 760,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_5_4_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "6722f4f74535d7ec",
+      "fromNode": "a019ab767f818be4",
+      "fromSide": "bottom",
+      "toNode": "b780c0f14d756dd0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d167468c4a846728",
+      "fromNode": "38d6e44f0872ecca",
+      "fromSide": "bottom",
+      "toNode": "62ab94dcdb9db21c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "23a4179f281bd055",
+      "fromNode": "f531ba72b9b0c5df",
+      "fromSide": "bottom",
+      "toNode": "d9afec4747d00145",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "93ba7646c0079911",
+      "fromNode": "71aa2bcae3bc1750",
+      "fromSide": "bottom",
+      "toNode": "5416a1dc3e49df03",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第四单元 我们生活的空间（一）",
+    "source_id": "bsd-primary-3a"
+  }
+}

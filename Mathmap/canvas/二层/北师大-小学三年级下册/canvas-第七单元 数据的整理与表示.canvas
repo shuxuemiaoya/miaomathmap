@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "b8e2cbfc08610132",
+      "type": "text",
+      "text": "# 第七单元 数据的整理与表示\n[7.1 小小鞋店](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E9%9E%8B%E5%BA%97.canvas)\n[7.2 小小护旗手](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%8A%A4%E6%97%97%E6%89%8B.canvas)\n[7.3 抓得住吗](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8A%93%E5%BE%97%E4%BD%8F%E5%90%97.canvas)\n[你知道吗（睡眠时间）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E6%95%B0%E6%8D%AE%E7%9A%84%E6%95%B4%E7%90%86%E4%B8%8E%E8%A1%A8%E7%A4%BA/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E7%9D%A1%E7%9C%A0%E6%97%B6%E9%97%B4%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 184
+    },
+    {
+      "id": "a25be4a0664bb7f2",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "087860d6a4e89889",
+      "type": "text",
+      "text": "[7.1 小小鞋店](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E9%9E%8B%E5%BA%97.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "61b900ff95e79d8b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用分类整理与点线图表示数据并作出决策|用分类整理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用分类整理与点线图表示数据并作出决策.md",
+      "x": 51,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_1_1"
+    },
+    {
+      "id": "8c7572aa63c06d20",
+      "type": "text",
+      "text": "[7.2 小小护旗手](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%8A%A4%E6%97%97%E6%89%8B.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "769b4fdb6e4024f7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整理身高数据并按集中趋势制定选拔方案|整理身高数据并按]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整理身高数据并按集中趋势制定选拔方案.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_2_1"
+    },
+    {
+      "id": "3dc7d6607bc3c509",
+      "type": "text",
+      "text": "[7.3 抓得住吗](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8A%93%E5%BE%97%E4%BD%8F%E5%90%97.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "1f52c292a1e65163",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-记录游戏实验数据并用表格和图整理分析|记录游戏实验数据]]",
+      "mathmap_file": "Mathmap/知识点/知识点-记录游戏实验数据并用表格和图整理分析.md",
+      "x": 520,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_3_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "20377b06c6aa297e",
+      "fromNode": "087860d6a4e89889",
+      "fromSide": "bottom",
+      "toNode": "61b900ff95e79d8b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b60b4d193dec5591",
+      "fromNode": "8c7572aa63c06d20",
+      "fromSide": "bottom",
+      "toNode": "769b4fdb6e4024f7",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d5a52e664884701d",
+      "fromNode": "3dc7d6607bc3c509",
+      "fromSide": "bottom",
+      "toNode": "1f52c292a1e65163",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第七单元 数据的整理与表示",
+    "source_id": "bsd-primary-3b"
+  }
+}

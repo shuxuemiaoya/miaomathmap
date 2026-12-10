@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "ee4fa3b7d508929c",
+      "type": "text",
+      "text": "# 租船（用有余数除法解决实际问题）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "b98a8181b38a521e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%A7%9F%E8%88%B9.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8eab7ddd99bcf542",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）|知识点-用有余数除法解决实际问题（进一法与去尾法）]]\n![[Mathmap/概念或公式/重点/重点-用有余数除法解决实际问题（进一法与去尾法）|重点-用有余数除法解决实际问题（进一法与去尾法）]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b497809fa9ddd9b4",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-租船（用有余数除法解决实际问题）情境引入|情境引入-租船（用有余数除法解决实际问题）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "39421d90f17748dc",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-租船（用有余数除法解决实际问题）试一试|思考-租船（用有余数除法解决实际问题）试一试]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "729fd170aa80a8a8",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-租船问题中的“进一法”与“去尾法”|小提示-租船问题中的“进一法”与“去尾法”]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "f5608e0ede6da34d",
+      "fromNode": "b497809fa9ddd9b4",
+      "fromSide": "right",
+      "toNode": "8eab7ddd99bcf542",
+      "toSide": "left"
+    },
+    {
+      "id": "ed450b6573942dbe",
+      "fromNode": "8eab7ddd99bcf542",
+      "fromSide": "right",
+      "toNode": "39421d90f17748dc",
+      "toSide": "left"
+    },
+    {
+      "id": "948711245a104209",
+      "fromNode": "8eab7ddd99bcf542",
+      "fromSide": "right",
+      "toNode": "729fd170aa80a8a8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2b"
+  }
+}

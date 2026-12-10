@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "345b86a5d5ab5ebb",
+      "type": "text",
+      "text": "# 餐桌上的百分数\n[课时详图：餐桌上的百分数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%A4%90%E6%A1%8C%E4%B8%8A%E7%9A%84%E7%99%BE%E5%88%86%E6%95%B0.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1430e68076ae53ef",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d7747f1fc36f0eb9",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级上册/第七单元 百分数的认识与应用（一）/餐桌上的百分数 练一练|餐桌上的百分数 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "36b569f53d19ac51",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-1952%E5%B9%B4%E4%B8%8E2017%E5%B9%B4%E9%A4%90%E6%A1%8C%E9%A3%9F%E7%89%A9%E6%89%87%E5%BD%A2%E7%BB%9F%E8%AE%A1%E5%9B%BE.md)",
+      "x": -220,
+      "y": 282,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "a62414fe449e3a3b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数的百分之几是多少|知识点-求一个数的百分之几是多少]]\n![[Mathmap/概念或公式/重点/重点-求一个数的百分之几是多少|重点-求一个数的百分之几是多少]]\n![[Mathmap/概念或公式/公式/公式-求一个数的百分之几是多少|公式-求一个数的百分之几是多少]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数的百分之几是多少.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_7_3_k1"
+    },
+    {
+      "id": "6bf9860bef85698e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-百分数化成小数和分数的方法|知识点-百分数化成小数和分数的方法]]\n![[Mathmap/概念或公式/重点/重点-百分数化成小数和分数的方法|重点-百分数化成小数和分数的方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-百分数化成小数和分数的方法.md",
+      "x": 350,
+      "y": 405,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_7_3_k2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "ee9397f85e836a04",
+      "fromNode": "36b569f53d19ac51",
+      "fromSide": "right",
+      "toNode": "a62414fe449e3a3b",
+      "toSide": "left"
+    },
+    {
+      "id": "699861f92d45eaf2",
+      "fromNode": "36b569f53d19ac51",
+      "fromSide": "right",
+      "toNode": "6bf9860bef85698e",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:餐桌上的百分数",
+    "source_id": "bsd-primary-6a"
+  }
+}

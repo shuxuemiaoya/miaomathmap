@@ -1,0 +1,96 @@
+{
+	"nodes": [
+		{
+			"id": "4bcd25e3ac7c4b34",
+			"type": "text",
+			"text": "# 长方体的认识",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "354f8c67b8deb7e3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E9%95%BF%E6%96%B9%E4%BD%93%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "49a9cb6fe352979a",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级下册/二 长方体（一）/长方体的认识练习|长方体的认识练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "60e1dccea03b0afc",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体和正方体的顶点、面、棱特征|知识点-长方体和正方体的顶点、面、棱特征]]\n![[概念或公式/重点/重点-长方体和正方体的顶点、面、棱特征|重点-长方体和正方体的顶点、面、棱特征]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "535824a6c7b7863d",
+			"type": "text",
+			"text": "[[问题袋/情境引入-认识长方体和正方体的特征问题|情境引入-认识长方体和正方体的特征问题]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7be96fb2d78bee09",
+			"type": "text",
+			"text": "[[知识点/知识点-根据相对面特征拼组长方体|知识点-根据相对面特征拼组长方体]]\n![[概念或公式/重点/重点-根据相对面特征拼组长方体|重点-根据相对面特征拼组长方体]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "11d7aa78f828eb33",
+			"type": "text",
+			"text": "[[问题袋/做一做-选择面组成长方体试一试|做一做-选择面组成长方体试一试]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "7a274307f3ff045c",
+			"fromNode": "535824a6c7b7863d",
+			"fromSide": "right",
+			"toNode": "60e1dccea03b0afc",
+			"toSide": "left"
+		},
+		{
+			"id": "65767c98298258bb",
+			"fromNode": "11d7aa78f828eb33",
+			"fromSide": "right",
+			"toNode": "7be96fb2d78bee09",
+			"toSide": "left"
+		},
+		{
+			"id": "2eaf3c5773325d9d",
+			"fromNode": "60e1dccea03b0afc",
+			"fromSide": "bottom",
+			"toNode": "7be96fb2d78bee09",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-5b"
+	}
+}

@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "c2ade399fffb4444",
+      "type": "text",
+      "text": "# 哪座山更高（万以内数的大小比较）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0ff5264ac03cbe69",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%93%AA%E5%BA%A7%E5%B1%B1%E6%9B%B4%E9%AB%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "0a73ed43abf8b348",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-万以内数的大小比较|知识点-万以内数的大小比较]]\n![[Mathmap/概念或公式/重点/重点-万以内数的大小比较|重点-万以内数的大小比较]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "851c12576c6ecc5a",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-哪座山更高（万以内数的大小比较）情境引入|情境引入-哪座山更高（万以内数的大小比较）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a8667b90e88256bf",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-哪座山更高（万以内数的大小比较）试一试|思考-哪座山更高（万以内数的大小比较）试一试]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b1bc0339e763ee14",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-万以内数大小比较口诀|小提示-万以内数大小比较口诀]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "3f3d26fc6652270f",
+      "fromNode": "851c12576c6ecc5a",
+      "fromSide": "right",
+      "toNode": "0a73ed43abf8b348",
+      "toSide": "left"
+    },
+    {
+      "id": "d86e3e59e813cb24",
+      "fromNode": "0a73ed43abf8b348",
+      "fromSide": "right",
+      "toNode": "a8667b90e88256bf",
+      "toSide": "left"
+    },
+    {
+      "id": "9b9463a32a96d563",
+      "fromNode": "0a73ed43abf8b348",
+      "fromSide": "right",
+      "toNode": "b1bc0339e763ee14",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2b"
+  }
+}

@@ -1,0 +1,40 @@
+{
+	"nodes": [
+		{
+			"id": "c593328976a46599",
+			"type": "text",
+			"text": "# 街心广场\n[课时详图：街心广场](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b75ff068c465f6bd",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3b682d49fe64a27e",
+			"type": "text",
+			"text": "[[知识点/知识点-积的小数位数与乘数小数位数的关系|知识点-积的小数位数与乘数小数位数的关系]]\n![[概念或公式/重点/重点-积的小数位数与乘数小数位数的关系|重点-积的小数位数与乘数小数位数的关系]]",
+			"mathmap_file": "知识点/知识点-积的小数位数与乘数小数位数的关系.md",
+			"x": 260,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_3_3_product_decimal_places"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:街心广场",
+		"source_id": "bsd-primary-4b"
+	}
+}

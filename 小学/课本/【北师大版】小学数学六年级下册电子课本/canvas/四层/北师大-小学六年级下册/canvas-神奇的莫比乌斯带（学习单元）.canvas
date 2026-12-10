@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "9e855cfcad0cba65",
+			"type": "text",
+			"text": "# 神奇的莫比乌斯带",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "d77613e88fd89608",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "056b87bd61d78905",
+			"type": "text",
+			"text": "[[问题袋/综合与实践-神奇的莫比乌斯带|综合与实践-神奇的莫比乌斯带]]",
+			"x": -50,
+			"y": 140,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6b"
+	}
+}

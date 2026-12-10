@@ -1,0 +1,197 @@
+{
+  "nodes": [
+    {
+      "id": "f1378d09a42b2aa2",
+      "type": "text",
+      "text": "# 第一单元 分数除法\n[分数除法（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[分数除法（三）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%89%EF%BC%89.canvas)\n[分数除法（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 184
+    },
+    {
+      "id": "f33ab3b59d0c77fb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3af5638eb310459d",
+      "type": "text",
+      "text": "[分数除法（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 61,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "c32ca2805670b343",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的意义与算理|分数除以整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的意义与算理.md",
+      "x": 0,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_1_k1"
+    },
+    {
+      "id": "6e0c099ea34e0f28",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的计算法则|分数除以整数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的计算法则.md",
+      "x": 206,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_1_k2"
+    },
+    {
+      "id": "ee5b3eaf44ec7446",
+      "type": "text",
+      "text": "[分数除法（三）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%89%EF%BC%89.canvas)",
+      "x": 362,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "18785f7c9dd2cc66",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-已知一个数的几分之几是多少求这个数|已知一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-已知一个数的几分之几是多少求这个数.md",
+      "x": 413,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_3_k1"
+    },
+    {
+      "id": "18bbb87161ec89f8",
+      "type": "text",
+      "text": "[分数除法（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 875,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "567cb374d367ca4b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数除以几分之一推导分数除法法则|整数除以几分之一]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整数除以几分之一推导分数除法法则.md",
+      "x": 602,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_2_k1"
+    },
+    {
+      "id": "e500fd11827e49e5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除法计算的注意事项|分数除法计算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除法计算的注意事项.md",
+      "x": 812,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_2_k2"
+    },
+    {
+      "id": "9cd8f0b26164942e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用等式性质推导分数除法法则|用等式性质推导分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用等式性质推导分数除法法则.md",
+      "x": 1018,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_2_k3"
+    },
+    {
+      "id": "1cb8905c74bc9e97",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-除法转化为乘法的统一规律|除法转化为乘法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-除法转化为乘法的统一规律.md",
+      "x": 1228,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_1_2_k4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "2c4117b867d6cfd7",
+      "fromNode": "3af5638eb310459d",
+      "fromSide": "bottom",
+      "toNode": "c32ca2805670b343",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "c65eb1ea2b7ea0a6",
+      "fromNode": "3af5638eb310459d",
+      "fromSide": "bottom",
+      "toNode": "6e0c099ea34e0f28",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3ea29588bb86f79a",
+      "fromNode": "ee5b3eaf44ec7446",
+      "fromSide": "bottom",
+      "toNode": "18785f7c9dd2cc66",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5e071323e65ff917",
+      "fromNode": "18bbb87161ec89f8",
+      "fromSide": "bottom",
+      "toNode": "567cb374d367ca4b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ab6da226b9255be0",
+      "fromNode": "18bbb87161ec89f8",
+      "fromSide": "bottom",
+      "toNode": "e500fd11827e49e5",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e01fd2bbad0480af",
+      "fromNode": "18bbb87161ec89f8",
+      "fromSide": "bottom",
+      "toNode": "9cd8f0b26164942e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e19c55f8d3012924",
+      "fromNode": "18bbb87161ec89f8",
+      "fromSide": "bottom",
+      "toNode": "1cb8905c74bc9e97",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第一单元 分数除法",
+    "source_id": "bsd-primary-6a"
+  }
+}

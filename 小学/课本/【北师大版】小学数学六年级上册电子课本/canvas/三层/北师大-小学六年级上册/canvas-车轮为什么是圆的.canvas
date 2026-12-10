@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "67f3143d3095b162",
+			"type": "text",
+			"text": "# 车轮为什么是圆的\n[课时详图：车轮为什么是圆的](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BD%A6%E8%BD%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%9C%86%E7%9A%84.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "331e0cc670af7b8a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "cbe8b963c833d11b",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%BD%A6%E8%BD%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E5%9C%86%E7%9A%84.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "e882bdef9c6822cb",
+			"type": "text",
+			"text": "[[知识点/知识点-圆的滚动特征与一中同长初探|知识点-圆的滚动特征与一中同长初探]]\n![[概念或公式/重点/重点-圆的滚动特征与一中同长初探|重点-圆的滚动特征与一中同长初探]]",
+			"mathmap_file": "知识点/知识点-圆的滚动特征与一中同长初探.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_1_k1"
+		}
+	],
+	"edges": [
+		{
+			"id": "40add7f75ed5b1d6",
+			"fromNode": "cbe8b963c833d11b",
+			"fromSide": "right",
+			"toNode": "e882bdef9c6822cb",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:车轮为什么是圆的",
+		"source_id": "bsd-primary-6a"
+	}
+}

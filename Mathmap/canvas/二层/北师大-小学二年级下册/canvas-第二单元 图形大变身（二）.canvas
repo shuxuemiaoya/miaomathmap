@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "e6a842bfc66b611f",
+      "type": "text",
+      "text": "# 第二单元 图形大变身（二）\n[2.1 校园一角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%A0%A1%E5%9B%AD%E4%B8%80%E8%A7%92.canvas)\n[2.2 小蜗牛慢慢爬](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E8%9C%97%E7%89%9B%E6%85%A2%E6%85%A2%E7%88%AC.canvas)\n[2.3 蜗牛的家](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%9C%97%E7%89%9B%E7%9A%84%E5%AE%B6.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 160
+    },
+    {
+      "id": "98635d67de66f686",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c525c92e3d63cadb",
+      "type": "text",
+      "text": "[2.1 校园一角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%A0%A1%E5%9B%AD%E4%B8%80%E8%A7%92.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "40f1f71c974c7446",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-立体图形的折叠与展开|立体图形的折叠]]",
+      "mathmap_file": "Mathmap/知识点/知识点-立体图形的折叠与展开.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_2_1"
+    },
+    {
+      "id": "d1bb73cc11e6450a",
+      "type": "text",
+      "text": "[2.2 小蜗牛慢慢爬](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E8%9C%97%E7%89%9B%E6%85%A2%E6%85%A2%E7%88%AC.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "9b87dffb60ecbfba",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用长方形纸条卷圆柱|用长方形纸条卷圆]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用长方形纸条卷圆柱.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_2_2"
+    },
+    {
+      "id": "1890806e4d8fa26a",
+      "type": "text",
+      "text": "[2.3 蜗牛的家](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%9C%97%E7%89%9B%E7%9A%84%E5%AE%B6.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "460504c647729617",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体盒子的展开与翻新|长方体盒子的展开]]",
+      "mathmap_file": "Mathmap/知识点/知识点-长方体盒子的展开与翻新.md",
+      "x": 520,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_2_3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "111c6d70193f3287",
+      "fromNode": "c525c92e3d63cadb",
+      "fromSide": "bottom",
+      "toNode": "40f1f71c974c7446",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "351b2bbdb2a82ebc",
+      "fromNode": "d1bb73cc11e6450a",
+      "fromSide": "bottom",
+      "toNode": "9b87dffb60ecbfba",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e6546fef8dcb34cb",
+      "fromNode": "1890806e4d8fa26a",
+      "fromSide": "bottom",
+      "toNode": "460504c647729617",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第二单元 图形大变身（二）",
+    "source_id": "bsd-primary-2b"
+  }
+}

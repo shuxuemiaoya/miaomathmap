@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "9e31f43561bcd19c",
+      "type": "text",
+      "text": "# 亲子水上乐园（按不同标准分类）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "617058fe834e9ad3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%B2%E5%AD%90%E6%B0%B4%E4%B8%8A%E4%B9%90%E5%9B%AD.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a677156b2efbd141",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按不同标准分类|知识点-按不同标准分类]]\n![[Mathmap/概念或公式/重点/重点-按不同标准分类|重点-按不同标准分类]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "93339b562b71bfc1",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-亲子水上乐园（按不同标准分类）情境引入|情境引入-亲子水上乐园（按不同标准分类）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "7675db2726f725f9",
+      "fromNode": "93339b562b71bfc1",
+      "fromSide": "right",
+      "toNode": "a677156b2efbd141",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2b"
+  }
+}

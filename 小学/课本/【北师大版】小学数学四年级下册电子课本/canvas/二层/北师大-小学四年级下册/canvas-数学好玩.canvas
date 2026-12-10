@@ -1,0 +1,99 @@
+{
+	"nodes": [
+		{
+			"id": "2ad0881792594a4d",
+			"type": "text",
+			"text": "# 数学好玩\n[数学好玩](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "01548f5e7d3feb9d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "5264b009e0c589d0",
+			"type": "text",
+			"text": "[数学好玩](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)",
+			"x": 118,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "79392e74001dd55e",
+			"type": "text",
+			"text": "[[知识点/知识点-密铺|密铺]]",
+			"mathmap_file": "知识点/知识点-密铺.md",
+			"x": 0,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ext_fun_1"
+		},
+		{
+			"id": "ccb2ecd0aba216d2",
+			"type": "text",
+			"text": "[[知识点/知识点-奥运中的数学|奥运中的数学]]",
+			"mathmap_file": "知识点/知识点-奥运中的数学.md",
+			"x": 160,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_ext_fun_2"
+		},
+		{
+			"id": "b39537130e5239fa",
+			"type": "text",
+			"text": "[[知识点/知识点-优化|优化]]",
+			"mathmap_file": "知识点/知识点-优化.md",
+			"x": 366,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ext_fun_3"
+		}
+	],
+	"edges": [
+		{
+			"id": "e67ded000dd364bd",
+			"fromNode": "5264b009e0c589d0",
+			"fromSide": "bottom",
+			"toNode": "79392e74001dd55e",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d2332452e11f3726",
+			"fromNode": "5264b009e0c589d0",
+			"fromSide": "bottom",
+			"toNode": "ccb2ecd0aba216d2",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d50cde011e94d441",
+			"fromNode": "5264b009e0c589d0",
+			"fromSide": "bottom",
+			"toNode": "b39537130e5239fa",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:数学好玩",
+		"source_id": "bsd-primary-4b"
+	}
+}

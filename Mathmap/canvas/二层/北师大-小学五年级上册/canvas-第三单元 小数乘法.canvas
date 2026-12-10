@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "id": "719215880f42dbbe",
+      "type": "text",
+      "text": "# 第三单元 小数乘法\n[3.1 买文具](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)\n[3.2 街心广场](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)\n[3.3 包装](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8C%85%E8%A3%85.canvas)\n[3.4 蚕丝](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%9A%95%E4%B8%9D.canvas)\n[3.5 手拉手](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%89%8B%E6%8B%89%E6%89%8B.canvas)\n[3.6 购物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E7%89%A9.canvas)\n[第三单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 256
+    },
+    {
+      "id": "002d66a953724e41",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8a030ddf1fb943e6",
+      "type": "text",
+      "text": "[3.1 买文具](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "34a7b4dec9101279",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘整数的意义与计算|小数乘整数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘整数的意义与计算.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_1_intmul"
+    },
+    {
+      "id": "420bdb37521a88f9",
+      "type": "text",
+      "text": "[3.2 街心广场](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "89d423e767747b26",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘小数的算理|小数乘小数的算理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘小数的算理.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_2_mul"
+    },
+    {
+      "id": "0eab0837acd45190",
+      "type": "text",
+      "text": "[3.3 包装](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8C%85%E8%A3%85.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6ecaa0cfe3f4a627",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法的竖式计算与小数位数|小数乘法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法的竖式计算与小数位数.md",
+      "x": 540,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_3_vert"
+    },
+    {
+      "id": "97f34d72e49ca9d6",
+      "type": "text",
+      "text": "[3.4 蚕丝](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%9A%95%E4%B8%9D.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "fced065e159ba08a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法竖式要点与积的大小规律|小数乘法竖式要点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法竖式要点与积的大小规律.md",
+      "x": 760,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_4_prop"
+    },
+    {
+      "id": "38cb7c30b2a80628",
+      "type": "text",
+      "text": "[3.5 手拉手](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%89%8B%E6%8B%89%E6%89%8B.canvas)",
+      "x": 960,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "453bdb8f99d047f0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数混合运算顺序与运算律|小数混合运算顺序]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数混合运算顺序与运算律.md",
+      "x": 1000,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_5_mix"
+    },
+    {
+      "id": "8aeda15da0e14659",
+      "type": "text",
+      "text": "[3.6 购物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E7%89%A9.canvas)",
+      "x": 1200,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "2ec1588d3770172d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数乘法估算策略|小数乘法估算策略]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数乘法估算策略.md",
+      "x": 1240,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_3_6_est"
+    }
+  ],
+  "edges": [
+    {
+      "id": "858ee671ef957fb9",
+      "fromNode": "8a030ddf1fb943e6",
+      "fromSide": "bottom",
+      "toNode": "34a7b4dec9101279",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2d3c0404c293292a",
+      "fromNode": "420bdb37521a88f9",
+      "fromSide": "bottom",
+      "toNode": "89d423e767747b26",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "941f4b14a327dcce",
+      "fromNode": "0eab0837acd45190",
+      "fromSide": "bottom",
+      "toNode": "6ecaa0cfe3f4a627",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2ddfc1e283b1d1e7",
+      "fromNode": "97f34d72e49ca9d6",
+      "fromSide": "bottom",
+      "toNode": "fced065e159ba08a",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "46d88f77884466cb",
+      "fromNode": "38cb7c30b2a80628",
+      "fromSide": "bottom",
+      "toNode": "453bdb8f99d047f0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "74fc9e9304fcfecf",
+      "fromNode": "8aeda15da0e14659",
+      "fromSide": "bottom",
+      "toNode": "2ec1588d3770172d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第三单元 小数乘法",
+    "source_id": "bsd-primary-5a"
+  }
+}

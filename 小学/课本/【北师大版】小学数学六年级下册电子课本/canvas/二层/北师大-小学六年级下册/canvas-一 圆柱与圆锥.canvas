@@ -1,0 +1,186 @@
+{
+	"nodes": [
+		{
+			"id": "a4d672ff14829b04",
+			"type": "text",
+			"text": "# 一 圆柱与圆锥\n[1.1 面的旋转](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9D%A2%E7%9A%84%E6%97%8B%E8%BD%AC.canvas)\n[1.2 圆柱的表面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF.canvas)\n[1.3 圆柱的体积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)\n[1.4 圆锥的体积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E9%94%A5%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)\n[你知道吗（旋转体与生活）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E4%B8%80%20%E5%9C%86%E6%9F%B1%E4%B8%8E%E5%9C%86%E9%94%A5/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E6%97%8B%E8%BD%AC%E4%BD%93%E4%B8%8E%E7%94%9F%E6%B4%BB%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 208
+		},
+		{
+			"id": "62d6c070e6195c11",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fdd50535bf0f2517",
+			"type": "text",
+			"text": "[1.1 面的旋转](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9D%A2%E7%9A%84%E6%97%8B%E8%BD%AC.canvas)",
+			"x": 20,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "a64cdaafe4bb4c61",
+			"type": "text",
+			"text": "[[知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）|面动成体]]",
+			"mathmap_file": "知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）.md",
+			"x": 0,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_1_rotate"
+		},
+		{
+			"id": "0465be30e57d0984",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量|圆柱]]",
+			"mathmap_file": "知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量.md",
+			"x": 170,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_1_features"
+		},
+		{
+			"id": "92213e52d060839b",
+			"type": "text",
+			"text": "[1.2 圆柱的表面积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF.canvas)",
+			"x": 332,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "a5c1e47d24696a08",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱的侧面积与表面积计算公式|圆柱的侧面积]]",
+			"mathmap_file": "知识点/知识点-圆柱的侧面积与表面积计算公式.md",
+			"x": 280,
+			"y": 358,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_2_surface"
+		},
+		{
+			"id": "617a06e589974600",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱表面积的实际应用（无盖水桶与商标纸）|圆柱表面积]]",
+			"mathmap_file": "知识点/知识点-圆柱表面积的实际应用（无盖水桶与商标纸）.md",
+			"x": 486,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_2_apply"
+		},
+		{
+			"id": "02f6059bb4f1f92c",
+			"type": "text",
+			"text": "[1.3 圆柱的体积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)",
+			"x": 624,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "738e1d9b0fb916eb",
+			"type": "text",
+			"text": "[[知识点/知识点-圆柱的体积公式推导与应用|圆柱]]",
+			"mathmap_file": "知识点/知识点-圆柱的体积公式推导与应用.md",
+			"x": 689,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_3_volume"
+		},
+		{
+			"id": "8ce8a5ccaf2730ed",
+			"type": "text",
+			"text": "[1.4 圆锥的体积](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E9%94%A5%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)",
+			"x": 864,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "8746b6da740106af",
+			"type": "text",
+			"text": "[[知识点/知识点-圆锥的体积公式推导与应用|圆锥]]",
+			"mathmap_file": "知识点/知识点-圆锥的体积公式推导与应用.md",
+			"x": 929,
+			"y": 358,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_4_volume"
+		}
+	],
+	"edges": [
+		{
+			"id": "e9342dc8a821d601",
+			"fromNode": "fdd50535bf0f2517",
+			"fromSide": "bottom",
+			"toNode": "a64cdaafe4bb4c61",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "12e132b55e3a228b",
+			"fromNode": "fdd50535bf0f2517",
+			"fromSide": "bottom",
+			"toNode": "0465be30e57d0984",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "52c1b93705f494a5",
+			"fromNode": "92213e52d060839b",
+			"fromSide": "bottom",
+			"toNode": "a5c1e47d24696a08",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "37da2ba1b6d482fd",
+			"fromNode": "92213e52d060839b",
+			"fromSide": "bottom",
+			"toNode": "617a06e589974600",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "385b8282d5ccc1ae",
+			"fromNode": "02f6059bb4f1f92c",
+			"fromSide": "bottom",
+			"toNode": "738e1d9b0fb916eb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0e5007ecc554405f",
+			"fromNode": "8ce8a5ccaf2730ed",
+			"fromSide": "bottom",
+			"toNode": "8746b6da740106af",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:一 圆柱与圆锥",
+		"source_id": "bsd-primary-6b"
+	}
+}

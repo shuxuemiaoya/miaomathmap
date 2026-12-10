@@ -1,0 +1,166 @@
+{
+	"nodes": [
+		{
+			"id": "fdaed873a56b17d3",
+			"type": "text",
+			"text": "# 六 数据的表示和分析\n[平均数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B9%B3%E5%9D%87%E6%95%B0.canvas)\n[栽蒜苗(一)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%A0%BD%E8%92%9C%E8%8B%97%28%E4%B8%80%29.canvas)\n[栽蒜苗(二)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%A0%BD%E8%92%9C%E8%8B%97%28%E4%BA%8C%29.canvas)\n[生日](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%94%9F%E6%97%A5.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 184
+		},
+		{
+			"id": "bbd9bf19a349d955",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3f5bb7a4bea7c509",
+			"type": "text",
+			"text": "[平均数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B9%B3%E5%9D%87%E6%95%B0.canvas)",
+			"x": 61,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "3ea82e3c88bd732c",
+			"type": "text",
+			"text": "[[知识点/知识点-平均数的意义与求法|平均数的意义]]",
+			"mathmap_file": "知识点/知识点-平均数的意义与求法.md",
+			"x": 0,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_4_average"
+		},
+		{
+			"id": "a35bf1589d6e80f7",
+			"type": "text",
+			"text": "[[知识点/知识点-平均数的应用与估计|平均数的应用]]",
+			"mathmap_file": "知识点/知识点-平均数的应用与估计.md",
+			"x": 206,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_4_average_app"
+		},
+		{
+			"id": "378fd2596746b903",
+			"type": "text",
+			"text": "[栽蒜苗(一)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%A0%BD%E8%92%9C%E8%8B%97%28%E4%B8%80%29.canvas)",
+			"x": 362,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "27f64cfaf625a563",
+			"type": "text",
+			"text": "[[知识点/知识点-1格表示多个单位的条形统计图|1格表示多个单位]]",
+			"mathmap_file": "知识点/知识点-1格表示多个单位的条形统计图.md",
+			"x": 402,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_2_bar_chart_scale"
+		},
+		{
+			"id": "f8cae2be6bef9c0e",
+			"type": "text",
+			"text": "[栽蒜苗(二)](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%A0%BD%E8%92%9C%E8%8B%97%28%E4%BA%8C%29.canvas)",
+			"x": 602,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "f1b9faea49ee20d0",
+			"type": "text",
+			"text": "[[知识点/知识点-折线统计图的特点与绘制|折线统计图的特点]]",
+			"mathmap_file": "知识点/知识点-折线统计图的特点与绘制.md",
+			"x": 642,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_3_line_chart"
+		},
+		{
+			"id": "87cb464e5b8a28ca",
+			"type": "text",
+			"text": "[生日](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%94%9F%E6%97%A5.canvas)",
+			"x": 842,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "9098e7919ba74e39",
+			"type": "text",
+			"text": "[[知识点/知识点-数据的收集整理与条形统计图初步|数据的收集整理]]",
+			"mathmap_file": "知识点/知识点-数据的收集整理与条形统计图初步.md",
+			"x": 882,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_1_bar_chart_intro"
+		}
+	],
+	"edges": [
+		{
+			"id": "bee2e838cc547287",
+			"fromNode": "3f5bb7a4bea7c509",
+			"fromSide": "bottom",
+			"toNode": "3ea82e3c88bd732c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "637bc5224b016163",
+			"fromNode": "3f5bb7a4bea7c509",
+			"fromSide": "bottom",
+			"toNode": "a35bf1589d6e80f7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "62093f53efd46acc",
+			"fromNode": "378fd2596746b903",
+			"fromSide": "bottom",
+			"toNode": "27f64cfaf625a563",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e7bc1d124887f024",
+			"fromNode": "f8cae2be6bef9c0e",
+			"fromSide": "bottom",
+			"toNode": "f1b9faea49ee20d0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "6e46209a32b92740",
+			"fromNode": "87cb464e5b8a28ca",
+			"fromSide": "bottom",
+			"toNode": "9098e7919ba74e39",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:六 数据的表示和分析",
+		"source_id": "bsd-primary-4b"
+	}
+}

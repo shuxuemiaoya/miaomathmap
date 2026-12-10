@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "4ab95d8e8cb36543",
+      "type": "text",
+      "text": "# 5.1 比较图形的面积\n[课时详图：比较图形的面积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E8%BE%83%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0bdb0067efbdb3a3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "67954c2e8380dca7",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%AF%94%E8%BE%83%E6%96%B9%E6%A0%BC%E7%BA%B8%E4%B8%8A%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "88ba7d1fce29f1cf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形面积比较与出入相补原理|知识点-图形面积比较与出入相补原理]]\n![[Mathmap/概念或公式/重点/重点-图形面积比较与出入相补原理|重点-图形面积比较与出入相补原理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形面积比较与出入相补原理.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_1_io"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9179c9e3aeb738fc",
+      "fromNode": "67954c2e8380dca7",
+      "fromSide": "right",
+      "toNode": "88ba7d1fce29f1cf",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.1 比较图形的面积",
+    "source_id": "bsd-primary-5a"
+  }
+}

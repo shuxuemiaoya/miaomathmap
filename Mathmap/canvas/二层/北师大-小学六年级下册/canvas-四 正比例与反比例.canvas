@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "13a63f6c4a32ccb5",
+      "type": "text",
+      "text": "# 四 正比例与反比例\n[4.1 变化的量](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%98%E5%8C%96%E7%9A%84%E9%87%8F.canvas)\n[4.2 正比例](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AD%A3%E6%AF%94%E4%BE%8B.canvas)\n[4.3 画一画](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%94%BB%E4%B8%80%E7%94%BB.canvas)\n[4.4 反比例](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)\n[你知道吗（正比例与古代数学）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%A4%E4%BB%A3%E6%95%B0%E5%AD%A6%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[你知道吗（反比例图象）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%8F%8D%E6%AF%94%E4%BE%8B%E5%9B%BE%E8%B1%A1%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "63baaf435e083cd7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "9aa04fcc25184de3",
+      "type": "text",
+      "text": "[4.1 变化的量](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%98%E5%8C%96%E7%9A%84%E9%87%8F.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "895699a2c9b9e0fd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-互相依存的变化的量及其表示（表格与图象）|互相依存]]",
+      "mathmap_file": "Mathmap/知识点/知识点-互相依存的变化的量及其表示（表格与图象）.md",
+      "x": 60,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_var"
+    },
+    {
+      "id": "103022594545fcb4",
+      "type": "text",
+      "text": "[4.2 正比例](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AD%A3%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "2a4f5c8d19622aa8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正比例的意义与判断方法|正比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正比例的意义与判断方法.md",
+      "x": 282,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_direct"
+    },
+    {
+      "id": "1a2d4e4f75aee4b4",
+      "type": "text",
+      "text": "[4.3 画一画](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%94%BB%E4%B8%80%E7%94%BB.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "d4da7901fe90cd4b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正比例图象的画法与特征（一条直线）|正比例图象的画法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正比例图象的画法与特征（一条直线）.md",
+      "x": 520,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_3_graph"
+    },
+    {
+      "id": "c76058accea173d1",
+      "type": "text",
+      "text": "[4.4 反比例](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "49d7448e687d825d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-反比例的意义与判断方法|反比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-反比例的意义与判断方法.md",
+      "x": 762,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_4_inverse"
+    }
+  ],
+  "edges": [
+    {
+      "id": "c2c812340b5b61ab",
+      "fromNode": "9aa04fcc25184de3",
+      "fromSide": "bottom",
+      "toNode": "895699a2c9b9e0fd",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3e8b339bd0c0d1ba",
+      "fromNode": "103022594545fcb4",
+      "fromSide": "bottom",
+      "toNode": "2a4f5c8d19622aa8",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "9e7b698a48565d8b",
+      "fromNode": "1a2d4e4f75aee4b4",
+      "fromSide": "bottom",
+      "toNode": "d4da7901fe90cd4b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "68aad5c0b3d1e0c5",
+      "fromNode": "c76058accea173d1",
+      "fromSide": "bottom",
+      "toNode": "49d7448e687d825d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:四 正比例与反比例",
+    "source_id": "bsd-primary-6b"
+  }
+}

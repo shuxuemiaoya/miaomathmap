@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "b83e285cbff51f1a",
+      "type": "text",
+      "text": "# 看一看(二)（从相对位置观察物体）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3ea0e9864bb0471f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%BA%8C%29.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f7ec1bac9963eb20",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从相对位置观察物体|知识点-从相对位置观察物体]]\n![[Mathmap/概念或公式/重点/重点-从相对位置观察物体|重点-从相对位置观察物体]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0a75e5b7ff3e9bde",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-看一看(二)|情境引入-看一看(二)]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "82de3d9fffc0dea0",
+      "fromNode": "0a75e5b7ff3e9bde",
+      "fromSide": "right",
+      "toNode": "f7ec1bac9963eb20",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

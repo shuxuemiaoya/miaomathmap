@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "3515660c3b6d299d",
+			"type": "text",
+			"text": "# 3.2 街心广场\n[课时详图：街心广场](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "bdf12556eecdf0e5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "926d9c5122b1b22f",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学五年级上册/第三单元 小数乘法/街心广场练一练|街心广场练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "08e2c7124cc43a4c",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA%E5%9C%B0%E7%A0%96%E9%9D%A2%E7%A7%AF%E9%97%AE%E9%A2%98.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "ca9003e08e4232cd",
+			"type": "text",
+			"text": "[[知识点/知识点-小数乘小数的算理|知识点-小数乘小数的算理]]\n![[概念或公式/重点/重点-小数乘小数的算理|重点-小数乘小数的算理]]",
+			"mathmap_file": "知识点/知识点-小数乘小数的算理.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_3_2_mul"
+		}
+	],
+	"edges": [
+		{
+			"id": "14f820ea3a664f5f",
+			"fromNode": "08e2c7124cc43a4c",
+			"fromSide": "right",
+			"toNode": "ca9003e08e4232cd",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:3.2 街心广场",
+		"source_id": "bsd-primary-5a"
+	}
+}

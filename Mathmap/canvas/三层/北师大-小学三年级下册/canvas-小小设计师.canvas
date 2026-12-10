@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "37264adba3457911",
+      "type": "text",
+      "text": "# 2.5 小小设计师\n[课时详图：小小设计师](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E8%AE%BE%E8%AE%A1%E5%B8%88.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ce1f7dd88f406eaf",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e6194c84c425df91",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%A0%A1%E5%9B%AD%E8%89%BA%E6%9C%AF%E8%8A%82%E5%BE%BD%E6%A0%87%E5%BE%81%E9%9B%86%E4%B8%8E%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "0c8d4f0635ace8e0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-运用轴对称设计主题徽标|知识点-运用轴对称设计主题徽标]]\n![[Mathmap/概念或公式/重点/重点-运用轴对称设计主题徽标|重点-运用轴对称设计主题徽标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-运用轴对称设计主题徽标.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_5_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "05a6e6387d92bbf3",
+      "fromNode": "e6194c84c425df91",
+      "fromSide": "right",
+      "toNode": "0c8d4f0635ace8e0",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.5 小小设计师",
+    "source_id": "bsd-primary-3b"
+  }
+}

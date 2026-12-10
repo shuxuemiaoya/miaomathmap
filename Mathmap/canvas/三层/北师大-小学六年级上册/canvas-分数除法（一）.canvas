@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "929b9fd95f13723c",
+      "type": "text",
+      "text": "# 分数除法（一）\n[课时详图：分数除法（一）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "aaeb555b05281333",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E5%88%86%E6%95%B0%E9%99%A4%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cd9b532d5438c654",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级上册/第一单元 分数除法/分数除法（一） 练一练|分数除法（一） 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "cab80d93383284c7",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8A%8A%E4%B8%80%E5%BC%A0%E7%BA%B8%E7%9A%844-5%E5%B9%B3%E5%9D%87%E5%88%86%E6%88%902%E4%BB%BD.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "9984c5e7bc313f4b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的意义与算理|知识点-分数除以整数的意义与算理]]\n![[Mathmap/概念或公式/重点/重点-分数除以整数的意义与算理|重点-分数除以整数的意义与算理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的意义与算理.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_1_k1"
+    },
+    {
+      "id": "c3f3c9b9e35891a8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分数除以整数的计算法则|知识点-分数除以整数的计算法则]]\n![[Mathmap/概念或公式/重点/重点-分数除以整数的计算法则|重点-分数除以整数的计算法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分数除以整数的计算法则.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_1_k2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "febcebc3bdf028e7",
+      "fromNode": "cab80d93383284c7",
+      "fromSide": "right",
+      "toNode": "9984c5e7bc313f4b",
+      "toSide": "left"
+    },
+    {
+      "id": "f6240aa683054fb0",
+      "fromNode": "cab80d93383284c7",
+      "fromSide": "right",
+      "toNode": "c3f3c9b9e35891a8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:分数除法（一）",
+    "source_id": "bsd-primary-6a"
+  }
+}

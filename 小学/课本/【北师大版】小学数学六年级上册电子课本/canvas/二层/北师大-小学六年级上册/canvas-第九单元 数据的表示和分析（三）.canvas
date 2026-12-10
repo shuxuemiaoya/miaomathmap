@@ -1,0 +1,146 @@
+{
+	"nodes": [
+		{
+			"id": "2b8ace0da10ceaa5",
+			"type": "text",
+			"text": "# 第九单元 数据的表示和分析（三）\n[建设适老社会（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BB%BA%E8%AE%BE%E9%80%82%E8%80%81%E7%A4%BE%E4%BC%9A%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[建设适老社会（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BB%BA%E8%AE%BE%E9%80%82%E8%80%81%E7%A4%BE%E4%BC%9A%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[身高的变化](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E5%8F%98%E5%8C%96.canvas)\n[身高的情况](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E6%83%85%E5%86%B5.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B9%9D%E5%8D%95%E5%85%83%20%E6%95%B0%E6%8D%AE%E7%9A%84%E8%A1%A8%E7%A4%BA%E5%92%8C%E5%88%86%E6%9E%90%EF%BC%88%E4%B8%89%EF%BC%89/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 208
+		},
+		{
+			"id": "6ecd6511a8ceb1f4",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "45861d9f6856e321",
+			"type": "text",
+			"text": "[建设适老社会（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BB%BA%E8%AE%BE%E9%80%82%E8%80%81%E7%A4%BE%E4%BC%9A%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "088fbda2ade4abcc",
+			"type": "text",
+			"text": "[[知识点/知识点-分段整理与分析人口普查数据|分段整理]]",
+			"mathmap_file": "知识点/知识点-分段整理与分析人口普查数据.md",
+			"x": 60,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_9_1_k1"
+		},
+		{
+			"id": "8e5dd406b5564887",
+			"type": "text",
+			"text": "[建设适老社会（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%BB%BA%E8%AE%BE%E9%80%82%E8%80%81%E7%A4%BE%E4%BC%9A%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "c9162743bb6c91f1",
+			"type": "text",
+			"text": "[[知识点/知识点-条形、折线、扇形统计图的特点比较|条形、折线、扇形]]",
+			"mathmap_file": "知识点/知识点-条形、折线、扇形统计图的特点比较.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_9_2_k1"
+		},
+		{
+			"id": "d56b1bdf1d2b64d3",
+			"type": "text",
+			"text": "[身高的变化](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E5%8F%98%E5%8C%96.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "39bb35a4e11556ce",
+			"type": "text",
+			"text": "[[知识点/知识点-用复式折线统计图分析变化趋势与合理预测|用复式折线统计图]]",
+			"mathmap_file": "知识点/知识点-用复式折线统计图分析变化趋势与合理预测.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_9_4_k1"
+		},
+		{
+			"id": "0d17b5e5cd66006d",
+			"type": "text",
+			"text": "[身高的情况](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E6%83%85%E5%86%B5.canvas)",
+			"x": 720,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "e067145fb9280abb",
+			"type": "text",
+			"text": "[[知识点/知识点-分段整理数据并合理选择分段标准|分段整理数据并合]]",
+			"mathmap_file": "知识点/知识点-分段整理数据并合理选择分段标准.md",
+			"x": 760,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_9_3_k1"
+		}
+	],
+	"edges": [
+		{
+			"id": "7166235dce9e4f00",
+			"fromNode": "45861d9f6856e321",
+			"fromSide": "bottom",
+			"toNode": "088fbda2ade4abcc",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1afab3084fa84f43",
+			"fromNode": "8e5dd406b5564887",
+			"fromSide": "bottom",
+			"toNode": "c9162743bb6c91f1",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "bf0154758c59e783",
+			"fromNode": "d56b1bdf1d2b64d3",
+			"fromSide": "bottom",
+			"toNode": "39bb35a4e11556ce",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "b47e7d9cbbe31a7e",
+			"fromNode": "0d17b5e5cd66006d",
+			"fromSide": "bottom",
+			"toNode": "e067145fb9280abb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第九单元 数据的表示和分析（三）",
+		"source_id": "bsd-primary-6a"
+	}
+}

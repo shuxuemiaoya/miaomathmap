@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "8ae2f54ae1764ddb",
+      "type": "text",
+      "text": "# 第七单元 百分数的认识与应用（一）\n[储蓄中的百分数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%82%A8%E8%93%84%E4%B8%AD%E7%9A%84%E7%99%BE%E5%88%86%E6%95%B0.canvas)\n[合格率](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%88%E6%A0%BC%E7%8E%87.canvas)\n[百分数的认识](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)\n[餐桌上的百分数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%A4%90%E6%A1%8C%E4%B8%8A%E7%9A%84%E7%99%BE%E5%88%86%E6%95%B0.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[你知道吗 恩格尔系数](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%20%E6%81%A9%E6%A0%BC%E5%B0%94%E7%B3%BB%E6%95%B0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "1ac292d62ed92690",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "76c3f407254a84b7",
+      "type": "text",
+      "text": "[储蓄中的百分数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%82%A8%E8%93%84%E4%B8%AD%E7%9A%84%E7%99%BE%E5%88%86%E6%95%B0.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5c6469f974662b2c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-本金、利息与利率的计算比较|本金、利息]]",
+      "mathmap_file": "Mathmap/知识点/知识点-本金、利息与利率的计算比较.md",
+      "x": 51,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_4_k1"
+    },
+    {
+      "id": "c7203a7326264745",
+      "type": "text",
+      "text": "[合格率](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%88%E6%A0%BC%E7%8E%87.canvas)",
+      "x": 303,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "a8d519e4dd28ad79",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-合格率的意义与计算|合格率的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-合格率的意义与计算.md",
+      "x": 240,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_2_k1"
+    },
+    {
+      "id": "24dbd2d442b1d9b0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数、分数化成百分数的方法|小数、分数化成百]]",
+      "mathmap_file": "Mathmap/知识点/知识点-小数、分数化成百分数的方法.md",
+      "x": 446,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_2_k2"
+    },
+    {
+      "id": "3e3eff6f80e10b2f",
+      "type": "text",
+      "text": "[百分数的认识](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 606,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "ac2f19876ca86e7f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-百分数的意义与读写|百分数的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-百分数的意义与读写.md",
+      "x": 648,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_1_k1"
+    },
+    {
+      "id": "e448a03e3e1569e2",
+      "type": "text",
+      "text": "[餐桌上的百分数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%A4%90%E6%A1%8C%E4%B8%8A%E7%9A%84%E7%99%BE%E5%88%86%E6%95%B0.canvas)",
+      "x": 891,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "23d6912854dcd977",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数的百分之几是多少|求一个数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-求一个数的百分之几是多少.md",
+      "x": 846,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_3_k1"
+    },
+    {
+      "id": "4e4eb0f66a14f1d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-百分数化成小数和分数的方法|百分数化成小数和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-百分数化成小数和分数的方法.md",
+      "x": 1016,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_7_3_k2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0f279a1648fd0d30",
+      "fromNode": "76c3f407254a84b7",
+      "fromSide": "bottom",
+      "toNode": "5c6469f974662b2c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "04b4f8f5aa689af1",
+      "fromNode": "c7203a7326264745",
+      "fromSide": "bottom",
+      "toNode": "a8d519e4dd28ad79",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4b726a4bb0b061e1",
+      "fromNode": "c7203a7326264745",
+      "fromSide": "bottom",
+      "toNode": "24dbd2d442b1d9b0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "9e06f8db37bb5bc2",
+      "fromNode": "3e3eff6f80e10b2f",
+      "fromSide": "bottom",
+      "toNode": "ac2f19876ca86e7f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1002d103e460886f",
+      "fromNode": "e448a03e3e1569e2",
+      "fromSide": "bottom",
+      "toNode": "23d6912854dcd977",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e5966ffb2196f73b",
+      "fromNode": "e448a03e3e1569e2",
+      "fromSide": "bottom",
+      "toNode": "4e4eb0f66a14f1d3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第七单元 百分数的认识与应用（一）",
+    "source_id": "bsd-primary-6a"
+  }
+}

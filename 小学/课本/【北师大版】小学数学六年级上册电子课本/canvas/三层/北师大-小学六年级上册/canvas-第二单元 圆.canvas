@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "462bcc8e01ddc666",
+			"type": "text",
+			"text": "# 第二单元 圆\n[课时详图：数学日记（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E6%97%A5%E8%AE%B0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)\n[课时详图：圆周率的历史（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E5%91%A8%E7%8E%87%E7%9A%84%E5%8E%86%E5%8F%B2%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "2ff63e14229bc96b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "de8fb07541e353bf",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83-%E6%95%B0%E5%AD%A6%E6%97%A5%E8%AE%B0.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:第二单元 圆",
+		"source_id": "bsd-primary-6a"
+	}
+}

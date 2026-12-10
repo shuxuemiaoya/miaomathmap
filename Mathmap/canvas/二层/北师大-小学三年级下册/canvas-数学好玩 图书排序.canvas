@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "b1cbf5ac7ea3dd9f",
+      "type": "text",
+      "text": "# 数学好玩 图书排序\n[数学好玩 图书排序](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E5%9B%BE%E4%B9%A6%E6%8E%92%E5%BA%8F.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e5c89b3dbab51da7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ec97302e935adcde",
+      "type": "text",
+      "text": "[数学好玩 图书排序](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E5%9B%BE%E4%B9%A6%E6%8E%92%E5%BA%8F.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "70d3634364c752b1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-音序排列法与有序排序策略|音序排列法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-音序排列法与有序排序策略.md",
+      "x": 51,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_fun_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "737ba7cf6d0cbf25",
+      "fromNode": "ec97302e935adcde",
+      "fromSide": "bottom",
+      "toNode": "70d3634364c752b1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:数学好玩 图书排序",
+    "source_id": "bsd-primary-3b"
+  }
+}

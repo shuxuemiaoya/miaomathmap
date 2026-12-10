@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "06cbb8ff05df33b6",
+      "type": "text",
+      "text": "# 5.2 叠盒子\n[课时详图：叠盒子](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%A0%E7%9B%92%E5%AD%90.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "9885f75dd7d2b616",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%8A%A8%E6%89%8B%E5%81%9A.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "072efa04427ff0c4",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学三年级下册/第五单元 动手做/练一练（叠盒子）|练一练（叠盒子）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "40d3962f0dd97e47",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%A4%E6%96%AD%E5%B1%95%E5%BC%80%E5%9B%BE%E8%83%BD%E5%90%A6%E6%8A%98%E5%8F%A0%E5%9B%9E%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fec516480b6599a5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据展开图折叠还原长方体与立体图形|知识点-根据展开图折叠还原长方体与立体图形]]\n![[Mathmap/概念或公式/重点/重点-根据展开图折叠还原长方体与立体图形|重点-根据展开图折叠还原长方体与立体图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据展开图折叠还原长方体与立体图形.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_2_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "452f05f676dcdd36",
+      "fromNode": "40d3962f0dd97e47",
+      "fromSide": "right",
+      "toNode": "fec516480b6599a5",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.2 叠盒子",
+    "source_id": "bsd-primary-3b"
+  }
+}

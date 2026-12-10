@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "152373111b13035d",
+      "type": "text",
+      "text": "# 第四单元 用字母表示（一）\n[4.1 青蛙歌](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9D%92%E8%9B%99%E6%AD%8C.canvas)\n[4.2 回声测距离](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%9E%E5%A3%B0%E6%B5%8B%E8%B7%9D%E7%A6%BB.canvas)\n[4.3 用字母表示数量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)\n[4.4 用字母表示规律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E8%A7%84%E5%BE%8B.canvas)\n[4.5 等式中的规律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E4%B8%AD%E7%9A%84%E8%A7%84%E5%BE%8B.canvas)\n[你知道吗（代数史话）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%EF%BC%88%E4%B8%80%EF%BC%89/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E4%BB%A3%E6%95%B0%E5%8F%B2%E8%AF%9D%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "72d5bc9417a150a2",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "182725a98f6c94dc",
+      "type": "text",
+      "text": "[4.1 青蛙歌](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9D%92%E8%9B%99%E6%AD%8C.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "67f2e6597d6be90d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示数与倍数关系|用字母表示数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示数与倍数关系.md",
+      "x": 42,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_1_var"
+    },
+    {
+      "id": "7da6d253b53fba38",
+      "type": "text",
+      "text": "[4.2 回声测距离](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%9E%E5%A3%B0%E6%B5%8B%E8%B7%9D%E7%A6%BB.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "33bbf68b4945423c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用含字母的式子表示路程与时间|用含字母]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用含字母的式子表示路程与时间.md",
+      "x": 300,
+      "y": 358,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_2_echo"
+    },
+    {
+      "id": "8f04ba9619e3e543",
+      "type": "text",
+      "text": "[4.3 用字母表示数量关系](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "ffedf375cb55f6f8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示公式与运算律|用字母表示公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示公式与运算律.md",
+      "x": 540,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_3_rel"
+    },
+    {
+      "id": "9e721678a3319786",
+      "type": "text",
+      "text": "[4.4 用字母表示规律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E8%A7%84%E5%BE%8B.canvas)",
+      "x": 760,
+      "y": 278,
+      "width": 246,
+      "height": 64
+    },
+    {
+      "id": "fd491eccfb7c3a88",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示图形变化规律|用字母表示图形变]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示图形变化规律.md",
+      "x": 803,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_4_pat"
+    },
+    {
+      "id": "7fc71388f11e11d8",
+      "type": "text",
+      "text": "[4.5 等式中的规律](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E4%B8%AD%E7%9A%84%E8%A7%84%E5%BE%8B.canvas)",
+      "x": 1006,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5679fded7d2faaa4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等式的性质|等式的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等式的性质.md",
+      "x": 1057,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_4_5_eq"
+    }
+  ],
+  "edges": [
+    {
+      "id": "432c3423af16dc18",
+      "fromNode": "182725a98f6c94dc",
+      "fromSide": "bottom",
+      "toNode": "67f2e6597d6be90d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "de52f95b9538b569",
+      "fromNode": "7da6d253b53fba38",
+      "fromSide": "bottom",
+      "toNode": "33bbf68b4945423c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1cea68a2d33f6cd9",
+      "fromNode": "8f04ba9619e3e543",
+      "fromSide": "bottom",
+      "toNode": "ffedf375cb55f6f8",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2d2abd69b98a5128",
+      "fromNode": "9e721678a3319786",
+      "fromSide": "bottom",
+      "toNode": "fd491eccfb7c3a88",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "f9de728729058e13",
+      "fromNode": "7fc71388f11e11d8",
+      "fromSide": "bottom",
+      "toNode": "5679fded7d2faaa4",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第四单元 用字母表示（一）",
+    "source_id": "bsd-primary-5a"
+  }
+}

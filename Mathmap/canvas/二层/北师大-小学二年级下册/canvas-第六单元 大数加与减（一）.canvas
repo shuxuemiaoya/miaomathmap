@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "8c9cd88def938a4c",
+      "type": "text",
+      "text": "# 第六单元 大数加与减（一）\n[6.1 鱼菜共生](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%B1%BC%E8%8F%9C%E5%85%B1%E7%94%9F.canvas)\n[6.2 保护野生鸟类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BF%9D%E6%8A%A4%E9%87%8E%E7%94%9F%E9%B8%9F%E7%B1%BB.canvas)\n[6.3 保护野生哺乳动物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BF%9D%E6%8A%A4%E9%87%8E%E7%94%9F%E5%93%BA%E4%B9%B3%E5%8A%A8%E7%89%A9.canvas)\n[6.4 美丽滇池](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BE%8E%E4%B8%BD%E6%BB%87%E6%B1%A0.canvas)\n[6.5 算得对吗](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)\n[第六单元 综合实践：有多远](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%A4%A7%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%B8%80%EF%BC%89/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%EF%BC%9A%E6%9C%89%E5%A4%9A%E8%BF%9C%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第六单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%A4%A7%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%B8%80%EF%BC%89/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第六单元 你知道吗](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%A4%A7%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%B8%80%EF%BC%89/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 280
+    },
+    {
+      "id": "c681f8c9050f7e44",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "00fbe352e4b5e0ce",
+      "type": "text",
+      "text": "[6.1 鱼菜共生](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%B1%BC%E8%8F%9C%E5%85%B1%E7%94%9F.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "36ac901ee30387b6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整十、整百数的口算加减法|整十、整百数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-整十、整百数的口算加减法.md",
+      "x": 42,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_8_1"
+    },
+    {
+      "id": "9d6abe9796153db2",
+      "type": "text",
+      "text": "[6.2 保护野生鸟类](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BF%9D%E6%8A%A4%E9%87%8E%E7%94%9F%E9%B8%9F%E7%B1%BB.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "898044c12f554aee",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数加减法（不进位、不退位与一次进位）|三位数加减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数加减法（不进位、不退位与一次进位）.md",
+      "x": 282,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_8_2"
+    },
+    {
+      "id": "879096480f2fbca1",
+      "type": "text",
+      "text": "[6.3 保护野生哺乳动物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BF%9D%E6%8A%A4%E9%87%8E%E7%94%9F%E5%93%BA%E4%B9%B3%E5%8A%A8%E7%89%A9.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "fb9ee5e3ca9e7fd5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数连续进位加法|三位数连续进位加]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数连续进位加法.md",
+      "x": 532,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_8_3"
+    },
+    {
+      "id": "6743ef12c11ce515",
+      "type": "text",
+      "text": "[6.4 美丽滇池](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BE%8E%E4%B8%BD%E6%BB%87%E6%B1%A0.canvas)",
+      "x": 744,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "27298beb98705019",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三位数减法（退位与连续退位）|三位数减法（退位]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三位数减法（退位与连续退位）.md",
+      "x": 784,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_8_4"
+    },
+    {
+      "id": "7f5f4b386224f214",
+      "type": "text",
+      "text": "[6.5 算得对吗](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)",
+      "x": 984,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "b6efc211dc460dd8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-加减法的验算|加减法的验算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-加减法的验算.md",
+      "x": 1026,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_lesson_8_5"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7d692cdd67b8aea9",
+      "fromNode": "00fbe352e4b5e0ce",
+      "fromSide": "bottom",
+      "toNode": "36ac901ee30387b6",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b381583e87ec4e76",
+      "fromNode": "9d6abe9796153db2",
+      "fromSide": "bottom",
+      "toNode": "898044c12f554aee",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2f95473b32f9ff38",
+      "fromNode": "879096480f2fbca1",
+      "fromSide": "bottom",
+      "toNode": "fb9ee5e3ca9e7fd5",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "739b81e18e7596d8",
+      "fromNode": "6743ef12c11ce515",
+      "fromSide": "bottom",
+      "toNode": "27298beb98705019",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "fab2edc035c06c24",
+      "fromNode": "7f5f4b386224f214",
+      "fromSide": "bottom",
+      "toNode": "b6efc211dc460dd8",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第六单元 大数加与减（一）",
+    "source_id": "bsd-primary-2b"
+  }
+}

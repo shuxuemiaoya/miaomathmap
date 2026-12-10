@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "5c23761ff20f6367",
+      "type": "text",
+      "text": "# 比身高",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7be658ed9b4bec97",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E8%BA%AB%E9%AB%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "df3218b76d392915",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级下册/一 小数的意义和加减法/比身高练习|比身高练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0d27c10693f09e77",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数进位加法与退位减法|知识点-小数进位加法与退位减法]]\n![[Mathmap/概念或公式/重点/重点-小数进位加法与退位减法|重点-小数进位加法与退位减法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c645ad73887175f6",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-整数减小数可添小数点和0占位|小提示-整数减小数可添小数点和0占位]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9a5a2e9d61964f68",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-小数加减法易错点辨析与实际应用|知识点-小数加减法易错点辨析与实际应用]]\n![[Mathmap/概念或公式/重点/重点-小数加减法易错点辨析与实际应用|重点-小数加减法易错点辨析与实际应用]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "6a46ca42ae5af73d",
+      "fromNode": "0d27c10693f09e77",
+      "fromSide": "right",
+      "toNode": "c645ad73887175f6",
+      "toSide": "left"
+    },
+    {
+      "id": "657f250260659954",
+      "fromNode": "0d27c10693f09e77",
+      "fromSide": "bottom",
+      "toNode": "9a5a2e9d61964f68",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4b"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "f5a63aa821a8c8bd",
+      "type": "text",
+      "text": "# 二 比例\n[2.1 比例的认识](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)\n[2.2 比例的应用](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E5%BA%94%E7%94%A8.canvas)\n[2.3 比例尺](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E5%B0%BA.canvas)\n[2.4 图形的放大和缩小](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%94%BE%E5%A4%A7%E5%92%8C%E7%BC%A9%E5%B0%8F.canvas)\n[你知道吗（比例尺历史）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E4%BA%8C%20%E6%AF%94%E4%BE%8B/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E6%AF%94%E4%BE%8B%E5%B0%BA%E5%8E%86%E5%8F%B2%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 208
+    },
+    {
+      "id": "e6a030796e5e1a06",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d68afabd6f33e545",
+      "type": "text",
+      "text": "[2.1 比例的认识](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 29,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "36deff4faf20332c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例的意义与各部分名称（内项、外项）|比例的意义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例的意义与各部分名称（内项、外项）.md",
+      "x": 0,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_1_meaning"
+    },
+    {
+      "id": "f78eb9043e3ac290",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例的基本性质（内项积等于外项积）|比例]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例的基本性质（内项积等于外项积）.md",
+      "x": 188,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_1_property"
+    },
+    {
+      "id": "c609c953556a44ba",
+      "type": "text",
+      "text": "[2.2 比例的应用](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 298,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "1c5c3d74da2fec08",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-解比例的方法与应用|解比例的方法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-解比例的方法与应用.md",
+      "x": 340,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_2_solve"
+    },
+    {
+      "id": "ab3d8b00bb3de404",
+      "type": "text",
+      "text": "[2.3 比例尺](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E5%B0%BA.canvas)",
+      "x": 578,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "a009e7b751bf5665",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）|比例尺]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）.md",
+      "x": 538,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_scale"
+    },
+    {
+      "id": "cd9084ba1510a5aa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用比例尺求实际距离|利用比例尺求实际]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用比例尺求实际距离.md",
+      "x": 698,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_3_calc"
+    },
+    {
+      "id": "baee2f9bdf5dda18",
+      "type": "text",
+      "text": "[2.4 图形的放大和缩小](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%94%BE%E5%A4%A7%E5%92%8C%E7%BC%A9%E5%B0%8F.canvas)",
+      "x": 858,
+      "y": 130,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "63a3be612fa4c051",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形的放大和缩小的方法与特征|图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-图形的放大和缩小的方法与特征.md",
+      "x": 935,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_2_4_scale_fig"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1ab318e455737571",
+      "fromNode": "d68afabd6f33e545",
+      "fromSide": "bottom",
+      "toNode": "36deff4faf20332c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3c2ebd7e127b83f0",
+      "fromNode": "d68afabd6f33e545",
+      "fromSide": "bottom",
+      "toNode": "f78eb9043e3ac290",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d5123364e02a9b1d",
+      "fromNode": "c609c953556a44ba",
+      "fromSide": "bottom",
+      "toNode": "1c5c3d74da2fec08",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "0f6b81f06132a7e8",
+      "fromNode": "ab3d8b00bb3de404",
+      "fromSide": "bottom",
+      "toNode": "a009e7b751bf5665",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b55a72e5c102129e",
+      "fromNode": "ab3d8b00bb3de404",
+      "fromSide": "bottom",
+      "toNode": "cd9084ba1510a5aa",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "f6d86e4c43d24a36",
+      "fromNode": "baee2f9bdf5dda18",
+      "fromSide": "bottom",
+      "toNode": "63a3be612fa4c051",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:二 比例",
+    "source_id": "bsd-primary-6b"
+  }
+}

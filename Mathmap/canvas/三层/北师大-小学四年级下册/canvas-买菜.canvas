@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "4400313894eabe36",
+      "type": "text",
+      "text": "# 买菜\n[课时详图：买菜](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B9%B0%E8%8F%9C.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "61e1e6666009b192",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%80%20%E5%B0%8F%E6%95%B0%E7%9A%84%E6%84%8F%E4%B9%89%E5%92%8C%E5%8A%A0%E5%87%8F%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bdddb2b13eda6fe7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-不进位小数加法与不退位小数减法|知识点-不进位小数加法与不退位小数减法]]\n![[Mathmap/概念或公式/重点/重点-不进位小数加法与不退位小数减法|重点-不进位小数加法与不退位小数减法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-不进位小数加法与不退位小数减法.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_5_decimal_add_sub_basic"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:买菜",
+    "source_id": "bsd-primary-4b"
+  }
+}

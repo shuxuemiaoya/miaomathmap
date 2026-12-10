@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "e4eb775e20686402",
+      "type": "text",
+      "text": "# 生日\n[课时详图：生日](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%94%9F%E6%97%A5.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2c4ec5b84d94b399",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%85%AD%20%E6%95%B0%E6%8D%AE%E7%9A%84%E8%A1%A8%E7%A4%BA%E5%92%8C%E5%88%86%E6%9E%90.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2f824c4ad4e227a4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数据的收集整理与条形统计图初步|知识点-数据的收集整理与条形统计图初步]]\n![[Mathmap/概念或公式/重点/重点-数据的收集整理与条形统计图初步|重点-数据的收集整理与条形统计图初步]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数据的收集整理与条形统计图初步.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_6_1_bar_chart_intro"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:生日",
+    "source_id": "bsd-primary-4b"
+  }
+}

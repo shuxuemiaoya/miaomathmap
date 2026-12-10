@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "4fffcffbd1651d19",
+			"type": "text",
+			"text": "# 综合与实践 回顾与交流",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "384ec5b78dd261e5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "09e3be0f9c50d1f9",
+			"type": "text",
+			"text": "[[问题袋/探究-总复习-综合与实践回顾与交流|探究-总复习-综合与实践回顾与交流]]",
+			"x": -50,
+			"y": 140,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-5a"
+	}
+}

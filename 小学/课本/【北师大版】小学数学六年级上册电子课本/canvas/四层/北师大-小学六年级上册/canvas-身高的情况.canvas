@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "640a7ca048a5363c",
+			"type": "text",
+			"text": "# 身高的情况",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "36262bedbace2b73",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BA%AB%E9%AB%98%E7%9A%84%E6%83%85%E5%86%B5.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c8fbf862d771118f",
+			"type": "text",
+			"text": "[[知识点/知识点-分段整理数据并合理选择分段标准|知识点-分段整理数据并合理选择分段标准]]\n![[概念或公式/重点/重点-分段整理数据并合理选择分段标准|重点-分段整理数据并合理选择分段标准]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "1ff2d9e8d7a99680",
+			"type": "text",
+			"text": "[[问题袋/情境引入-比较男女生身高情况的方法|情境引入-比较男女生身高情况的方法]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "bab3cd0ffce99a19",
+			"fromNode": "1ff2d9e8d7a99680",
+			"fromSide": "right",
+			"toNode": "c8fbf862d771118f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6a"
+	}
+}

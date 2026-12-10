@@ -1,0 +1,88 @@
+{
+	"nodes": [
+		{
+			"id": "d822666f20259c32",
+			"type": "text",
+			"text": "# 第八单元 观察物体（二）\n[搭积木](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E7%A7%AF%E6%9C%A8.canvas)\n[有趣的投影](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%8A%95%E5%BD%B1.canvas)\n[你知道吗](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93%EF%BC%88%E4%BA%8C%EF%BC%89/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "d4a49eb6159ef471",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c5ed7503038b870a",
+			"type": "text",
+			"text": "[搭积木](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E7%A7%AF%E6%9C%A8.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "4151605a5e7aad6f",
+			"type": "text",
+			"text": "[[知识点/知识点-从正面、上面、左面观察立体图形|从正面、上面、左]]",
+			"mathmap_file": "知识点/知识点-从正面、上面、左面观察立体图形.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_2_k1"
+		},
+		{
+			"id": "c623fcf8ad74d616",
+			"type": "text",
+			"text": "[有趣的投影](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%8A%95%E5%BD%B1.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "802541a9c039fd57",
+			"type": "text",
+			"text": "[[知识点/知识点-中心投影与影子长度变化规律|中心投影]]",
+			"mathmap_file": "知识点/知识点-中心投影与影子长度变化规律.md",
+			"x": 300,
+			"y": 358,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_1_k1"
+		}
+	],
+	"edges": [
+		{
+			"id": "78261d303de68150",
+			"fromNode": "c5ed7503038b870a",
+			"fromSide": "bottom",
+			"toNode": "4151605a5e7aad6f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "95c4a3c956bc250e",
+			"fromNode": "c623fcf8ad74d616",
+			"fromSide": "bottom",
+			"toNode": "802541a9c039fd57",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第八单元 观察物体（二）",
+		"source_id": "bsd-primary-6a"
+	}
+}

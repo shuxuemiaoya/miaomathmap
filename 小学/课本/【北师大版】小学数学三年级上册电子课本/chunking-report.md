@@ -7,7 +7,7 @@
 - **Canvas 状态**: `canvas_included: true`（包含 85 张单源 L1–L4 Canvas，由 `mathmap-linker-agent` 迁移至 `Mathmap/canvas/` 并融合进 `miaomathmap.canvas`）
 - **质量门禁状态**: `passed`
 - **完整通读全书入口**: `义务教育教科书 数学 三年级上册.md`
-- **库存校验和 (`inventory_sha256`)**: `f259bbb384f62127a407829f04804bced1d82525b59b10da6166f8d38de8c4f3`
+- **库存校验和 (`inventory_sha256`)**: `91e4b7eb6f420fcd0b8a684b16dee9267c99eb1d4658f716b3628524c5ab4ac1`
 
 ## 一、Mathmap 十一目录产物统计
 
@@ -17,7 +17,7 @@
 | `概念或公式/概念` | 27 |
 | `概念或公式/公式` | 14 |
 | `概念或公式/重点` | 36 |
-| `问题袋` | 57 |
+| `问题袋` | 60 |
 | `约定与规定` | 4 |
 | `小提示` | 4 |
 | `习题` | 197 |

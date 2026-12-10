@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "c9b629585bba5def",
+      "type": "text",
+      "text": "# 方程\n[课时详图：方程](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7dcc24e0f14fd1e6",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%94%20%E8%AE%A4%E8%AF%86%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a8925d6faa7e91b2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识方程|知识点-认识方程]]\n![[Mathmap/概念或公式/重点/重点-认识方程|重点-认识方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-认识方程.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_3_equation_meaning"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:方程",
+    "source_id": "bsd-primary-4b"
+  }
+}

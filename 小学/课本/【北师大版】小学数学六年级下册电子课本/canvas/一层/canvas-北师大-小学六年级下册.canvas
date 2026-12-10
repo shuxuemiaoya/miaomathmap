@@ -1,0 +1,83 @@
+{
+	"nodes": [
+		{
+			"id": "089a69e3306df682",
+			"type": "text",
+			"text": "# 北师大-小学六年级下册\n\n全书知识图谱总览",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 120
+		},
+		{
+			"id": "297d7e4202ddc204",
+			"type": "text",
+			"text": "[一 圆柱与圆锥](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%80%20%E5%9C%86%E6%9F%B1%E4%B8%8E%E5%9C%86%E9%94%A5.canvas)",
+			"x": 0,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "38f5becd14203c72",
+			"type": "text",
+			"text": "[二 比例](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E6%AF%94%E4%BE%8B.canvas)",
+			"x": 400,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "4aadbaf01e9e39c1",
+			"type": "text",
+			"text": "[三 图形的运动](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8.canvas)",
+			"x": 800,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "ecc7a4e59996ef72",
+			"type": "text",
+			"text": "[四 正比例与反比例](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
+			"x": 0,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "3f93000e8f9fa035",
+			"type": "text",
+			"text": "[数学好玩](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)",
+			"x": 400,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "ee9ee3dce11a1cdb",
+			"type": "text",
+			"text": "[整理与复习](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0.canvas)",
+			"x": 800,
+			"y": 220,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "4ca240e416f88ab9",
+			"type": "text",
+			"text": "[总复习](../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+			"x": 0,
+			"y": 360,
+			"width": 340,
+			"height": 84
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "一层",
+		"scope_key": "一层:北师大-小学六年级下册",
+		"source_id": "bsd-primary-6b"
+	}
+}

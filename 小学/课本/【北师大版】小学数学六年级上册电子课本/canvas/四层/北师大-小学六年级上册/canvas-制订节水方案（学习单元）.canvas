@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "173afd9834b69894",
+			"type": "text",
+			"text": "# 制订节水方案",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8dc1b2b241a01f38",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E8%AE%A2%E8%8A%82%E6%B0%B4%E6%96%B9%E6%A1%88.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6a96c24b8de0e94d",
+			"type": "text",
+			"text": "[[问题袋/综合与实践-制订节水方案|综合与实践-制订节水方案]]",
+			"x": -50,
+			"y": 140,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-6a"
+	}
+}

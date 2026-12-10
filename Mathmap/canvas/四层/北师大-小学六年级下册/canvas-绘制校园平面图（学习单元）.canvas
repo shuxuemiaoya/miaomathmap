@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "ac50a5d91ebabe61",
+      "type": "text",
+      "text": "# 绘制校园平面图",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f677255f2338dff5",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c15e60aede656d0d",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/综合与实践-绘制校园平面图|综合与实践-绘制校园平面图]]",
+      "x": -50,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6b"
+  }
+}

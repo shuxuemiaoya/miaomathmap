@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "97ba0aec16959811",
+      "type": "text",
+      "text": "# 4.3 用字母表示数量关系\n[课时详图：用字母表示数量关系](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "bd9f11c3d73906b9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7ad0d50546c850f5",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级上册/第四单元 用字母表示（一）/用字母表示数量关系练一练|用字母表示数量关系练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "46ba4fe6dcf6d72f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%86%AC%E5%A5%A5%E9%AB%98%E9%93%81%E8%A1%8C%E7%A8%8B%E6%83%85%E5%A2%83.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "695b3c174baef0eb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示公式与运算律|知识点-用字母表示公式与运算律]]\n![[Mathmap/概念或公式/重点/重点-用字母表示公式与运算律|重点-用字母表示公式与运算律]]\n![[Mathmap/概念或公式/公式/公式-路程速度时间公式|公式-路程速度时间公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用字母表示公式与运算律.md",
+      "x": 350,
+      "y": 168,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_4_3_rel"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b1fa0910f9466b96",
+      "fromNode": "46ba4fe6dcf6d72f",
+      "fromSide": "right",
+      "toNode": "695b3c174baef0eb",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.3 用字母表示数量关系",
+    "source_id": "bsd-primary-5a"
+  }
+}

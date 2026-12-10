@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "210956d93d8f07a1",
+      "type": "text",
+      "text": "# 第六单元 图形的位置与运动（一）\n[6.1 确定位置](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%A1%AE%E5%AE%9A%E4%BD%8D%E7%BD%AE.canvas)\n[6.2 摆图案](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%86%E5%9B%BE%E6%A1%88.canvas)\n[6.3 国庆阅兵](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BD%E5%BA%86%E9%98%85%E5%85%B5.canvas)\n[6.4 可爱的小猫](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E5%B0%8F%E7%8C%AB.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 184
+    },
+    {
+      "id": "35659f170853d2e3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e7d88dd1126c820d",
+      "type": "text",
+      "text": "[6.1 确定位置](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%A1%AE%E5%AE%9A%E4%BD%8D%E7%BD%AE.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5b953a90e3fc80b3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用数对确定位置|用数对确定位置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用数对确定位置.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_1_pair"
+    },
+    {
+      "id": "c24dd54fa63f51ee",
+      "type": "text",
+      "text": "[6.2 摆图案](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%86%E5%9B%BE%E6%A1%88.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "88336f7253c85a7f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-同行同列数对特征与平移变化|同行同列数对特征]]",
+      "mathmap_file": "Mathmap/知识点/知识点-同行同列数对特征与平移变化.md",
+      "x": 280,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_2_move"
+    },
+    {
+      "id": "f8493ac271a16d20",
+      "type": "text",
+      "text": "[6.3 国庆阅兵](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BD%E5%BA%86%E9%98%85%E5%85%B5.canvas)",
+      "x": 480,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "50b5b3913085c832",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方格纸上图形的平移画法|方格纸上图形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方格纸上图形的平移画法.md",
+      "x": 522,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_3_trans"
+    },
+    {
+      "id": "5ffd84a0e2eeca2b",
+      "type": "text",
+      "text": "[6.4 可爱的小猫](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E5%B0%8F%E7%8C%AB.canvas)",
+      "x": 720,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "b757facb046a0dbd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数对倍数变化与图形相似|数对倍数变化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数对倍数变化与图形相似.md",
+      "x": 762,
+      "y": 358,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_6_4_sim"
+    }
+  ],
+  "edges": [
+    {
+      "id": "96e2ed1aa2ad96ce",
+      "fromNode": "e7d88dd1126c820d",
+      "fromSide": "bottom",
+      "toNode": "5b953a90e3fc80b3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b0ec254e2831dda6",
+      "fromNode": "c24dd54fa63f51ee",
+      "fromSide": "bottom",
+      "toNode": "88336f7253c85a7f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "0069a0d8e7d58b7f",
+      "fromNode": "f8493ac271a16d20",
+      "fromSide": "bottom",
+      "toNode": "50b5b3913085c832",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "cfffbb5dd4994dfd",
+      "fromNode": "5ffd84a0e2eeca2b",
+      "fromSide": "bottom",
+      "toNode": "b757facb046a0dbd",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第六单元 图形的位置与运动（一）",
+    "source_id": "bsd-primary-5a"
+  }
+}

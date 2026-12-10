@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "e214b8ff73955fa8",
+      "type": "text",
+      "text": "# 2.3 探索三角形三边关系\n[课时详图：探索三角形三边关系](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E4%B8%89%E8%A7%92%E5%BD%A2%E4%B8%89%E8%BE%B9%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "31debf418502deb9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E5%86%8D%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "0cf8cb9d8a183ec6",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级上册/第二单元 三角形的再认识/探索三角形三边关系练一练|探索三角形三边关系练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "1ce734f85575ef83",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%A8%E5%B0%BA%E8%A7%84%E4%BD%9C%E7%AD%89%E8%BE%B9%E4%B8%89%E8%A7%92%E5%BD%A2.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "6744002ee6017097",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用尺规作等边与等腰三角形|知识点-用尺规作等边与等腰三角形]]\n![[Mathmap/概念或公式/重点/重点-用尺规作等边与等腰三角形|重点-用尺规作等边与等腰三角形]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用尺规作等边与等腰三角形.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_iso"
+    },
+    {
+      "id": "192eca1aa8d3a968",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-三角形三边关系|知识点-三角形三边关系]]\n![[Mathmap/概念或公式/重点/重点-三角形三边关系|重点-三角形三边关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-三角形三边关系.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_ineq"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f38db282d93178cb",
+      "fromNode": "1ce734f85575ef83",
+      "fromSide": "right",
+      "toNode": "6744002ee6017097",
+      "toSide": "left"
+    },
+    {
+      "id": "e870f00c0b183373",
+      "fromNode": "1ce734f85575ef83",
+      "fromSide": "right",
+      "toNode": "192eca1aa8d3a968",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.3 探索三角形三边关系",
+    "source_id": "bsd-primary-5a"
+  }
+}

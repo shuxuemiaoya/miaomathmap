@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "3d788bfbd8b6cd27",
+      "type": "text",
+      "text": "# 数与代数·常见的量\n[课时详图：常见的量](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B8%B8%E8%A7%81%E7%9A%84%E9%87%8F.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "635acc2ed79adfa4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "68484f4d906e76ba",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（常见的量）|巩固与应用（常见的量）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "58be3b4d216d9d42",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：常见的量|知识点-总复习：常见的量]]\n![[Mathmap/概念或公式/重点/重点-总复习：常见的量|重点-总复习：常见的量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-总复习：常见的量.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_5_1"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:数与代数·常见的量",
+    "source_id": "bsd-primary-6b"
+  }
+}

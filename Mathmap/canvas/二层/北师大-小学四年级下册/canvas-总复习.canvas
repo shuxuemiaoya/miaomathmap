@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "636e45778dfb67d2",
+      "type": "text",
+      "text": "# 总复习\n[总复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e55a87d7ff47abfd",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "96a1e32eb73dd47d",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级下册/总复习/总复习练习|总复习练习]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "cb5f6447f5ef5f62",
+      "type": "text",
+      "text": "[总复习](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "aa9cd44d97961f7c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-回顾与交流|回顾与交流]]",
+      "mathmap_file": "Mathmap/知识点/知识点-回顾与交流.md",
+      "x": 51,
+      "y": 284,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK_ext_finalrev_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9e69831194af5fd0",
+      "fromNode": "cb5f6447f5ef5f62",
+      "fromSide": "bottom",
+      "toNode": "aa9cd44d97961f7c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:总复习",
+    "source_id": "bsd-primary-4b"
+  }
+}

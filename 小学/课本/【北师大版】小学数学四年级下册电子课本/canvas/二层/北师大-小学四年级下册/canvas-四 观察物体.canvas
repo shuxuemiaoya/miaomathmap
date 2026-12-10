@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "7fce636faa81468b",
+			"type": "text",
+			"text": "# 四 观察物体\n[我说你搭](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%88%91%E8%AF%B4%E4%BD%A0%E6%90%AD.canvas)\n[搭一搭](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD.canvas)\n[看一看](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "d61e5b6ad1931bf9",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6dcff679f1ef10f4",
+			"type": "text",
+			"text": "[我说你搭](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%88%91%E8%AF%B4%E4%BD%A0%E6%90%AD.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "a1058fc2c81866a5",
+			"type": "text",
+			"text": "[[知识点/知识点-按方位指令搭建立体图形|按方位指令搭建立]]",
+			"mathmap_file": "知识点/知识点-按方位指令搭建立体图形.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_2_build_by_instruction"
+		},
+		{
+			"id": "5494478783749a90",
+			"type": "text",
+			"text": "[搭一搭](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "a3720f057cd67e74",
+			"type": "text",
+			"text": "[[知识点/知识点-根据三视图还原立体图形|根据三视图还原立]]",
+			"mathmap_file": "知识点/知识点-根据三视图还原立体图形.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_3_reconstruct_solid"
+		},
+		{
+			"id": "d33da77572755009",
+			"type": "text",
+			"text": "[看一看](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "240adabec0e11042",
+			"type": "text",
+			"text": "[[知识点/知识点-从不同方向观察立体图形|从不同方向观察立]]",
+			"mathmap_file": "知识点/知识点-从不同方向观察立体图形.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_1_observe_views"
+		}
+	],
+	"edges": [
+		{
+			"id": "f858df463d9f0acd",
+			"fromNode": "6dcff679f1ef10f4",
+			"fromSide": "bottom",
+			"toNode": "a1058fc2c81866a5",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "07c327b068b7dd27",
+			"fromNode": "5494478783749a90",
+			"fromSide": "bottom",
+			"toNode": "a3720f057cd67e74",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2b2f8687e32f07af",
+			"fromNode": "d33da77572755009",
+			"fromSide": "bottom",
+			"toNode": "240adabec0e11042",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:四 观察物体",
+		"source_id": "bsd-primary-4b"
+	}
+}

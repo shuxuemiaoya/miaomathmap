@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "bfade7c5cb6d9bb4",
+      "type": "text",
+      "text": "# 象群北迁（三）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "cef54fbdb067c7c7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B1%A1%E7%BE%A4%E5%8C%97%E8%BF%81%EF%BC%88%E4%B8%89%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "24c19ce0ac245053",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-位置的相对性与路线描述|知识点-位置的相对性与路线描述]]\n![[Mathmap/概念或公式/重点/重点-位置的相对性与路线描述|重点-位置的相对性与路线描述]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "26046bb777202fa2",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-相对位置与观测点的变化|情境引入-相对位置与观测点的变化]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d5f3cd738d472265",
+      "fromNode": "26046bb777202fa2",
+      "fromSide": "right",
+      "toNode": "24c19ce0ac245053",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "b2a3a505cf640a4b",
+			"type": "text",
+			"text": "# 鸡兔同笼",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4e7b19eb4b3dace0",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E9%B8%A1%E5%85%94%E5%90%8C%E7%AC%BC.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2dd03804f3292f51",
+			"type": "text",
+			"text": "[[问题袋/探究-数学好玩-鸡兔同笼列表法|探究-数学好玩-鸡兔同笼列表法]]",
+			"x": -50,
+			"y": 140,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-5a"
+	}
+}

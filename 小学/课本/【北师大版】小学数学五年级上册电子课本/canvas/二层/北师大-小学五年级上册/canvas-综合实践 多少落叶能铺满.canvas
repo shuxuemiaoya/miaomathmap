@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "89c93a3afece23a9",
+			"type": "text",
+			"text": "# 综合实践 多少落叶能铺满\n[综合实践 多少落叶能铺满](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%A4%9A%E5%B0%91%E8%90%BD%E5%8F%B6%E8%83%BD%E9%93%BA%E6%BB%A1.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e1b16aa8884e156c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "550ec9cac94a1faf",
+			"type": "text",
+			"text": "[综合实践 多少落叶能铺满](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%A4%9A%E5%B0%91%E8%90%BD%E5%8F%B6%E8%83%BD%E9%93%BA%E6%BB%A1.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:综合实践 多少落叶能铺满",
+		"source_id": "bsd-primary-5a"
+	}
+}

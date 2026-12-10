@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "f8fe9331a1c359c9",
+      "type": "text",
+      "text": "# 旗杆有多高（测量策略与实践）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6e01425e8f7f2452",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%97%E6%9D%86%E6%9C%89%E5%A4%9A%E9%AB%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e4945c93b7001463",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-测量旗杆高度的策略与转化方法|知识点-测量旗杆高度的策略与转化方法]]\n![[Mathmap/概念或公式/重点/重点-测量旗杆高度的策略与转化方法|重点-测量旗杆高度的策略与转化方法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "57194b1b8b2b62e4",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-旗杆有多高|情境引入-旗杆有多高]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6e668a73c74db21c",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/回顾·反思-回顾反思（旗杆有多高）|回顾·反思-回顾反思（旗杆有多高）]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "209d7cebea36b5ee",
+      "fromNode": "57194b1b8b2b62e4",
+      "fromSide": "right",
+      "toNode": "e4945c93b7001463",
+      "toSide": "left"
+    },
+    {
+      "id": "8ead73e0ed25a76f",
+      "fromNode": "e4945c93b7001463",
+      "fromSide": "right",
+      "toNode": "6e668a73c74db21c",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3a"
+  }
+}

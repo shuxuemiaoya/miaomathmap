@@ -1,0 +1,204 @@
+{
+	"nodes": [
+		{
+			"id": "77aca6bbf0f1cab4",
+			"type": "text",
+			"text": "# 第七单元 倍数与因数\n[7.1 倍数与因数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0.canvas)\n[7.2 探索 2, 5 的倍数特征](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%202%2C%205%20%E7%9A%84%E5%80%8D%E6%95%B0%E7%89%B9%E5%BE%81.canvas)\n[7.3 探索 3 的倍数特征](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%203%20%E7%9A%84%E5%80%8D%E6%95%B0%E7%89%B9%E5%BE%81.canvas)\n[7.4 最大公因数和最小公倍数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B0%E5%92%8C%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0.canvas)\n[7.5 质数与合数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%A8%E6%95%B0%E4%B8%8E%E5%90%88%E6%95%B0.canvas)\n[7.6 寻找质数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%AF%BB%E6%89%BE%E8%B4%A8%E6%95%B0.canvas)\n[你知道吗（公因数与公倍数）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%85%AC%E5%9B%A0%E6%95%B0%E4%B8%8E%E5%85%AC%E5%80%8D%E6%95%B0%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[你知道吗（埃拉托斯特尼筛法）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%9F%83%E6%8B%89%E6%89%98%E6%96%AF%E7%89%B9%E5%B0%BC%E7%AD%9B%E6%B3%95%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[你知道吗（哥德巴赫猜想）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第七单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0/%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 320
+		},
+		{
+			"id": "4d9263d1ad834dea",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4ea52cd0c4bb9a2d",
+			"type": "text",
+			"text": "[7.1 倍数与因数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%80%8D%E6%95%B0%E4%B8%8E%E5%9B%A0%E6%95%B0.canvas)",
+			"x": 0,
+			"y": 170,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "3028836f9b09e5e7",
+			"type": "text",
+			"text": "[[知识点/知识点-倍数与因数的意义及求法|倍数]]",
+			"mathmap_file": "知识点/知识点-倍数与因数的意义及求法.md",
+			"x": 65,
+			"y": 324,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_1_fm"
+		},
+		{
+			"id": "77f779e8ff385f63",
+			"type": "text",
+			"text": "[7.2 探索 2, 5 的倍数特征](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%202%2C%205%20%E7%9A%84%E5%80%8D%E6%95%B0%E7%89%B9%E5%BE%81.canvas)",
+			"x": 240,
+			"y": 318,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "1bb900097c8743d4",
+			"type": "text",
+			"text": "[[知识点/知识点-2和5的倍数特征与奇数偶数|2和5的倍数特征]]",
+			"mathmap_file": "知识点/知识点-2和5的倍数特征与奇数偶数.md",
+			"x": 300,
+			"y": 398,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_2_feat"
+		},
+		{
+			"id": "5395ffccfcbaba76",
+			"type": "text",
+			"text": "[7.3 探索 3 的倍数特征](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%203%20%E7%9A%84%E5%80%8D%E6%95%B0%E7%89%B9%E5%BE%81.canvas)",
+			"x": 520,
+			"y": 170,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "185ab509b655997b",
+			"type": "text",
+			"text": "[[知识点/知识点-3的倍数特征|3的倍数特征]]",
+			"mathmap_file": "知识点/知识点-3的倍数特征.md",
+			"x": 582,
+			"y": 324,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_3_feat"
+		},
+		{
+			"id": "24b212f3f9c2105a",
+			"type": "text",
+			"text": "[7.4 最大公因数和最小公倍数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B0%E5%92%8C%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0.canvas)",
+			"x": 800,
+			"y": 318,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "a1ce0b41a7cc53bc",
+			"type": "text",
+			"text": "[[知识点/知识点-最大公因数与最小公倍数|最大公因数]]",
+			"mathmap_file": "知识点/知识点-最大公因数与最小公倍数.md",
+			"x": 871,
+			"y": 398,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_4_gl"
+		},
+		{
+			"id": "5d016bf360a5f469",
+			"type": "text",
+			"text": "[7.5 质数与合数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%A8%E6%95%B0%E4%B8%8E%E5%90%88%E6%95%B0.canvas)",
+			"x": 1080,
+			"y": 170,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "bc904ab32118a610",
+			"type": "text",
+			"text": "[[知识点/知识点-质数与合数的意义|质数与合数的意义]]",
+			"mathmap_file": "知识点/知识点-质数与合数的意义.md",
+			"x": 1120,
+			"y": 324,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_5_pc"
+		},
+		{
+			"id": "60a5e115d022eb49",
+			"type": "text",
+			"text": "[7.6 寻找质数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%AF%BB%E6%89%BE%E8%B4%A8%E6%95%B0.canvas)",
+			"x": 1320,
+			"y": 318,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "13290c4f08a3728c",
+			"type": "text",
+			"text": "[[知识点/知识点-用筛法寻找100以内的质数|用筛法寻找100]]",
+			"mathmap_file": "知识点/知识点-用筛法寻找100以内的质数.md",
+			"x": 1360,
+			"y": 398,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_7_6_sieve"
+		}
+	],
+	"edges": [
+		{
+			"id": "3d09f0d9a47d693f",
+			"fromNode": "4ea52cd0c4bb9a2d",
+			"fromSide": "bottom",
+			"toNode": "3028836f9b09e5e7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "68beca8dd2aeea55",
+			"fromNode": "77f779e8ff385f63",
+			"fromSide": "bottom",
+			"toNode": "1bb900097c8743d4",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "b6dbc753e3c430ab",
+			"fromNode": "5395ffccfcbaba76",
+			"fromSide": "bottom",
+			"toNode": "185ab509b655997b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1dcbaa765625edbc",
+			"fromNode": "24b212f3f9c2105a",
+			"fromSide": "bottom",
+			"toNode": "a1ce0b41a7cc53bc",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "97ecfe354168ebe0",
+			"fromNode": "5d016bf360a5f469",
+			"fromSide": "bottom",
+			"toNode": "bc904ab32118a610",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "418f079abd4a7fd6",
+			"fromNode": "60a5e115d022eb49",
+			"fromSide": "bottom",
+			"toNode": "13290c4f08a3728c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第七单元 倍数与因数",
+		"source_id": "bsd-primary-5a"
+	}
+}

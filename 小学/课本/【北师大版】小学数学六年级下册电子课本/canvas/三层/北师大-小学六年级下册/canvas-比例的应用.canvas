@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "ef8aefccc3464b3d",
+			"type": "text",
+			"text": "# 2.2 比例的应用\n[课时详图：比例的应用](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "386cf56ce016d398",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E6%AF%94%E4%BE%8B.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0fa3997c71067ca7",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学六年级下册/二 比例/练一练（比例的应用）|练一练（比例的应用）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "d54f0ae068f67a90",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E2%80%9C%E7%89%A9%E7%89%A9%E4%BA%A4%E6%8D%A2%E2%80%9D%E4%B8%AD14%E4%B8%AA%E7%8E%A9%E5%85%B7%E6%B1%BD%E8%BD%A6%E5%8F%AF%E4%BB%A5%E6%8D%A2%E5%A4%9A%E5%B0%91%E6%9C%AC%E5%B0%8F%E4%BA%BA%E4%B9%A6.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "26e5e43d9668257d",
+			"type": "text",
+			"text": "[[知识点/知识点-解比例的方法与应用|知识点-解比例的方法与应用]]\n![[概念或公式/重点/重点-解比例的方法与应用|重点-解比例的方法与应用]]",
+			"mathmap_file": "知识点/知识点-解比例的方法与应用.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_2_solve"
+		}
+	],
+	"edges": [
+		{
+			"id": "4d5a9d23a640c89f",
+			"fromNode": "d54f0ae068f67a90",
+			"fromSide": "right",
+			"toNode": "26e5e43d9668257d",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:2.2 比例的应用",
+		"source_id": "bsd-primary-6b"
+	}
+}
