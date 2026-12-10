@@ -1,0 +1,88 @@
+{
+	"nodes": [
+		{
+			"id": "05f56ba36c4fe04e",
+			"type": "text",
+			"text": "# 第八单元 乘除法的应用（一）\n[农家小院](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%86%9C%E5%AE%B6%E5%B0%8F%E9%99%A2.canvas)\n[长颈鹿与小鸟](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E9%A2%88%E9%B9%BF%E4%B8%8E%E5%B0%8F%E9%B8%9F.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E4%B9%98%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "cd055279f160175e",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d4ac426818942d6f",
+			"type": "text",
+			"text": "[农家小院](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%86%9C%E5%AE%B6%E5%B0%8F%E9%99%A2.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "988761253f801ed9",
+			"type": "text",
+			"text": "[[知识点/知识点-乘除法综合应用（农家小院）|乘除法综合应用]]",
+			"mathmap_file": "知识点/知识点-乘除法综合应用（农家小院）.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_8_2_1_1"
+		},
+		{
+			"id": "c5bf6bc2692d6583",
+			"type": "text",
+			"text": "[长颈鹿与小鸟](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E9%A2%88%E9%B9%BF%E4%B8%8E%E5%B0%8F%E9%B8%9F.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "48c1f9eba79e9393",
+			"type": "text",
+			"text": "[[知识点/知识点-用6~9的乘法口诀求商|用6~9]]",
+			"mathmap_file": "知识点/知识点-用6~9的乘法口诀求商.md",
+			"x": 300,
+			"y": 358,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_8_1_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "594e3e1190607360",
+			"fromNode": "d4ac426818942d6f",
+			"fromSide": "bottom",
+			"toNode": "988761253f801ed9",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8052e71a577564c7",
+			"fromNode": "c5bf6bc2692d6583",
+			"fromSide": "bottom",
+			"toNode": "48c1f9eba79e9393",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第八单元 乘除法的应用（一）",
+		"source_id": "bsd-primary-2a"
+	}
+}

@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "b57b967893ad0d2b",
+			"type": "text",
+			"text": "# 有多少无人机\n[课时详图：有多少无人机](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%89%E5%A4%9A%E5%B0%91%E6%97%A0%E4%BA%BA%E6%9C%BA.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "14678eda6269d63d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "288ceab3bfadcc12",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%A8%E4%B9%98%E6%B3%95%E8%A7%A3%E5%86%B3%E6%96%B9%E9%98%B5%E4%B8%8E%E5%88%86%E7%BB%84%E9%97%AE%E9%A2%98%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "7668849a9bb5e8b2",
+			"type": "text",
+			"text": "[[知识点/知识点-用乘法解决方阵与分组问题|知识点-用乘法解决方阵与分组问题]]\n![[概念或公式/重点/重点-用乘法解决方阵与分组问题|重点-用乘法解决方阵与分组问题]]",
+			"mathmap_file": "知识点/知识点-用乘法解决方阵与分组问题.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_7_3_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "61607a0415023e4d",
+			"fromNode": "288ceab3bfadcc12",
+			"fromSide": "right",
+			"toNode": "7668849a9bb5e8b2",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:有多少无人机",
+		"source_id": "bsd-primary-2a"
+	}
+}

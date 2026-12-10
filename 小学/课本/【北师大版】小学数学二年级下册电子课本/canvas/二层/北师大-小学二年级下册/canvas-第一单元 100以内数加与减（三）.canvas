@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "a18e33589d352f8c",
+			"type": "text",
+			"text": "# 第一单元 100以内数加与减（三）\n[1.1 谁的得分高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%B0%81%E7%9A%84%E5%BE%97%E5%88%86%E9%AB%98.canvas)\n[1.2 去军营](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8E%BB%E5%86%9B%E8%90%A5.canvas)\n[1.3 星星合唱队](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%98%9F%E6%98%9F%E5%90%88%E5%94%B1%E9%98%9F.canvas)\n[第一单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20100%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%B8%89%EF%BC%89/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第一单元 你知道吗](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20100%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%B8%89%EF%BC%89/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 208
+		},
+		{
+			"id": "8a5eaad9a6bb85a3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "cceed47d4d782b09",
+			"type": "text",
+			"text": "[1.1 谁的得分高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%B0%81%E7%9A%84%E5%BE%97%E5%88%86%E9%AB%98.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "3e8cd693898cf7ed",
+			"type": "text",
+			"text": "[[知识点/知识点-100以内数的连加运算|100以内数]]",
+			"mathmap_file": "知识点/知识点-100以内数的连加运算.md",
+			"x": 42,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_1"
+		},
+		{
+			"id": "c30da0fcbf5cab3a",
+			"type": "text",
+			"text": "[1.2 去军营](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8E%BB%E5%86%9B%E8%90%A5.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "1f567df46671ef99",
+			"type": "text",
+			"text": "[[知识点/知识点-100以内数的连减运算|100以内数]]",
+			"mathmap_file": "知识点/知识点-100以内数的连减运算.md",
+			"x": 282,
+			"y": 358,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_2"
+		},
+		{
+			"id": "49ebc8dfbc3df057",
+			"type": "text",
+			"text": "[1.3 星星合唱队](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%98%9F%E6%98%9F%E5%90%88%E5%94%B1%E9%98%9F.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "cf937167658857eb",
+			"type": "text",
+			"text": "[[知识点/知识点-100以内数的加减混合运算|100以内数]]",
+			"mathmap_file": "知识点/知识点-100以内数的加减混合运算.md",
+			"x": 522,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_3"
+		}
+	],
+	"edges": [
+		{
+			"id": "6b2c8579880281f4",
+			"fromNode": "cceed47d4d782b09",
+			"fromSide": "bottom",
+			"toNode": "3e8cd693898cf7ed",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "aa4a28316aff6812",
+			"fromNode": "c30da0fcbf5cab3a",
+			"fromSide": "bottom",
+			"toNode": "1f567df46671ef99",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8e3484875534466e",
+			"fromNode": "49ebc8dfbc3df057",
+			"fromSide": "bottom",
+			"toNode": "cf937167658857eb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第一单元 100以内数加与减（三）",
+		"source_id": "bsd-primary-2b"
+	}
+}

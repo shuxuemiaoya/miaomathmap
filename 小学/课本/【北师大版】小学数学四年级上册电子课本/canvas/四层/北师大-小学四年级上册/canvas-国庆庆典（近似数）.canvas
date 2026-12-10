@@ -1,0 +1,64 @@
+{
+	"nodes": [
+		{
+			"id": "8fce9bc495235037",
+			"type": "text",
+			"text": "# 国庆庆典（近似数）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b80963569c97a3c0",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BD%E5%BA%86%E5%BA%86%E5%85%B8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ab1de1670fba770c",
+			"type": "text",
+			"text": "[[知识点/知识点-精确数与近似数的区分|知识点-精确数与近似数的区分]]\n![[概念或公式/重点/重点-精确数与近似数的区分|重点-精确数与近似数的区分]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "1d74765f2bdab33e",
+			"type": "text",
+			"text": "[[问题袋/情境引入-国庆庆典精确数与近似数情境引入|情境引入-国庆庆典精确数与近似数情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6fac31e9bb265390",
+			"type": "text",
+			"text": "[[知识点/知识点-用四舍五入法求近似数|知识点-用四舍五入法求近似数]]\n![[概念或公式/重点/重点-用四舍五入法求近似数|重点-用四舍五入法求近似数]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "6076ffbd5fee5371",
+			"fromNode": "1d74765f2bdab33e",
+			"fromSide": "right",
+			"toNode": "ab1de1670fba770c",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-4a"
+	}
+}

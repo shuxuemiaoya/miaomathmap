@@ -1,0 +1,62 @@
+{
+	"nodes": [
+		{
+			"id": "d8710ff46153c3db",
+			"type": "text",
+			"text": "# 我上学啦\n[课时详图：认识新同学](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E6%96%B0%E5%90%8C%E5%AD%A6.canvas)\n[课时详图：课程表与校园生活](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E7%A8%8B%E8%A1%A8%E4%B8%8E%E6%A0%A1%E5%9B%AD%E7%94%9F%E6%B4%BB.canvas)\n[课时详图：好玩的游戏](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%BD%E7%8E%A9%E7%9A%84%E6%B8%B8%E6%88%8F.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 152
+		},
+		{
+			"id": "92a5cac6c3cb703d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%91%E4%B8%8A%E5%AD%A6%E5%95%A6.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d9fa8e442dd4464e",
+			"type": "text",
+			"text": "[[知识点/知识点-用数字介绍自己与家人|知识点-用数字介绍自己与家人]]\n![[概念或公式/重点/重点-用数字介绍自己与家人|重点-用数字介绍自己与家人]]",
+			"mathmap_file": "知识点/知识点-用数字介绍自己与家人.md",
+			"x": 260,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_0_1_1"
+		},
+		{
+			"id": "5f0e4d80a8363b9b",
+			"type": "text",
+			"text": "[[知识点/知识点-认识课程表与校园中的数与形状|知识点-认识课程表与校园中的数与形状]]\n![[概念或公式/重点/重点-认识课程表与校园中的数与形状|重点-认识课程表与校园中的数与形状]]",
+			"mathmap_file": "知识点/知识点-认识课程表与校园中的数与形状.md",
+			"x": 260,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_0_1_2"
+		},
+		{
+			"id": "a2ed63d9e9542fe7",
+			"type": "text",
+			"text": "[[知识点/知识点-游戏中的数数与比较|知识点-游戏中的数数与比较]]\n![[概念或公式/重点/重点-游戏中的数数与比较|重点-游戏中的数数与比较]]",
+			"mathmap_file": "知识点/知识点-游戏中的数数与比较.md",
+			"x": 260,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_0_1_3"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:我上学啦",
+		"source_id": "bsd-primary-1a"
+	}
+}

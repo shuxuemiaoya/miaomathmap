@@ -1,0 +1,99 @@
+{
+	"nodes": [
+		{
+			"id": "91726e6fe4700e54",
+			"type": "text",
+			"text": "# 综合实践 制作动物体重“说明书”\n[制作动物体重“说明书”（认识吨）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D%EF%BC%88%E8%AE%A4%E8%AF%86%E5%90%A8%EF%BC%89.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b95b04a2727f02b9",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6ec209d8baa5eb53",
+			"type": "text",
+			"text": "[制作动物体重“说明书”（认识吨）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D%EF%BC%88%E8%AE%A4%E8%AF%86%E5%90%A8%EF%BC%89.canvas)",
+			"x": 126,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "85d9386cfbf84743",
+			"type": "text",
+			"text": "[[知识点/知识点-克与千克的认识及换算关系|克与千克]]",
+			"mathmap_file": "知识点/知识点-克与千克的认识及换算关系.md",
+			"x": 0,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_p1_1_1"
+		},
+		{
+			"id": "e70bede20f321dcb",
+			"type": "text",
+			"text": "[[知识点/知识点-吨的认识及吨与千克的换算关系|吨的认识及吨]]",
+			"mathmap_file": "知识点/知识点-吨的认识及吨与千克的换算关系.md",
+			"x": 170,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_p1_1_2"
+		},
+		{
+			"id": "a50dd7527227f42c",
+			"type": "text",
+			"text": "[[知识点/知识点-曹冲称象实验与体重说明书交流|曹冲称象实验]]",
+			"mathmap_file": "知识点/知识点-曹冲称象实验与体重说明书交流.md",
+			"x": 376,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_p1_1_3"
+		}
+	],
+	"edges": [
+		{
+			"id": "bd8c2679c7e9293e",
+			"fromNode": "6ec209d8baa5eb53",
+			"fromSide": "bottom",
+			"toNode": "85d9386cfbf84743",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "de7a439dbe00d9c6",
+			"fromNode": "6ec209d8baa5eb53",
+			"fromSide": "bottom",
+			"toNode": "e70bede20f321dcb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "69bf7237460c4a2d",
+			"fromNode": "6ec209d8baa5eb53",
+			"fromSide": "bottom",
+			"toNode": "a50dd7527227f42c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:综合实践 制作动物体重“说明书”",
+		"source_id": "bsd-primary-3b"
+	}
+}

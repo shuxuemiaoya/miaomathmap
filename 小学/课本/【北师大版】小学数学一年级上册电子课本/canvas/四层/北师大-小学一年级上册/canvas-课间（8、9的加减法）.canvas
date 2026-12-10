@@ -1,0 +1,87 @@
+{
+	"nodes": [
+		{
+			"id": "7314d279fc432a4b",
+			"type": "text",
+			"text": "# 课间（8、9的加减法）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "f6059cc4b427ecdd",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E9%97%B4%E4%B8%8E%E4%B8%80%E5%85%B1%E6%9C%89%E5%87%A0%E5%8F%AA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "00d20a90775fb91b",
+			"type": "text",
+			"text": "[[知识点/知识点-8的加减法与8的组成|知识点-8的加减法与8的组成]]\n![[概念或公式/重点/重点-8的加减法与8的组成|重点-8的加减法与8的组成]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "1b29486b0dae01cf",
+			"type": "text",
+			"text": "[[问题袋/情境引入-课间跳绳|情境引入-课间跳绳]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e83e0eb92333050c",
+			"type": "text",
+			"text": "[[知识点/知识点-9的加减法与9的组成|知识点-9的加减法与9的组成]]\n![[概念或公式/重点/重点-9的加减法与9的组成|重点-9的加减法与9的组成]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "1f05d3fbde59464a",
+			"type": "text",
+			"text": "[[问题袋/思考-9的涂色与分解|思考-9的涂色与分解]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "c2559878e617ad1b",
+			"fromNode": "1b29486b0dae01cf",
+			"fromSide": "right",
+			"toNode": "00d20a90775fb91b",
+			"toSide": "left"
+		},
+		{
+			"id": "07959e26156fc466",
+			"fromNode": "1f05d3fbde59464a",
+			"fromSide": "right",
+			"toNode": "e83e0eb92333050c",
+			"toSide": "left"
+		},
+		{
+			"id": "fbc707a75aa549cd",
+			"fromNode": "00d20a90775fb91b",
+			"fromSide": "bottom",
+			"toNode": "e83e0eb92333050c",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-1a"
+	}
+}

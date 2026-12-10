@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "8991d616de383834",
+			"type": "text",
+			"text": "# 饮品店",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9c01d70f4cc8d761",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%A5%AE%E5%93%81%E5%BA%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f0a01f4e0392f398",
+			"type": "text",
+			"text": "[[知识点/知识点-连乘运算解决实际问题|知识点-连乘运算解决实际问题]]\n![[概念或公式/重点/重点-连乘运算解决实际问题|重点-连乘运算解决实际问题]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "8f40da0e3435c08f",
+			"type": "text",
+			"text": "[[问题袋/情境引入-饮品店买矿泉水问题|情境引入-饮品店买矿泉水问题]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "50d317c03f591248",
+			"fromNode": "8f40da0e3435c08f",
+			"fromSide": "right",
+			"toNode": "f0a01f4e0392f398",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3b"
+	}
+}

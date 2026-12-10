@@ -1,0 +1,51 @@
+{
+	"nodes": [
+		{
+			"id": "2d2206b9e89ed5a2",
+			"type": "text",
+			"text": "# 4.4 做个加法表与减法表\n[课时详图：做个加法表](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%81%9A%E4%B8%AA%E5%8A%A0%E6%B3%95%E8%A1%A8.canvas)\n[课时详图：做个减法表](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%81%9A%E4%B8%AA%E5%87%8F%E6%B3%95%E8%A1%A8.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "ea0e9460e8e7fedf",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%2010%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "14abcb7bd9e4d21d",
+			"type": "text",
+			"text": "[[知识点/知识点-10以内加法表与规律整理|知识点-10以内加法表与规律整理]]\n![[概念或公式/重点/重点-10以内加法表与规律整理|重点-10以内加法表与规律整理]]",
+			"mathmap_file": "知识点/知识点-10以内加法表与规律整理.md",
+			"x": 260,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_4_1"
+		},
+		{
+			"id": "97040bd89b04eb1f",
+			"type": "text",
+			"text": "[[知识点/知识点-10以内减法表与规律整理|知识点-10以内减法表与规律整理]]\n![[概念或公式/重点/重点-10以内减法表与规律整理|重点-10以内减法表与规律整理]]",
+			"mathmap_file": "知识点/知识点-10以内减法表与规律整理.md",
+			"x": 260,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_4_2"
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.4 做个加法表与减法表",
+		"source_id": "bsd-primary-1a"
+	}
+}

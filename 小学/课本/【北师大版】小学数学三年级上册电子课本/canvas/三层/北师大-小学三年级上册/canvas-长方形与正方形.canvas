@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "432f57116c766524",
+			"type": "text",
+			"text": "# 长方形与正方形\n[课时详图：长方形与正方形（边与角的特征）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E5%BD%A2%E4%B8%8E%E6%AD%A3%E6%96%B9%E5%BD%A2%EF%BC%88%E8%BE%B9%E4%B8%8E%E8%A7%92%E7%9A%84%E7%89%B9%E5%BE%81%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "2f41b99fe94c2aa1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%9B%BE%E5%BD%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "162025d29e1a2ca7",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级上册/第五单元 认识图形/练一练（长方形与正方形）|练一练（长方形与正方形）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "6a19ea4642c1baf7",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%95%BF%E6%96%B9%E5%BD%A2%E4%B8%8E%E6%AD%A3%E6%96%B9%E5%BD%A2.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "3face1a798dcb86b",
+			"type": "text",
+			"text": "[[知识点/知识点-长方形与正方形的特征|知识点-长方形与正方形的特征]]\n![[概念或公式/重点/重点-长方形与正方形的特征|重点-长方形与正方形的特征]]",
+			"mathmap_file": "知识点/知识点-长方形与正方形的特征.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_6_4_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "05ecb280daa6d6c9",
+			"fromNode": "6a19ea4642c1baf7",
+			"fromSide": "right",
+			"toNode": "3face1a798dcb86b",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:长方形与正方形",
+		"source_id": "bsd-primary-3a"
+	}
+}

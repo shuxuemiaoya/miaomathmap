@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "98702aad0afea821",
+			"type": "text",
+			"text": "# 3.4 租船\n[课时详图：租船（用有余数除法解决实际问题）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%A7%9F%E8%88%B9%EF%BC%88%E7%94%A8%E6%9C%89%E4%BD%99%E6%95%B0%E9%99%A4%E6%B3%95%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "282cbbec3fbab236",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "def6672e3848b6ba",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学二年级下册/第三单元 除法的应用/租船·练一练|租船·练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "a5f4626dd36aeab1",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%A7%9F%E8%88%B9%EF%BC%88%E7%94%A8%E6%9C%89%E4%BD%99%E6%95%B0%E9%99%A4%E6%B3%95%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "f58e3b4d429c2d05",
+			"type": "text",
+			"text": "[[知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）|知识点-用有余数除法解决实际问题（进一法与去尾法）]]\n![[概念或公式/重点/重点-用有余数除法解决实际问题（进一法与去尾法）|重点-用有余数除法解决实际问题（进一法与去尾法）]]",
+			"mathmap_file": "知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_3_4"
+		}
+	],
+	"edges": [
+		{
+			"id": "dae1a463925a332f",
+			"fromNode": "a5f4626dd36aeab1",
+			"fromSide": "right",
+			"toNode": "f58e3b4d429c2d05",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:3.4 租船",
+		"source_id": "bsd-primary-2b"
+	}
+}

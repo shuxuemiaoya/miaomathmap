@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "8e2983d6b5b0fcbc",
+			"type": "text",
+			"text": "# 1.2 去游乐园\n[课时详图：去游乐园（两位数乘一位数进位）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8E%BB%E6%B8%B8%E4%B9%90%E5%9B%AD%EF%BC%88%E4%B8%A4%E4%BD%8D%E6%95%B0%E4%B9%98%E4%B8%80%E4%BD%8D%E6%95%B0%E8%BF%9B%E4%BD%8D%EF%BC%89.canvas)\n[课时详图：试一试（连续进位与易错点）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%AF%95%E4%B8%80%E8%AF%95%EF%BC%88%E8%BF%9E%E7%BB%AD%E8%BF%9B%E4%BD%8D%E4%B8%8E%E6%98%93%E9%94%99%E7%82%B9%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "482957ff40d49bed",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f3bfdd2c0dd92221",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级下册/第一单元 整数乘法（一）/练一练（去游乐园）|练一练（去游乐园）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "4f9d32dc875520a9",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9D%90%E5%A4%AA%E7%A9%BA%E8%88%B9%E4%B9%B0%E7%A5%A8%E9%97%AE%E9%A2%98.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "bdcd067e87c70375",
+			"type": "text",
+			"text": "[[知识点/知识点-两三位数乘一位数进位的口算与竖式计算|知识点-两三位数乘一位数进位的口算与竖式计算]]\n![[概念或公式/重点/重点-两三位数乘一位数进位的口算与竖式计算|重点-两三位数乘一位数进位的口算与竖式计算]]",
+			"mathmap_file": "知识点/知识点-两三位数乘一位数进位的口算与竖式计算.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_2_1"
+		},
+		{
+			"id": "fb755abfcd185614",
+			"type": "text",
+			"text": "[[知识点/知识点-多位数乘一位数连续进位与验算习惯|知识点-多位数乘一位数连续进位与验算习惯]]\n![[概念或公式/重点/重点-多位数乘一位数连续进位与验算习惯|重点-多位数乘一位数连续进位与验算习惯]]",
+			"mathmap_file": "知识点/知识点-多位数乘一位数连续进位与验算习惯.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_2_2"
+		}
+	],
+	"edges": [
+		{
+			"id": "3117e924ff8853f9",
+			"fromNode": "4f9d32dc875520a9",
+			"fromSide": "right",
+			"toNode": "bdcd067e87c70375",
+			"toSide": "left"
+		},
+		{
+			"id": "630ea002107713b1",
+			"fromNode": "4f9d32dc875520a9",
+			"fromSide": "right",
+			"toNode": "fb755abfcd185614",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.2 去游乐园",
+		"source_id": "bsd-primary-3b"
+	}
+}

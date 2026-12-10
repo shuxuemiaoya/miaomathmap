@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "c23c16e20b966f05",
+			"type": "text",
+			"text": "# 1.7 怎样买最省钱\n[课时详图：怎样买最省钱](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%8E%E6%A0%B7%E4%B9%B0%E6%9C%80%E7%9C%81%E9%92%B1.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c670f222e6201212",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "a3ee0d228db0798c",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B4%AD%E4%B9%B0%E8%94%AC%E8%8F%9C%E5%B9%BC%E8%8B%97%E6%80%8E%E6%A0%B7%E6%9C%80%E7%9C%81%E9%92%B1.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "0953f21aaad8f755",
+			"type": "text",
+			"text": "[[知识点/知识点-用有序列举与列表策略解决最省钱问题|知识点-用有序列举与列表策略解决最省钱问题]]\n![[概念或公式/重点/重点-用有序列举与列表策略解决最省钱问题|重点-用有序列举与列表策略解决最省钱问题]]",
+			"mathmap_file": "知识点/知识点-用有序列举与列表策略解决最省钱问题.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_7_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "a88e92dae88b4e1c",
+			"fromNode": "a3ee0d228db0798c",
+			"fromSide": "right",
+			"toNode": "0953f21aaad8f755",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.7 怎样买最省钱",
+		"source_id": "bsd-primary-3b"
+	}
+}

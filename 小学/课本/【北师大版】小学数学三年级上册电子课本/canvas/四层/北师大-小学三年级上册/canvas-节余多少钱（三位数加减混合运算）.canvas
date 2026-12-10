@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "7f51daad4c7dadea",
+			"type": "text",
+			"text": "# 节余多少钱（三位数加减混合运算）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "667183cf117c2213",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8A%82%E4%BD%99%E5%A4%9A%E5%B0%91%E9%92%B1.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "759854804138f862",
+			"type": "text",
+			"text": "[[知识点/知识点-三位数加减混合运算|知识点-三位数加减混合运算]]\n![[概念或公式/重点/重点-三位数加减混合运算|重点-三位数加减混合运算]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "f096efe3c0517933",
+			"type": "text",
+			"text": "[[问题袋/情境引入-节余多少钱|情境引入-节余多少钱]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1607ca2ba1f40ed1",
+			"type": "text",
+			"text": "[[问题袋/尝试·思考-试一试（节余多少钱）|尝试·思考-试一试（节余多少钱）]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "02010c4b8e62ae72",
+			"fromNode": "f096efe3c0517933",
+			"fromSide": "right",
+			"toNode": "759854804138f862",
+			"toSide": "left"
+		},
+		{
+			"id": "a0e0f47a224a5677",
+			"fromNode": "759854804138f862",
+			"fromSide": "right",
+			"toNode": "1607ca2ba1f40ed1",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3a"
+	}
+}

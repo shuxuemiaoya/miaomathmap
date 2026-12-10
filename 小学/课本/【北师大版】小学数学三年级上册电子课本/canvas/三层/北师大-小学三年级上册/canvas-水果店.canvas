@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "ee6899fb236177d4",
+			"type": "text",
+			"text": "# 水果店\n[课时详图：水果店（小数的初步认识与元角分转换）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%B0%B4%E6%9E%9C%E5%BA%97%EF%BC%88%E5%B0%8F%E6%95%B0%E7%9A%84%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%85%83%E8%A7%92%E5%88%86%E8%BD%AC%E6%8D%A2%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c92ca048d5720fd6",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%B0%8F%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2c93923c8d7baa95",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级上册/第七单元 认识小数/练一练（水果店）|练一练（水果店）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "497fbeada4dfc9e6",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%B0%B4%E6%9E%9C%E5%BA%97.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "575e59c55a87736c",
+			"type": "text",
+			"text": "[[知识点/知识点-小数的初步认识与元角分转换|知识点-小数的初步认识与元角分转换]]\n![[概念或公式/重点/重点-小数的初步认识与元角分转换|重点-小数的初步认识与元角分转换]]",
+			"mathmap_file": "知识点/知识点-小数的初步认识与元角分转换.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_9_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "54563245becc49a5",
+			"fromNode": "497fbeada4dfc9e6",
+			"fromSide": "right",
+			"toNode": "575e59c55a87736c",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:水果店",
+		"source_id": "bsd-primary-3a"
+	}
+}

@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "6efe70cc6819583d",
+			"type": "text",
+			"text": "# 怎样买最省钱",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "df673980f13988ca",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%8E%E6%A0%B7%E4%B9%B0%E6%9C%80%E7%9C%81%E9%92%B1.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "88237f57bc82be12",
+			"type": "text",
+			"text": "[[知识点/知识点-用有序列举与列表策略解决最省钱问题|知识点-用有序列举与列表策略解决最省钱问题]]\n![[概念或公式/重点/重点-用有序列举与列表策略解决最省钱问题|重点-用有序列举与列表策略解决最省钱问题]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2b8e78ac9a1b9ab6",
+			"type": "text",
+			"text": "[[问题袋/情境引入-购买蔬菜幼苗怎样最省钱|情境引入-购买蔬菜幼苗怎样最省钱]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "ae99f5e86d48b99b",
+			"fromNode": "2b8e78ac9a1b9ab6",
+			"fromSide": "right",
+			"toNode": "88237f57bc82be12",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3b"
+	}
+}

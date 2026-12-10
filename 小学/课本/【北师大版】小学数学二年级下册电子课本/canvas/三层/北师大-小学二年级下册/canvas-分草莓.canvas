@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "42a54158c891fc93",
+			"type": "text",
+			"text": "# 3.3 分草莓\n[课时详图：分草莓（有余数除法的试商）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E8%8D%89%E8%8E%93%EF%BC%88%E6%9C%89%E4%BD%99%E6%95%B0%E9%99%A4%E6%B3%95%E7%9A%84%E8%AF%95%E5%95%86%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e7b3f02de30a338d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e7046fb536a72fa9",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学二年级下册/第三单元 除法的应用/分草莓·练一练|分草莓·练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "9dcf58301d845aa1",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%86%E8%8D%89%E8%8E%93%EF%BC%88%E6%9C%89%E4%BD%99%E6%95%B0%E9%99%A4%E6%B3%95%E7%9A%84%E8%AF%95%E5%95%86%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "43cc031c280d25df",
+			"type": "text",
+			"text": "[[知识点/知识点-有余数除法的试商|知识点-有余数除法的试商]]\n![[概念或公式/重点/重点-有余数除法的试商|重点-有余数除法的试商]]",
+			"mathmap_file": "知识点/知识点-有余数除法的试商.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_3_3"
+		}
+	],
+	"edges": [
+		{
+			"id": "4c9dd61e58c68fd1",
+			"fromNode": "9dcf58301d845aa1",
+			"fromSide": "right",
+			"toNode": "43cc031c280d25df",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:3.3 分草莓",
+		"source_id": "bsd-primary-2b"
+	}
+}

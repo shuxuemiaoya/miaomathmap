@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "ce5bfe6c22f02151",
+			"type": "text",
+			"text": "# 从结绳计数说起\n[课时详图：从结绳计数说起（自然数与十进制）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BB%8E%E7%BB%93%E7%BB%B3%E8%AE%A1%E6%95%B0%E8%AF%B4%E8%B5%B7%EF%BC%88%E8%87%AA%E7%84%B6%E6%95%B0%E4%B8%8E%E5%8D%81%E8%BF%9B%E5%88%B6%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "538718f98e09f669",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1405ea44015b218a",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学四年级上册/第一单元 认识更大的数/练一练（从结绳计数说起）|练一练（从结绳计数说起）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "efe8cc44421008d8",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%8F%A4%E4%BA%BA%E6%98%AF%E5%A6%82%E4%BD%95%E8%AE%A1%E6%95%B0%E7%9A%84.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "0bac207b035e63eb",
+			"type": "text",
+			"text": "[[知识点/知识点-计数符号的演变与印度-阿拉伯数字|知识点-计数符号的演变与印度-阿拉伯数字]]\n![[概念或公式/重点/重点-计数符号的演变与印度-阿拉伯数字|重点-计数符号的演变与印度-阿拉伯数字]]",
+			"mathmap_file": "知识点/知识点-计数符号的演变与印度-阿拉伯数字.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_7_history"
+		},
+		{
+			"id": "7e94c6a99e130bf8",
+			"type": "text",
+			"text": "[[知识点/知识点-自然数的概念与十进制计数法|知识点-自然数的概念与十进制计数法]]\n![[概念或公式/重点/重点-自然数的概念与十进制计数法|重点-自然数的概念与十进制计数法]]",
+			"mathmap_file": "知识点/知识点-自然数的概念与十进制计数法.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_7_natural"
+		}
+	],
+	"edges": [
+		{
+			"id": "e7b8d09ec40c46a5",
+			"fromNode": "efe8cc44421008d8",
+			"fromSide": "right",
+			"toNode": "0bac207b035e63eb",
+			"toSide": "left"
+		},
+		{
+			"id": "9628b1cf16a91ac3",
+			"fromNode": "efe8cc44421008d8",
+			"fromSide": "right",
+			"toNode": "7e94c6a99e130bf8",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:从结绳计数说起",
+		"source_id": "bsd-primary-4a"
+	}
+}

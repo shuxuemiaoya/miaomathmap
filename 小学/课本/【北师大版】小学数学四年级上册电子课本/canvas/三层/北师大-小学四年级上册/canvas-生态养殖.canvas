@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "7d9021b9b0052ea5",
+			"type": "text",
+			"text": "# 生态养殖\n[课时详图：生态养殖（四则混合运算顺序与括号）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96%EF%BC%88%E5%9B%9B%E5%88%99%E6%B7%B7%E5%90%88%E8%BF%90%E7%AE%97%E9%A1%BA%E5%BA%8F%E4%B8%8E%E6%8B%AC%E5%8F%B7%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8e8196109cbfe7ed",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%BF%90%E7%AE%97%E5%BE%8B.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2e87ae2d608a4c66",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学四年级上册/第五单元 运算律/练一练（生态养殖）|练一练（生态养殖）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "0f614af5a930deed",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%9F%E6%80%81%E5%85%BB%E6%AE%96%E8%B4%AD%E4%B9%B0%E9%B8%A1%E9%B9%85%E8%B4%B9%E7%94%A8%E9%97%AE%E9%A2%98.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "3f2de7eacf7d6844",
+			"type": "text",
+			"text": "[[知识点/知识点-四则混合运算顺序（不含中括号）|知识点-四则混合运算顺序（不含中括号）]]\n![[概念或公式/重点/重点-四则混合运算顺序（不含中括号）|重点-四则混合运算顺序（不含中括号）]]",
+			"mathmap_file": "知识点/知识点-四则混合运算顺序（不含中括号）.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_5_1_order_ops"
+		}
+	],
+	"edges": [
+		{
+			"id": "7413d7de7a103800",
+			"fromNode": "0f614af5a930deed",
+			"fromSide": "right",
+			"toNode": "3f2de7eacf7d6844",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:生态养殖",
+		"source_id": "bsd-primary-4a"
+	}
+}

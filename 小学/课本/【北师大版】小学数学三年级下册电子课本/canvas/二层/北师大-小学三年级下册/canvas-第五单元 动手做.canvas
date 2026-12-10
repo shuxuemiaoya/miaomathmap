@@ -1,0 +1,108 @@
+{
+	"nodes": [
+		{
+			"id": "e553201ae71f9427",
+			"type": "text",
+			"text": "# 第五单元 动手做\n[5.1 拆盒子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8B%86%E7%9B%92%E5%AD%90.canvas)\n[5.2 叠盒子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%A0%E7%9B%92%E5%AD%90.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 136
+		},
+		{
+			"id": "f3650e2ddf6b50e7",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f1fe2bb943920aaf",
+			"type": "text",
+			"text": "[5.1 拆盒子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8B%86%E7%9B%92%E5%AD%90.canvas)",
+			"x": 29,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "1a17df3a3860c667",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体盒子的展开图剪法与特征|长方体盒子]]",
+			"mathmap_file": "知识点/知识点-长方体盒子的展开图剪法与特征.md",
+			"x": 0,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_1_1"
+		},
+		{
+			"id": "5342322c3ee52e4a",
+			"type": "text",
+			"text": "[[知识点/知识点-正方体及多种立体图形展开图的多样性|正方体]]",
+			"mathmap_file": "知识点/知识点-正方体及多种立体图形展开图的多样性.md",
+			"x": 188,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_1_2"
+		},
+		{
+			"id": "3471b7df1211880e",
+			"type": "text",
+			"text": "[5.2 叠盒子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%A0%E7%9B%92%E5%AD%90.canvas)",
+			"x": 298,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "3b19bd2ce26a9705",
+			"type": "text",
+			"text": "[[知识点/知识点-根据展开图折叠还原长方体与立体图形|根据展开图折叠还]]",
+			"mathmap_file": "知识点/知识点-根据展开图折叠还原长方体与立体图形.md",
+			"x": 338,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_2_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "d8b0a68921cff949",
+			"fromNode": "f1fe2bb943920aaf",
+			"fromSide": "bottom",
+			"toNode": "1a17df3a3860c667",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2c23d23cdb84a546",
+			"fromNode": "f1fe2bb943920aaf",
+			"fromSide": "bottom",
+			"toNode": "5342322c3ee52e4a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "fa2e14bd0e17d151",
+			"fromNode": "3471b7df1211880e",
+			"fromSide": "bottom",
+			"toNode": "3b19bd2ce26a9705",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第五单元 动手做",
+		"source_id": "bsd-primary-3b"
+	}
+}

@@ -1,0 +1,87 @@
+{
+	"nodes": [
+		{
+			"id": "61eddb91abac5dc0",
+			"type": "text",
+			"text": "# 走进美丽乡村（1~5的认识）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "36fcf27cefb003ad",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B5%B0%E8%BF%9B%E7%BE%8E%E4%B8%BD%E4%B9%A1%E6%9D%91.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1329d829297e5b15",
+			"type": "text",
+			"text": "[[知识点/知识点-1~5的认识与基数意义|知识点-1~5的认识与基数意义]]\n![[概念或公式/重点/重点-1~5的认识与基数意义|重点-1~5的认识与基数意义]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "50cf3c814e915cbb",
+			"type": "text",
+			"text": "[[问题袋/情境引入-走进美丽乡村|情境引入-走进美丽乡村]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b88f4cb4f7d79109",
+			"type": "text",
+			"text": "[[知识点/知识点-1~5的序数意义（第几）|知识点-1~5的序数意义（第几）]]\n![[概念或公式/重点/重点-1~5的序数意义（第几）|重点-1~5的序数意义（第几）]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "4f28e68510ec71e3",
+			"type": "text",
+			"text": "[[问题袋/思考-几个与第几|思考-几个与第几]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "34134143792b4d1d",
+			"fromNode": "50cf3c814e915cbb",
+			"fromSide": "right",
+			"toNode": "1329d829297e5b15",
+			"toSide": "left"
+		},
+		{
+			"id": "1967156a8f98766f",
+			"fromNode": "4f28e68510ec71e3",
+			"fromSide": "right",
+			"toNode": "b88f4cb4f7d79109",
+			"toSide": "left"
+		},
+		{
+			"id": "36dbacf79874a679",
+			"fromNode": "1329d829297e5b15",
+			"fromSide": "bottom",
+			"toNode": "b88f4cb4f7d79109",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-1a"
+	}
+}

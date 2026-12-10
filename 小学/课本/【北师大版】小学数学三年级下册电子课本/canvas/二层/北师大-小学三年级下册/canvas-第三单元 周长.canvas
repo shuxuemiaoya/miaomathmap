@@ -1,0 +1,146 @@
+{
+	"nodes": [
+		{
+			"id": "831013378b4d2216",
+			"type": "text",
+			"text": "# 第三单元 周长\n[3.1 什么是周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BB%80%E4%B9%88%E6%98%AF%E5%91%A8%E9%95%BF.canvas)\n[3.2 长方形周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E5%BD%A2%E5%91%A8%E9%95%BF.canvas)\n[3.3 相等的周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9B%B8%E7%AD%89%E7%9A%84%E5%91%A8%E9%95%BF.canvas)\n[整理与复习·我的收获与我的问题](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%91%A8%E9%95%BF/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%C2%B7%E6%88%91%E7%9A%84%E6%94%B6%E8%8E%B7%E4%B8%8E%E6%88%91%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 184
+		},
+		{
+			"id": "83ff01145507321c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "15748ae78a73d0e3",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级下册/第三单元 周长/整理与复习·巩固与应用|整理与复习·巩固与应用]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "d6c6d81be1542051",
+			"type": "text",
+			"text": "[3.1 什么是周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BB%80%E4%B9%88%E6%98%AF%E5%91%A8%E9%95%BF.canvas)",
+			"x": 43,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "189ff438fde3dc25",
+			"type": "text",
+			"text": "[[知识点/知识点-周长的含义与测量方法|周长的含义]]",
+			"mathmap_file": "知识点/知识点-周长的含义与测量方法.md",
+			"x": 0,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_1_1"
+		},
+		{
+			"id": "4cd9e8710dfb905d",
+			"type": "text",
+			"text": "[[知识点/知识点-沿边线数格与多边形周长累加计算|沿边线数格]]",
+			"mathmap_file": "知识点/知识点-沿边线数格与多边形周长累加计算.md",
+			"x": 188,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_1_2"
+		},
+		{
+			"id": "67487e4e9bd625e7",
+			"type": "text",
+			"text": "[3.2 长方形周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E5%BD%A2%E5%91%A8%E9%95%BF.canvas)",
+			"x": 326,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "b3a5281bc7ae42cb",
+			"type": "text",
+			"text": "[[知识点/知识点-长方形与正方形周长的计算方法|长方形]]",
+			"mathmap_file": "知识点/知识点-长方形与正方形周长的计算方法.md",
+			"x": 391,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_2_1"
+		},
+		{
+			"id": "f88ccffb0206f69b",
+			"type": "text",
+			"text": "[3.3 相等的周长](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9B%B8%E7%AD%89%E7%9A%84%E5%91%A8%E9%95%BF.canvas)",
+			"x": 566,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "e422fa3182bb54ef",
+			"type": "text",
+			"text": "[[知识点/知识点-周长相等的长方形与图形特征|周长相等的长方形]]",
+			"mathmap_file": "知识点/知识点-周长相等的长方形与图形特征.md",
+			"x": 606,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_3_3_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "5ff9eabbc30da813",
+			"fromNode": "d6c6d81be1542051",
+			"fromSide": "bottom",
+			"toNode": "189ff438fde3dc25",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8264707a999d97af",
+			"fromNode": "d6c6d81be1542051",
+			"fromSide": "bottom",
+			"toNode": "4cd9e8710dfb905d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "35044585bb108a3b",
+			"fromNode": "67487e4e9bd625e7",
+			"fromSide": "bottom",
+			"toNode": "b3a5281bc7ae42cb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "939916db3313185b",
+			"fromNode": "f88ccffb0206f69b",
+			"fromSide": "bottom",
+			"toNode": "e422fa3182bb54ef",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第三单元 周长",
+		"source_id": "bsd-primary-3b"
+	}
+}

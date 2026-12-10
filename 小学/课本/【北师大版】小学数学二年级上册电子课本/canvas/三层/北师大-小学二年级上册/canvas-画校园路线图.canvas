@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "7d9730aa2144809b",
+			"type": "text",
+			"text": "# 画校园路线图\n[课时详图：画校园路线图](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%BB%E6%A0%A1%E5%9B%AD%E8%B7%AF%E7%BA%BF%E5%9B%BE.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "8574e048e4cdcafb",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E7%94%BB%E6%A0%A1%E5%9B%AD%E8%B7%AF%E7%BA%BF%E5%9B%BE.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e7a5ce62347f1fc6",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AE%A4%E8%AF%86%E4%B8%9C%E3%80%81%E5%8D%97%E3%80%81%E8%A5%BF%E3%80%81%E5%8C%97%E4%B8%8E%E7%94%BB%E6%A0%A1%E5%9B%AD%E8%B7%AF%E7%BA%BF%E5%9B%BE%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "16be4e598a0d3789",
+			"type": "text",
+			"text": "[[知识点/知识点-认识东、南、西、北与画校园路线图|知识点-认识东、南、西、北与画校园路线图]]\n![[概念或公式/重点/重点-认识东、南、西、北与画校园路线图|重点-认识东、南、西、北与画校园路线图]]",
+			"mathmap_file": "知识点/知识点-认识东、南、西、北与画校园路线图.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_zh1_1_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "ff5f85e60c9ab2d9",
+			"fromNode": "e7a5ce62347f1fc6",
+			"fromSide": "right",
+			"toNode": "16be4e598a0d3789",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:画校园路线图",
+		"source_id": "bsd-primary-2a"
+	}
+}

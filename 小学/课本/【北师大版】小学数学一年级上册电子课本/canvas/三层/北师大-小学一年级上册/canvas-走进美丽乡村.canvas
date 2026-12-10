@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "1117709b9b675a98",
+			"type": "text",
+			"text": "# 1.1 走进美丽乡村\n[课时详图：走进美丽乡村（1~5的认识）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B5%B0%E8%BF%9B%E7%BE%8E%E4%B8%BD%E4%B9%A1%E6%9D%91%EF%BC%881~5%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "1b2b47325c1196e7",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "886eb258336d4335",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学一年级上册/第一单元 生活中的数/练一练（走进美丽乡村）|练一练（走进美丽乡村）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "6e14ab556e04e505",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B5%B0%E8%BF%9B%E7%BE%8E%E4%B8%BD%E4%B9%A1%E6%9D%91.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "cd4cace1d5a2ab4b",
+			"type": "text",
+			"text": "[[知识点/知识点-1~5的认识与基数意义|知识点-1~5的认识与基数意义]]\n![[概念或公式/重点/重点-1~5的认识与基数意义|重点-1~5的认识与基数意义]]",
+			"mathmap_file": "知识点/知识点-1~5的认识与基数意义.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_1_1"
+		},
+		{
+			"id": "16cded3caf97e8c7",
+			"type": "text",
+			"text": "[[知识点/知识点-1~5的序数意义（第几）|知识点-1~5的序数意义（第几）]]\n![[概念或公式/重点/重点-1~5的序数意义（第几）|重点-1~5的序数意义（第几）]]",
+			"mathmap_file": "知识点/知识点-1~5的序数意义（第几）.md",
+			"x": 930,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_1_1_ord"
+		}
+	],
+	"edges": [
+		{
+			"id": "24ca4afab8de7073",
+			"fromNode": "6e14ab556e04e505",
+			"fromSide": "right",
+			"toNode": "cd4cace1d5a2ab4b",
+			"toSide": "left"
+		},
+		{
+			"id": "57f656c4c6aab23f",
+			"fromNode": "cd4cace1d5a2ab4b",
+			"fromSide": "right",
+			"toNode": "16cded3caf97e8c7",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:1.1 走进美丽乡村",
+		"source_id": "bsd-primary-1a"
+	}
+}

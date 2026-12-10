@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "297b71fc4fed6203",
+			"type": "text",
+			"text": "# 综合实践 参加趣味运动会\n[课时详图：参加趣味运动会（学习单元）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%82%E5%8A%A0%E8%B6%A3%E5%91%B3%E8%BF%90%E5%8A%A8%E4%BC%9A%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "44465d3e38816b9a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%8F%82%E5%8A%A0%E8%B6%A3%E5%91%B3%E8%BF%90%E5%8A%A8%E4%BC%9A.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c79ffbb633a065b9",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E7%BB%BC%E5%90%88%E4%B8%8E%E5%AE%9E%E8%B7%B5-%E5%8F%82%E5%8A%A0%E8%B6%A3%E5%91%B3%E8%BF%90%E5%8A%A8%E4%BC%9A.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:综合实践 参加趣味运动会",
+		"source_id": "bsd-primary-2b"
+	}
+}

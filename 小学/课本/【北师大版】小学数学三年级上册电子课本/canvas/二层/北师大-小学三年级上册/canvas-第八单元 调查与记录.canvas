@@ -1,0 +1,88 @@
+{
+	"nodes": [
+		{
+			"id": "dd5193b67a5941a7",
+			"type": "text",
+			"text": "# 第八单元 调查与记录\n[评选吉祥物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%84%E9%80%89%E5%90%89%E7%A5%A5%E7%89%A9.canvas)\n[购买水果](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E4%B9%B0%E6%B0%B4%E6%9E%9C.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 136
+		},
+		{
+			"id": "45cc59b3549ad09a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ed1a2564b71741ec",
+			"type": "text",
+			"text": "[评选吉祥物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%84%E9%80%89%E5%90%89%E7%A5%A5%E7%89%A9.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "c0553813c96552c1",
+			"type": "text",
+			"text": "[[知识点/知识点-收集与整理调查数据|收集]]",
+			"mathmap_file": "知识点/知识点-收集与整理调查数据.md",
+			"x": 65,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_10_1_1"
+		},
+		{
+			"id": "41d4188e5d294765",
+			"type": "text",
+			"text": "[购买水果](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E4%B9%B0%E6%B0%B4%E6%9E%9C.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "0934f36ae4c7fe00",
+			"type": "text",
+			"text": "[[知识点/知识点-用多种符号记录数据与统计分析|用多种符号记录数]]",
+			"mathmap_file": "知识点/知识点-用多种符号记录数据与统计分析.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_10_2_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "ad56763fcce3d2c6",
+			"fromNode": "ed1a2564b71741ec",
+			"fromSide": "bottom",
+			"toNode": "c0553813c96552c1",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "4dac9e259abafe3c",
+			"fromNode": "41d4188e5d294765",
+			"fromSide": "bottom",
+			"toNode": "0934f36ae4c7fe00",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第八单元 调查与记录",
+		"source_id": "bsd-primary-3a"
+	}
+}

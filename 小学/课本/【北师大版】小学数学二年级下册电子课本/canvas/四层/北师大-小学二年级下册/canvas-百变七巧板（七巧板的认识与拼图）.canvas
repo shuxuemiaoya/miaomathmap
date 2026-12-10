@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "45d6e4f4a70d7a43",
+			"type": "text",
+			"text": "# 百变七巧板（七巧板的认识与拼图）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "06fc1df1f95f91e1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%99%BE%E5%8F%98%E4%B8%83%E5%B7%A7%E6%9D%BF.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "27a930718783f0fa",
+			"type": "text",
+			"text": "[[知识点/知识点-七巧板的拼组|知识点-七巧板的拼组]]\n![[概念或公式/重点/重点-七巧板的拼组|重点-七巧板的拼组]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "e5139c4d259d94ba",
+			"type": "text",
+			"text": "[[问题袋/情境引入-百变七巧板（七巧板的认识与拼图）情境引入|情境引入-百变七巧板（七巧板的认识与拼图）情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "77d669bd6f61e9e7",
+			"fromNode": "e5139c4d259d94ba",
+			"fromSide": "right",
+			"toNode": "27a930718783f0fa",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2b"
+	}
+}

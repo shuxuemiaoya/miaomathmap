@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "43394e29b55089a0",
+			"type": "text",
+			"text": "# 小小清点员",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5acb14672f4f2fe8",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%B8%85%E7%82%B9%E5%91%98.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b26e31fd1926309d",
+			"type": "text",
+			"text": "[[知识点/知识点-同数连加与乘法的初步认识|知识点-同数连加与乘法的初步认识]]\n![[概念或公式/重点/重点-同数连加与乘法的初步认识|重点-同数连加与乘法的初步认识]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d81ad07d54a3c0d2",
+			"type": "text",
+			"text": "[[问题袋/情境引入-同数连加与乘法的初步认识情境引入|情境引入-同数连加与乘法的初步认识情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "d92888c484d690a3",
+			"fromNode": "d81ad07d54a3c0d2",
+			"fromSide": "right",
+			"toNode": "b26e31fd1926309d",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2a"
+	}
+}

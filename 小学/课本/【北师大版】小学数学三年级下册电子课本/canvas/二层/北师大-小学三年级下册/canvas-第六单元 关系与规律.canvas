@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "60aade5d3a6193cc",
+			"type": "text",
+			"text": "# 第六单元 关系与规律\n[6.1 不计算城堡](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%8D%E8%AE%A1%E7%AE%97%E5%9F%8E%E5%A0%A1.canvas)\n[6.2 相等城堡](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9B%B8%E7%AD%89%E5%9F%8E%E5%A0%A1.canvas)\n[6.3 欢庆节目](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A2%E5%BA%86%E8%8A%82%E7%9B%AE.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "1f33d5710ff94a1c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "8dbd2b45c3033085",
+			"type": "text",
+			"text": "[6.1 不计算城堡](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%8D%E8%AE%A1%E7%AE%97%E5%9F%8E%E5%A0%A1.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "063f8d97b8b9c98f",
+			"type": "text",
+			"text": "[[知识点/知识点-利用加法算式中的大小关系不计算直接比较|利用加法算式中]]",
+			"mathmap_file": "知识点/知识点-利用加法算式中的大小关系不计算直接比较.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_1_1"
+		},
+		{
+			"id": "4a620dde49afe14f",
+			"type": "text",
+			"text": "[6.2 相等城堡](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9B%B8%E7%AD%89%E5%9F%8E%E5%A0%A1.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "424bd0e6b3eea8f7",
+			"type": "text",
+			"text": "[[知识点/知识点-和相等算式中两个加数之间的差不变规律|和相等算式中两个]]",
+			"mathmap_file": "知识点/知识点-和相等算式中两个加数之间的差不变规律.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_2_1"
+		},
+		{
+			"id": "535f7509123f0c40",
+			"type": "text",
+			"text": "[6.3 欢庆节目](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A2%E5%BA%86%E8%8A%82%E7%9B%AE.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "9b728f34a51ffdc9",
+			"type": "text",
+			"text": "[[知识点/知识点-用符号表示周期规律并推算第几个图形|用符号表示周期规]]",
+			"mathmap_file": "知识点/知识点-用符号表示周期规律并推算第几个图形.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_3_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "ce3f5b57e6a93d8e",
+			"fromNode": "8dbd2b45c3033085",
+			"fromSide": "bottom",
+			"toNode": "063f8d97b8b9c98f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "69865dbdfcc2a027",
+			"fromNode": "4a620dde49afe14f",
+			"fromSide": "bottom",
+			"toNode": "424bd0e6b3eea8f7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "28d252d4d7e40cff",
+			"fromNode": "535f7509123f0c40",
+			"fromSide": "bottom",
+			"toNode": "9b728f34a51ffdc9",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第六单元 关系与规律",
+		"source_id": "bsd-primary-3b"
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "18897340d7a920c5",
+			"type": "text",
+			"text": "# 生活中的小数\n[课时详图：生活中的小数（0.1与0.01的十进关系）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%B0%8F%E6%95%B0%EF%BC%880.1%E4%B8%8E0.01%E7%9A%84%E5%8D%81%E8%BF%9B%E5%85%B3%E7%B3%BB%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "20c609eae24425e0",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%B0%8F%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "60830e7adb4d254b",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级上册/第七单元 认识小数/练一练（生活中的小数）|练一练（生活中的小数）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "61e5beca1d76693e",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%B0%8F%E6%95%B0.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "cb0ec3d537dd6e99",
+			"type": "text",
+			"text": "[[知识点/知识点-小数的十进关系（0.1与0.01）|知识点-小数的十进关系（0.1与0.01）]]\n![[概念或公式/重点/重点-小数的十进关系（0.1与0.01）|重点-小数的十进关系（0.1与0.01）]]",
+			"mathmap_file": "知识点/知识点-小数的十进关系（0.1与0.01）.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_9_6_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "a799d461b808b11f",
+			"fromNode": "61e5beca1d76693e",
+			"fromSide": "right",
+			"toNode": "cb0ec3d537dd6e99",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:生活中的小数",
+		"source_id": "bsd-primary-3a"
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "0a31051c34aa9c5a",
+			"type": "text",
+			"text": "# 2.2 轴对称（二）\n[课时详图：轴对称（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%BD%B4%E5%AF%B9%E7%A7%B0%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "9223dda49a16b8a9",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f4fd784ce6e5bc70",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级下册/第二单元 图形的运动（二）/练一练（轴对称（二））|练一练（轴对称（二））]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "0a23b9b5a8581653",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%AF%B9%E6%8A%98%E5%89%AA%E5%87%BA%E8%BD%B4%E5%AF%B9%E7%A7%B0%E5%9B%BE%E5%BD%A2.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "1f1ee3a4a5e8a82f",
+			"type": "text",
+			"text": "[[知识点/知识点-轴对称图形的制作与特征推理|知识点-轴对称图形的制作与特征推理]]\n![[概念或公式/重点/重点-轴对称图形的制作与特征推理|重点-轴对称图形的制作与特征推理]]",
+			"mathmap_file": "知识点/知识点-轴对称图形的制作与特征推理.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_2_2_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "1cc3bdd82d305069",
+			"fromNode": "0a23b9b5a8581653",
+			"fromSide": "right",
+			"toNode": "1f1ee3a4a5e8a82f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:2.2 轴对称（二）",
+		"source_id": "bsd-primary-3b"
+	}
+}

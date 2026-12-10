@@ -1,0 +1,204 @@
+{
+	"nodes": [
+		{
+			"id": "0774f6d8d554ba72",
+			"type": "text",
+			"text": "# 第一单元 100以内数加与减（二）\n[借阅图书](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%80%9F%E9%98%85%E5%9B%BE%E4%B9%A6.canvas)\n[图书角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BE%E4%B9%A6%E8%A7%92.canvas)\n[套圈游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%97%E5%9C%88%E6%B8%B8%E6%88%8F.canvas)\n[摘苹果](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%98%E8%8B%B9%E6%9E%9C.canvas)\n[收玉米](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%94%B6%E7%8E%89%E7%B1%B3.canvas)\n[跳绳](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B7%B3%E7%BB%B3.canvas)\n[整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20100%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 256
+		},
+		{
+			"id": "aa8df56f5fae60b9",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "f8776b8927621e97",
+			"type": "text",
+			"text": "[借阅图书](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%80%9F%E9%98%85%E5%9B%BE%E4%B9%A6.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "fc13ac9fc99d6584",
+			"type": "text",
+			"text": "[[知识点/知识点-两位数减一位数与两位数减两位数的口算退位减法|两位数减一位数]]",
+			"mathmap_file": "知识点/知识点-两位数减一位数与两位数减两位数的口算退位减法.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_3_1_1"
+		},
+		{
+			"id": "8ee04bc94d90a418",
+			"type": "text",
+			"text": "[图书角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BE%E4%B9%A6%E8%A7%92.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "06bceac163b705e8",
+			"type": "text",
+			"text": "[[知识点/知识点-两位数加一位数与两位数加两位数的口算进位加法|两位数加一位数]]",
+			"mathmap_file": "知识点/知识点-两位数加一位数与两位数加两位数的口算进位加法.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_1_1_1"
+		},
+		{
+			"id": "c7ef4fea0f26ee5d",
+			"type": "text",
+			"text": "[套圈游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%97%E5%9C%88%E6%B8%B8%E6%88%8F.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "386f21c2a0ab8f49",
+			"type": "text",
+			"text": "[[知识点/知识点-100以内加减法的综合策略（套圈游戏）|100以内加减法]]",
+			"mathmap_file": "知识点/知识点-100以内加减法的综合策略（套圈游戏）.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_6_1_1"
+		},
+		{
+			"id": "f50244fb68f6e445",
+			"type": "text",
+			"text": "[摘苹果](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%98%E8%8B%B9%E6%9E%9C.canvas)",
+			"x": 720,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "dd546ff292c73007",
+			"type": "text",
+			"text": "[[知识点/知识点-两位数加两位数的竖式进位加法|两位数加两位数]]",
+			"mathmap_file": "知识点/知识点-两位数加两位数的竖式进位加法.md",
+			"x": 760,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_2_1_1"
+		},
+		{
+			"id": "579841a14603f73e",
+			"type": "text",
+			"text": "[收玉米](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%94%B6%E7%8E%89%E7%B1%B3.canvas)",
+			"x": 960,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "c61696b3bc1e0d8a",
+			"type": "text",
+			"text": "[[知识点/知识点-两位数减两位数的竖式退位减法|两位数减两位数]]",
+			"mathmap_file": "知识点/知识点-两位数减两位数的竖式退位减法.md",
+			"x": 1000,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_4_1_1"
+		},
+		{
+			"id": "0757f08a461f080f",
+			"type": "text",
+			"text": "[跳绳](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B7%B3%E7%BB%B3.canvas)",
+			"x": 1200,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "021425a4ab79fb9d",
+			"type": "text",
+			"text": "[[知识点/知识点-求比一个数多（少）几的数|求比一个数多]]",
+			"mathmap_file": "知识点/知识点-求比一个数多（少）几的数.md",
+			"x": 1242,
+			"y": 358,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_1_5_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "de06485bfd486dcd",
+			"fromNode": "f8776b8927621e97",
+			"fromSide": "bottom",
+			"toNode": "fc13ac9fc99d6584",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7aeddfc404519d23",
+			"fromNode": "8ee04bc94d90a418",
+			"fromSide": "bottom",
+			"toNode": "06bceac163b705e8",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "f30b9891458d6212",
+			"fromNode": "c7ef4fea0f26ee5d",
+			"fromSide": "bottom",
+			"toNode": "386f21c2a0ab8f49",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "75c95c3dc7c3af51",
+			"fromNode": "f50244fb68f6e445",
+			"fromSide": "bottom",
+			"toNode": "dd546ff292c73007",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e38b66c8d4e5a8cf",
+			"fromNode": "579841a14603f73e",
+			"fromSide": "bottom",
+			"toNode": "c61696b3bc1e0d8a",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "a0f65b21ebda0c9d",
+			"fromNode": "0757f08a461f080f",
+			"fromSide": "bottom",
+			"toNode": "021425a4ab79fb9d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第一单元 100以内数加与减（二）",
+		"source_id": "bsd-primary-2a"
+	}
+}

@@ -1,0 +1,59 @@
+{
+	"nodes": [
+		{
+			"id": "334099045c209e66",
+			"type": "text",
+			"text": "# 综合实践 参加欢乐购物活动\n[参加欢乐购物活动](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%82%E5%8A%A0%E6%AC%A2%E4%B9%90%E8%B4%AD%E7%89%A9%E6%B4%BB%E5%8A%A8.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "b91375662ad12a27",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "9c0dcfb4f85dc970",
+			"type": "text",
+			"text": "[参加欢乐购物活动](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%82%E5%8A%A0%E6%AC%A2%E4%B9%90%E8%B4%AD%E7%89%A9%E6%B4%BB%E5%8A%A8.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "e4b405cba7210b4b",
+			"type": "text",
+			"text": "[[知识点/知识点-认识人民币与模拟购物|认识人民币]]",
+			"mathmap_file": "知识点/知识点-认识人民币与模拟购物.md",
+			"x": 51,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_zh2_1_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "773a3f806bf3049b",
+			"fromNode": "9c0dcfb4f85dc970",
+			"fromSide": "bottom",
+			"toNode": "e4b405cba7210b4b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:综合实践 参加欢乐购物活动",
+		"source_id": "bsd-primary-2a"
+	}
+}

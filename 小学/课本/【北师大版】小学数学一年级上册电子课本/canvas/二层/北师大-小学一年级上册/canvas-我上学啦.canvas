@@ -1,0 +1,99 @@
+{
+	"nodes": [
+		{
+			"id": "df5f03028a0a8da8",
+			"type": "text",
+			"text": "# 我上学啦\n[我上学啦](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%91%E4%B8%8A%E5%AD%A6%E5%95%A6.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "0e8d0a11b3ec57a1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d4b635c6992a70cc",
+			"type": "text",
+			"text": "[我上学啦](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%91%E4%B8%8A%E5%AD%A6%E5%95%A6.canvas)",
+			"x": 157,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "5fd674baaef96c00",
+			"type": "text",
+			"text": "[[知识点/知识点-用数字介绍自己与家人|用数字介绍自己]]",
+			"mathmap_file": "知识点/知识点-用数字介绍自己与家人.md",
+			"x": 0,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_0_1_1"
+		},
+		{
+			"id": "9b0762c858b2fda0",
+			"type": "text",
+			"text": "[[知识点/知识点-认识课程表与校园中的数与形状|认识课程表]]",
+			"mathmap_file": "知识点/知识点-认识课程表与校园中的数与形状.md",
+			"x": 210,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_0_1_2"
+		},
+		{
+			"id": "7a6f4508e8c137fc",
+			"type": "text",
+			"text": "[[知识点/知识点-游戏中的数数与比较|游戏中的数数]]",
+			"mathmap_file": "知识点/知识点-游戏中的数数与比较.md",
+			"x": 398,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_0_1_3"
+		}
+	],
+	"edges": [
+		{
+			"id": "68747b33d05c4698",
+			"fromNode": "d4b635c6992a70cc",
+			"fromSide": "bottom",
+			"toNode": "5fd674baaef96c00",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "3ff9820752edc0bf",
+			"fromNode": "d4b635c6992a70cc",
+			"fromSide": "bottom",
+			"toNode": "9b0762c858b2fda0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "81c8e03216c5faf8",
+			"fromNode": "d4b635c6992a70cc",
+			"fromSide": "bottom",
+			"toNode": "7a6f4508e8c137fc",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:我上学啦",
+		"source_id": "bsd-primary-1a"
+	}
+}

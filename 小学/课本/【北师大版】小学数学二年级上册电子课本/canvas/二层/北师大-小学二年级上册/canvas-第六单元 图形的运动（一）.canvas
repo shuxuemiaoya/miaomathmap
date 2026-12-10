@@ -1,0 +1,88 @@
+{
+	"nodes": [
+		{
+			"id": "412ba3cfa09eaef3",
+			"type": "text",
+			"text": "# 第六单元 图形的运动（一）\n[好玩的华容道](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%BD%E7%8E%A9%E7%9A%84%E5%8D%8E%E5%AE%B9%E9%81%93.canvas)\n[折一折，做一做](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8A%98%E4%B8%80%E6%8A%98%EF%BC%8C%E5%81%9A%E4%B8%80%E5%81%9A.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 136
+		},
+		{
+			"id": "6ee09db276a5b3b3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "40a227988da60b97",
+			"type": "text",
+			"text": "[好玩的华容道](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%BD%E7%8E%A9%E7%9A%84%E5%8D%8E%E5%AE%B9%E9%81%93.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "9649b1af103db81b",
+			"type": "text",
+			"text": "[[知识点/知识点-平移与旋转的初步认识（华容道）|平移]]",
+			"mathmap_file": "知识点/知识点-平移与旋转的初步认识（华容道）.md",
+			"x": 65,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_6_2_1_1"
+		},
+		{
+			"id": "76516ddb50153e34",
+			"type": "text",
+			"text": "[折一折，做一做](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8A%98%E4%B8%80%E6%8A%98%EF%BC%8C%E5%81%9A%E4%B8%80%E5%81%9A.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "56417921192f2cb9",
+			"type": "text",
+			"text": "[[知识点/知识点-轴对称图形的初步认识|轴对称图形]]",
+			"mathmap_file": "知识点/知识点-轴对称图形的初步认识.md",
+			"x": 291,
+			"y": 358,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_6_1_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "dc8de5f50ff9640a",
+			"fromNode": "40a227988da60b97",
+			"fromSide": "bottom",
+			"toNode": "9649b1af103db81b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ba00dd55869d278b",
+			"fromNode": "76516ddb50153e34",
+			"fromSide": "bottom",
+			"toNode": "56417921192f2cb9",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第六单元 图形的运动（一）",
+		"source_id": "bsd-primary-2a"
+	}
+}

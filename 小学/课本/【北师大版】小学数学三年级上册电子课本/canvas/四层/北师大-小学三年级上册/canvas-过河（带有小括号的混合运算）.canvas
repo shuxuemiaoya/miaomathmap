@@ -1,0 +1,87 @@
+{
+	"nodes": [
+		{
+			"id": "df5c6320c381d7be",
+			"type": "text",
+			"text": "# 过河（带有小括号的混合运算）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e20ae6884364efe4",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%87%E6%B2%B3.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "5d4d098021ab969a",
+			"type": "text",
+			"text": "[[知识点/知识点-带有小括号的混合运算顺序|知识点-带有小括号的混合运算顺序]]\n![[概念或公式/重点/重点-带有小括号的混合运算顺序|重点-带有小括号的混合运算顺序]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "4d552adf6f7244b8",
+			"type": "text",
+			"text": "[[问题袋/情境引入-过河|情境引入-过河]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "91f327dce98bc12e",
+			"type": "text",
+			"text": "[[问题袋/尝试·思考-试一试（过河）|尝试·思考-试一试（过河）]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b6b4ee5c87c124cb",
+			"type": "text",
+			"text": "[[小提示/小提示-小括号的由来与作用|小提示-小括号的由来与作用]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "70b24989c875241a",
+			"fromNode": "4d552adf6f7244b8",
+			"fromSide": "right",
+			"toNode": "5d4d098021ab969a",
+			"toSide": "left"
+		},
+		{
+			"id": "f61c65f3ce245795",
+			"fromNode": "5d4d098021ab969a",
+			"fromSide": "right",
+			"toNode": "91f327dce98bc12e",
+			"toSide": "left"
+		},
+		{
+			"id": "db9c5fab1da56dc6",
+			"fromNode": "5d4d098021ab969a",
+			"fromSide": "right",
+			"toNode": "b6b4ee5c87c124cb",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3a"
+	}
+}

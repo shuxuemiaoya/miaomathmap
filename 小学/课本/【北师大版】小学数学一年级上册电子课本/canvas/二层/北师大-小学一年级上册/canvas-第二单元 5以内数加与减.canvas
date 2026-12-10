@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "84c3fa89150b6247",
+			"type": "text",
+			"text": "# 第二单元 5以内数加与减\n[2.1 一共有多少](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%80%E5%85%B1%E6%9C%89%E5%A4%9A%E5%B0%91.canvas)\n[2.2 还剩下多少](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%98%E5%89%A9%E4%B8%8B%E5%A4%9A%E5%B0%91.canvas)\n[2.3 可爱的小猫](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E5%B0%8F%E7%8C%AB.canvas)\n[整理与复习（5以内数加与减）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%205%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%885%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 184
+		},
+		{
+			"id": "8c79438010a53617",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4e2b6c2958b0c7ea",
+			"type": "text",
+			"text": "[2.1 一共有多少](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%80%E5%85%B1%E6%9C%89%E5%A4%9A%E5%B0%91.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "22affe4449ebbb6d",
+			"type": "text",
+			"text": "[[知识点/知识点-加法的意义与5以内数的加法|加法的意义]]",
+			"mathmap_file": "知识点/知识点-加法的意义与5以内数的加法.md",
+			"x": 51,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_1_1"
+		},
+		{
+			"id": "1da2b08ac477c50d",
+			"type": "text",
+			"text": "[2.2 还剩下多少](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%98%E5%89%A9%E4%B8%8B%E5%A4%9A%E5%B0%91.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "3b42e89761498dee",
+			"type": "text",
+			"text": "[[知识点/知识点-减法的意义与5以内数的减法|减法的意义]]",
+			"mathmap_file": "知识点/知识点-减法的意义与5以内数的减法.md",
+			"x": 291,
+			"y": 358,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_2_1"
+		},
+		{
+			"id": "19ca11a0eea6ee6d",
+			"type": "text",
+			"text": "[2.3 可爱的小猫](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E5%B0%8F%E7%8C%AB.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "179f1e16fa525255",
+			"type": "text",
+			"text": "[[知识点/知识点-0的加减法与加减互逆关系|0的加减法]]",
+			"mathmap_file": "知识点/知识点-0的加减法与加减互逆关系.md",
+			"x": 531,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_2_3_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "71d0766c2c8f7f27",
+			"fromNode": "4e2b6c2958b0c7ea",
+			"fromSide": "bottom",
+			"toNode": "22affe4449ebbb6d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d3dc66e553bfc442",
+			"fromNode": "1da2b08ac477c50d",
+			"fromSide": "bottom",
+			"toNode": "3b42e89761498dee",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8980e610b78f280d",
+			"fromNode": "19ca11a0eea6ee6d",
+			"fromSide": "bottom",
+			"toNode": "179f1e16fa525255",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第二单元 5以内数加与减",
+		"source_id": "bsd-primary-1a"
+	}
+}

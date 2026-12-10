@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "cc4f988bdecf7142",
+			"type": "text",
+			"text": "# 搭配中的学问\n[课时详图：搭配中的学问（有序搭配与连线计数）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%90%AD%E9%85%8D%E4%B8%AD%E7%9A%84%E5%AD%A6%E9%97%AE%EF%BC%88%E6%9C%89%E5%BA%8F%E6%90%AD%E9%85%8D%E4%B8%8E%E8%BF%9E%E7%BA%BF%E8%AE%A1%E6%95%B0%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "4ab299b3fdf79dd1",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E6%90%AD%E9%85%8D%E4%B8%AD%E7%9A%84%E5%AD%A6%E9%97%AE.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fed8435cd7be34f5",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%90%AD%E9%85%8D%E4%B8%AD%E7%9A%84%E5%AD%A6%E9%97%AE.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "e4f8b6a2321747ef",
+			"type": "text",
+			"text": "[[知识点/知识点-有序搭配与连线计数方法|知识点-有序搭配与连线计数方法]]\n![[概念或公式/重点/重点-有序搭配与连线计数方法|重点-有序搭配与连线计数方法]]",
+			"mathmap_file": "知识点/知识点-有序搭配与连线计数方法.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_7_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "3ddd6a3ffd1fbab9",
+			"fromNode": "fed8435cd7be34f5",
+			"fromSide": "right",
+			"toNode": "e4f8b6a2321747ef",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:搭配中的学问",
+		"source_id": "bsd-primary-3a"
+	}
+}

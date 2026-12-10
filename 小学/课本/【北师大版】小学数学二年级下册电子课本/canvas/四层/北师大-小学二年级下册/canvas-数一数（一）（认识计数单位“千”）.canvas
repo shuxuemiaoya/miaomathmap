@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "7331c912c8e662e0",
+			"type": "text",
+			"text": "# 数一数（一）（认识计数单位“千”）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "56b00bfd8b24ecf8",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E4%B8%80%E6%95%B0%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "3f2ac55a5ba915da",
+			"type": "text",
+			"text": "[[知识点/知识点-认识计数单位“千”|知识点-认识计数单位“千”]]\n![[概念或公式/重点/重点-认识计数单位“千”|重点-认识计数单位“千”]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "455910b0f7c88c22",
+			"type": "text",
+			"text": "[[问题袋/情境引入-数一数（一）（认识计数单位“千”）情境引入|情境引入-数一数（一）（认识计数单位“千”）情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f1acb2064ef21bbc",
+			"type": "text",
+			"text": "[[问题袋/思考-数一数（一）（认识计数单位“千”）试一试|思考-数一数（一）（认识计数单位“千”）试一试]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "6258c289f0da6cf9",
+			"fromNode": "455910b0f7c88c22",
+			"fromSide": "right",
+			"toNode": "3f2ac55a5ba915da",
+			"toSide": "left"
+		},
+		{
+			"id": "8c434282f5d4e4b1",
+			"fromNode": "3f2ac55a5ba915da",
+			"fromSide": "right",
+			"toNode": "f1acb2064ef21bbc",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2b"
+	}
+}

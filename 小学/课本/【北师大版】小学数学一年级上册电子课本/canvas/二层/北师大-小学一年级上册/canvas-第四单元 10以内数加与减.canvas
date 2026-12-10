@@ -1,0 +1,266 @@
+{
+	"nodes": [
+		{
+			"id": "416bc393963c66a8",
+			"type": "text",
+			"text": "# 第四单元 10以内数加与减\n[4.1 猜数游戏与背土豆](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F%E4%B8%8E%E8%83%8C%E5%9C%9F%E8%B1%86.canvas)\n[4.2 课间与一共有几只](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E9%97%B4%E4%B8%8E%E4%B8%80%E5%85%B1%E6%9C%89%E5%87%A0%E5%8F%AA.canvas)\n[4.3 乘车、挖红薯与可爱的企鹅](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E8%BD%A6%E3%80%81%E6%8C%96%E7%BA%A2%E8%96%AF%E4%B8%8E%E5%8F%AF%E7%88%B1%E7%9A%84%E4%BC%81%E9%B9%85.canvas)\n[4.4 做个加法表与减法表](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%81%9A%E4%B8%AA%E5%8A%A0%E6%B3%95%E8%A1%A8%E4%B8%8E%E5%87%8F%E6%B3%95%E8%A1%A8.canvas)\n[整理与复习（10以内数加与减）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%2010%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%8810%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 208
+		},
+		{
+			"id": "a60f6376a06086fb",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "b773665aa83e2294",
+			"type": "text",
+			"text": "[4.1 猜数游戏与背土豆](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F%E4%B8%8E%E8%83%8C%E5%9C%9F%E8%B1%86.canvas)",
+			"x": 31,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "cbb1b03c1afe4f89",
+			"type": "text",
+			"text": "[[知识点/知识点-6的加减法与6的组成|6的加减法]]",
+			"mathmap_file": "知识点/知识点-6的加减法与6的组成.md",
+			"x": 0,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_1_1"
+		},
+		{
+			"id": "268884515c8611cd",
+			"type": "text",
+			"text": "[[知识点/知识点-7的加减法与7的组成|7的加减法]]",
+			"mathmap_file": "知识点/知识点-7的加减法与7的组成.md",
+			"x": 188,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_1_2"
+		},
+		{
+			"id": "a3103c93bb763bba",
+			"type": "text",
+			"text": "[4.2 课间与一共有几只](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E9%97%B4%E4%B8%8E%E4%B8%80%E5%85%B1%E6%9C%89%E5%87%A0%E5%8F%AA.canvas)",
+			"x": 460,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "ed592ca1f29dd078",
+			"type": "text",
+			"text": "[[知识点/知识点-8的加减法与8的组成|8的加减法]]",
+			"mathmap_file": "知识点/知识点-8的加减法与8的组成.md",
+			"x": 326,
+			"y": 358,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_2_1_8"
+		},
+		{
+			"id": "39d84b46632c7e3e",
+			"type": "text",
+			"text": "[[知识点/知识点-9的加减法与9的组成|9的加减法]]",
+			"mathmap_file": "知识点/知识点-9的加减法与9的组成.md",
+			"x": 514,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_2_1_9"
+		},
+		{
+			"id": "d6f3e33099238757",
+			"type": "text",
+			"text": "[[知识点/知识点-10的加减法与10的组成|10的加减法]]",
+			"mathmap_file": "知识点/知识点-10的加减法与10的组成.md",
+			"x": 702,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_2_2"
+		},
+		{
+			"id": "38dc3ade620ff7d3",
+			"type": "text",
+			"text": "[4.3 乘车、挖红薯与可爱的企鹅](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%98%E8%BD%A6%E3%80%81%E6%8C%96%E7%BA%A2%E8%96%AF%E4%B8%8E%E5%8F%AF%E7%88%B1%E7%9A%84%E4%BC%81%E9%B9%85.canvas)",
+			"x": 997,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "c04a91a9985c21e4",
+			"type": "text",
+			"text": "[[知识点/知识点-连加、连减与加减混合运算|连加、连减]]",
+			"mathmap_file": "知识点/知识点-连加、连减与加减混合运算.md",
+			"x": 858,
+			"y": 358,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_3_1"
+		},
+		{
+			"id": "359c5ae9c0355187",
+			"type": "text",
+			"text": "[[知识点/知识点-用加减法解决“同样多”问题|用加减法解决“同]]",
+			"mathmap_file": "知识点/知识点-用加减法解决“同样多”问题.md",
+			"x": 1046,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_3_2"
+		},
+		{
+			"id": "f18a66134c8f2019",
+			"type": "text",
+			"text": "[[知识点/知识点-看图理解问号并列式解决问题|看图理解问号并列]]",
+			"mathmap_file": "知识点/知识点-看图理解问号并列式解决问题.md",
+			"x": 1256,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_3_3"
+		},
+		{
+			"id": "9b95f157ef0f93ca",
+			"type": "text",
+			"text": "[4.4 做个加法表与减法表](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%81%9A%E4%B8%AA%E5%8A%A0%E6%B3%95%E8%A1%A8%E4%B8%8E%E5%87%8F%E6%B3%95%E8%A1%A8.canvas)",
+			"x": 1461,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "b3934f432cbc66a9",
+			"type": "text",
+			"text": "[[知识点/知识点-10以内加法表与规律整理|10以内加法表]]",
+			"mathmap_file": "知识点/知识点-10以内加法表与规律整理.md",
+			"x": 1416,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_4_1"
+		},
+		{
+			"id": "37d534a29a70f12f",
+			"type": "text",
+			"text": "[[知识点/知识点-10以内减法表与规律整理|10以内减法表]]",
+			"mathmap_file": "知识点/知识点-10以内减法表与规律整理.md",
+			"x": 1626,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_4_4_2"
+		}
+	],
+	"edges": [
+		{
+			"id": "b0b69f005f232a46",
+			"fromNode": "b773665aa83e2294",
+			"fromSide": "bottom",
+			"toNode": "cbb1b03c1afe4f89",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "edefcf0dc38fcd1b",
+			"fromNode": "b773665aa83e2294",
+			"fromSide": "bottom",
+			"toNode": "268884515c8611cd",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5d0272d9e39951ea",
+			"fromNode": "a3103c93bb763bba",
+			"fromSide": "bottom",
+			"toNode": "ed592ca1f29dd078",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "09adf59cee53e99d",
+			"fromNode": "a3103c93bb763bba",
+			"fromSide": "bottom",
+			"toNode": "39d84b46632c7e3e",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "708d8551f2c93ae1",
+			"fromNode": "a3103c93bb763bba",
+			"fromSide": "bottom",
+			"toNode": "d6f3e33099238757",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "08ec8559f1086a04",
+			"fromNode": "38dc3ade620ff7d3",
+			"fromSide": "bottom",
+			"toNode": "c04a91a9985c21e4",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "a9506fbef1d0adee",
+			"fromNode": "38dc3ade620ff7d3",
+			"fromSide": "bottom",
+			"toNode": "359c5ae9c0355187",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1a7cb49681f45798",
+			"fromNode": "38dc3ade620ff7d3",
+			"fromSide": "bottom",
+			"toNode": "f18a66134c8f2019",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "4d821b196fa7f7a8",
+			"fromNode": "9b95f157ef0f93ca",
+			"fromSide": "bottom",
+			"toNode": "b3934f432cbc66a9",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d1b6a250587118b2",
+			"fromNode": "9b95f157ef0f93ca",
+			"fromSide": "bottom",
+			"toNode": "37d534a29a70f12f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第四单元 10以内数加与减",
+		"source_id": "bsd-primary-1a"
+	}
+}

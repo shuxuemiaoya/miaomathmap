@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "7f203c76432df7e0",
+			"type": "text",
+			"text": "# 福建土楼（认识千以内的数）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "859535242445e03d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%A6%8F%E5%BB%BA%E5%9C%9F%E6%A5%BC.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ed819982c8654032",
+			"type": "text",
+			"text": "[[知识点/知识点-认识千以内的数|知识点-认识千以内的数]]\n![[概念或公式/重点/重点-认识千以内的数|重点-认识千以内的数]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "2bf748036a358685",
+			"type": "text",
+			"text": "[[问题袋/情境引入-福建土楼（认识千以内的数）情境引入|情境引入-福建土楼（认识千以内的数）情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "016fa6009aa47469",
+			"fromNode": "2bf748036a358685",
+			"fromSide": "right",
+			"toNode": "ed819982c8654032",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2b"
+	}
+}

@@ -1,0 +1,146 @@
+{
+	"nodes": [
+		{
+			"id": "d48b637942f70bac",
+			"type": "text",
+			"text": "# 第三单元 除法的应用\n[3.1 搭一搭（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[3.2 搭一搭（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[3.3 分草莓](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E8%8D%89%E8%8E%93.canvas)\n[3.4 租船](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%A7%9F%E8%88%B9.canvas)\n[第三单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8/%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 208
+		},
+		{
+			"id": "c1fefbe05ff53606",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "33b88a1cd9c6bde9",
+			"type": "text",
+			"text": "[3.1 搭一搭（一）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "b02a31f550c8036c",
+			"type": "text",
+			"text": "[[知识点/知识点-认识有余数的除法|认识有余数的除法]]",
+			"mathmap_file": "知识点/知识点-认识有余数的除法.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_3_1"
+		},
+		{
+			"id": "d243523dcd6d023a",
+			"type": "text",
+			"text": "[3.2 搭一搭（二）](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%90%AD%E4%B8%80%E6%90%AD%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "0725053752ac5601",
+			"type": "text",
+			"text": "[[知识点/知识点-余数与除数的关系|余数与除数的关系]]",
+			"mathmap_file": "知识点/知识点-余数与除数的关系.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_3_2"
+		},
+		{
+			"id": "0e67dd19a467d9a5",
+			"type": "text",
+			"text": "[3.3 分草莓](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E8%8D%89%E8%8E%93.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "81c21046a7b13f98",
+			"type": "text",
+			"text": "[[知识点/知识点-有余数除法的试商|有余数除法的试商]]",
+			"mathmap_file": "知识点/知识点-有余数除法的试商.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_3_3"
+		},
+		{
+			"id": "a1b7e25928c6ec95",
+			"type": "text",
+			"text": "[3.4 租船](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%A7%9F%E8%88%B9.canvas)",
+			"x": 720,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "7e4675e3c974d62f",
+			"type": "text",
+			"text": "[[知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）|用有余数除法解决]]",
+			"mathmap_file": "知识点/知识点-用有余数除法解决实际问题（进一法与去尾法）.md",
+			"x": 760,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_3_4"
+		}
+	],
+	"edges": [
+		{
+			"id": "6cfac336206de876",
+			"fromNode": "33b88a1cd9c6bde9",
+			"fromSide": "bottom",
+			"toNode": "b02a31f550c8036c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "69b5dce735a3b7aa",
+			"fromNode": "d243523dcd6d023a",
+			"fromSide": "bottom",
+			"toNode": "0725053752ac5601",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "43c36e297385f11f",
+			"fromNode": "0e67dd19a467d9a5",
+			"fromSide": "bottom",
+			"toNode": "81c21046a7b13f98",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "6141c3f861f284da",
+			"fromNode": "a1b7e25928c6ec95",
+			"fromSide": "bottom",
+			"toNode": "7e4675e3c974d62f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第三单元 除法的应用",
+		"source_id": "bsd-primary-2b"
+	}
+}

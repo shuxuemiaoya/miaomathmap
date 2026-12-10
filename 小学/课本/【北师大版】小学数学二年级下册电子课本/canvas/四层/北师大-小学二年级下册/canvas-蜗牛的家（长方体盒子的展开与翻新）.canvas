@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "f17532218c0dc1fc",
+			"type": "text",
+			"text": "# 蜗牛的家（长方体盒子的展开与翻新）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c39a3f731b259b6e",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%9C%97%E7%89%9B%E7%9A%84%E5%AE%B6.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "13b121463a026ed5",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体盒子的展开与翻新|知识点-长方体盒子的展开与翻新]]\n![[概念或公式/重点/重点-长方体盒子的展开与翻新|重点-长方体盒子的展开与翻新]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "6330fc8ab2d30fff",
+			"type": "text",
+			"text": "[[问题袋/情境引入-蜗牛的家（长方体盒子的展开与翻新）情境引入|情境引入-蜗牛的家（长方体盒子的展开与翻新）情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "59c70d21f4ce69ef",
+			"fromNode": "6330fc8ab2d30fff",
+			"fromSide": "right",
+			"toNode": "13b121463a026ed5",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2b"
+	}
+}

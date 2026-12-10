@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "9b05441566017877",
+			"type": "text",
+			"text": "# 国庆庆典\n[课时详图：国庆庆典（近似数）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BD%E5%BA%86%E5%BA%86%E5%85%B8%EF%BC%88%E8%BF%91%E4%BC%BC%E6%95%B0%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "22f1a330e0cf92d0",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e6c6012b147a3875",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学四年级上册/第一单元 认识更大的数/练一练（国庆庆典）|练一练（国庆庆典）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "0aa0a132041262cf",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9B%BD%E5%BA%86%E5%BA%86%E5%85%B8%E7%B2%BE%E7%A1%AE%E6%95%B0%E4%B8%8E%E8%BF%91%E4%BC%BC%E6%95%B0%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "a3a0ff7edf888ac6",
+			"type": "text",
+			"text": "[[知识点/知识点-精确数与近似数的区分|知识点-精确数与近似数的区分]]\n![[概念或公式/重点/重点-精确数与近似数的区分|重点-精确数与近似数的区分]]",
+			"mathmap_file": "知识点/知识点-精确数与近似数的区分.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_6_exact_approx"
+		},
+		{
+			"id": "c86569594b9d2195",
+			"type": "text",
+			"text": "[[知识点/知识点-用四舍五入法求近似数|知识点-用四舍五入法求近似数]]\n![[概念或公式/重点/重点-用四舍五入法求近似数|重点-用四舍五入法求近似数]]",
+			"mathmap_file": "知识点/知识点-用四舍五入法求近似数.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_6_rounding"
+		}
+	],
+	"edges": [
+		{
+			"id": "10d77b1d7b4fd17f",
+			"fromNode": "0aa0a132041262cf",
+			"fromSide": "right",
+			"toNode": "a3a0ff7edf888ac6",
+			"toSide": "left"
+		},
+		{
+			"id": "422b26dd80d3b477",
+			"fromNode": "0aa0a132041262cf",
+			"fromSide": "right",
+			"toNode": "c86569594b9d2195",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:国庆庆典",
+		"source_id": "bsd-primary-4a"
+	}
+}

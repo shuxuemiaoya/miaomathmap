@@ -1,0 +1,59 @@
+{
+	"nodes": [
+		{
+			"id": "11dc7c084efa70e2",
+			"type": "text",
+			"text": "# 数学好玩 猜数游戏\n[猜数游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F.canvas)\n[你知道吗（数学好玩）](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%20%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E6%95%B0%E5%AD%A6%E5%A5%BD%E7%8E%A9%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 136
+		},
+		{
+			"id": "c7d1968121567cf8",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "66c881cd1766b171",
+			"type": "text",
+			"text": "[猜数游戏](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "c91282ce9fa9ec75",
+			"type": "text",
+			"text": "[[知识点/知识点-猜数游戏中的加减法推理|猜数游戏中]]",
+			"mathmap_file": "知识点/知识点-猜数游戏中的加减法推理.md",
+			"x": 51,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_mh1_1_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "90d37b6a4e6466d1",
+			"fromNode": "66c881cd1766b171",
+			"fromSide": "bottom",
+			"toNode": "c91282ce9fa9ec75",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:数学好玩 猜数游戏",
+		"source_id": "bsd-primary-2a"
+	}
+}

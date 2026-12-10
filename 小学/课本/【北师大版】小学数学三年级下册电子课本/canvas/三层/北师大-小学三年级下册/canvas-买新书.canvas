@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "a1969fe6c8d546ca",
+			"type": "text",
+			"text": "# 4.6 买新书\n[课时详图：买新书](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B9%B0%E6%96%B0%E4%B9%A6.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "3539ed01def150a2",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "21530e11c344d4a6",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级下册/第四单元 整数除法（一）/练一练（买新书）|练一练（买新书）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "291a4cf44e7bd75d",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B9%B0%E6%96%B0%E4%B9%A6%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%B8%AA%E4%B9%A6%E6%9E%B6%E6%AF%8F%E5%B1%82%E6%94%BE%E5%A4%9A%E5%B0%91%E6%9C%AC.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "b73869b34b312180",
+			"type": "text",
+			"text": "[[知识点/知识点-用连除和乘除混合运算解决实际问题|知识点-用连除和乘除混合运算解决实际问题]]\n![[概念或公式/重点/重点-用连除和乘除混合运算解决实际问题|重点-用连除和乘除混合运算解决实际问题]]",
+			"mathmap_file": "知识点/知识点-用连除和乘除混合运算解决实际问题.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_6_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "ade24e3e61e28e3c",
+			"fromNode": "291a4cf44e7bd75d",
+			"fromSide": "right",
+			"toNode": "b73869b34b312180",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.6 买新书",
+		"source_id": "bsd-primary-3b"
+	}
+}

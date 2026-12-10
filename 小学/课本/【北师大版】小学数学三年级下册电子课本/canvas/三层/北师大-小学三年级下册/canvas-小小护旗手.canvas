@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "f64363d8a20ff491",
+			"type": "text",
+			"text": "# 7.2 小小护旗手\n[课时详图：小小护旗手](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%8A%A4%E6%97%97%E6%89%8B.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "08e22e13b7535c20",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E6%95%B0%E6%8D%AE%E7%9A%84%E6%95%B4%E7%90%86%E4%B8%8E%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c9634988b9854176",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级下册/第七单元 数据的整理与表示/练一练（小小护旗手）|练一练（小小护旗手）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "3495434086f3a8a5",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8C%91%E9%80%896%E5%90%8D%E8%BA%AB%E9%AB%98%E6%8E%A5%E8%BF%91%E7%9A%84%E6%8A%A4%E6%97%97%E6%89%8B.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "91f51b697cdbcb5d",
+			"type": "text",
+			"text": "[[知识点/知识点-整理身高数据并按集中趋势制定选拔方案|知识点-整理身高数据并按集中趋势制定选拔方案]]\n![[概念或公式/重点/重点-整理身高数据并按集中趋势制定选拔方案|重点-整理身高数据并按集中趋势制定选拔方案]]",
+			"mathmap_file": "知识点/知识点-整理身高数据并按集中趋势制定选拔方案.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_7_2_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "8b62e3a56adcce3f",
+			"fromNode": "3495434086f3a8a5",
+			"fromSide": "right",
+			"toNode": "91f51b697cdbcb5d",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:7.2 小小护旗手",
+		"source_id": "bsd-primary-3b"
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "8c0654a22b4dece0",
+			"type": "text",
+			"text": "# 捐书\n[课时详图：捐书（三位数连加运算）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8D%90%E4%B9%A6%EF%BC%88%E4%B8%89%E4%BD%8D%E6%95%B0%E8%BF%9E%E5%8A%A0%E8%BF%90%E7%AE%97%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "61cc856123f8626b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%A4%A7%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "73781330d2e558bd",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级上册/第三单元 大数加与减（二）/练一练（捐书）|练一练（捐书）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "590901c5bcef7d66",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8D%90%E4%B9%A6.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "e691af99cbeef73a",
+			"type": "text",
+			"text": "[[知识点/知识点-三位数连加运算与估算|知识点-三位数连加运算与估算]]\n![[概念或公式/重点/重点-三位数连加运算与估算|重点-三位数连加运算与估算]]",
+			"mathmap_file": "知识点/知识点-三位数连加运算与估算.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "5a1cc52a4bea7e66",
+			"fromNode": "590901c5bcef7d66",
+			"fromSide": "right",
+			"toNode": "e691af99cbeef73a",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:捐书",
+		"source_id": "bsd-primary-3a"
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "83bb0ce99b0d9145",
+			"type": "text",
+			"text": "# 单价、数量与总价\n[课时详图：单价、数量与总价](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8D%95%E4%BB%B7%E3%80%81%E6%95%B0%E9%87%8F%E4%B8%8E%E6%80%BB%E4%BB%B7.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "cf996dbca2e8e447",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E8%BF%90%E7%94%A8%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "86b0b1f83a09034a",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学四年级上册/第七单元 运用数量关系解决问题/练一练（单价、数量与总价）|练一练（单价、数量与总价）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "a2991cc9a80f1490",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B6%85%E5%B8%82%E8%B4%AD%E7%89%A9%E6%AF%94%E8%BE%83%E4%BB%B7%E6%A0%BC%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "2527bdf97720b6c0",
+			"type": "text",
+			"text": "[[知识点/知识点-单价、数量与总价的数量关系|知识点-单价、数量与总价的数量关系]]\n![[概念或公式/重点/重点-单价、数量与总价的数量关系|重点-单价、数量与总价的数量关系]]",
+			"mathmap_file": "知识点/知识点-单价、数量与总价的数量关系.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_7_2_price_qty"
+		}
+	],
+	"edges": [
+		{
+			"id": "1fa34e8e169ffa71",
+			"fromNode": "a2991cc9a80f1490",
+			"fromSide": "right",
+			"toNode": "2527bdf97720b6c0",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:单价、数量与总价",
+		"source_id": "bsd-primary-4a"
+	}
+}

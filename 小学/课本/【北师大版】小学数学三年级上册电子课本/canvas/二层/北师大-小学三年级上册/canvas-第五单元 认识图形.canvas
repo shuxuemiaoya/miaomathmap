@@ -1,0 +1,175 @@
+{
+	"nodes": [
+		{
+			"id": "e295db7a560e901d",
+			"type": "text",
+			"text": "# 第五单元 认识图形\n[欣赏与设计](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)\n[比一比](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E4%B8%80%E6%AF%94.canvas)\n[认识直角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E7%9B%B4%E8%A7%92.canvas)\n[认识角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E8%A7%92.canvas)\n[长方形与正方形](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E5%BD%A2%E4%B8%8E%E6%AD%A3%E6%96%B9%E5%BD%A2.canvas)\n[第五单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%9B%BE%E5%BD%A2/%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 232
+		},
+		{
+			"id": "7b2b80d9394a5573",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d6a54c82cc8c30ba",
+			"type": "text",
+			"text": "[欣赏与设计](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "bac132771ebab95b",
+			"type": "text",
+			"text": "[[知识点/知识点-用基本图形欣赏与设计图案|用基本图形欣赏]]",
+			"mathmap_file": "知识点/知识点-用基本图形欣赏与设计图案.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_5_1"
+		},
+		{
+			"id": "74ebc15e3e5ff4d1",
+			"type": "text",
+			"text": "[比一比](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E4%B8%80%E6%AF%94.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "efac96237dbf2c72",
+			"type": "text",
+			"text": "[[知识点/知识点-角的大小比较方法|角的大小比较方法]]",
+			"mathmap_file": "知识点/知识点-角的大小比较方法.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_2_1"
+		},
+		{
+			"id": "02a6eb42de0570a7",
+			"type": "text",
+			"text": "[认识直角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E7%9B%B4%E8%A7%92.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "43d72463432b2eca",
+			"type": "text",
+			"text": "[[知识点/知识点-直角、锐角与钝角的认识|直角、锐角]]",
+			"mathmap_file": "知识点/知识点-直角、锐角与钝角的认识.md",
+			"x": 531,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_3_1"
+		},
+		{
+			"id": "cac2e208305b18e9",
+			"type": "text",
+			"text": "[认识角](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E8%A7%92.canvas)",
+			"x": 720,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "0cc128d025c23ebe",
+			"type": "text",
+			"text": "[[知识点/知识点-角的认识与各部分名称|角的认识]]",
+			"mathmap_file": "知识点/知识点-角的认识与各部分名称.md",
+			"x": 780,
+			"y": 358,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_1_1"
+		},
+		{
+			"id": "8faf4361c5ebeb6f",
+			"type": "text",
+			"text": "[长方形与正方形](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%95%BF%E6%96%B9%E5%BD%A2%E4%B8%8E%E6%AD%A3%E6%96%B9%E5%BD%A2.canvas)",
+			"x": 960,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "b942db9807f25b69",
+			"type": "text",
+			"text": "[[知识点/知识点-长方形与正方形的特征|长方形]]",
+			"mathmap_file": "知识点/知识点-长方形与正方形的特征.md",
+			"x": 1025,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_6_4_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "299df1a99af4d325",
+			"fromNode": "d6a54c82cc8c30ba",
+			"fromSide": "bottom",
+			"toNode": "bac132771ebab95b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "cae3304c0ce339bf",
+			"fromNode": "74ebc15e3e5ff4d1",
+			"fromSide": "bottom",
+			"toNode": "efac96237dbf2c72",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7b44ebb6640c3b5e",
+			"fromNode": "02a6eb42de0570a7",
+			"fromSide": "bottom",
+			"toNode": "43d72463432b2eca",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "cbc525e958d0efd6",
+			"fromNode": "cac2e208305b18e9",
+			"fromSide": "bottom",
+			"toNode": "0cc128d025c23ebe",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "bf73a8b5ab5943d4",
+			"fromNode": "8faf4361c5ebeb6f",
+			"fromSide": "bottom",
+			"toNode": "b942db9807f25b69",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第五单元 认识图形",
+		"source_id": "bsd-primary-3a"
+	}
+}

@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "0b891cba6878b64d",
+			"type": "text",
+			"text": "# 看一看(三)（观察多个物体及遮挡关系）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "ef328352b2e3318c",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%89%29.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ac448d1392be486e",
+			"type": "text",
+			"text": "[[知识点/知识点-观察多个物体及遮挡关系|知识点-观察多个物体及遮挡关系]]\n![[概念或公式/重点/重点-观察多个物体及遮挡关系|重点-观察多个物体及遮挡关系]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "3d016d069d9e3460",
+			"type": "text",
+			"text": "[[问题袋/情境引入-看一看(三)|情境引入-看一看(三)]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "91ff3888562d6b11",
+			"fromNode": "3d016d069d9e3460",
+			"fromSide": "right",
+			"toNode": "ac448d1392be486e",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3a"
+	}
+}

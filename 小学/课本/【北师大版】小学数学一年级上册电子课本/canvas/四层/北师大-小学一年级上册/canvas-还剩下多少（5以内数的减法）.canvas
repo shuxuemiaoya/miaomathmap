@@ -1,0 +1,87 @@
+{
+	"nodes": [
+		{
+			"id": "9a36da50f8fbf8bb",
+			"type": "text",
+			"text": "# 还剩下多少（5以内数的减法）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "65f7e319015da1c4",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%98%E5%89%A9%E4%B8%8B%E5%A4%9A%E5%B0%91.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4bc0b129dc6452ec",
+			"type": "text",
+			"text": "[[知识点/知识点-减法的意义与5以内数的减法|知识点-减法的意义与5以内数的减法]]\n![[概念或公式/重点/重点-减法的意义与5以内数的减法|重点-减法的意义与5以内数的减法]]\n![[概念或公式/公式/公式-减法算式|公式-减法算式]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 265
+		},
+		{
+			"id": "390d4845cde5a3ee",
+			"type": "text",
+			"text": "[[问题袋/情境引入-还剩下多少|情境引入-还剩下多少]]",
+			"x": -50,
+			"y": 242,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6d164b5136d9ca0b",
+			"type": "text",
+			"text": "[[问题袋/做一做-画一画算一算（5以内减法）|做一做-画一画算一算（5以内减法）]]",
+			"x": 1030,
+			"y": 182,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "93ce73e6f6a025e4",
+			"type": "text",
+			"text": "[[问题袋/思考-5以内减法应用|思考-5以内减法应用]]",
+			"x": 1030,
+			"y": 302,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "6175bcd64a8d8eb0",
+			"fromNode": "390d4845cde5a3ee",
+			"fromSide": "right",
+			"toNode": "4bc0b129dc6452ec",
+			"toSide": "left"
+		},
+		{
+			"id": "127ecc095c5dcccb",
+			"fromNode": "4bc0b129dc6452ec",
+			"fromSide": "right",
+			"toNode": "6d164b5136d9ca0b",
+			"toSide": "left"
+		},
+		{
+			"id": "f3aa1f2784740d38",
+			"fromNode": "4bc0b129dc6452ec",
+			"fromSide": "right",
+			"toNode": "93ce73e6f6a025e4",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-1a"
+	}
+}

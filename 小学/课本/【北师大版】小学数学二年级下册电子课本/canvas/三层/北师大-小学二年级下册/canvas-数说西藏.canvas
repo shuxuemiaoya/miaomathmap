@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "7a3efcabfb219ff0",
+			"type": "text",
+			"text": "# 4.4 数说西藏\n[课时详图：数说西藏（万以内数的读写与组成）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E8%AF%B4%E8%A5%BF%E8%97%8F%EF%BC%88%E4%B8%87%E4%BB%A5%E5%86%85%E6%95%B0%E7%9A%84%E8%AF%BB%E5%86%99%E4%B8%8E%E7%BB%84%E6%88%90%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "47f30a57b2899815",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%A4%A7%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "45b19bc6b5b3df26",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学二年级下册/第四单元 生活中的大数/数说西藏·练一练|数说西藏·练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "091fda014999c0ad",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%95%B0%E8%AF%B4%E8%A5%BF%E8%97%8F%EF%BC%88%E4%B8%87%E4%BB%A5%E5%86%85%E6%95%B0%E7%9A%84%E8%AF%BB%E5%86%99%E4%B8%8E%E7%BB%84%E6%88%90%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "abb50a6582c87679",
+			"type": "text",
+			"text": "[[知识点/知识点-万以内数的读写、组成与数位顺序表|知识点-万以内数的读写、组成与数位顺序表]]\n![[概念或公式/重点/重点-万以内数的读写、组成与数位顺序表|重点-万以内数的读写、组成与数位顺序表]]",
+			"mathmap_file": "知识点/知识点-万以内数的读写、组成与数位顺序表.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_5_4"
+		},
+		{
+			"id": "46fed2771c666d16",
+			"type": "text",
+			"text": "[[知识点/知识点-认识算盘与用算盘记数|知识点-认识算盘与用算盘记数]]\n![[概念或公式/重点/重点-认识算盘与用算盘记数|重点-认识算盘与用算盘记数]]",
+			"mathmap_file": "知识点/知识点-认识算盘与用算盘记数.md",
+			"x": 930,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_5_4_abacus"
+		}
+	],
+	"edges": [
+		{
+			"id": "249696a916e7b75e",
+			"fromNode": "091fda014999c0ad",
+			"fromSide": "right",
+			"toNode": "abb50a6582c87679",
+			"toSide": "left"
+		},
+		{
+			"id": "543d951adf62713c",
+			"fromNode": "abb50a6582c87679",
+			"fromSide": "right",
+			"toNode": "46fed2771c666d16",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.4 数说西藏",
+		"source_id": "bsd-primary-2b"
+	}
+}

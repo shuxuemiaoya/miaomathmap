@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "f744bbbb465c7e56",
+			"type": "text",
+			"text": "# 7.1 怎样分组\n[课时详图：怎样分组（按单一标准分类）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%8E%E6%A0%B7%E5%88%86%E7%BB%84%EF%BC%88%E6%8C%89%E5%8D%95%E4%B8%80%E6%A0%87%E5%87%86%E5%88%86%E7%B1%BB%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "5b8e92bd17a9af56",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E5%88%86%E7%B1%BB.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "fe465232f86ba000",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学二年级下册/第七单元 分类/怎样分组·练一练|怎样分组·练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "ed63f6e4851cc9e3",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%80%8E%E6%A0%B7%E5%88%86%E7%BB%84%EF%BC%88%E6%8C%89%E5%8D%95%E4%B8%80%E6%A0%87%E5%87%86%E5%88%86%E7%B1%BB%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "34594f2041b0b7cd",
+			"type": "text",
+			"text": "[[知识点/知识点-按单一标准分类|知识点-按单一标准分类]]\n![[概念或公式/重点/重点-按单一标准分类|重点-按单一标准分类]]",
+			"mathmap_file": "知识点/知识点-按单一标准分类.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_9_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "2fa37a824b1e6cd7",
+			"fromNode": "ed63f6e4851cc9e3",
+			"fromSide": "right",
+			"toNode": "34594f2041b0b7cd",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:7.1 怎样分组",
+		"source_id": "bsd-primary-2b"
+	}
+}

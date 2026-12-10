@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "64c8bd9518b29a4f",
+			"type": "text",
+			"text": "# 欣赏与设计\n[课时详图：欣赏与设计（用基本图形设计图案）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1%EF%BC%88%E7%94%A8%E5%9F%BA%E6%9C%AC%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E5%9B%BE%E6%A1%88%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "3c291cfcef5fc949",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E5%9B%BE%E5%BD%A2.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "92b9f396fa1eb6c4",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级上册/第五单元 认识图形/练一练（欣赏与设计）|练一练（欣赏与设计）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "14c3224bcf33c01c",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%AC%A3%E8%B5%8F%E4%B8%8E%E8%AE%BE%E8%AE%A1.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "dcdf98b05fbbaf97",
+			"type": "text",
+			"text": "[[知识点/知识点-用基本图形欣赏与设计图案|知识点-用基本图形欣赏与设计图案]]\n![[概念或公式/重点/重点-用基本图形欣赏与设计图案|重点-用基本图形欣赏与设计图案]]",
+			"mathmap_file": "知识点/知识点-用基本图形欣赏与设计图案.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_6_5_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "f2fc6a29372e539e",
+			"fromNode": "14c3224bcf33c01c",
+			"fromSide": "right",
+			"toNode": "dcdf98b05fbbaf97",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:欣赏与设计",
+		"source_id": "bsd-primary-3a"
+	}
+}

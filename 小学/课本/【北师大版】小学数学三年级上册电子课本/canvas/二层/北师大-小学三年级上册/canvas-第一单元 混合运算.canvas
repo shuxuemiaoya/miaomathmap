@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "2364bf48e9e51311",
+			"type": "text",
+			"text": "# 第一单元 混合运算\n[买文具](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)\n[小熊购物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E7%86%8A%E8%B4%AD%E7%89%A9.canvas)\n[过河](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%87%E6%B2%B3.canvas)\n[第一单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%B7%B7%E5%90%88%E8%BF%90%E7%AE%97/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 184
+		},
+		{
+			"id": "01eacb654f80b502",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "61d7b68d5e147f29",
+			"type": "text",
+			"text": "[买文具](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "df87d93d6ce80373",
+			"type": "text",
+			"text": "[[知识点/知识点-除加、除减混合运算的运算顺序|除加、除减混合运]]",
+			"mathmap_file": "知识点/知识点-除加、除减混合运算的运算顺序.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_2_1"
+		},
+		{
+			"id": "19f6fa2460db1143",
+			"type": "text",
+			"text": "[小熊购物](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%B0%8F%E7%86%8A%E8%B4%AD%E7%89%A9.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "0c89c5072858f4fb",
+			"type": "text",
+			"text": "[[知识点/知识点-乘加、乘减混合运算的运算顺序|乘加、乘减混合运]]",
+			"mathmap_file": "知识点/知识点-乘加、乘减混合运算的运算顺序.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_1_1"
+		},
+		{
+			"id": "e3dffeb30214cb23",
+			"type": "text",
+			"text": "[过河](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%BF%87%E6%B2%B3.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "493b9147d0d06918",
+			"type": "text",
+			"text": "[[知识点/知识点-带有小括号的混合运算顺序|带有小括号]]",
+			"mathmap_file": "知识点/知识点-带有小括号的混合运算顺序.md",
+			"x": 531,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_1_3_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "4d5e9f09ccc14ecd",
+			"fromNode": "61d7b68d5e147f29",
+			"fromSide": "bottom",
+			"toNode": "df87d93d6ce80373",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2f9fdb40fdb956ec",
+			"fromNode": "19f6fa2460db1143",
+			"fromSide": "bottom",
+			"toNode": "0c89c5072858f4fb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7c91e0ff6579dca7",
+			"fromNode": "e3dffeb30214cb23",
+			"fromSide": "bottom",
+			"toNode": "493b9147d0d06918",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第一单元 混合运算",
+		"source_id": "bsd-primary-3a"
+	}
+}

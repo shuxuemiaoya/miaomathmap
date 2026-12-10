@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "04bab06355af4f72",
+			"type": "text",
+			"text": "# 看一看(一)\n[课时详图：看一看(一)（从不同位置观察物体）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%80%29%EF%BC%88%E4%BB%8E%E4%B8%8D%E5%90%8C%E4%BD%8D%E7%BD%AE%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "12435155f847e18b",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E6%88%91%E4%BB%AC%E7%94%9F%E6%B4%BB%E7%9A%84%E7%A9%BA%E9%97%B4%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "09f6494a5ccf2374",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级上册/第四单元 我们生活的空间（一）/练一练（看一看(一)）|练一练（看一看(一)）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "4e6e7959455e3859",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%9C%8B%E4%B8%80%E7%9C%8B%28%E4%B8%80%29.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "acaf6c803f450945",
+			"type": "text",
+			"text": "[[知识点/知识点-从不同位置观察单个物体|知识点-从不同位置观察单个物体]]\n![[概念或公式/重点/重点-从不同位置观察单个物体|重点-从不同位置观察单个物体]]",
+			"mathmap_file": "知识点/知识点-从不同位置观察单个物体.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_5_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0ee1294f421755e",
+			"fromNode": "4e6e7959455e3859",
+			"fromSide": "right",
+			"toNode": "acaf6c803f450945",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:看一看(一)",
+		"source_id": "bsd-primary-3a"
+	}
+}

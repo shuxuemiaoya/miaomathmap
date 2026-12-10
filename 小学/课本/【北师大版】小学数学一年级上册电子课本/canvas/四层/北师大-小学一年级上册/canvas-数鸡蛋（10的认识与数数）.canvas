@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "daa1ab99753ef79c",
+			"type": "text",
+			"text": "# 数鸡蛋（10的认识与数数）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "36a92ac5f16e9a61",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%96%87%E5%85%B7%E4%B8%8E%E6%95%B0%E9%B8%A1%E8%9B%8B.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "116ebf14ac55076f",
+			"type": "text",
+			"text": "[[知识点/知识点-10的认识与写法|知识点-10的认识与写法]]\n![[概念或公式/重点/重点-10的认识与写法|重点-10的认识与写法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "21253af66ff9f859",
+			"type": "text",
+			"text": "[[问题袋/情境引入-数鸡蛋|情境引入-数鸡蛋]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "8d3c105bb4eb8275",
+			"fromNode": "21253af66ff9f859",
+			"fromSide": "right",
+			"toNode": "116ebf14ac55076f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-1a"
+	}
+}

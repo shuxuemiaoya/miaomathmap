@@ -1,0 +1,146 @@
+{
+	"nodes": [
+		{
+			"id": "cfdff338c984b17e",
+			"type": "text",
+			"text": "# 第六单元 乘除法的应用（二）\n[丰收了](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%B0%E6%94%B6%E4%BA%86.canvas)\n[包饺子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8C%85%E9%A5%BA%E5%AD%90.canvas)\n[植树](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%A4%8D%E6%A0%91.canvas)\n[需要多少钱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E9%92%B1.canvas)\n[第六单元 整理与复习](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E4%B9%98%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89/%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 208
+		},
+		{
+			"id": "95f9172ccbba7003",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4ed5fc878c909e1c",
+			"type": "text",
+			"text": "[丰收了](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%B0%E6%94%B6%E4%BA%86.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "a7ac0ba9f4083767",
+			"type": "text",
+			"text": "[[知识点/知识点-整十、整百数除以一位数的口算|整十、整百数除以]]",
+			"mathmap_file": "知识点/知识点-整十、整百数除以一位数的口算.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_3_1"
+		},
+		{
+			"id": "8c0c78da0889ab90",
+			"type": "text",
+			"text": "[包饺子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8C%85%E9%A5%BA%E5%AD%90.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "f6bcc506905922f7",
+			"type": "text",
+			"text": "[[知识点/知识点-整十、整百数乘一位数的口算|整十、整百数乘一]]",
+			"mathmap_file": "知识点/知识点-整十、整百数乘一位数的口算.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_1_1"
+		},
+		{
+			"id": "26030f8a45a58118",
+			"type": "text",
+			"text": "[植树](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%A4%8D%E6%A0%91.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "aff1bafed828bb19",
+			"type": "text",
+			"text": "[[知识点/知识点-两位数除以一位数的口算|两位数除以一位数]]",
+			"mathmap_file": "知识点/知识点-两位数除以一位数的口算.md",
+			"x": 520,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_4_1"
+		},
+		{
+			"id": "9f7fbfbf1a4fb23c",
+			"type": "text",
+			"text": "[需要多少钱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91%E9%92%B1.canvas)",
+			"x": 720,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "49cb7d2526e8aba5",
+			"type": "text",
+			"text": "[[知识点/知识点-两位数乘一位数的口算|两位数乘一位数]]",
+			"mathmap_file": "知识点/知识点-两位数乘一位数的口算.md",
+			"x": 760,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_8_2_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "1e0b15ed34f766c7",
+			"fromNode": "4ed5fc878c909e1c",
+			"fromSide": "bottom",
+			"toNode": "a7ac0ba9f4083767",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "e864c72dd131c3a5",
+			"fromNode": "8c0c78da0889ab90",
+			"fromSide": "bottom",
+			"toNode": "f6bcc506905922f7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "83d8aba4f464a5ca",
+			"fromNode": "26030f8a45a58118",
+			"fromSide": "bottom",
+			"toNode": "aff1bafed828bb19",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "015412db026e8772",
+			"fromNode": "9f7fbfbf1a4fb23c",
+			"fromSide": "bottom",
+			"toNode": "49cb7d2526e8aba5",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第六单元 乘除法的应用（二）",
+		"source_id": "bsd-primary-3a"
+	}
+}

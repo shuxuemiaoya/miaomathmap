@@ -1,0 +1,84 @@
+{
+	"nodes": [
+		{
+			"id": "f3a69a43b987e03d",
+			"type": "text",
+			"text": "# 5.1 拆盒子\n[课时详图：拆盒子](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8B%86%E7%9B%92%E5%AD%90.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "1ecda1a415b6f7c6",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%8A%A8%E6%89%8B%E5%81%9A.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "7abe59c9c658d64a",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学三年级下册/第五单元 动手做/练一练（拆盒子）|练一练（拆盒子）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "8181faa5e9c2fe5d",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8C%89%E8%A6%81%E6%B1%82%E6%8A%8A%E9%95%BF%E6%96%B9%E4%BD%93%E7%9B%92%E5%AD%90%E6%8B%86%E5%BC%80.md)",
+			"x": -220,
+			"y": 250,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "c1d3ec80db885cc6",
+			"type": "text",
+			"text": "[[知识点/知识点-长方体盒子的展开图剪法与特征|知识点-长方体盒子的展开图剪法与特征]]\n![[概念或公式/重点/重点-长方体盒子的展开图剪法与特征|重点-长方体盒子的展开图剪法与特征]]",
+			"mathmap_file": "知识点/知识点-长方体盒子的展开图剪法与特征.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_5_1_1"
+		},
+		{
+			"id": "3700abb5aa2cc716",
+			"type": "text",
+			"text": "[[知识点/知识点-正方体及多种立体图形展开图的多样性|知识点-正方体及多种立体图形展开图的多样性]]\n![[概念或公式/重点/重点-正方体及多种立体图形展开图的多样性|重点-正方体及多种立体图形展开图的多样性]]",
+			"mathmap_file": "知识点/知识点-正方体及多种立体图形展开图的多样性.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_5_1_2"
+		}
+	],
+	"edges": [
+		{
+			"id": "81ab77eada631ab4",
+			"fromNode": "8181faa5e9c2fe5d",
+			"fromSide": "right",
+			"toNode": "c1d3ec80db885cc6",
+			"toSide": "left"
+		},
+		{
+			"id": "ba96c9467c7a6c45",
+			"fromNode": "8181faa5e9c2fe5d",
+			"fromSide": "right",
+			"toNode": "3700abb5aa2cc716",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.1 拆盒子",
+		"source_id": "bsd-primary-3b"
+	}
+}

@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "8c901c49771218e0",
+			"type": "text",
+			"text": "# 鱼菜共生（整十、整百数的口算加减法）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "008ddb7d9e3d3fcc",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%B1%BC%E8%8F%9C%E5%85%B1%E7%94%9F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e74cfdac42ec61fb",
+			"type": "text",
+			"text": "[[知识点/知识点-整十、整百数的口算加减法|知识点-整十、整百数的口算加减法]]\n![[概念或公式/重点/重点-整十、整百数的口算加减法|重点-整十、整百数的口算加减法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "dfc524e5669faa84",
+			"type": "text",
+			"text": "[[问题袋/情境引入-鱼菜共生（整十、整百数的口算加减法）情境引入|情境引入-鱼菜共生（整十、整百数的口算加减法）情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "88a3ff284f420f3a",
+			"fromNode": "dfc524e5669faa84",
+			"fromSide": "right",
+			"toNode": "e74cfdac42ec61fb",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2b"
+	}
+}

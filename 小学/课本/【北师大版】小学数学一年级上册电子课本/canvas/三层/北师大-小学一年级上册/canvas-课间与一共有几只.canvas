@@ -1,0 +1,102 @@
+{
+	"nodes": [
+		{
+			"id": "fa4fa869f4f32c98",
+			"type": "text",
+			"text": "# 4.2 课间与一共有几只\n[课时详图：课间（8、9的加减法）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AF%BE%E9%97%B4%EF%BC%888%E3%80%819%E7%9A%84%E5%8A%A0%E5%87%8F%E6%B3%95%EF%BC%89.canvas)\n[课时详图：一共有几只（10的加减法）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%80%E5%85%B1%E6%9C%89%E5%87%A0%E5%8F%AA%EF%BC%8810%E7%9A%84%E5%8A%A0%E5%87%8F%E6%B3%95%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "0c485d31a20bffd3",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%2010%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "88ef41ff44534a56",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学一年级上册/第四单元 10以内数加与减/练一练（课间）|练一练（课间）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "ad8292247e16f139",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AF%BE%E9%97%B4%E8%B7%B3%E7%BB%B3.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "8852ba0bd19b5a25",
+			"type": "text",
+			"text": "[[知识点/知识点-8的加减法与8的组成|知识点-8的加减法与8的组成]]\n![[概念或公式/重点/重点-8的加减法与8的组成|重点-8的加减法与8的组成]]",
+			"mathmap_file": "知识点/知识点-8的加减法与8的组成.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_2_1_8"
+		},
+		{
+			"id": "96565a317ca4a467",
+			"type": "text",
+			"text": "[[知识点/知识点-9的加减法与9的组成|知识点-9的加减法与9的组成]]\n![[概念或公式/重点/重点-9的加减法与9的组成|重点-9的加减法与9的组成]]",
+			"mathmap_file": "知识点/知识点-9的加减法与9的组成.md",
+			"x": 930,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_2_1_9"
+		},
+		{
+			"id": "11c6841447c4d704",
+			"type": "text",
+			"text": "[[知识点/知识点-10的加减法与10的组成|知识点-10的加减法与10的组成]]\n![[概念或公式/重点/重点-10的加减法与10的组成|重点-10的加减法与10的组成]]",
+			"mathmap_file": "知识点/知识点-10的加减法与10的组成.md",
+			"x": 1510,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_4_2_2"
+		}
+	],
+	"edges": [
+		{
+			"id": "4b83ddf228d86bf6",
+			"fromNode": "ad8292247e16f139",
+			"fromSide": "right",
+			"toNode": "8852ba0bd19b5a25",
+			"toSide": "left"
+		},
+		{
+			"id": "7bf5a07fe59b46d7",
+			"fromNode": "8852ba0bd19b5a25",
+			"fromSide": "right",
+			"toNode": "96565a317ca4a467",
+			"toSide": "left"
+		},
+		{
+			"id": "2b90e82366ca6bad",
+			"fromNode": "96565a317ca4a467",
+			"fromSide": "right",
+			"toNode": "11c6841447c4d704",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.2 课间与一共有几只",
+		"source_id": "bsd-primary-1a"
+	}
+}

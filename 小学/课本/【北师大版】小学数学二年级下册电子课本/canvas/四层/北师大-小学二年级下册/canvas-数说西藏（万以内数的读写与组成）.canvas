@@ -1,0 +1,71 @@
+{
+	"nodes": [
+		{
+			"id": "325be2342affd2aa",
+			"type": "text",
+			"text": "# 数说西藏（万以内数的读写与组成）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "c3be35f3af7b21db",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E8%AF%B4%E8%A5%BF%E8%97%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "81d8dbc043efec8a",
+			"type": "text",
+			"text": "[[知识点/知识点-万以内数的读写、组成与数位顺序表|知识点-万以内数的读写、组成与数位顺序表]]\n![[概念或公式/重点/重点-万以内数的读写、组成与数位顺序表|重点-万以内数的读写、组成与数位顺序表]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "44adfa54f103c2f5",
+			"type": "text",
+			"text": "[[问题袋/情境引入-数说西藏（万以内数的读写与组成）情境引入|情境引入-数说西藏（万以内数的读写与组成）情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3a64167889ff73fc",
+			"type": "text",
+			"text": "[[知识点/知识点-认识算盘与用算盘记数|知识点-认识算盘与用算盘记数]]\n![[概念或公式/重点/重点-认识算盘与用算盘记数|重点-认识算盘与用算盘记数]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "fa1a1bf8c3bfe5e9",
+			"fromNode": "44adfa54f103c2f5",
+			"fromSide": "right",
+			"toNode": "81d8dbc043efec8a",
+			"toSide": "left"
+		},
+		{
+			"id": "06867c88096dcf16",
+			"fromNode": "81d8dbc043efec8a",
+			"fromSide": "bottom",
+			"toNode": "3a64167889ff73fc",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-2b"
+	}
+}

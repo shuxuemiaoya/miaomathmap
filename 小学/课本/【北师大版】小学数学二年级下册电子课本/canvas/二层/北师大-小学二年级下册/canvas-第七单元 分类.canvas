@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "7a6ed230c658daac",
+			"type": "text",
+			"text": "# 第七单元 分类\n[7.1 怎样分组](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%8E%E6%A0%B7%E5%88%86%E7%BB%84.canvas)\n[7.2 亲子水上乐园](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%B2%E5%AD%90%E6%B0%B4%E4%B8%8A%E4%B9%90%E5%9B%AD.canvas)\n[7.3 分扣子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%89%A3%E5%AD%90.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 160
+		},
+		{
+			"id": "d809b4b9bac842d8",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "89ca010b8d087919",
+			"type": "text",
+			"text": "[7.1 怎样分组](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%8E%E6%A0%B7%E5%88%86%E7%BB%84.canvas)",
+			"x": 0,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "6f0cb403d941dd01",
+			"type": "text",
+			"text": "[[知识点/知识点-按单一标准分类|按单一标准分类]]",
+			"mathmap_file": "知识点/知识点-按单一标准分类.md",
+			"x": 40,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_9_1"
+		},
+		{
+			"id": "412fc87164cda795",
+			"type": "text",
+			"text": "[7.2 亲子水上乐园](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%B2%E5%AD%90%E6%B0%B4%E4%B8%8A%E4%B9%90%E5%9B%AD.canvas)",
+			"x": 240,
+			"y": 278,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "47a033593d6f57c3",
+			"type": "text",
+			"text": "[[知识点/知识点-按不同标准分类|按不同标准分类]]",
+			"mathmap_file": "知识点/知识点-按不同标准分类.md",
+			"x": 280,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_9_2"
+		},
+		{
+			"id": "3b60a4bf000d9db6",
+			"type": "text",
+			"text": "[7.3 分扣子](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%89%A3%E5%AD%90.canvas)",
+			"x": 480,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "92ebb1e5c7e3c035",
+			"type": "text",
+			"text": "[[知识点/知识点-连续分类与分类结果记录|连续分类]]",
+			"mathmap_file": "知识点/知识点-连续分类与分类结果记录.md",
+			"x": 540,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_lesson_9_3"
+		}
+	],
+	"edges": [
+		{
+			"id": "7bc0787398abde03",
+			"fromNode": "89ca010b8d087919",
+			"fromSide": "bottom",
+			"toNode": "6f0cb403d941dd01",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "705db08b599adf2d",
+			"fromNode": "412fc87164cda795",
+			"fromSide": "bottom",
+			"toNode": "47a033593d6f57c3",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "3a9194b032f7838f",
+			"fromNode": "3b60a4bf000d9db6",
+			"fromSide": "bottom",
+			"toNode": "92ebb1e5c7e3c035",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第七单元 分类",
+		"source_id": "bsd-primary-2b"
+	}
+}

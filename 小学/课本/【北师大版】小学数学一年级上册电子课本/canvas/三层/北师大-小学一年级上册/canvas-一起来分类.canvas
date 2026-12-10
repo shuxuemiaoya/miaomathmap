@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "60cbf2497356be95",
+			"type": "text",
+			"text": "# 3.2 一起来分类\n[课时详图：一起来分类（按不同标准分类）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%80%E8%B5%B7%E6%9D%A5%E5%88%86%E7%B1%BB%EF%BC%88%E6%8C%89%E4%B8%8D%E5%90%8C%E6%A0%87%E5%87%86%E5%88%86%E7%B1%BB%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "725d0d8b41076253",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E6%95%B4%E7%90%86%E4%B8%8E%E5%88%86%E7%B1%BB.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "4af0968ed4012d75",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学一年级上册/第三单元 整理与分类/练一练（一起来分类）|练一练（一起来分类）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "0d04e09b3894059a",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B9%A6%E6%9C%AC%E4%B8%8E%E6%96%87%E5%85%B7%E5%88%86%E7%B1%BB.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "0f61a372db26c5fd",
+			"type": "text",
+			"text": "[[知识点/知识点-按不同标准进行分类|知识点-按不同标准进行分类]]\n![[概念或公式/重点/重点-按不同标准进行分类|重点-按不同标准进行分类]]",
+			"mathmap_file": "知识点/知识点-按不同标准进行分类.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_3_2_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "06acb3cca450f0d9",
+			"fromNode": "0d04e09b3894059a",
+			"fromSide": "right",
+			"toNode": "0f61a372db26c5fd",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:3.2 一起来分类",
+		"source_id": "bsd-primary-1a"
+	}
+}

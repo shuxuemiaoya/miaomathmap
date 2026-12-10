@@ -1,0 +1,108 @@
+{
+	"nodes": [
+		{
+			"id": "2f85170c4379d8ea",
+			"type": "text",
+			"text": "# 第五单元 有趣的立体图形\n[5.2 我说你做与怎样搭得高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%91%E8%AF%B4%E4%BD%A0%E5%81%9A%E4%B8%8E%E6%80%8E%E6%A0%B7%E6%90%AD%E5%BE%97%E9%AB%98.canvas)\n[5.1 认识图形](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E5%9B%BE%E5%BD%A2.canvas)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 136
+		},
+		{
+			"id": "5487b5ef97497455",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "c19ae02c2a37370e",
+			"type": "text",
+			"text": "[5.2 我说你做与怎样搭得高](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%88%91%E8%AF%B4%E4%BD%A0%E5%81%9A%E4%B8%8E%E6%80%8E%E6%A0%B7%E6%90%AD%E5%BE%97%E9%AB%98.canvas)",
+			"x": 43,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "a59fd8ef265915f6",
+			"type": "text",
+			"text": "[[知识点/知识点-立体图形的拼摆与特征辨析|立体图形的拼摆]]",
+			"mathmap_file": "知识点/知识点-立体图形的拼摆与特征辨析.md",
+			"x": 0,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_2_1"
+		},
+		{
+			"id": "3fa9ef1611288226",
+			"type": "text",
+			"text": "[[知识点/知识点-立体图形拼搭的稳定性规律|立体图形拼搭]]",
+			"mathmap_file": "知识点/知识点-立体图形拼搭的稳定性规律.md",
+			"x": 210,
+			"y": 284,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_2_2"
+		},
+		{
+			"id": "bde14e0b9ec3ef8f",
+			"type": "text",
+			"text": "[5.1 认识图形](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E5%9B%BE%E5%BD%A2.canvas)",
+			"x": 366,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "0d14e4a49f7a31a0",
+			"type": "text",
+			"text": "[[知识点/知识点-认识长方体、正方体、圆柱和球|认识长方体、正方]]",
+			"mathmap_file": "知识点/知识点-认识长方体、正方体、圆柱和球.md",
+			"x": 406,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_5_1_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "dd90754f716d2bde",
+			"fromNode": "c19ae02c2a37370e",
+			"fromSide": "bottom",
+			"toNode": "a59fd8ef265915f6",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "87c7e7e082350d8a",
+			"fromNode": "c19ae02c2a37370e",
+			"fromSide": "bottom",
+			"toNode": "3fa9ef1611288226",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1e0dce8cd7811fd9",
+			"fromNode": "bde14e0b9ec3ef8f",
+			"fromSide": "bottom",
+			"toNode": "0d14e4a49f7a31a0",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第五单元 有趣的立体图形",
+		"source_id": "bsd-primary-1a"
+	}
+}

@@ -1,0 +1,57 @@
+{
+	"nodes": [
+		{
+			"id": "f573eead6f59d985",
+			"type": "text",
+			"text": "# 4.1 福建土楼\n[课时详图：福建土楼（认识千以内的数）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%A6%8F%E5%BB%BA%E5%9C%9F%E6%A5%BC%EF%BC%88%E8%AE%A4%E8%AF%86%E5%8D%83%E4%BB%A5%E5%86%85%E7%9A%84%E6%95%B0%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "f04dad4f2a9022b2",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%A4%A7%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "6a97c2598005325a",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%A6%8F%E5%BB%BA%E5%9C%9F%E6%A5%BC%EF%BC%88%E8%AE%A4%E8%AF%86%E5%8D%83%E4%BB%A5%E5%86%85%E7%9A%84%E6%95%B0%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "c0a906369b0de557",
+			"type": "text",
+			"text": "[[知识点/知识点-认识千以内的数|知识点-认识千以内的数]]\n![[概念或公式/重点/重点-认识千以内的数|重点-认识千以内的数]]",
+			"mathmap_file": "知识点/知识点-认识千以内的数.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_5_1"
+		}
+	],
+	"edges": [
+		{
+			"id": "d71b33726bb3a938",
+			"fromNode": "6a97c2598005325a",
+			"fromSide": "right",
+			"toNode": "c0a906369b0de557",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.1 福建土楼",
+		"source_id": "bsd-primary-2b"
+	}
+}

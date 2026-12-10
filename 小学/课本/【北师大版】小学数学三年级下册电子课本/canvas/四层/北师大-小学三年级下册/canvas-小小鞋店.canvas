@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "7b3c7d07e0d3666e",
+			"type": "text",
+			"text": "# 小小鞋店",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "db9b893b55e9149d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E9%9E%8B%E5%BA%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "0b9d3856cbd2223a",
+			"type": "text",
+			"text": "[[知识点/知识点-用分类整理与点线图表示数据并作出决策|知识点-用分类整理与点线图表示数据并作出决策]]\n![[概念或公式/重点/重点-用分类整理与点线图表示数据并作出决策|重点-用分类整理与点线图表示数据并作出决策]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "8e8ce9a77dfc91b7",
+			"type": "text",
+			"text": "[[问题袋/情境引入-模拟开鞋店怎样调查同学鞋号|情境引入-模拟开鞋店怎样调查同学鞋号]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "200c01ecfbc45c4d",
+			"fromNode": "8e8ce9a77dfc91b7",
+			"fromSide": "right",
+			"toNode": "0b9d3856cbd2223a",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3b"
+	}
+}

@@ -1,0 +1,55 @@
+{
+	"nodes": [
+		{
+			"id": "b5cd604a0c291aef",
+			"type": "text",
+			"text": "# 能移回去吗",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "7bd088cebcf53f43",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%83%BD%E7%A7%BB%E5%9B%9E%E5%8E%BB%E5%90%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "280e0d499d254354",
+			"type": "text",
+			"text": "[[知识点/知识点-用方向和格数描述并记录两次平移路线|知识点-用方向和格数描述并记录两次平移路线]]\n![[概念或公式/重点/重点-用方向和格数描述并记录两次平移路线|重点-用方向和格数描述并记录两次平移路线]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "ff4072278731e0ae",
+			"type": "text",
+			"text": "[[问题袋/情境引入-拼图能移回原来位置吗|情境引入-拼图能移回原来位置吗]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "054e308a616393a2",
+			"fromNode": "ff4072278731e0ae",
+			"fromSide": "right",
+			"toNode": "280e0d499d254354",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3b"
+	}
+}

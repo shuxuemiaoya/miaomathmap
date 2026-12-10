@@ -1,0 +1,64 @@
+{
+	"nodes": [
+		{
+			"id": "bf2b42e3760b5181",
+			"type": "text",
+			"text": "# 算得对吗",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "727dba2e5b7f67c5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "52bd3f79c263fb0e",
+			"type": "text",
+			"text": "[[知识点/知识点-用乘法验算没有余数的除法|知识点-用乘法验算没有余数的除法]]\n![[概念或公式/重点/重点-用乘法验算没有余数的除法|重点-用乘法验算没有余数的除法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "6068aab93c4eb355",
+			"type": "text",
+			"text": "[[问题袋/情境引入-判断淘气除法竖式算得对吗|情境引入-判断淘气除法竖式算得对吗]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c3e0c2b4afcc2b6f",
+			"type": "text",
+			"text": "[[知识点/知识点-用乘法和加法验算有余数的除法|知识点-用乘法和加法验算有余数的除法]]\n![[概念或公式/重点/重点-用乘法和加法验算有余数的除法|重点-用乘法和加法验算有余数的除法]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "0cd1e6188377c4a8",
+			"fromNode": "6068aab93c4eb355",
+			"fromSide": "right",
+			"toNode": "52bd3f79c263fb0e",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-3b"
+	}
+}

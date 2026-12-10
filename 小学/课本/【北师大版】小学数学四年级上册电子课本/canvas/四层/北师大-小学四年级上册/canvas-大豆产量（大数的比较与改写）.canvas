@@ -1,0 +1,64 @@
+{
+	"nodes": [
+		{
+			"id": "cc4630a50801d12a",
+			"type": "text",
+			"text": "# 大豆产量（大数的比较与改写）",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "ec50fcbf30f8c93d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A4%A7%E8%B1%86%E4%BA%A7%E9%87%8F.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1552931e3e069b19",
+			"type": "text",
+			"text": "[[知识点/知识点-大数的大小比较方法|知识点-大数的大小比较方法]]\n![[概念或公式/重点/重点-大数的大小比较方法|重点-大数的大小比较方法]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "a4ac0eeaff9209be",
+			"type": "text",
+			"text": "[[问题袋/情境引入-我国五省大豆产量情境引入|情境引入-我国五省大豆产量情境引入]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4151b50c1f9ad588",
+			"type": "text",
+			"text": "[[知识点/知识点-整万整亿数的改写|知识点-整万整亿数的改写]]\n![[概念或公式/重点/重点-整万整亿数的改写|重点-整万整亿数的改写]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "57a970447dd3d2d5",
+			"fromNode": "a4ac0eeaff9209be",
+			"fromSide": "right",
+			"toNode": "1552931e3e069b19",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "bsd-primary-4a"
+	}
+}

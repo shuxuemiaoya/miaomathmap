@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "85b434de01e19550",
+			"type": "text",
+			"text": "# 十万有多大\n[课时详图：十万有多大](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8D%81%E4%B8%87%E6%9C%89%E5%A4%9A%E5%A4%A7.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "d3e36d68918e4d5a",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "bd5658dca9ab5d07",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学四年级上册/第一单元 认识更大的数/练一练（十万有多大）|练一练（十万有多大）]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "5637a1f53391024f",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B8%80%E4%B8%87%E4%B8%8E%E5%8D%81%E4%B8%87%E6%9C%89%E5%A4%9A%E5%A4%A7%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "d15ca22c8692d0cc",
+			"type": "text",
+			"text": "[[知识点/知识点-认识十万与一万的进率关系|知识点-认识十万与一万的进率关系]]\n![[概念或公式/重点/重点-认识十万与一万的进率关系|重点-认识十万与一万的进率关系]]",
+			"mathmap_file": "知识点/知识点-认识十万与一万的进率关系.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_1_2_ten_thousand"
+		}
+	],
+	"edges": [
+		{
+			"id": "01db5a27fa237210",
+			"fromNode": "5637a1f53391024f",
+			"fromSide": "right",
+			"toNode": "d15ca22c8692d0cc",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:十万有多大",
+		"source_id": "bsd-primary-4a"
+	}
+}

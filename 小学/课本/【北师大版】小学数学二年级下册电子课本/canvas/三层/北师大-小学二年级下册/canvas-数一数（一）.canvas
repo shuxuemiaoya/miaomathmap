@@ -1,0 +1,66 @@
+{
+	"nodes": [
+		{
+			"id": "c7be8d4bb548e8c7",
+			"type": "text",
+			"text": "# 4.2 数一数（一）\n[课时详图：数一数（一）（认识计数单位“千”）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E4%B8%80%E6%95%B0%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%88%E8%AE%A4%E8%AF%86%E8%AE%A1%E6%95%B0%E5%8D%95%E4%BD%8D%E2%80%9C%E5%8D%83%E2%80%9D%EF%BC%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "e475e4aa62b2cced",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%A4%A7%E6%95%B0.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "1c6e711616fab23c",
+			"type": "text",
+			"text": "[[题型/按章节分类/北师大-小学二年级下册/第四单元 生活中的大数/数一数（一）·练一练|数一数（一）·练一练]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "5f1aa8d0d4e69779",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%95%B0%E4%B8%80%E6%95%B0%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%88%E8%AE%A4%E8%AF%86%E8%AE%A1%E6%95%B0%E5%8D%95%E4%BD%8D%E2%80%9C%E5%8D%83%E2%80%9D%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+			"x": -220,
+			"y": 240,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "ce32d5dc43df926f",
+			"type": "text",
+			"text": "[[知识点/知识点-认识计数单位“千”|知识点-认识计数单位“千”]]\n![[概念或公式/重点/重点-认识计数单位“千”|重点-认识计数单位“千”]]",
+			"mathmap_file": "知识点/知识点-认识计数单位“千”.md",
+			"x": 350,
+			"y": 200,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK_lesson_5_2"
+		}
+	],
+	"edges": [
+		{
+			"id": "d672ff1f2db4315b",
+			"fromNode": "5f1aa8d0d4e69779",
+			"fromSide": "right",
+			"toNode": "ce32d5dc43df926f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:4.2 数一数（一）",
+		"source_id": "bsd-primary-2b"
+	}
+}
