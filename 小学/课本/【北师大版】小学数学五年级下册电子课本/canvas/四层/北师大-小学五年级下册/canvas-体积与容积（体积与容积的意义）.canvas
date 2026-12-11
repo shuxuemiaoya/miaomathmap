@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "dd015f370d3df63a",
+      "type": "text",
+      "text": "# 体积与容积（体积与容积的意义）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1abc8599e1fde1fe",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E9%95%BF%E6%96%B9%E4%BD%93%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c31e29d8447ca6e2",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学五年级下册/四 长方体（二）/体积与容积练习|体积与容积练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3154464dc0630652",
+      "type": "text",
+      "text": "[[知识点/知识点-体积的意义|知识点-体积的意义]]\n![[概念或公式/重点/重点-体积的意义|重点-体积的意义]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "70f4eddc0f62fa8a",
+      "type": "text",
+      "text": "[[问题袋/情境引入-物体占空间与容器装东西的比较|情境引入-物体占空间与容器装东西的比较]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "eaba79ab21f42dad",
+      "type": "text",
+      "text": "[[知识点/知识点-容积的意义|知识点-容积的意义]]\n![[概念或公式/重点/重点-容积的意义|重点-容积的意义]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "e5697e1eea3f36b9",
+      "fromNode": "70f4eddc0f62fa8a",
+      "fromSide": "right",
+      "toNode": "3154464dc0630652",
+      "toSide": "left"
+    },
+    {
+      "id": "6eae0c75e388f20b",
+      "fromNode": "3154464dc0630652",
+      "fromSide": "bottom",
+      "toNode": "eaba79ab21f42dad",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5b"
+  }
+}

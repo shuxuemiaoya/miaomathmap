@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "f316d8d8d07c93cf",
+      "type": "text",
+      "text": "# 了解尺规作图（尺规作图规则与作等长线段）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4ad678d1af56a4c3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%86%E8%A7%A3%E5%B0%BA%E8%A7%84%E4%BD%9C%E5%9B%BE.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "787a920c0f3ef7f5",
+      "type": "text",
+      "text": "[[知识点/知识点-尺规作图规则与圆规画圆|知识点-尺规作图规则与圆规画圆]]\n![[概念或公式/重点/重点-尺规作图规则与圆规画圆|重点-尺规作图规则与圆规画圆]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c034d44f9b4298fa",
+      "type": "text",
+      "text": "[[知识点/知识点-用尺规作等长线段的方法|知识点-用尺规作等长线段的方法]]\n![[概念或公式/重点/重点-用尺规作等长线段的方法|重点-用尺规作等长线段的方法]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c6cdcca6ebfd5328",
+      "type": "text",
+      "text": "[[问题袋/思考-试一试-用尺规作等长线段|思考-试一试-用尺规作等长线段]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "c6a4399228c3b042",
+      "fromNode": "c6cdcca6ebfd5328",
+      "fromSide": "right",
+      "toNode": "c034d44f9b4298fa",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

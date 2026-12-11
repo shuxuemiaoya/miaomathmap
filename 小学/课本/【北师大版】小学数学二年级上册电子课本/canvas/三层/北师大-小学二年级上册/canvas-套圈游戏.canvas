@@ -1,57 +1,57 @@
 {
-	"nodes": [
-		{
-			"id": "301cb57daf3f2179",
-			"type": "text",
-			"text": "# 套圈游戏\n[课时详图：套圈游戏](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%97%E5%9C%88%E6%B8%B8%E6%88%8F.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "80f7f85addbcaf6c",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20100%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "d252d68472563966",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-100%E4%BB%A5%E5%86%85%E5%8A%A0%E5%87%8F%E6%B3%95%E7%9A%84%E7%BB%BC%E5%90%88%E7%AD%96%E7%95%A5%EF%BC%88%E5%A5%97%E5%9C%88%E6%B8%B8%E6%88%8F%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "aee4abb98772937a",
-			"type": "text",
-			"text": "[[知识点/知识点-100以内加减法的综合策略（套圈游戏）|知识点-100以内加减法的综合策略（套圈游戏）]]\n![[概念或公式/重点/重点-100以内加减法的综合策略（套圈游戏）|重点-100以内加减法的综合策略（套圈游戏）]]",
-			"mathmap_file": "知识点/知识点-100以内加减法的综合策略（套圈游戏）.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_lesson_1_6_1_1"
-		}
-	],
-	"edges": [
-		{
-			"id": "7453a613616c5ea3",
-			"fromNode": "d252d68472563966",
-			"fromSide": "right",
-			"toNode": "aee4abb98772937a",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:套圈游戏",
-		"source_id": "bsd-primary-2a"
-	}
+  "nodes": [
+    {
+      "id": "301cb57daf3f2179",
+      "type": "text",
+      "text": "# 套圈游戏\n[课时详图：套圈游戏](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%97%E5%9C%88%E6%B8%B8%E6%88%8F%EF%BC%88100%E4%BB%A5%E5%86%85%E5%8A%A0%E5%87%8F%E6%B3%95%E7%BB%BC%E5%90%88%E7%AD%96%E7%95%A5%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "80f7f85addbcaf6c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20100%E4%BB%A5%E5%86%85%E6%95%B0%E5%8A%A0%E4%B8%8E%E5%87%8F%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d252d68472563966",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-100%E4%BB%A5%E5%86%85%E5%8A%A0%E5%87%8F%E6%B3%95%E7%9A%84%E7%BB%BC%E5%90%88%E7%AD%96%E7%95%A5%EF%BC%88%E5%A5%97%E5%9C%88%E6%B8%B8%E6%88%8F%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "aee4abb98772937a",
+      "type": "text",
+      "text": "[[知识点/知识点-100以内加减法的综合策略（套圈游戏）|知识点-100以内加减法的综合策略（套圈游戏）]]\n![[概念或公式/重点/重点-100以内加减法的综合策略（套圈游戏）|重点-100以内加减法的综合策略（套圈游戏）]]",
+      "mathmap_file": "知识点/知识点-100以内加减法的综合策略（套圈游戏）.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson_1_6_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7453a613616c5ea3",
+      "fromNode": "d252d68472563966",
+      "fromSide": "right",
+      "toNode": "aee4abb98772937a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:套圈游戏",
+    "source_id": "bsd-primary-2a"
+  }
 }

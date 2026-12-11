@@ -1,0 +1,105 @@
+{
+  "nodes": [
+    {
+      "id": "9402297e1528603e",
+      "type": "text",
+      "text": "# 分数的应用（二）（求比一个数多或少几分之几及运算律推广）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0dd4524ad0dc9af2",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "82ae076cff321b63",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求一个数比另一个数增加或减少几分之几|知识点-求一个数比另一个数增加或减少几分之几]]\n![[Mathmap/概念或公式/重点/重点-求一个数比另一个数增加或减少几分之几|重点-求一个数比另一个数增加或减少几分之几]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "8abf9be4b1fdf59a",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-水结成冰体积增加问题|情境引入-水结成冰体积增加问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b88f432786938ed3",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-求增加或减少几分之几要注意找准单位1|小提示-求增加或减少几分之几要注意找准单位1]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f6e601273d55c8d3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-求比一个数多（少）几分之几的数|知识点-求比一个数多（少）几分之几的数]]\n![[Mathmap/概念或公式/重点/重点-求比一个数多（少）几分之几的数|重点-求比一个数多（少）几分之几的数]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f11db50dd480cb82",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/尝试·思考-已知比一个数多几分之几求这个数|尝试·思考-已知比一个数多几分之几求这个数]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3e9cf14e78e4c27b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整数运算律在分数运算中的推广|知识点-整数运算律在分数运算中的推广]]\n![[Mathmap/概念或公式/重点/重点-整数运算律在分数运算中的推广|重点-整数运算律在分数运算中的推广]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "c916383c68f31daf",
+      "fromNode": "8abf9be4b1fdf59a",
+      "fromSide": "right",
+      "toNode": "82ae076cff321b63",
+      "toSide": "left"
+    },
+    {
+      "id": "7d57a95671c80777",
+      "fromNode": "82ae076cff321b63",
+      "fromSide": "right",
+      "toNode": "b88f432786938ed3",
+      "toSide": "left"
+    },
+    {
+      "id": "5ce881712f8e4908",
+      "fromNode": "f11db50dd480cb82",
+      "fromSide": "right",
+      "toNode": "f6e601273d55c8d3",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

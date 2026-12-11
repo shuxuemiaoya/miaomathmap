@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "19675de8f732707b",
+      "type": "text",
+      "text": "# 摘苹果（两位数加两位数竖式进位加法）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e22a3bda768d5afa",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%91%98%E8%8B%B9%E6%9E%9C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "537379a8c34aa5cb",
+      "type": "text",
+      "text": "[[知识点/知识点-两位数加两位数的竖式进位加法|知识点-两位数加两位数的竖式进位加法]]\n![[概念或公式/重点/重点-两位数加两位数的竖式进位加法|重点-两位数加两位数的竖式进位加法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c59daac945849ba7",
+      "type": "text",
+      "text": "[[问题袋/情境引入-两位数加两位数的竖式进位加法情境引入|情境引入-两位数加两位数的竖式进位加法情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "6b6c8e58959ed052",
+      "fromNode": "c59daac945849ba7",
+      "fromSide": "right",
+      "toNode": "537379a8c34aa5cb",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

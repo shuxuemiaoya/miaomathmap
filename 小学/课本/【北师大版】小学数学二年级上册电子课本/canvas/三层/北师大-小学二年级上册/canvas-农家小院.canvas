@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "1a88f9c382cd18e7",
-			"type": "text",
-			"text": "# 农家小院\n[课时详图：农家小院](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%86%9C%E5%AE%B6%E5%B0%8F%E9%99%A2.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "ef6a31e9e78e4fbf",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E4%B9%98%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "6d5c983e7b07b790",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学二年级上册/第八单元 乘除法的应用（一）/练一练（农家小院）|练一练（农家小院）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "5198e03d4f244322",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B9%98%E9%99%A4%E6%B3%95%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8%EF%BC%88%E5%86%9C%E5%AE%B6%E5%B0%8F%E9%99%A2%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "c2e91a973ba5d4fc",
-			"type": "text",
-			"text": "[[知识点/知识点-乘除法综合应用（农家小院）|知识点-乘除法综合应用（农家小院）]]\n![[概念或公式/重点/重点-乘除法综合应用（农家小院）|重点-乘除法综合应用（农家小院）]]",
-			"mathmap_file": "知识点/知识点-乘除法综合应用（农家小院）.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_lesson_8_2_1_1"
-		}
-	],
-	"edges": [
-		{
-			"id": "a2631323248d7647",
-			"fromNode": "5198e03d4f244322",
-			"fromSide": "right",
-			"toNode": "c2e91a973ba5d4fc",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:农家小院",
-		"source_id": "bsd-primary-2a"
-	}
+  "nodes": [
+    {
+      "id": "1a88f9c382cd18e7",
+      "type": "text",
+      "text": "# 农家小院\n[课时详图：农家小院](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%86%9C%E5%AE%B6%E5%B0%8F%E9%99%A2%EF%BC%88%E4%B9%98%E9%99%A4%E6%B3%95%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ef6a31e9e78e4fbf",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E4%B9%98%E9%99%A4%E6%B3%95%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6d5c983e7b07b790",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学二年级上册/第八单元 乘除法的应用（一）/练一练（农家小院）|练一练（农家小院）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "5198e03d4f244322",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%B9%98%E9%99%A4%E6%B3%95%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8%EF%BC%88%E5%86%9C%E5%AE%B6%E5%B0%8F%E9%99%A2%EF%BC%89%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "c2e91a973ba5d4fc",
+      "type": "text",
+      "text": "[[知识点/知识点-乘除法综合应用（农家小院）|知识点-乘除法综合应用（农家小院）]]\n![[概念或公式/重点/重点-乘除法综合应用（农家小院）|重点-乘除法综合应用（农家小院）]]",
+      "mathmap_file": "知识点/知识点-乘除法综合应用（农家小院）.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson_8_2_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a2631323248d7647",
+      "fromNode": "5198e03d4f244322",
+      "fromSide": "right",
+      "toNode": "c2e91a973ba5d4fc",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:农家小院",
+    "source_id": "bsd-primary-2a"
+  }
 }

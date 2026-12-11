@@ -1,49 +1,49 @@
 {
-	"nodes": [
-		{
-			"id": "7b4a9756092c996d",
-			"type": "text",
-			"text": "# 数与代数·式与方程\n[课时详图：式与方程](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%BC%8F%E4%B8%8E%E6%96%B9%E7%A8%8B.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "2a7a7842e3e428d8",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "ed89fce5cfca60ac",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（式与方程）|巩固与应用（式与方程）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "8a71be6c813084ea",
-			"type": "text",
-			"text": "[[知识点/知识点-总复习：式与方程|知识点-总复习：式与方程]]\n![[概念或公式/重点/重点-总复习：式与方程|重点-总复习：式与方程]]",
-			"mathmap_file": "知识点/知识点-总复习：式与方程.md",
-			"x": 260,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_lesson-7_3_1"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:数与代数·式与方程",
-		"source_id": "bsd-primary-6b"
-	}
+  "nodes": [
+    {
+      "id": "7b4a9756092c996d",
+      "type": "text",
+      "text": "# 数与代数·式与方程\n[课时详图：式与方程](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%BC%8F%E4%B8%8E%E6%96%B9%E7%A8%8B%EF%BC%88%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E4%B8%8E%E8%A7%A3%E6%96%B9%E7%A8%8B%E6%95%B4%E7%90%86%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2a7a7842e3e428d8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ed89fce5cfca60ac",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（式与方程）|巩固与应用（式与方程）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "8a71be6c813084ea",
+      "type": "text",
+      "text": "[[知识点/知识点-总复习：式与方程|知识点-总复习：式与方程]]\n![[概念或公式/重点/重点-总复习：式与方程|重点-总复习：式与方程]]",
+      "mathmap_file": "知识点/知识点-总复习：式与方程.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_3_1"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:数与代数·式与方程",
+    "source_id": "bsd-primary-6b"
+  }
 }

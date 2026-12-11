@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "94c9f42a852707a7",
+      "type": "text",
+      "text": "# 什么是周长（周长的含义与测量计算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2fdaae4e516ab4da",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BB%80%E4%B9%88%E6%98%AF%E5%91%A8%E9%95%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1532ee5a66df3a56",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-周长的含义与测量方法|知识点-周长的含义与测量方法]]\n![[Mathmap/概念或公式/重点/重点-周长的含义与测量方法|重点-周长的含义与测量方法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "497df170054cd6c6",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-描出树叶和数学书封面的边线|情境引入-描出树叶和数学书封面的边线]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c0da2cc084ae4cf9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/探究-方格图中数周长与求小公园周长|探究-方格图中数周长与求小公园周长]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a19fd3ca9ee6d7aa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-沿边线数格与多边形周长累加计算|知识点-沿边线数格与多边形周长累加计算]]\n![[Mathmap/概念或公式/重点/重点-沿边线数格与多边形周长累加计算|重点-沿边线数格与多边形周长累加计算]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "62619367adcbe713",
+      "fromNode": "497df170054cd6c6",
+      "fromSide": "right",
+      "toNode": "1532ee5a66df3a56",
+      "toSide": "left"
+    },
+    {
+      "id": "bc3b7648f7548af1",
+      "fromNode": "1532ee5a66df3a56",
+      "fromSide": "right",
+      "toNode": "c0da2cc084ae4cf9",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

@@ -1,57 +1,57 @@
 {
-	"nodes": [
-		{
-			"id": "ca0230f56beed8c4",
-			"type": "text",
-			"text": "# 3.6 购物\n[课时详图：购物](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E7%89%A9.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "15ae4e4f3e6d75d8",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "db2fe91c0e77b0c6",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%96%87%E4%BD%93%E6%B4%BB%E5%8A%A8%E8%B4%AD%E7%89%A9%E4%BC%B0%E7%AE%97.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "48e70e69ca777a52",
-			"type": "text",
-			"text": "[[知识点/知识点-小数乘法估算策略|知识点-小数乘法估算策略]]\n![[概念或公式/重点/重点-小数乘法估算策略|重点-小数乘法估算策略]]",
-			"mathmap_file": "知识点/知识点-小数乘法估算策略.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_6_est"
-		}
-	],
-	"edges": [
-		{
-			"id": "5765111921573daa",
-			"fromNode": "db2fe91c0e77b0c6",
-			"fromSide": "right",
-			"toNode": "48e70e69ca777a52",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:3.6 购物",
-		"source_id": "bsd-primary-5a"
-	}
+  "nodes": [
+    {
+      "id": "ca0230f56beed8c4",
+      "type": "text",
+      "text": "# 3.6 购物\n[课时详图：购物](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E7%89%A9%EF%BC%88%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95%E4%BC%B0%E7%AE%97%E7%AD%96%E7%95%A5%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "15ae4e4f3e6d75d8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%89%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "db2fe91c0e77b0c6",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%96%87%E4%BD%93%E6%B4%BB%E5%8A%A8%E8%B4%AD%E7%89%A9%E4%BC%B0%E7%AE%97.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "48e70e69ca777a52",
+      "type": "text",
+      "text": "[[知识点/知识点-小数乘法估算策略|知识点-小数乘法估算策略]]\n![[概念或公式/重点/重点-小数乘法估算策略|重点-小数乘法估算策略]]",
+      "mathmap_file": "知识点/知识点-小数乘法估算策略.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_6_est"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5765111921573daa",
+      "fromNode": "db2fe91c0e77b0c6",
+      "fromSide": "right",
+      "toNode": "48e70e69ca777a52",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:3.6 购物",
+    "source_id": "bsd-primary-5a"
+  }
 }

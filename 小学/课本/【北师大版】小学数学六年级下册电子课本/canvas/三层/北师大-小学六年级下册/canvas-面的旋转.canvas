@@ -1,84 +1,84 @@
 {
-	"nodes": [
-		{
-			"id": "690fe5a2e3807577",
-			"type": "text",
-			"text": "# 1.1 面的旋转\n[课时详图：面的旋转](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9D%A2%E7%9A%84%E6%97%8B%E8%BD%AC.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "1d8d0107b2dad0dc",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%80%20%E5%9C%86%E6%9F%B1%E4%B8%8E%E5%9C%86%E9%94%A5.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "ac00da21790416ba",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级下册/一 圆柱与圆锥/练一练（面的旋转）|练一练（面的旋转）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "7b5a667b7c5a940d",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%82%B9%E5%8A%A8%E6%88%90%E7%BA%BF%E3%80%81%E7%BA%BF%E5%8A%A8%E6%88%90%E9%9D%A2%E3%80%81%E9%9D%A2%E5%8A%A8%E6%88%90%E4%BD%93.md)",
-			"x": -220,
-			"y": 250,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "793b7c4f5cefc0ae",
-			"type": "text",
-			"text": "[[知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）|知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）]]\n![[概念或公式/重点/重点-面动成体与旋转体（圆柱、圆锥、球、圆台）|重点-面动成体与旋转体（圆柱、圆锥、球、圆台）]]",
-			"mathmap_file": "知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_1_1_rotate"
-		},
-		{
-			"id": "458af0b2b924626a",
-			"type": "text",
-			"text": "[[知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量|知识点-圆柱与圆锥的特征、各部分名称及高的测量]]\n![[概念或公式/重点/重点-圆柱与圆锥的特征、各部分名称及高的测量|重点-圆柱与圆锥的特征、各部分名称及高的测量]]",
-			"mathmap_file": "知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量.md",
-			"x": 350,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_1_1_features"
-		}
-	],
-	"edges": [
-		{
-			"id": "73df93d51ea0b80f",
-			"fromNode": "7b5a667b7c5a940d",
-			"fromSide": "right",
-			"toNode": "793b7c4f5cefc0ae",
-			"toSide": "left"
-		},
-		{
-			"id": "b97acea92eeb2039",
-			"fromNode": "7b5a667b7c5a940d",
-			"fromSide": "right",
-			"toNode": "458af0b2b924626a",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:1.1 面的旋转",
-		"source_id": "bsd-primary-6b"
-	}
+  "nodes": [
+    {
+      "id": "690fe5a2e3807577",
+      "type": "text",
+      "text": "# 1.1 面的旋转\n[课时详图：面的旋转](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E9%9D%A2%E7%9A%84%E6%97%8B%E8%BD%AC%EF%BC%88%E9%9D%A2%E5%8A%A8%E6%88%90%E4%BD%93%E4%B8%8E%E5%9C%86%E6%9F%B1%E5%9C%86%E9%94%A5%E7%89%B9%E5%BE%81%E5%8F%8A%E9%AB%98%E7%9A%84%E6%B5%8B%E9%87%8F%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1d8d0107b2dad0dc",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%80%20%E5%9C%86%E6%9F%B1%E4%B8%8E%E5%9C%86%E9%94%A5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ac00da21790416ba",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级下册/一 圆柱与圆锥/练一练（面的旋转）|练一练（面的旋转）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "7b5a667b7c5a940d",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%82%B9%E5%8A%A8%E6%88%90%E7%BA%BF%E3%80%81%E7%BA%BF%E5%8A%A8%E6%88%90%E9%9D%A2%E3%80%81%E9%9D%A2%E5%8A%A8%E6%88%90%E4%BD%93.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "793b7c4f5cefc0ae",
+      "type": "text",
+      "text": "[[知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）|知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）]]\n![[概念或公式/重点/重点-面动成体与旋转体（圆柱、圆锥、球、圆台）|重点-面动成体与旋转体（圆柱、圆锥、球、圆台）]]",
+      "mathmap_file": "知识点/知识点-面动成体与旋转体（圆柱、圆锥、球、圆台）.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_1_rotate"
+    },
+    {
+      "id": "458af0b2b924626a",
+      "type": "text",
+      "text": "[[知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量|知识点-圆柱与圆锥的特征、各部分名称及高的测量]]\n![[概念或公式/重点/重点-圆柱与圆锥的特征、各部分名称及高的测量|重点-圆柱与圆锥的特征、各部分名称及高的测量]]",
+      "mathmap_file": "知识点/知识点-圆柱与圆锥的特征、各部分名称及高的测量.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_1_features"
+    }
+  ],
+  "edges": [
+    {
+      "id": "73df93d51ea0b80f",
+      "fromNode": "7b5a667b7c5a940d",
+      "fromSide": "right",
+      "toNode": "793b7c4f5cefc0ae",
+      "toSide": "left"
+    },
+    {
+      "id": "b97acea92eeb2039",
+      "fromNode": "7b5a667b7c5a940d",
+      "fromSide": "right",
+      "toNode": "458af0b2b924626a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.1 面的旋转",
+    "source_id": "bsd-primary-6b"
+  }
 }

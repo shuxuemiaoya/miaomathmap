@@ -1,40 +1,40 @@
 {
-	"nodes": [
-		{
-			"id": "3097521ff4696b41",
-			"type": "text",
-			"text": "# 手拉手\n[课时详图：手拉手](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%89%8B%E6%8B%89%E6%89%8B.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "e2b8d68d6f69250a",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "f93ef32eef1621ee",
-			"type": "text",
-			"text": "[[知识点/知识点-小数混合运算顺序与整数运算律的推广|知识点-小数混合运算顺序与整数运算律的推广]]\n![[概念或公式/重点/重点-小数混合运算顺序与整数运算律的推广|重点-小数混合运算顺序与整数运算律的推广]]",
-			"mathmap_file": "知识点/知识点-小数混合运算顺序与整数运算律的推广.md",
-			"x": 260,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_6_decimal_mixed_laws"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:手拉手",
-		"source_id": "bsd-primary-4b"
-	}
+  "nodes": [
+    {
+      "id": "3097521ff4696b41",
+      "type": "text",
+      "text": "# 手拉手\n[课时详图：手拉手](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%89%8B%E6%8B%89%E6%89%8B%EF%BC%88%E5%B0%8F%E6%95%B0%E6%B7%B7%E5%90%88%E8%BF%90%E7%AE%97%E9%A1%BA%E5%BA%8F%E4%B8%8E%E8%BF%90%E7%AE%97%E5%BE%8B%E6%8E%A8%E5%B9%BF%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e2b8d68d6f69250a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%B0%8F%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f93ef32eef1621ee",
+      "type": "text",
+      "text": "[[知识点/知识点-小数混合运算顺序与整数运算律的推广|知识点-小数混合运算顺序与整数运算律的推广]]\n![[概念或公式/重点/重点-小数混合运算顺序与整数运算律的推广|重点-小数混合运算顺序与整数运算律的推广]]",
+      "mathmap_file": "知识点/知识点-小数混合运算顺序与整数运算律的推广.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_6_decimal_mixed_laws"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:手拉手",
+    "source_id": "bsd-primary-4b"
+  }
 }

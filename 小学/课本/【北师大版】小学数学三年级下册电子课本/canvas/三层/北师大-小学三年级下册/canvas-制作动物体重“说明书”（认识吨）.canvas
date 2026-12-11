@@ -1,93 +1,93 @@
 {
-	"nodes": [
-		{
-			"id": "aebc34a447b71927",
-			"type": "text",
-			"text": "# 制作动物体重“说明书”（认识吨）\n[课时详图：制作动物体重“说明书”](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "7499ef7221e35c36",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "8d2a6c461e967763",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AE%A4%E8%AF%86%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E4%B8%8E%E8%B4%A8%E9%87%8F%E5%8D%95%E4%BD%8D%E6%B4%BB%E5%8A%A8%E4%BB%BB%E5%8A%A1.md)",
-			"x": -220,
-			"y": 445,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "44f5e39004d02a19",
-			"type": "text",
-			"text": "[[知识点/知识点-克与千克的认识及换算关系|知识点-克与千克的认识及换算关系]]\n![[概念或公式/重点/重点-克与千克的认识及换算关系|重点-克与千克的认识及换算关系]]\n![[概念或公式/公式/公式-千克与克的换算关系|公式-千克与克的换算关系]]",
-			"mathmap_file": "知识点/知识点-克与千克的认识及换算关系.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 265,
-			"mathmap_atom_id": "LK_p1_1_1"
-		},
-		{
-			"id": "a065dbb005a82054",
-			"type": "text",
-			"text": "[[知识点/知识点-吨的认识及吨与千克的换算关系|知识点-吨的认识及吨与千克的换算关系]]\n![[概念或公式/重点/重点-吨的认识及吨与千克的换算关系|重点-吨的认识及吨与千克的换算关系]]\n![[概念或公式/公式/公式-吨与千克的换算关系|公式-吨与千克的换算关系]]",
-			"mathmap_file": "知识点/知识点-吨的认识及吨与千克的换算关系.md",
-			"x": 350,
-			"y": 405,
-			"width": 330,
-			"height": 265,
-			"mathmap_atom_id": "LK_p1_1_2"
-		},
-		{
-			"id": "74e5f9e5b691933d",
-			"type": "text",
-			"text": "[[知识点/知识点-曹冲称象实验与体重说明书交流|知识点-曹冲称象实验与体重说明书交流]]\n![[概念或公式/重点/重点-曹冲称象实验与体重说明书交流|重点-曹冲称象实验与体重说明书交流]]",
-			"mathmap_file": "知识点/知识点-曹冲称象实验与体重说明书交流.md",
-			"x": 350,
-			"y": 730,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_p1_1_3"
-		}
-	],
-	"edges": [
-		{
-			"id": "0f4db2475c77d699",
-			"fromNode": "8d2a6c461e967763",
-			"fromSide": "right",
-			"toNode": "44f5e39004d02a19",
-			"toSide": "left"
-		},
-		{
-			"id": "727f3026dfae38f3",
-			"fromNode": "8d2a6c461e967763",
-			"fromSide": "right",
-			"toNode": "a065dbb005a82054",
-			"toSide": "left"
-		},
-		{
-			"id": "d47ae537196f003d",
-			"fromNode": "8d2a6c461e967763",
-			"fromSide": "right",
-			"toNode": "74e5f9e5b691933d",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:制作动物体重“说明书”（认识吨）",
-		"source_id": "bsd-primary-3b"
-	}
+  "nodes": [
+    {
+      "id": "aebc34a447b71927",
+      "type": "text",
+      "text": "# 制作动物体重“说明书”（认识吨）\n[课时详图：制作动物体重“说明书”](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D%EF%BC%88%E5%85%8B%E3%80%81%E5%8D%83%E5%85%8B%E4%B8%8E%E5%90%A8%E7%9A%84%E8%AE%A4%E8%AF%86%E5%8F%8A%E6%8D%A2%E7%AE%97%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7499ef7221e35c36",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E2%80%9C%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%9D.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8d2a6c461e967763",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AE%A4%E8%AF%86%E5%8A%A8%E7%89%A9%E4%BD%93%E9%87%8D%E4%B8%8E%E8%B4%A8%E9%87%8F%E5%8D%95%E4%BD%8D%E6%B4%BB%E5%8A%A8%E4%BB%BB%E5%8A%A1.md)",
+      "x": -220,
+      "y": 445,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "44f5e39004d02a19",
+      "type": "text",
+      "text": "[[知识点/知识点-克与千克的认识及换算关系|知识点-克与千克的认识及换算关系]]\n![[概念或公式/重点/重点-克与千克的认识及换算关系|重点-克与千克的认识及换算关系]]\n![[概念或公式/公式/公式-千克与克的换算关系|公式-千克与克的换算关系]]",
+      "mathmap_file": "知识点/知识点-克与千克的认识及换算关系.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_p1_1_1"
+    },
+    {
+      "id": "a065dbb005a82054",
+      "type": "text",
+      "text": "[[知识点/知识点-吨的认识及吨与千克的换算关系|知识点-吨的认识及吨与千克的换算关系]]\n![[概念或公式/重点/重点-吨的认识及吨与千克的换算关系|重点-吨的认识及吨与千克的换算关系]]\n![[概念或公式/公式/公式-吨与千克的换算关系|公式-吨与千克的换算关系]]",
+      "mathmap_file": "知识点/知识点-吨的认识及吨与千克的换算关系.md",
+      "x": 350,
+      "y": 405,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_p1_1_2"
+    },
+    {
+      "id": "74e5f9e5b691933d",
+      "type": "text",
+      "text": "[[知识点/知识点-曹冲称象实验与体重说明书交流|知识点-曹冲称象实验与体重说明书交流]]\n![[概念或公式/重点/重点-曹冲称象实验与体重说明书交流|重点-曹冲称象实验与体重说明书交流]]",
+      "mathmap_file": "知识点/知识点-曹冲称象实验与体重说明书交流.md",
+      "x": 350,
+      "y": 730,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_p1_1_3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0f4db2475c77d699",
+      "fromNode": "8d2a6c461e967763",
+      "fromSide": "right",
+      "toNode": "44f5e39004d02a19",
+      "toSide": "left"
+    },
+    {
+      "id": "727f3026dfae38f3",
+      "fromNode": "8d2a6c461e967763",
+      "fromSide": "right",
+      "toNode": "a065dbb005a82054",
+      "toSide": "left"
+    },
+    {
+      "id": "d47ae537196f003d",
+      "fromNode": "8d2a6c461e967763",
+      "fromSide": "right",
+      "toNode": "74e5f9e5b691933d",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:制作动物体重“说明书”（认识吨）",
+    "source_id": "bsd-primary-3b"
+  }
 }

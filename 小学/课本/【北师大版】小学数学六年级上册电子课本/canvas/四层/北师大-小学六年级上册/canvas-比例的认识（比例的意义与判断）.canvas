@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "52422d35e525d4d3",
+      "type": "text",
+      "text": "# 比例的认识（比例的意义与判断）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "004e136fef3f30c9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "684e6333f77fc9e4",
+      "type": "text",
+      "text": "[[知识点/知识点-比例的意义|知识点-比例的意义]]\n![[概念或公式/重点/重点-比例的意义|重点-比例的意义]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "23a3513846d31375",
+      "type": "text",
+      "text": "[[问题袋/情境引入-调制一样甜的蜂蜜水与相等的比|情境引入-调制一样甜的蜂蜜水与相等的比]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d55fa7f7b733afaf",
+      "type": "text",
+      "text": "[[问题袋/思考-寻找路程时间与总价数量中的比例|思考-寻找路程时间与总价数量中的比例]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "70e5613c916fd1d2",
+      "fromNode": "23a3513846d31375",
+      "fromSide": "right",
+      "toNode": "684e6333f77fc9e4",
+      "toSide": "left"
+    },
+    {
+      "id": "69b0723566ea10e4",
+      "fromNode": "684e6333f77fc9e4",
+      "fromSide": "right",
+      "toNode": "d55fa7f7b733afaf",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

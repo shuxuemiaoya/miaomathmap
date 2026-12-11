@@ -1,84 +1,84 @@
 {
-	"nodes": [
-		{
-			"id": "75fcf56d02270348",
-			"type": "text",
-			"text": "# 2.3 比例尺\n[课时详图：比例尺](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E5%B0%BA.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "31a6c60834f83b3d",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E6%AF%94%E4%BE%8B.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "258003da7936b41b",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级下册/二 比例/练一练（比例尺）|练一练（比例尺）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "82088d652f508884",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%B7%98%E6%B0%94%E5%92%8C%E7%AC%91%E7%AC%91%E7%94%BB%E7%9A%84%E7%A4%BA%E6%84%8F%E5%9B%BE%E5%93%AA%E4%B8%AA%E5%90%88%E7%90%86.md)",
-			"x": -220,
-			"y": 250,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "a0458410753010f6",
-			"type": "text",
-			"text": "[[知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）|知识点-比例尺的意义（数值比例尺与线段比例尺）]]\n![[概念或公式/重点/重点-比例尺的意义（数值比例尺与线段比例尺）|重点-比例尺的意义（数值比例尺与线段比例尺）]]",
-			"mathmap_file": "知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_3_scale"
-		},
-		{
-			"id": "db0b6cc36d51796f",
-			"type": "text",
-			"text": "[[知识点/知识点-利用比例尺求实际距离|知识点-利用比例尺求实际距离]]\n![[概念或公式/重点/重点-利用比例尺求实际距离|重点-利用比例尺求实际距离]]",
-			"mathmap_file": "知识点/知识点-利用比例尺求实际距离.md",
-			"x": 350,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_3_calc"
-		}
-	],
-	"edges": [
-		{
-			"id": "6f38ee73bccbe083",
-			"fromNode": "82088d652f508884",
-			"fromSide": "right",
-			"toNode": "a0458410753010f6",
-			"toSide": "left"
-		},
-		{
-			"id": "f9e1317af58b581f",
-			"fromNode": "82088d652f508884",
-			"fromSide": "right",
-			"toNode": "db0b6cc36d51796f",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:2.3 比例尺",
-		"source_id": "bsd-primary-6b"
-	}
+  "nodes": [
+    {
+      "id": "75fcf56d02270348",
+      "type": "text",
+      "text": "# 2.3 比例尺\n[课时详图：比例尺](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AF%94%E4%BE%8B%E5%B0%BA%EF%BC%88%E6%AF%94%E4%BE%8B%E5%B0%BA%E7%9A%84%E6%84%8F%E4%B9%89%E4%B8%8E%E5%AE%9E%E9%99%85%E8%B7%9D%E7%A6%BB%E8%AE%A1%E7%AE%97%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "31a6c60834f83b3d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "258003da7936b41b",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级下册/二 比例/练一练（比例尺）|练一练（比例尺）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "82088d652f508884",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%B7%98%E6%B0%94%E5%92%8C%E7%AC%91%E7%AC%91%E7%94%BB%E7%9A%84%E7%A4%BA%E6%84%8F%E5%9B%BE%E5%93%AA%E4%B8%AA%E5%90%88%E7%90%86.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "a0458410753010f6",
+      "type": "text",
+      "text": "[[知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）|知识点-比例尺的意义（数值比例尺与线段比例尺）]]\n![[概念或公式/重点/重点-比例尺的意义（数值比例尺与线段比例尺）|重点-比例尺的意义（数值比例尺与线段比例尺）]]",
+      "mathmap_file": "知识点/知识点-比例尺的意义（数值比例尺与线段比例尺）.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_scale"
+    },
+    {
+      "id": "db0b6cc36d51796f",
+      "type": "text",
+      "text": "[[知识点/知识点-利用比例尺求实际距离|知识点-利用比例尺求实际距离]]\n![[概念或公式/重点/重点-利用比例尺求实际距离|重点-利用比例尺求实际距离]]",
+      "mathmap_file": "知识点/知识点-利用比例尺求实际距离.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_calc"
+    }
+  ],
+  "edges": [
+    {
+      "id": "6f38ee73bccbe083",
+      "fromNode": "82088d652f508884",
+      "fromSide": "right",
+      "toNode": "a0458410753010f6",
+      "toSide": "left"
+    },
+    {
+      "id": "f9e1317af58b581f",
+      "fromNode": "82088d652f508884",
+      "fromSide": "right",
+      "toNode": "db0b6cc36d51796f",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.3 比例尺",
+    "source_id": "bsd-primary-6b"
+  }
 }

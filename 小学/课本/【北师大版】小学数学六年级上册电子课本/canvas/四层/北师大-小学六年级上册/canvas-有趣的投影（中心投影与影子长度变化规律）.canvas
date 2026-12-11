@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "e920af0861a0235f",
+      "type": "text",
+      "text": "# 有趣的投影（中心投影与影子长度变化规律）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "98f5f0f6b0458035",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%8A%95%E5%BD%B1.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b403994067e2f505",
+      "type": "text",
+      "text": "[[知识点/知识点-中心投影与影子长度变化规律|知识点-中心投影与影子长度变化规律]]\n![[概念或公式/重点/重点-中心投影与影子长度变化规律|重点-中心投影与影子长度变化规律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0e3e31452bf15da2",
+      "type": "text",
+      "text": "[[问题袋/情境引入-路灯下影子长度变化探究|情境引入-路灯下影子长度变化探究]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "37f34b1273b1ce1b",
+      "fromNode": "0e3e31452bf15da2",
+      "fromSide": "right",
+      "toNode": "b403994067e2f505",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

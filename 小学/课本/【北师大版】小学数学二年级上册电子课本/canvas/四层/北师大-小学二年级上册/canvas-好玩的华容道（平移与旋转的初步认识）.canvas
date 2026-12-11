@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "fce769bc7028c951",
+      "type": "text",
+      "text": "# 好玩的华容道（平移与旋转的初步认识）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6c5147268af4f38f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A5%BD%E7%8E%A9%E7%9A%84%E5%8D%8E%E5%AE%B9%E9%81%93.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ed163b6a526fef5c",
+      "type": "text",
+      "text": "[[知识点/知识点-平移与旋转的初步认识（华容道）|知识点-平移与旋转的初步认识（华容道）]]\n![[概念或公式/重点/重点-平移与旋转的初步认识（华容道）|重点-平移与旋转的初步认识（华容道）]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b81558d8b79481a6",
+      "type": "text",
+      "text": "[[问题袋/情境引入-平移与旋转的初步认识（华容道）情境引入|情境引入-平移与旋转的初步认识（华容道）情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "57e4dfd5cc943e60",
+      "type": "text",
+      "text": "[[问题袋/思考-平移与旋转的初步认识（华容道）试一试|思考-平移与旋转的初步认识（华容道）试一试]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "c178fa06102525b6",
+      "fromNode": "b81558d8b79481a6",
+      "fromSide": "right",
+      "toNode": "ed163b6a526fef5c",
+      "toSide": "left"
+    },
+    {
+      "id": "5ec7da0c9acde7b1",
+      "fromNode": "ed163b6a526fef5c",
+      "fromSide": "right",
+      "toNode": "57e4dfd5cc943e60",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

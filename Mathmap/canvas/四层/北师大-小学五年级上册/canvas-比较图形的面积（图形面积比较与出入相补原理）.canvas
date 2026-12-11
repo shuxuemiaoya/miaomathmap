@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "813bed6f5848cb91",
+      "type": "text",
+      "text": "# 比较图形的面积（图形面积比较与出入相补原理）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "9a5f0ec661e57598",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E8%BE%83%E5%9B%BE%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "dfa125388d2ec9fb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-图形面积比较与出入相补原理|知识点-图形面积比较与出入相补原理]]\n![[Mathmap/概念或公式/重点/重点-图形面积比较与出入相补原理|重点-图形面积比较与出入相补原理]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "db603eb3151a446a",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-比较方格纸上图形的面积|情境引入-比较方格纸上图形的面积]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "7e2a498b0bf12dc2",
+      "fromNode": "db603eb3151a446a",
+      "fromSide": "right",
+      "toNode": "dfa125388d2ec9fb",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

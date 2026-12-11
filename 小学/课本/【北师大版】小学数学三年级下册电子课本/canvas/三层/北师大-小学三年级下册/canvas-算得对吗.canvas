@@ -1,84 +1,84 @@
 {
-	"nodes": [
-		{
-			"id": "14d55d09ac50d973",
-			"type": "text",
-			"text": "# 4.5 算得对吗\n[课时详图：算得对吗](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "a09c9e655af218e5",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "826f6b285cb90485",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学三年级下册/第四单元 整数除法（一）/练一练（算得对吗）|练一练（算得对吗）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "660759f536440cce",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%A4%E6%96%AD%E6%B7%98%E6%B0%94%E9%99%A4%E6%B3%95%E7%AB%96%E5%BC%8F%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.md)",
-			"x": -220,
-			"y": 250,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "79caf2f651a57f32",
-			"type": "text",
-			"text": "[[知识点/知识点-用乘法验算没有余数的除法|知识点-用乘法验算没有余数的除法]]\n![[概念或公式/重点/重点-用乘法验算没有余数的除法|重点-用乘法验算没有余数的除法]]",
-			"mathmap_file": "知识点/知识点-用乘法验算没有余数的除法.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_4_5_1"
-		},
-		{
-			"id": "da9d4c482672662a",
-			"type": "text",
-			"text": "[[知识点/知识点-用乘法和加法验算有余数的除法|知识点-用乘法和加法验算有余数的除法]]\n![[概念或公式/重点/重点-用乘法和加法验算有余数的除法|重点-用乘法和加法验算有余数的除法]]",
-			"mathmap_file": "知识点/知识点-用乘法和加法验算有余数的除法.md",
-			"x": 350,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_4_5_2"
-		}
-	],
-	"edges": [
-		{
-			"id": "701ff74df2a17935",
-			"fromNode": "660759f536440cce",
-			"fromSide": "right",
-			"toNode": "79caf2f651a57f32",
-			"toSide": "left"
-		},
-		{
-			"id": "5a92cf1657ebb9b0",
-			"fromNode": "660759f536440cce",
-			"fromSide": "right",
-			"toNode": "da9d4c482672662a",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:4.5 算得对吗",
-		"source_id": "bsd-primary-3b"
-	}
+  "nodes": [
+    {
+      "id": "14d55d09ac50d973",
+      "type": "text",
+      "text": "# 4.5 算得对吗\n[课时详图：算得对吗](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97%EF%BC%88%E7%94%A8%E4%B9%98%E6%B3%95%E9%AA%8C%E7%AE%97%E6%9C%89%E4%BD%99%E6%95%B0%E4%B8%8E%E6%97%A0%E4%BD%99%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a09c9e655af218e5",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E9%99%A4%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "826f6b285cb90485",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学三年级下册/第四单元 整数除法（一）/练一练（算得对吗）|练一练（算得对吗）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "660759f536440cce",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%A4%E6%96%AD%E6%B7%98%E6%B0%94%E9%99%A4%E6%B3%95%E7%AB%96%E5%BC%8F%E7%AE%97%E5%BE%97%E5%AF%B9%E5%90%97.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "79caf2f651a57f32",
+      "type": "text",
+      "text": "[[知识点/知识点-用乘法验算没有余数的除法|知识点-用乘法验算没有余数的除法]]\n![[概念或公式/重点/重点-用乘法验算没有余数的除法|重点-用乘法验算没有余数的除法]]",
+      "mathmap_file": "知识点/知识点-用乘法验算没有余数的除法.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_5_1"
+    },
+    {
+      "id": "da9d4c482672662a",
+      "type": "text",
+      "text": "[[知识点/知识点-用乘法和加法验算有余数的除法|知识点-用乘法和加法验算有余数的除法]]\n![[概念或公式/重点/重点-用乘法和加法验算有余数的除法|重点-用乘法和加法验算有余数的除法]]",
+      "mathmap_file": "知识点/知识点-用乘法和加法验算有余数的除法.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_5_2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "701ff74df2a17935",
+      "fromNode": "660759f536440cce",
+      "fromSide": "right",
+      "toNode": "79caf2f651a57f32",
+      "toSide": "left"
+    },
+    {
+      "id": "5a92cf1657ebb9b0",
+      "fromNode": "660759f536440cce",
+      "fromSide": "right",
+      "toNode": "da9d4c482672662a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.5 算得对吗",
+    "source_id": "bsd-primary-3b"
+  }
 }

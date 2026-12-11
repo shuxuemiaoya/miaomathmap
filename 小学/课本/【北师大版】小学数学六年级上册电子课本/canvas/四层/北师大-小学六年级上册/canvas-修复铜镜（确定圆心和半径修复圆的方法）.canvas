@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "3b744dba92fd50c8",
+      "type": "text",
+      "text": "# 修复铜镜（确定圆心和半径修复圆的方法）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0e06c767cb01ea19",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BF%AE%E5%A4%8D%E9%93%9C%E9%95%9C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "18285dc3ab75b8c5",
+      "type": "text",
+      "text": "[[知识点/知识点-确定圆心和半径修复圆的方法|知识点-确定圆心和半径修复圆的方法]]\n![[概念或公式/重点/重点-确定圆心和半径修复圆的方法|重点-确定圆心和半径修复圆的方法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "9e1b83556c580cc3",
+      "type": "text",
+      "text": "[[问题袋/情境引入-出土铜镜残片修复问题|情境引入-出土铜镜残片修复问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8d9c4931b15d9f1c",
+      "type": "text",
+      "text": "[[问题袋/探究-旋转、对折与外接正方形复原铜镜|探究-旋转、对折与外接正方形复原铜镜]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "dfab3c661f9f1d40",
+      "fromNode": "9e1b83556c580cc3",
+      "fromSide": "right",
+      "toNode": "18285dc3ab75b8c5",
+      "toSide": "left"
+    },
+    {
+      "id": "03c9ec923f06dfec",
+      "fromNode": "18285dc3ab75b8c5",
+      "fromSide": "right",
+      "toNode": "8d9c4931b15d9f1c",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

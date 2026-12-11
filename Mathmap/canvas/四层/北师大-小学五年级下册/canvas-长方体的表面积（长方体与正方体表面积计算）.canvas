@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "b8ce7cc16e3c679c",
+      "type": "text",
+      "text": "# 长方体的表面积（长方体与正方体表面积计算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1202450af2c879e1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E9%95%BF%E6%96%B9%E4%BD%93%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2906017b3d093e35",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级下册/二 长方体（一）/长方体的表面积练习|长方体的表面积练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3fc993fb2ddf176d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长方体和正方体表面积的意义与计算|知识点-长方体和正方体表面积的意义与计算]]\n![[Mathmap/概念或公式/重点/重点-长方体和正方体表面积的意义与计算|重点-长方体和正方体表面积的意义与计算]]\n![[Mathmap/概念或公式/公式/公式-长方体和正方体表面积公式|公式-长方体和正方体表面积公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "24f3ffacf74752f0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-制作长方体包装盒用纸问题|情境引入-制作长方体包装盒用纸问题]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "0db42322200d4d39",
+      "fromNode": "24f3ffacf74752f0",
+      "fromSide": "right",
+      "toNode": "3fc993fb2ddf176d",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5b"
+  }
+}

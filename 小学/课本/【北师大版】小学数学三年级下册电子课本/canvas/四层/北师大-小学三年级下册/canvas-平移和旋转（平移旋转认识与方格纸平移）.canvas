@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "47aee48dda8ae463",
+      "type": "text",
+      "text": "# 平移和旋转（平移旋转认识与方格纸平移）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "aac4cfa534f09a37",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B9%B3%E7%A7%BB%E5%92%8C%E6%97%8B%E8%BD%AC.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "948ea685ea6b2e87",
+      "type": "text",
+      "text": "[[知识点/知识点-平移和旋转现象的认识|知识点-平移和旋转现象的认识]]\n![[概念或公式/重点/重点-平移和旋转现象的认识|重点-平移和旋转现象的认识]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c32dcd9af586c930",
+      "type": "text",
+      "text": "[[问题袋/情境引入-生活中的物体运动分类|情境引入-生活中的物体运动分类]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f172bc926df61ed0",
+      "type": "text",
+      "text": "[[问题袋/探究-方格纸上的图形平移操作|探究-方格纸上的图形平移操作]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e95f7cd550466cd2",
+      "type": "text",
+      "text": "[[知识点/知识点-在方格纸上描述与实现简单平移|知识点-在方格纸上描述与实现简单平移]]\n![[概念或公式/重点/重点-在方格纸上描述与实现简单平移|重点-在方格纸上描述与实现简单平移]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "e4e7c61d293ba780",
+      "fromNode": "c32dcd9af586c930",
+      "fromSide": "right",
+      "toNode": "948ea685ea6b2e87",
+      "toSide": "left"
+    },
+    {
+      "id": "49e2dda3a453ec8d",
+      "fromNode": "948ea685ea6b2e87",
+      "fromSide": "right",
+      "toNode": "f172bc926df61ed0",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

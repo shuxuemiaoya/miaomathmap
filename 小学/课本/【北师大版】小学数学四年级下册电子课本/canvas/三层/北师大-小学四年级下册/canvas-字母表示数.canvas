@@ -1,59 +1,59 @@
 {
-	"nodes": [
-		{
-			"id": "c70e27b96a1fdeab",
-			"type": "text",
-			"text": "# 字母表示数\n[课时详图：字母表示数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "7cf0b9c7097e30df",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%94%20%E8%AE%A4%E8%AF%86%E6%96%B9%E7%A8%8B.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "2b1ee716ff42f2cc",
-			"type": "text",
-			"text": "[[知识点/知识点-用字母表示数与数量关系|知识点-用字母表示数与数量关系]]\n![[概念或公式/重点/重点-用字母表示数与数量关系|重点-用字母表示数与数量关系]]",
-			"mathmap_file": "知识点/知识点-用字母表示数与数量关系.md",
-			"x": 260,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_5_1_letters_for_numbers"
-		},
-		{
-			"id": "f527f58dc4155c4d",
-			"type": "text",
-			"text": "[[知识点/知识点-用字母表示计算公式与运算律|知识点-用字母表示计算公式与运算律]]\n![[概念或公式/重点/重点-用字母表示计算公式与运算律|重点-用字母表示计算公式与运算律]]",
-			"mathmap_file": "知识点/知识点-用字母表示计算公式与运算律.md",
-			"x": 840,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_5_1_letters_for_formulas"
-		}
-	],
-	"edges": [
-		{
-			"id": "cee8a09b87a5928a",
-			"fromNode": "2b1ee716ff42f2cc",
-			"fromSide": "right",
-			"toNode": "f527f58dc4155c4d",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:字母表示数",
-		"source_id": "bsd-primary-4b"
-	}
+  "nodes": [
+    {
+      "id": "c70e27b96a1fdeab",
+      "type": "text",
+      "text": "# 字母表示数\n[课时详图：字母表示数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%EF%BC%88%E7%94%A8%E5%AD%97%E6%AF%8D%E8%A1%A8%E7%A4%BA%E6%95%B0%E3%80%81%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB%E4%B8%8E%E5%85%AC%E5%BC%8F%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7cf0b9c7097e30df",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%94%20%E8%AE%A4%E8%AF%86%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2b1ee716ff42f2cc",
+      "type": "text",
+      "text": "[[知识点/知识点-用字母表示数与数量关系|知识点-用字母表示数与数量关系]]\n![[概念或公式/重点/重点-用字母表示数与数量关系|重点-用字母表示数与数量关系]]",
+      "mathmap_file": "知识点/知识点-用字母表示数与数量关系.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_1_letters_for_numbers"
+    },
+    {
+      "id": "f527f58dc4155c4d",
+      "type": "text",
+      "text": "[[知识点/知识点-用字母表示计算公式与运算律|知识点-用字母表示计算公式与运算律]]\n![[概念或公式/重点/重点-用字母表示计算公式与运算律|重点-用字母表示计算公式与运算律]]",
+      "mathmap_file": "知识点/知识点-用字母表示计算公式与运算律.md",
+      "x": 840,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_1_letters_for_formulas"
+    }
+  ],
+  "edges": [
+    {
+      "id": "cee8a09b87a5928a",
+      "fromNode": "2b1ee716ff42f2cc",
+      "fromSide": "right",
+      "toNode": "f527f58dc4155c4d",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:字母表示数",
+    "source_id": "bsd-primary-4b"
+  }
 }

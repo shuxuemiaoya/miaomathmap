@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "717f3a19545c6a25",
+      "type": "text",
+      "text": "# 相等的周长（周长相等的不同长方形特征）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "21e3fa44b5f5ec2f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%9B%B8%E7%AD%89%E7%9A%84%E5%91%A8%E9%95%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cfe4e316163bd21b",
+      "type": "text",
+      "text": "[[知识点/知识点-周长相等的长方形与图形特征|知识点-周长相等的长方形与图形特征]]\n![[概念或公式/重点/重点-周长相等的长方形与图形特征|重点-周长相等的长方形与图形特征]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7acfdcad072a743a",
+      "type": "text",
+      "text": "[[问题袋/情境引入-比较不同长方形的爬行路线长度|情境引入-比较不同长方形的爬行路线长度]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "434de3476edd6c0f",
+      "fromNode": "7acfdcad072a743a",
+      "fromSide": "right",
+      "toNode": "cfe4e316163bd21b",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

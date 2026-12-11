@@ -1,49 +1,49 @@
 {
-	"nodes": [
-		{
-			"id": "d7b3777d9668303a",
-			"type": "text",
-			"text": "# 4.1 变化的量\n[课时详图：变化的量](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%98%E5%8C%96%E7%9A%84%E9%87%8F.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "82781ac0ad887c2a",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "4595947f1e31e392",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级下册/四 正比例与反比例/练一练（变化的量）|练一练（变化的量）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "34700f14a66bfdba",
-			"type": "text",
-			"text": "[[知识点/知识点-互相依存的变化的量及其表示（表格与图象）|知识点-互相依存的变化的量及其表示（表格与图象）]]\n![[概念或公式/重点/重点-互相依存的变化的量及其表示（表格与图象）|重点-互相依存的变化的量及其表示（表格与图象）]]",
-			"mathmap_file": "知识点/知识点-互相依存的变化的量及其表示（表格与图象）.md",
-			"x": 260,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_4_1_var"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:4.1 变化的量",
-		"source_id": "bsd-primary-6b"
-	}
+  "nodes": [
+    {
+      "id": "d7b3777d9668303a",
+      "type": "text",
+      "text": "# 4.1 变化的量\n[课时详图：变化的量](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%98%E5%8C%96%E7%9A%84%E9%87%8F%EF%BC%88%E4%BA%92%E7%9B%B8%E4%BE%9D%E5%AD%98%E7%9A%84%E5%8F%98%E5%8C%96%E7%9A%84%E9%87%8F%E5%8F%8A%E5%85%B6%E8%A1%A8%E6%A0%BC%E5%9B%BE%E8%B1%A1%E8%A1%A8%E7%A4%BA%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "82781ac0ad887c2a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%9B%20%E6%AD%A3%E6%AF%94%E4%BE%8B%E4%B8%8E%E5%8F%8D%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4595947f1e31e392",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级下册/四 正比例与反比例/练一练（变化的量）|练一练（变化的量）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "34700f14a66bfdba",
+      "type": "text",
+      "text": "[[知识点/知识点-互相依存的变化的量及其表示（表格与图象）|知识点-互相依存的变化的量及其表示（表格与图象）]]\n![[概念或公式/重点/重点-互相依存的变化的量及其表示（表格与图象）|重点-互相依存的变化的量及其表示（表格与图象）]]",
+      "mathmap_file": "知识点/知识点-互相依存的变化的量及其表示（表格与图象）.md",
+      "x": 260,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_1_var"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.1 变化的量",
+    "source_id": "bsd-primary-6b"
+  }
 }

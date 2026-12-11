@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "02296f03d24ae644",
+      "type": "text",
+      "text": "# 青蛙歌（用字母表示数与倍数关系）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "87bc8f21b7d446a1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9D%92%E8%9B%99%E6%AD%8C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "05bbcbb972b564e3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示数与倍数关系|知识点-用字母表示数与倍数关系]]\n![[Mathmap/概念或公式/重点/重点-用字母表示数与倍数关系|重点-用字母表示数与倍数关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f4565f6d78511fbb",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-数青蛙儿歌引出字母表示数|情境引入-数青蛙儿歌引出字母表示数]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "8e10547c5cdc6d2c",
+      "fromNode": "f4565f6d78511fbb",
+      "fromSide": "right",
+      "toNode": "05bbcbb972b564e3",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

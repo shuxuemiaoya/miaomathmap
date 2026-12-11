@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "5c81f8f3c8707996",
+      "type": "text",
+      "text": "# 花坛的周长（用字母推导正方形扩建周长增加量）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a4aeb87573c94198",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%8A%B1%E5%9D%9B%E7%9A%84%E5%91%A8%E9%95%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "742a387e3274f150",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母推导正方形扩建周长增加量|知识点-用字母推导正方形扩建周长增加量]]\n![[Mathmap/概念或公式/重点/重点-用字母推导正方形扩建周长增加量|重点-用字母推导正方形扩建周长增加量]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "732a1bbe682e3cc4",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-花坛周长扩建阅读理解|情境引入-花坛周长扩建阅读理解]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "68f7c5d34548a518",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/回顾·反思-回顾反思与单元总结|回顾·反思-回顾反思与单元总结]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "40714fa7a9e0e397",
+      "fromNode": "732a1bbe682e3cc4",
+      "fromSide": "right",
+      "toNode": "742a387e3274f150",
+      "toSide": "left"
+    },
+    {
+      "id": "3e3cd9b98691e098",
+      "fromNode": "742a387e3274f150",
+      "fromSide": "right",
+      "toNode": "68f7c5d34548a518",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "a74b7a1fd956f9a5",
+      "type": "text",
+      "text": "# 质数与合数（质数与合数的意义及判定）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4aa5615d1b79e8e2",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%A8%E6%95%B0%E4%B8%8E%E5%90%88%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "870d53ba445ab4ad",
+      "type": "text",
+      "text": "[[知识点/知识点-质数与合数的意义|知识点-质数与合数的意义]]\n![[概念或公式/重点/重点-质数与合数的意义|重点-质数与合数的意义]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7b593538b64f4ba2",
+      "type": "text",
+      "text": "[[问题袋/情境引入-用小正方形拼长方形|情境引入-用小正方形拼长方形]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "6903be052206e627",
+      "fromNode": "7b593538b64f4ba2",
+      "fromSide": "right",
+      "toNode": "870d53ba445ab4ad",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "fe31cbc95354c44d",
+      "type": "text",
+      "text": "# 解方程(一)（利用等式性质一解加减方程）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "58a86e3871922176",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A7%A3%E6%96%B9%E7%A8%8B%28%E4%B8%80%29.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e0643eb1a987074b",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级下册/五 认识方程/解方程(一)练习|解方程(一)练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3e606dead878415c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用等式性质一解加减方程|知识点-利用等式性质一解加减方程]]\n![[Mathmap/概念或公式/重点/重点-利用等式性质一解加减方程|重点-利用等式性质一解加减方程]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4b"
+  }
+}

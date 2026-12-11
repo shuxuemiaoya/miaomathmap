@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "ffe21618db87a440",
-			"type": "text",
-			"text": "# 有趣的投影\n[课时详图：有趣的投影](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%8A%95%E5%BD%B1.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "1506f765f70f9f28",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "698e38b14691eef5",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级上册/第八单元 观察物体（二）/有趣的投影 练一练|有趣的投影 练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "e1fa4e70ffc1c5d9",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B7%AF%E7%81%AF%E4%B8%8B%E5%BD%B1%E5%AD%90%E9%95%BF%E5%BA%A6%E5%8F%98%E5%8C%96%E6%8E%A2%E7%A9%B6.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "6d477f6c39d17647",
-			"type": "text",
-			"text": "[[知识点/知识点-中心投影与影子长度变化规律|知识点-中心投影与影子长度变化规律]]\n![[概念或公式/重点/重点-中心投影与影子长度变化规律|重点-中心投影与影子长度变化规律]]",
-			"mathmap_file": "知识点/知识点-中心投影与影子长度变化规律.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_8_1_k1"
-		}
-	],
-	"edges": [
-		{
-			"id": "f336b6e82a07f5cf",
-			"fromNode": "e1fa4e70ffc1c5d9",
-			"fromSide": "right",
-			"toNode": "6d477f6c39d17647",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:有趣的投影",
-		"source_id": "bsd-primary-6a"
-	}
+  "nodes": [
+    {
+      "id": "ffe21618db87a440",
+      "type": "text",
+      "text": "# 有趣的投影\n[课时详图：有趣的投影](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%9C%89%E8%B6%A3%E7%9A%84%E6%8A%95%E5%BD%B1%EF%BC%88%E4%B8%AD%E5%BF%83%E6%8A%95%E5%BD%B1%E4%B8%8E%E5%BD%B1%E5%AD%90%E9%95%BF%E5%BA%A6%E5%8F%98%E5%8C%96%E8%A7%84%E5%BE%8B%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1506f765f70f9f28",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E8%A7%82%E5%AF%9F%E7%89%A9%E4%BD%93%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "698e38b14691eef5",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级上册/第八单元 观察物体（二）/有趣的投影 练一练|有趣的投影 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "e1fa4e70ffc1c5d9",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B7%AF%E7%81%AF%E4%B8%8B%E5%BD%B1%E5%AD%90%E9%95%BF%E5%BA%A6%E5%8F%98%E5%8C%96%E6%8E%A2%E7%A9%B6.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "6d477f6c39d17647",
+      "type": "text",
+      "text": "[[知识点/知识点-中心投影与影子长度变化规律|知识点-中心投影与影子长度变化规律]]\n![[概念或公式/重点/重点-中心投影与影子长度变化规律|重点-中心投影与影子长度变化规律]]",
+      "mathmap_file": "知识点/知识点-中心投影与影子长度变化规律.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_8_1_k1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f336b6e82a07f5cf",
+      "fromNode": "e1fa4e70ffc1c5d9",
+      "fromSide": "right",
+      "toNode": "6d477f6c39d17647",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:有趣的投影",
+    "source_id": "bsd-primary-6a"
+  }
 }

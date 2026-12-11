@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "927f43d1f9b373de",
+      "type": "text",
+      "text": "# 探索内角和的奥秘（四边形内角和等于360°）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a00b7bd051000fbf",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%86%85%E8%A7%92%E5%92%8C%E7%9A%84%E5%A5%A5%E7%A7%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "cd584b4d793b707a",
+      "type": "text",
+      "text": "[[知识点/知识点-四边形内角和等于360°|知识点-四边形内角和等于360°]]\n![[概念或公式/重点/重点-四边形内角和等于360°|重点-四边形内角和等于360°]]\n![[概念或公式/公式/公式-四边形内角和|公式-四边形内角和]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "2522bfc575f4e420",
+      "type": "text",
+      "text": "[[问题袋/情境引入-四边形内角和探索|情境引入-四边形内角和探索]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "dd956f5674537ced",
+      "fromNode": "2522bfc575f4e420",
+      "fromSide": "right",
+      "toNode": "cd584b4d793b707a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

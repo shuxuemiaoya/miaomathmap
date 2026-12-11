@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "614c2c62752e9447",
+      "type": "text",
+      "text": "# 等量关系（寻找并表示实际问题中的等量关系）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "601458b3936b738f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AD%89%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "9f2d89d5bac89109",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级下册/五 认识方程/等量关系练习|等量关系练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c7a2c5b6d7bd22f7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识等量关系|知识点-认识等量关系]]\n![[Mathmap/概念或公式/重点/重点-认识等量关系|重点-认识等量关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4b"
+  }
+}

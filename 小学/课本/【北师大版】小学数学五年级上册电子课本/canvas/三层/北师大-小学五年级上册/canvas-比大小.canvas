@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "7d103e544a0ebe8c",
-			"type": "text",
-			"text": "# 1.4 比大小\n[课时详图：比大小](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E5%A4%A7%E5%B0%8F.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "3c8c9fc7fe2b55f1",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E7%9A%84%E5%86%8D%E8%AE%A4%E8%AF%86%E5%92%8C%E5%8A%A0%E5%87%8F%E6%B3%95.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "2054c3038007f944",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学五年级上册/第一单元 小数的再认识和加减法/比大小练一练|比大小练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "0e39e97f9d659fc6",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B7%B3%E9%AB%98%E4%B8%8E%E8%B7%B3%E8%BF%9C%E6%88%90%E7%BB%A9%E6%AF%94%E5%A4%A7%E5%B0%8F.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "d0d9bfc7fcb43634",
-			"type": "text",
-			"text": "[[知识点/知识点-小数比较大小的方法|知识点-小数比较大小的方法]]\n![[概念或公式/重点/重点-小数比较大小的方法|重点-小数比较大小的方法]]",
-			"mathmap_file": "知识点/知识点-小数比较大小的方法.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_1_4_cmp"
-		}
-	],
-	"edges": [
-		{
-			"id": "18d5b18a6112870e",
-			"fromNode": "0e39e97f9d659fc6",
-			"fromSide": "right",
-			"toNode": "d0d9bfc7fcb43634",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:1.4 比大小",
-		"source_id": "bsd-primary-5a"
-	}
+  "nodes": [
+    {
+      "id": "7d103e544a0ebe8c",
+      "type": "text",
+      "text": "# 1.4 比大小\n[课时详图：比大小](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%AF%94%E5%A4%A7%E5%B0%8F%EF%BC%88%E5%B0%8F%E6%95%B0%E6%AF%94%E8%BE%83%E5%A4%A7%E5%B0%8F%E7%9A%84%E6%96%B9%E6%B3%95%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3c8c9fc7fe2b55f1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E5%B0%8F%E6%95%B0%E7%9A%84%E5%86%8D%E8%AE%A4%E8%AF%86%E5%92%8C%E5%8A%A0%E5%87%8F%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2054c3038007f944",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学五年级上册/第一单元 小数的再认识和加减法/比大小练一练|比大小练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "0e39e97f9d659fc6",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%B7%B3%E9%AB%98%E4%B8%8E%E8%B7%B3%E8%BF%9C%E6%88%90%E7%BB%A9%E6%AF%94%E5%A4%A7%E5%B0%8F.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "d0d9bfc7fcb43634",
+      "type": "text",
+      "text": "[[知识点/知识点-小数比较大小的方法|知识点-小数比较大小的方法]]\n![[概念或公式/重点/重点-小数比较大小的方法|重点-小数比较大小的方法]]",
+      "mathmap_file": "知识点/知识点-小数比较大小的方法.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_4_cmp"
+    }
+  ],
+  "edges": [
+    {
+      "id": "18d5b18a6112870e",
+      "fromNode": "0e39e97f9d659fc6",
+      "fromSide": "right",
+      "toNode": "d0d9bfc7fcb43634",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.4 比大小",
+    "source_id": "bsd-primary-5a"
+  }
 }

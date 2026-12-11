@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "e71c50df60b7ddd8",
+      "type": "text",
+      "text": "# 需要几个轮子（3和4的乘法口诀）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "bcdca51fe3101dd5",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E9%9C%80%E8%A6%81%E5%87%A0%E4%B8%AA%E8%BD%AE%E5%AD%90.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "25249c4e1dc823b1",
+      "type": "text",
+      "text": "[[知识点/知识点-3和4的乘法口诀|知识点-3和4的乘法口诀]]\n![[概念或公式/重点/重点-3和4的乘法口诀|重点-3和4的乘法口诀]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f03c35292455c475",
+      "type": "text",
+      "text": "[[问题袋/情境引入-3和4的乘法口诀情境引入|情境引入-3和4的乘法口诀情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "15e8421f1fc20889",
+      "fromNode": "f03c35292455c475",
+      "fromSide": "right",
+      "toNode": "25249c4e1dc823b1",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

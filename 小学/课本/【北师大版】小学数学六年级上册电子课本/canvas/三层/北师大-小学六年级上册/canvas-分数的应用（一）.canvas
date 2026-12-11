@@ -1,84 +1,84 @@
 {
-	"nodes": [
-		{
-			"id": "404103e6d73aa56c",
-			"type": "text",
-			"text": "# 分数的应用（一）\n[课时详图：分数的应用（一）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "45486a9bc619edde",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "8d3d10987d2bfa2b",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级上册/第四单元 分数的应用/分数的应用（一） 练一练|分数的应用（一） 练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "a9be9669efc7db0d",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%B0%94%E8%B1%A1%E3%80%81%E6%91%84%E5%BD%B1%E3%80%81%E8%88%AA%E6%A8%A1%E5%B0%8F%E7%BB%84%E4%BA%BA%E6%95%B0%E9%97%AE%E9%A2%98.md)",
-			"x": -220,
-			"y": 250,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "e193d09b34b4e217",
-			"type": "text",
-			"text": "[[知识点/知识点-连续求一个数的几分之几是多少|知识点-连续求一个数的几分之几是多少]]\n![[概念或公式/重点/重点-连续求一个数的几分之几是多少|重点-连续求一个数的几分之几是多少]]",
-			"mathmap_file": "知识点/知识点-连续求一个数的几分之几是多少.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_4_1_k1"
-		},
-		{
-			"id": "a967e58d1681d04b",
-			"type": "text",
-			"text": "[[知识点/知识点-分数混合运算顺序|知识点-分数混合运算顺序]]\n![[概念或公式/重点/重点-分数混合运算顺序|重点-分数混合运算顺序]]",
-			"mathmap_file": "知识点/知识点-分数混合运算顺序.md",
-			"x": 350,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_4_1_k2"
-		}
-	],
-	"edges": [
-		{
-			"id": "f7d5533ddf020d25",
-			"fromNode": "a9be9669efc7db0d",
-			"fromSide": "right",
-			"toNode": "e193d09b34b4e217",
-			"toSide": "left"
-		},
-		{
-			"id": "c13173ac9c822b00",
-			"fromNode": "a9be9669efc7db0d",
-			"fromSide": "right",
-			"toNode": "a967e58d1681d04b",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:分数的应用（一）",
-		"source_id": "bsd-primary-6a"
-	}
+  "nodes": [
+    {
+      "id": "404103e6d73aa56c",
+      "type": "text",
+      "text": "# 分数的应用（一）\n[课时详图：分数的应用（一）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%88%E8%BF%9E%E7%BB%AD%E6%B1%82%E4%B8%80%E4%B8%AA%E6%95%B0%E7%9A%84%E5%87%A0%E5%88%86%E4%B9%8B%E5%87%A0%E4%B8%8E%E6%B7%B7%E5%90%88%E8%BF%90%E7%AE%97%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "45486a9bc619edde",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%9B%9B%E5%8D%95%E5%85%83%20%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8d3d10987d2bfa2b",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级上册/第四单元 分数的应用/分数的应用（一） 练一练|分数的应用（一） 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "a9be9669efc7db0d",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%B0%94%E8%B1%A1%E3%80%81%E6%91%84%E5%BD%B1%E3%80%81%E8%88%AA%E6%A8%A1%E5%B0%8F%E7%BB%84%E4%BA%BA%E6%95%B0%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "e193d09b34b4e217",
+      "type": "text",
+      "text": "[[知识点/知识点-连续求一个数的几分之几是多少|知识点-连续求一个数的几分之几是多少]]\n![[概念或公式/重点/重点-连续求一个数的几分之几是多少|重点-连续求一个数的几分之几是多少]]",
+      "mathmap_file": "知识点/知识点-连续求一个数的几分之几是多少.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_1_k1"
+    },
+    {
+      "id": "a967e58d1681d04b",
+      "type": "text",
+      "text": "[[知识点/知识点-分数混合运算顺序|知识点-分数混合运算顺序]]\n![[概念或公式/重点/重点-分数混合运算顺序|重点-分数混合运算顺序]]",
+      "mathmap_file": "知识点/知识点-分数混合运算顺序.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_4_1_k2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f7d5533ddf020d25",
+      "fromNode": "a9be9669efc7db0d",
+      "fromSide": "right",
+      "toNode": "e193d09b34b4e217",
+      "toSide": "left"
+    },
+    {
+      "id": "c13173ac9c822b00",
+      "fromNode": "a9be9669efc7db0d",
+      "fromSide": "right",
+      "toNode": "a967e58d1681d04b",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:分数的应用（一）",
+    "source_id": "bsd-primary-6a"
+  }
 }

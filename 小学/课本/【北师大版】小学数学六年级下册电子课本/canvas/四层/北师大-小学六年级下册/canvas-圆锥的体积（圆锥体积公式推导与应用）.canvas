@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "7d03aeff7013e9a8",
+      "type": "text",
+      "text": "# 圆锥的体积（圆锥体积公式推导与应用）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "75c5e3f2d2fde151",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9C%86%E9%94%A5%E7%9A%84%E4%BD%93%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8fe1b14122512573",
+      "type": "text",
+      "text": "[[知识点/知识点-圆锥的体积公式推导与应用|知识点-圆锥的体积公式推导与应用]]\n![[概念或公式/重点/重点-圆锥的体积公式推导与应用|重点-圆锥的体积公式推导与应用]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "9a2ff3fcfd9f1857",
+      "type": "text",
+      "text": "[[问题袋/情境引入-如何得到圆锥形小麦堆的体积|情境引入-如何得到圆锥形小麦堆的体积]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bec4cd0d14e2620e",
+      "type": "text",
+      "text": "[[小提示/小提示-圆锥体积公式中的“等底等高”前提|小提示-圆锥体积公式中的“等底等高”前提]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d229ee180e561f08",
+      "fromNode": "9a2ff3fcfd9f1857",
+      "fromSide": "right",
+      "toNode": "8fe1b14122512573",
+      "toSide": "left"
+    },
+    {
+      "id": "68ca039006f62688",
+      "fromNode": "8fe1b14122512573",
+      "fromSide": "right",
+      "toNode": "bec4cd0d14e2620e",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6b"
+  }
+}

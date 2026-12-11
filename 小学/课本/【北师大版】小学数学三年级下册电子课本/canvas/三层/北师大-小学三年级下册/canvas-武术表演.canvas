@@ -1,84 +1,84 @@
 {
-	"nodes": [
-		{
-			"id": "d35aeaae72656b62",
-			"type": "text",
-			"text": "# 1.1 武术表演\n[课时详图：武术表演](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AD%A6%E6%9C%AF%E8%A1%A8%E6%BC%94.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "bba3b56cb4c22703",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "9c332bffc6d77c43",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学三年级下册/第一单元 整数乘法（一）/练一练（武术表演）|练一练（武术表演）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "4215497b3a48cfa2",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%AD%A6%E6%9C%AF%E8%A1%A8%E6%BC%94%E6%9C%89%E5%A4%9A%E5%B0%91%E4%BA%BA.md)",
-			"x": -220,
-			"y": 250,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "6b53670cc18f60fb",
-			"type": "text",
-			"text": "[[知识点/知识点-两位数乘一位数不进位的口算与竖式计算|知识点-两位数乘一位数不进位的口算与竖式计算]]\n![[概念或公式/重点/重点-两位数乘一位数不进位的口算与竖式计算|重点-两位数乘一位数不进位的口算与竖式计算]]",
-			"mathmap_file": "知识点/知识点-两位数乘一位数不进位的口算与竖式计算.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_1_1_1"
-		},
-		{
-			"id": "c6ced4400a04b550",
-			"type": "text",
-			"text": "[[知识点/知识点-三位数乘一位数不进位的口算与竖式计算|知识点-三位数乘一位数不进位的口算与竖式计算]]\n![[概念或公式/重点/重点-三位数乘一位数不进位的口算与竖式计算|重点-三位数乘一位数不进位的口算与竖式计算]]",
-			"mathmap_file": "知识点/知识点-三位数乘一位数不进位的口算与竖式计算.md",
-			"x": 350,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_1_1_2"
-		}
-	],
-	"edges": [
-		{
-			"id": "bafd3a32fa443206",
-			"fromNode": "4215497b3a48cfa2",
-			"fromSide": "right",
-			"toNode": "6b53670cc18f60fb",
-			"toSide": "left"
-		},
-		{
-			"id": "3322ca612f6480fb",
-			"fromNode": "4215497b3a48cfa2",
-			"fromSide": "right",
-			"toNode": "c6ced4400a04b550",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:1.1 武术表演",
-		"source_id": "bsd-primary-3b"
-	}
+  "nodes": [
+    {
+      "id": "d35aeaae72656b62",
+      "type": "text",
+      "text": "# 1.1 武术表演\n[课时详图：武术表演](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AD%A6%E6%9C%AF%E8%A1%A8%E6%BC%94%EF%BC%88%E4%B8%A4%E4%B8%89%E4%BD%8D%E6%95%B0%E4%B9%98%E4%B8%80%E4%BD%8D%E6%95%B0%E4%B8%8D%E8%BF%9B%E4%BD%8D%E8%AE%A1%E7%AE%97%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "bba3b56cb4c22703",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E6%95%B4%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "9c332bffc6d77c43",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学三年级下册/第一单元 整数乘法（一）/练一练（武术表演）|练一练（武术表演）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "4215497b3a48cfa2",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%AD%A6%E6%9C%AF%E8%A1%A8%E6%BC%94%E6%9C%89%E5%A4%9A%E5%B0%91%E4%BA%BA.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "6b53670cc18f60fb",
+      "type": "text",
+      "text": "[[知识点/知识点-两位数乘一位数不进位的口算与竖式计算|知识点-两位数乘一位数不进位的口算与竖式计算]]\n![[概念或公式/重点/重点-两位数乘一位数不进位的口算与竖式计算|重点-两位数乘一位数不进位的口算与竖式计算]]",
+      "mathmap_file": "知识点/知识点-两位数乘一位数不进位的口算与竖式计算.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_1_1"
+    },
+    {
+      "id": "c6ced4400a04b550",
+      "type": "text",
+      "text": "[[知识点/知识点-三位数乘一位数不进位的口算与竖式计算|知识点-三位数乘一位数不进位的口算与竖式计算]]\n![[概念或公式/重点/重点-三位数乘一位数不进位的口算与竖式计算|重点-三位数乘一位数不进位的口算与竖式计算]]",
+      "mathmap_file": "知识点/知识点-三位数乘一位数不进位的口算与竖式计算.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_1_1_2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "bafd3a32fa443206",
+      "fromNode": "4215497b3a48cfa2",
+      "fromSide": "right",
+      "toNode": "6b53670cc18f60fb",
+      "toSide": "left"
+    },
+    {
+      "id": "3322ca612f6480fb",
+      "fromNode": "4215497b3a48cfa2",
+      "fromSide": "right",
+      "toNode": "c6ced4400a04b550",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.1 武术表演",
+    "source_id": "bsd-primary-3b"
+  }
 }

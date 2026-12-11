@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "85c444dd70c7e800",
+      "type": "text",
+      "text": "# 购物（小数乘法估算策略）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4ecf3f9fd1e07c83",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%B4%AD%E7%89%A9.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ed7c5333bbf82151",
+      "type": "text",
+      "text": "[[知识点/知识点-小数乘法估算策略|知识点-小数乘法估算策略]]\n![[概念或公式/重点/重点-小数乘法估算策略|重点-小数乘法估算策略]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "afccc829d336ccfb",
+      "type": "text",
+      "text": "[[问题袋/情境引入-文体活动购物估算|情境引入-文体活动购物估算]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "8935f1d6b012603e",
+      "fromNode": "afccc829d336ccfb",
+      "fromSide": "right",
+      "toNode": "ed7c5333bbf82151",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5a"
+  }
+}

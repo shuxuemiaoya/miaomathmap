@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "e6d40cd0c8846489",
-			"type": "text",
-			"text": "# 8.1 不确定性\n[课时详图：不确定性](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "2b1ac71c3f4b506e",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E5%8F%AF%E8%83%BD%E6%80%A7.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "8e5b566e14ce1db6",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学五年级上册/第八单元 可能性/不确定性练一练|不确定性练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "519e3cb6a1507542",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8A%BD%E5%A5%96%E4%B8%8E%E6%8E%B7%E7%A1%AC%E5%B8%81%E5%AE%9E%E9%AA%8C.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "45f7b6024cc7305a",
-			"type": "text",
-			"text": "[[知识点/知识点-事件的不确定性与可能性大小|知识点-事件的不确定性与可能性大小]]\n![[概念或公式/重点/重点-事件的不确定性与可能性大小|重点-事件的不确定性与可能性大小]]",
-			"mathmap_file": "知识点/知识点-事件的不确定性与可能性大小.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_8_1_prob"
-		}
-	],
-	"edges": [
-		{
-			"id": "3503efe63be698eb",
-			"fromNode": "519e3cb6a1507542",
-			"fromSide": "right",
-			"toNode": "45f7b6024cc7305a",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:8.1 不确定性",
-		"source_id": "bsd-primary-5a"
-	}
+  "nodes": [
+    {
+      "id": "e6d40cd0c8846489",
+      "type": "text",
+      "text": "# 8.1 不确定性\n[课时详图：不确定性](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%EF%BC%88%E4%BA%8B%E4%BB%B6%E7%9A%84%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%E4%B8%8E%E5%8F%AF%E8%83%BD%E6%80%A7%E5%A4%A7%E5%B0%8F%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2b1ac71c3f4b506e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AB%E5%8D%95%E5%85%83%20%E5%8F%AF%E8%83%BD%E6%80%A7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8e5b566e14ce1db6",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学五年级上册/第八单元 可能性/不确定性练一练|不确定性练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "519e3cb6a1507542",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8A%BD%E5%A5%96%E4%B8%8E%E6%8E%B7%E7%A1%AC%E5%B8%81%E5%AE%9E%E9%AA%8C.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "45f7b6024cc7305a",
+      "type": "text",
+      "text": "[[知识点/知识点-事件的不确定性与可能性大小|知识点-事件的不确定性与可能性大小]]\n![[概念或公式/重点/重点-事件的不确定性与可能性大小|重点-事件的不确定性与可能性大小]]",
+      "mathmap_file": "知识点/知识点-事件的不确定性与可能性大小.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_8_1_prob"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3503efe63be698eb",
+      "fromNode": "519e3cb6a1507542",
+      "fromSide": "right",
+      "toNode": "45f7b6024cc7305a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:8.1 不确定性",
+    "source_id": "bsd-primary-5a"
+  }
 }

@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "778bc6d20256631a",
-			"type": "text",
-			"text": "# 折一折，做一做\n[课时详图：折一折，做一做](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8A%98%E4%B8%80%E6%8A%98%EF%BC%8C%E5%81%9A%E4%B8%80%E5%81%9A.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "3a678e833cfb153f",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "7acdcd4a2dcd5cd5",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学二年级上册/第六单元 图形的运动（一）/练一练（折一折，做一做）|练一练（折一折，做一做）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "bb98d67f4f6f0016",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%BD%B4%E5%AF%B9%E7%A7%B0%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "356dad7feb309c44",
-			"type": "text",
-			"text": "[[知识点/知识点-轴对称图形的初步认识|知识点-轴对称图形的初步认识]]\n![[概念或公式/重点/重点-轴对称图形的初步认识|重点-轴对称图形的初步认识]]",
-			"mathmap_file": "知识点/知识点-轴对称图形的初步认识.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_lesson_6_1_1_1"
-		}
-	],
-	"edges": [
-		{
-			"id": "267e2edb820f39c7",
-			"fromNode": "bb98d67f4f6f0016",
-			"fromSide": "right",
-			"toNode": "356dad7feb309c44",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:折一折，做一做",
-		"source_id": "bsd-primary-2a"
-	}
+  "nodes": [
+    {
+      "id": "778bc6d20256631a",
+      "type": "text",
+      "text": "# 折一折，做一做\n[课时详图：折一折，做一做](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8A%98%E4%B8%80%E6%8A%98%EF%BC%8C%E5%81%9A%E4%B8%80%E5%81%9A%EF%BC%88%E8%BD%B4%E5%AF%B9%E7%A7%B0%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3a678e833cfb153f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7acdcd4a2dcd5cd5",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学二年级上册/第六单元 图形的运动（一）/练一练（折一折，做一做）|练一练（折一折，做一做）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "bb98d67f4f6f0016",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%BD%B4%E5%AF%B9%E7%A7%B0%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "356dad7feb309c44",
+      "type": "text",
+      "text": "[[知识点/知识点-轴对称图形的初步认识|知识点-轴对称图形的初步认识]]\n![[概念或公式/重点/重点-轴对称图形的初步认识|重点-轴对称图形的初步认识]]",
+      "mathmap_file": "知识点/知识点-轴对称图形的初步认识.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson_6_1_1_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "267e2edb820f39c7",
+      "fromNode": "bb98d67f4f6f0016",
+      "fromSide": "right",
+      "toNode": "356dad7feb309c44",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:折一折，做一做",
+    "source_id": "bsd-primary-2a"
+  }
 }

@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "48d37aa12289ff95",
+      "type": "text",
+      "text": "# 分数的应用（一）（连续求一个数的几分之几与混合运算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8bd01417b774bd61",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bd423c13b82cf134",
+      "type": "text",
+      "text": "[[知识点/知识点-连续求一个数的几分之几是多少|知识点-连续求一个数的几分之几是多少]]\n![[概念或公式/重点/重点-连续求一个数的几分之几是多少|重点-连续求一个数的几分之几是多少]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b975f01fcd41c035",
+      "type": "text",
+      "text": "[[问题袋/情境引入-气象、摄影、航模小组人数问题|情境引入-气象、摄影、航模小组人数问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "271c9c44c79f6f8e",
+      "type": "text",
+      "text": "[[知识点/知识点-分数混合运算顺序|知识点-分数混合运算顺序]]\n![[概念或公式/重点/重点-分数混合运算顺序|重点-分数混合运算顺序]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0c674f51b5756195",
+      "type": "text",
+      "text": "[[问题袋/尝试·思考-试一试分数混合运算|尝试·思考-试一试分数混合运算]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "70b799a914c0b22a",
+      "type": "text",
+      "text": "[[问题袋/思考-分数混合运算辨析与验算习惯|思考-分数混合运算辨析与验算习惯]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "981b06c7aa6f39e3",
+      "fromNode": "b975f01fcd41c035",
+      "fromSide": "right",
+      "toNode": "bd423c13b82cf134",
+      "toSide": "left"
+    },
+    {
+      "id": "23f4720da2d69e75",
+      "fromNode": "0c674f51b5756195",
+      "fromSide": "right",
+      "toNode": "271c9c44c79f6f8e",
+      "toSide": "left"
+    },
+    {
+      "id": "8791abfe525ed974",
+      "fromNode": "271c9c44c79f6f8e",
+      "fromSide": "right",
+      "toNode": "70b799a914c0b22a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

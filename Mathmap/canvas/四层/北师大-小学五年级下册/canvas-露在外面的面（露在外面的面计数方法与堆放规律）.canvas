@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "5a04fab480a03180",
+      "type": "text",
+      "text": "# 露在外面的面（露在外面的面计数方法与堆放规律）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "7a750f706fa4a09c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E9%95%BF%E6%96%B9%E4%BD%93%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2e0addfd441ae3b7",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学五年级下册/二 长方体（一）/露在外面的面练习|露在外面的面练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "22fb110b220f524b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-露在外面的面的计数方法与堆放规律|知识点-露在外面的面的计数方法与堆放规律]]\n![[Mathmap/概念或公式/重点/重点-露在外面的面的计数方法与堆放规律|重点-露在外面的面的计数方法与堆放规律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f9280b880c4e52ac",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-墙角堆放正方体纸箱露在外面的面问题|情境引入-墙角堆放正方体纸箱露在外面的面问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "569bc7c0a7417922",
+      "fromNode": "f9280b880c4e52ac",
+      "fromSide": "right",
+      "toNode": "22fb110b220f524b",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-5b"
+  }
+}

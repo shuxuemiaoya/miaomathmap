@@ -1,57 +1,57 @@
 {
-	"nodes": [
-		{
-			"id": "593c032c1cec464b",
-			"type": "text",
-			"text": "# 6.4 可爱的小猫\n[课时详图：可爱的小猫](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E5%B0%8F%E7%8C%AB.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "10ec5cc8fe1e6740",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E4%BD%8D%E7%BD%AE%E4%B8%8E%E8%BF%90%E5%8A%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "bc0c428ac2c5d074",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B0%8F%E7%8C%AB%E8%BD%AE%E5%BB%93%E6%95%B0%E5%AF%B9%E5%A1%AB%E8%A1%A8%E4%B8%8E%E7%94%BB%E5%9B%BE.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "6874e4bb5d94db04",
-			"type": "text",
-			"text": "[[知识点/知识点-数对倍数变化与图形相似|知识点-数对倍数变化与图形相似]]\n![[概念或公式/重点/重点-数对倍数变化与图形相似|重点-数对倍数变化与图形相似]]",
-			"mathmap_file": "知识点/知识点-数对倍数变化与图形相似.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_6_4_sim"
-		}
-	],
-	"edges": [
-		{
-			"id": "0f62dbf0bbbf01f6",
-			"fromNode": "bc0c428ac2c5d074",
-			"fromSide": "right",
-			"toNode": "6874e4bb5d94db04",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:6.4 可爱的小猫",
-		"source_id": "bsd-primary-5a"
-	}
+  "nodes": [
+    {
+      "id": "593c032c1cec464b",
+      "type": "text",
+      "text": "# 6.4 可爱的小猫\n[课时详图：可爱的小猫](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8F%AF%E7%88%B1%E7%9A%84%E5%B0%8F%E7%8C%AB%EF%BC%88%E6%95%B0%E5%AF%B9%E5%80%8D%E6%95%B0%E5%8F%98%E5%8C%96%E4%B8%8E%E5%9B%BE%E5%BD%A2%E7%9B%B8%E4%BC%BC%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "10ec5cc8fe1e6740",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%9B%BE%E5%BD%A2%E7%9A%84%E4%BD%8D%E7%BD%AE%E4%B8%8E%E8%BF%90%E5%8A%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bc0c428ac2c5d074",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B0%8F%E7%8C%AB%E8%BD%AE%E5%BB%93%E6%95%B0%E5%AF%B9%E5%A1%AB%E8%A1%A8%E4%B8%8E%E7%94%BB%E5%9B%BE.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "6874e4bb5d94db04",
+      "type": "text",
+      "text": "[[知识点/知识点-数对倍数变化与图形相似|知识点-数对倍数变化与图形相似]]\n![[概念或公式/重点/重点-数对倍数变化与图形相似|重点-数对倍数变化与图形相似]]",
+      "mathmap_file": "知识点/知识点-数对倍数变化与图形相似.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_6_4_sim"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0f62dbf0bbbf01f6",
+      "fromNode": "bc0c428ac2c5d074",
+      "fromSide": "right",
+      "toNode": "6874e4bb5d94db04",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:6.4 可爱的小猫",
+    "source_id": "bsd-primary-5a"
+  }
 }

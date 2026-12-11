@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "821f708425f5a0c7",
+      "type": "text",
+      "text": "# 欢庆节目（周期规律符号表示与推算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4e89d3df8ccda894",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A2%E5%BA%86%E8%8A%82%E7%9B%AE.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3302b0896ed0f611",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用符号表示周期规律并推算第几个图形|知识点-用符号表示周期规律并推算第几个图形]]\n![[Mathmap/概念或公式/重点/重点-用符号表示周期规律并推算第几个图形|重点-用符号表示周期规律并推算第几个图形]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b7013cdcbd299f0b",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-记录挂彩旗的重复规律|情境引入-记录挂彩旗的重复规律]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "1074dfdb542517bd",
+      "fromNode": "b7013cdcbd299f0b",
+      "fromSide": "right",
+      "toNode": "3302b0896ed0f611",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

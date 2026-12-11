@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "b10b2cfd6f1f09d1",
+      "type": "text",
+      "text": "# 小小护旗手（数据整理与选拔方案制定）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "34377c843c42c77d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E5%B0%8F%E6%8A%A4%E6%97%97%E6%89%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c2ade7ad2c8c05d0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-整理身高数据并按集中趋势制定选拔方案|知识点-整理身高数据并按集中趋势制定选拔方案]]\n![[Mathmap/概念或公式/重点/重点-整理身高数据并按集中趋势制定选拔方案|重点-整理身高数据并按集中趋势制定选拔方案]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "bda68ee81e7171b7",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-挑选6名身高接近的护旗手|情境引入-挑选6名身高接近的护旗手]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "45a799b43e139cfd",
+      "fromNode": "bda68ee81e7171b7",
+      "fromSide": "right",
+      "toNode": "c2ade7ad2c8c05d0",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

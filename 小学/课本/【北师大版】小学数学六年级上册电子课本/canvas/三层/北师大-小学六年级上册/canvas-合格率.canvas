@@ -1,84 +1,84 @@
 {
-	"nodes": [
-		{
-			"id": "4f4180bfae2111da",
-			"type": "text",
-			"text": "# 合格率\n[课时详图：合格率](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%88%E6%A0%BC%E7%8E%87.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "a4109fda7a1677f9",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "3bb91813359c5b1f",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级上册/第七单元 百分数的认识与应用（一）/合格率 练一练|合格率 练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "42e46538b2fb6375",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%84%BF%E7%AB%A5%E7%89%99%E5%88%B7%E5%90%88%E6%A0%BC%E7%8E%87%E6%AF%94%E8%BE%83%E6%83%85%E5%A2%83.md)",
-			"x": -220,
-			"y": 282,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "da2d12e9e68a3588",
-			"type": "text",
-			"text": "[[知识点/知识点-合格率的意义与计算|知识点-合格率的意义与计算]]\n![[概念或公式/重点/重点-合格率的意义与计算|重点-合格率的意义与计算]]\n![[概念或公式/公式/公式-合格率计算公式|公式-合格率计算公式]]",
-			"mathmap_file": "知识点/知识点-合格率的意义与计算.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 265,
-			"mathmap_atom_id": "LK_7_2_k1"
-		},
-		{
-			"id": "3f3ab304efa01699",
-			"type": "text",
-			"text": "[[知识点/知识点-小数、分数化成百分数的方法|知识点-小数、分数化成百分数的方法]]\n![[概念或公式/重点/重点-小数、分数化成百分数的方法|重点-小数、分数化成百分数的方法]]",
-			"mathmap_file": "知识点/知识点-小数、分数化成百分数的方法.md",
-			"x": 350,
-			"y": 405,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_7_2_k2"
-		}
-	],
-	"edges": [
-		{
-			"id": "e8e29a3ef72e766b",
-			"fromNode": "42e46538b2fb6375",
-			"fromSide": "right",
-			"toNode": "da2d12e9e68a3588",
-			"toSide": "left"
-		},
-		{
-			"id": "5e2f7921577a7f1b",
-			"fromNode": "42e46538b2fb6375",
-			"fromSide": "right",
-			"toNode": "3f3ab304efa01699",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:合格率",
-		"source_id": "bsd-primary-6a"
-	}
+  "nodes": [
+    {
+      "id": "4f4180bfae2111da",
+      "type": "text",
+      "text": "# 合格率\n[课时详图：合格率](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%90%88%E6%A0%BC%E7%8E%87%EF%BC%88%E5%90%88%E6%A0%BC%E7%8E%87%E8%AE%A1%E7%AE%97%E5%8F%8A%E5%B0%8F%E6%95%B0%E5%88%86%E6%95%B0%E5%8C%96%E6%88%90%E7%99%BE%E5%88%86%E6%95%B0%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a4109fda7a1677f9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%B8%83%E5%8D%95%E5%85%83%20%E7%99%BE%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3bb91813359c5b1f",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级上册/第七单元 百分数的认识与应用（一）/合格率 练一练|合格率 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "42e46538b2fb6375",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%84%BF%E7%AB%A5%E7%89%99%E5%88%B7%E5%90%88%E6%A0%BC%E7%8E%87%E6%AF%94%E8%BE%83%E6%83%85%E5%A2%83.md)",
+      "x": -220,
+      "y": 282,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "da2d12e9e68a3588",
+      "type": "text",
+      "text": "[[知识点/知识点-合格率的意义与计算|知识点-合格率的意义与计算]]\n![[概念或公式/重点/重点-合格率的意义与计算|重点-合格率的意义与计算]]\n![[概念或公式/公式/公式-合格率计算公式|公式-合格率计算公式]]",
+      "mathmap_file": "知识点/知识点-合格率的意义与计算.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_7_2_k1"
+    },
+    {
+      "id": "3f3ab304efa01699",
+      "type": "text",
+      "text": "[[知识点/知识点-小数、分数化成百分数的方法|知识点-小数、分数化成百分数的方法]]\n![[概念或公式/重点/重点-小数、分数化成百分数的方法|重点-小数、分数化成百分数的方法]]",
+      "mathmap_file": "知识点/知识点-小数、分数化成百分数的方法.md",
+      "x": 350,
+      "y": 405,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_7_2_k2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e8e29a3ef72e766b",
+      "fromNode": "42e46538b2fb6375",
+      "fromSide": "right",
+      "toNode": "da2d12e9e68a3588",
+      "toSide": "left"
+    },
+    {
+      "id": "5e2f7921577a7f1b",
+      "fromNode": "42e46538b2fb6375",
+      "fromSide": "right",
+      "toNode": "3f3ab304efa01699",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:合格率",
+    "source_id": "bsd-primary-6a"
+  }
 }

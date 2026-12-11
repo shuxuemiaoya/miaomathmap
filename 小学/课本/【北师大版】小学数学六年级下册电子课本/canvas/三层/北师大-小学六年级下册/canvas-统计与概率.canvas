@@ -1,60 +1,60 @@
 {
-	"nodes": [
-		{
-			"id": "1a16d8b28b452b3e",
-			"type": "text",
-			"text": "# 统计与概率\n[课时详图：统计](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1.canvas)\n[课时详图：可能性](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%AF%E8%83%BD%E6%80%A7.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "ae05b3d3dc549b7d",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "1644091bd23bd4bb",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（统计）|巩固与应用（统计）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "fab5e311243481b7",
-			"type": "text",
-			"text": "[[知识点/知识点-总复习：统计|知识点-总复习：统计]]\n![[概念或公式/重点/重点-总复习：统计|重点-总复习：统计]]",
-			"mathmap_file": "知识点/知识点-总复习：统计.md",
-			"x": 260,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_lesson-7_11_1"
-		},
-		{
-			"id": "15fa4f0f716e4846",
-			"type": "text",
-			"text": "[[知识点/知识点-总复习：可能性|知识点-总复习：可能性]]\n![[概念或公式/重点/重点-总复习：可能性|重点-总复习：可能性]]",
-			"mathmap_file": "知识点/知识点-总复习：可能性.md",
-			"x": 260,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_lesson-7_11_2"
-		}
-	],
-	"edges": [],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:统计与概率",
-		"source_id": "bsd-primary-6b"
-	}
+  "nodes": [
+    {
+      "id": "1a16d8b28b452b3e",
+      "type": "text",
+      "text": "# 统计与概率\n[课时详图：统计](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1%EF%BC%88%E7%BB%9F%E8%AE%A1%E8%A1%A8%E4%B8%8E%E5%90%84%E7%B1%BB%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%88%86%E6%9E%90%E6%95%B4%E7%90%86%EF%BC%89.canvas)\n[课时详图：可能性](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8F%AF%E8%83%BD%E6%80%A7%EF%BC%88%E4%BA%8B%E4%BB%B6%E5%8F%91%E7%94%9F%E5%8F%AF%E8%83%BD%E6%80%A7%E4%B8%8E%E5%A4%A7%E5%B0%8F%E6%95%B4%E7%90%86%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ae05b3d3dc549b7d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%80%BB%E5%A4%8D%E4%B9%A0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1644091bd23bd4bb",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级下册/总复习/巩固与应用（统计）|巩固与应用（统计）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "fab5e311243481b7",
+      "type": "text",
+      "text": "[[知识点/知识点-总复习：统计|知识点-总复习：统计]]\n![[概念或公式/重点/重点-总复习：统计|重点-总复习：统计]]",
+      "mathmap_file": "知识点/知识点-总复习：统计.md",
+      "x": 260,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_11_1"
+    },
+    {
+      "id": "15fa4f0f716e4846",
+      "type": "text",
+      "text": "[[知识点/知识点-总复习：可能性|知识点-总复习：可能性]]\n![[概念或公式/重点/重点-总复习：可能性|重点-总复习：可能性]]",
+      "mathmap_file": "知识点/知识点-总复习：可能性.md",
+      "x": 260,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_lesson-7_11_2"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:统计与概率",
+    "source_id": "bsd-primary-6b"
+  }
 }

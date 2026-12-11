@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "2c9f28386aa19591",
-			"type": "text",
-			"text": "# 5.2 认识底和高\n[课时详图：认识底和高](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E5%BA%95%E5%92%8C%E9%AB%98.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "916956332121a911",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "525acc17253a3616",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学五年级上册/第五单元 多边形的面积/认识底和高练一练|认识底和高练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "b6c904e0491a1652",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8B%89%E5%8A%A8%E9%95%BF%E6%96%B9%E5%BD%A2%E6%84%9F%E7%9F%A5%E5%BA%95%E4%B8%8E%E9%AB%98.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "76e4382231844c24",
-			"type": "text",
-			"text": "[[知识点/知识点-平行四边形、梯形与三角形的底和高|知识点-平行四边形、梯形与三角形的底和高]]\n![[概念或公式/重点/重点-平行四边形、梯形与三角形的底和高|重点-平行四边形、梯形与三角形的底和高]]",
-			"mathmap_file": "知识点/知识点-平行四边形、梯形与三角形的底和高.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_5_2_bh"
-		}
-	],
-	"edges": [
-		{
-			"id": "22953b299a29cb98",
-			"fromNode": "b6c904e0491a1652",
-			"fromSide": "right",
-			"toNode": "76e4382231844c24",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:5.2 认识底和高",
-		"source_id": "bsd-primary-5a"
-	}
+  "nodes": [
+    {
+      "id": "2c9f28386aa19591",
+      "type": "text",
+      "text": "# 5.2 认识底和高\n[课时详图：认识底和高](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E5%BA%95%E5%92%8C%E9%AB%98%EF%BC%88%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E3%80%81%E6%A2%AF%E5%BD%A2%E4%B8%8E%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E5%BA%95%E5%92%8C%E9%AB%98%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "916956332121a911",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "525acc17253a3616",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学五年级上册/第五单元 多边形的面积/认识底和高练一练|认识底和高练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "b6c904e0491a1652",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8B%89%E5%8A%A8%E9%95%BF%E6%96%B9%E5%BD%A2%E6%84%9F%E7%9F%A5%E5%BA%95%E4%B8%8E%E9%AB%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "76e4382231844c24",
+      "type": "text",
+      "text": "[[知识点/知识点-平行四边形、梯形与三角形的底和高|知识点-平行四边形、梯形与三角形的底和高]]\n![[概念或公式/重点/重点-平行四边形、梯形与三角形的底和高|重点-平行四边形、梯形与三角形的底和高]]",
+      "mathmap_file": "知识点/知识点-平行四边形、梯形与三角形的底和高.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_2_bh"
+    }
+  ],
+  "edges": [
+    {
+      "id": "22953b299a29cb98",
+      "fromNode": "b6c904e0491a1652",
+      "fromSide": "right",
+      "toNode": "76e4382231844c24",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.2 认识底和高",
+    "source_id": "bsd-primary-5a"
+  }
 }

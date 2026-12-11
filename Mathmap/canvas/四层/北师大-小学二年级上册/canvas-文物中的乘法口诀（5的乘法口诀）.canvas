@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "7ee87b0cd819060c",
+      "type": "text",
+      "text": "# 文物中的乘法口诀（5的乘法口诀）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a092f0f805710424",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%96%87%E7%89%A9%E4%B8%AD%E7%9A%84%E4%B9%98%E6%B3%95%E5%8F%A3%E8%AF%80.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a59b2047157675de",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-5的乘法口诀|知识点-5的乘法口诀]]\n![[Mathmap/概念或公式/重点/重点-5的乘法口诀|重点-5的乘法口诀]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "32298340f78d9ec0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-5的乘法口诀情境引入|情境引入-5的乘法口诀情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "b1a87cd5ab304307",
+      "fromNode": "32298340f78d9ec0",
+      "fromSide": "right",
+      "toNode": "a59b2047157675de",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

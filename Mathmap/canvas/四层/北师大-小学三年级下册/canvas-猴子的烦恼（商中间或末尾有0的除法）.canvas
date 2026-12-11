@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "f40215a3ee579904",
+      "type": "text",
+      "text": "# 猴子的烦恼（商中间或末尾有0的除法）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8db7b1bd8a732980",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%8C%B4%E5%AD%90%E7%9A%84%E7%83%A6%E6%81%BC.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2922315e238fed9e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-0除以任何不是0的数都得0|知识点-0除以任何不是0的数都得0]]\n![[Mathmap/概念或公式/重点/重点-0除以任何不是0的数都得0|重点-0除以任何不是0的数都得0]]\n![[Mathmap/概念或公式/公式/公式-0的除法性质|公式-0的除法性质]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "b90a23eff2e12d0e",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-一个桃子也没有怎么平均分|情境引入-一个桃子也没有怎么平均分]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "eaa9927279191302",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-被除数中间有0或不够商1时商0的除法|知识点-被除数中间有0或不够商1时商0的除法]]\n![[Mathmap/概念或公式/重点/重点-被除数中间有0或不够商1时商0的除法|重点-被除数中间有0或不够商1时商0的除法]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "ac6b0df73c23145d",
+      "fromNode": "b90a23eff2e12d0e",
+      "fromSide": "right",
+      "toNode": "2922315e238fed9e",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

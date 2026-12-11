@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "6edd316fe2b5c1cd",
+      "type": "text",
+      "text": "# 旋转与角（锐角、直角、钝角、平角与周角）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e4d8a2018a1fbaad",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%8B%E8%BD%AC%E4%B8%8E%E8%A7%92.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f847489651f31c32",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-锐角、直角、钝角、平角与周角的认识|知识点-锐角、直角、钝角、平角与周角的认识]]\n![[Mathmap/概念或公式/重点/重点-锐角、直角、钝角、平角与周角的认识|重点-锐角、直角、钝角、平角与周角的认识]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "900a56dad2e583d9",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-旋转活动角引入平角与周角|情境引入-旋转活动角引入平角与周角]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4b41546efb7b97c4",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第二单元 线与角/练一练（旋转与角）|练一练（旋转与角）]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d66348fc5801d211",
+      "fromNode": "900a56dad2e583d9",
+      "fromSide": "right",
+      "toNode": "f847489651f31c32",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4a"
+  }
+}

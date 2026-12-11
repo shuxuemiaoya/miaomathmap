@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "57d87868a3ef450a",
+      "type": "text",
+      "text": "# 整数（整数的意义、读写、改写与大小比较）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ffc161943aedbca1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%95%B0%E4%B8%8E%E4%BB%A3%E6%95%B0%C2%B7%E6%95%B0%E7%9A%84%E8%AE%A4%E8%AF%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "dd01667cd1fa81e5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-总复习：整数|知识点-总复习：整数]]\n![[Mathmap/概念或公式/重点/重点-总复习：整数|重点-总复习：整数]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6b"
+  }
+}

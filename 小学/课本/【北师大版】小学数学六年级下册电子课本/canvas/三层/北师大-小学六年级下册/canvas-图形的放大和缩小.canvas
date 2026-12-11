@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "8eaaefef02ec9648",
-			"type": "text",
-			"text": "# 2.4 图形的放大和缩小\n[课时详图：图形的放大和缩小](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%94%BE%E5%A4%A7%E5%92%8C%E7%BC%A9%E5%B0%8F.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "35cf2466a8f0d539",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E6%AF%94%E4%BE%8B.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "2e6c4a46976d71ba",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级下册/二 比例/练一练（图形的放大和缩小）|练一练（图形的放大和缩小）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "6a1c728df42127f9",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8C%894-1%E7%9A%84%E6%AF%94%E4%B8%BA%E2%80%9C%E5%B7%A8%E4%BA%BA%E2%80%9D%E8%AE%BE%E8%AE%A1%E6%95%99%E5%AE%A4.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "ef1308204e27db95",
-			"type": "text",
-			"text": "[[知识点/知识点-图形的放大和缩小的方法与特征|知识点-图形的放大和缩小的方法与特征]]\n![[概念或公式/重点/重点-图形的放大和缩小的方法与特征|重点-图形的放大和缩小的方法与特征]]",
-			"mathmap_file": "知识点/知识点-图形的放大和缩小的方法与特征.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_4_scale_fig"
-		}
-	],
-	"edges": [
-		{
-			"id": "8afddd4d683a384f",
-			"fromNode": "6a1c728df42127f9",
-			"fromSide": "right",
-			"toNode": "ef1308204e27db95",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:2.4 图形的放大和缩小",
-		"source_id": "bsd-primary-6b"
-	}
+  "nodes": [
+    {
+      "id": "8eaaefef02ec9648",
+      "type": "text",
+      "text": "# 2.4 图形的放大和缩小\n[课时详图：图形的放大和缩小](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E6%94%BE%E5%A4%A7%E5%92%8C%E7%BC%A9%E5%B0%8F%EF%BC%88%E5%9B%BE%E5%BD%A2%E6%94%BE%E5%A4%A7%E5%92%8C%E7%BC%A9%E5%B0%8F%E7%9A%84%E6%96%B9%E6%B3%95%E4%B8%8E%E7%89%B9%E5%BE%81%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "35cf2466a8f0d539",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%BA%8C%20%E6%AF%94%E4%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2e6c4a46976d71ba",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级下册/二 比例/练一练（图形的放大和缩小）|练一练（图形的放大和缩小）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "6a1c728df42127f9",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E6%8C%894-1%E7%9A%84%E6%AF%94%E4%B8%BA%E2%80%9C%E5%B7%A8%E4%BA%BA%E2%80%9D%E8%AE%BE%E8%AE%A1%E6%95%99%E5%AE%A4.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "ef1308204e27db95",
+      "type": "text",
+      "text": "[[知识点/知识点-图形的放大和缩小的方法与特征|知识点-图形的放大和缩小的方法与特征]]\n![[概念或公式/重点/重点-图形的放大和缩小的方法与特征|重点-图形的放大和缩小的方法与特征]]",
+      "mathmap_file": "知识点/知识点-图形的放大和缩小的方法与特征.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_4_scale_fig"
+    }
+  ],
+  "edges": [
+    {
+      "id": "8afddd4d683a384f",
+      "fromNode": "6a1c728df42127f9",
+      "fromSide": "right",
+      "toNode": "ef1308204e27db95",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:2.4 图形的放大和缩小",
+    "source_id": "bsd-primary-6b"
+  }
 }

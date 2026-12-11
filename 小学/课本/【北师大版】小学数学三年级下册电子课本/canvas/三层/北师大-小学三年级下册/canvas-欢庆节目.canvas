@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "8fcc77a3dec4463d",
-			"type": "text",
-			"text": "# 6.3 欢庆节目\n[课时详图：欢庆节目](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A2%E5%BA%86%E8%8A%82%E7%9B%AE.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "b83b9c814eb94f08",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%85%B3%E7%B3%BB%E4%B8%8E%E8%A7%84%E5%BE%8B.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "e4bce6fc45f0415a",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学三年级下册/第六单元 关系与规律/练一练（欢庆节目）|练一练（欢庆节目）]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "bf6a79cd59838e4c",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AE%B0%E5%BD%95%E6%8C%82%E5%BD%A9%E6%97%97%E7%9A%84%E9%87%8D%E5%A4%8D%E8%A7%84%E5%BE%8B.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "04fe959b54fd6e6e",
-			"type": "text",
-			"text": "[[知识点/知识点-用符号表示周期规律并推算第几个图形|知识点-用符号表示周期规律并推算第几个图形]]\n![[概念或公式/重点/重点-用符号表示周期规律并推算第几个图形|重点-用符号表示周期规律并推算第几个图形]]",
-			"mathmap_file": "知识点/知识点-用符号表示周期规律并推算第几个图形.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_6_3_1"
-		}
-	],
-	"edges": [
-		{
-			"id": "7a3414f82cfbbf7d",
-			"fromNode": "bf6a79cd59838e4c",
-			"fromSide": "right",
-			"toNode": "04fe959b54fd6e6e",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:6.3 欢庆节目",
-		"source_id": "bsd-primary-3b"
-	}
+  "nodes": [
+    {
+      "id": "8fcc77a3dec4463d",
+      "type": "text",
+      "text": "# 6.3 欢庆节目\n[课时详图：欢庆节目](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%AC%A2%E5%BA%86%E8%8A%82%E7%9B%AE%EF%BC%88%E5%91%A8%E6%9C%9F%E8%A7%84%E5%BE%8B%E7%AC%A6%E5%8F%B7%E8%A1%A8%E7%A4%BA%E4%B8%8E%E6%8E%A8%E7%AE%97%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "b83b9c814eb94f08",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E7%AC%AC%E5%85%AD%E5%8D%95%E5%85%83%20%E5%85%B3%E7%B3%BB%E4%B8%8E%E8%A7%84%E5%BE%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e4bce6fc45f0415a",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学三年级下册/第六单元 关系与规律/练一练（欢庆节目）|练一练（欢庆节目）]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "bf6a79cd59838e4c",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%AE%B0%E5%BD%95%E6%8C%82%E5%BD%A9%E6%97%97%E7%9A%84%E9%87%8D%E5%A4%8D%E8%A7%84%E5%BE%8B.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "04fe959b54fd6e6e",
+      "type": "text",
+      "text": "[[知识点/知识点-用符号表示周期规律并推算第几个图形|知识点-用符号表示周期规律并推算第几个图形]]\n![[概念或公式/重点/重点-用符号表示周期规律并推算第几个图形|重点-用符号表示周期规律并推算第几个图形]]",
+      "mathmap_file": "知识点/知识点-用符号表示周期规律并推算第几个图形.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_6_3_1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "7a3414f82cfbbf7d",
+      "fromNode": "bf6a79cd59838e4c",
+      "fromSide": "right",
+      "toNode": "04fe959b54fd6e6e",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:6.3 欢庆节目",
+    "source_id": "bsd-primary-3b"
+  }
 }

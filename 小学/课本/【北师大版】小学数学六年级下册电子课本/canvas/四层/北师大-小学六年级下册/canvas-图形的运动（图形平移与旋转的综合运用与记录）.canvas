@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "ef82ee45a9e8626f",
+      "type": "text",
+      "text": "# 图形的运动（图形平移与旋转的综合运用与记录）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "717d9241f4fa7af7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%9B%BE%E5%BD%A2%E7%9A%84%E8%BF%90%E5%8A%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "9870f9f8e5d942bf",
+      "type": "text",
+      "text": "[[知识点/知识点-图形的平移与旋转的综合运用及过程记录|知识点-图形的平移与旋转的综合运用及过程记录]]\n![[概念或公式/重点/重点-图形的平移与旋转的综合运用及过程记录|重点-图形的平移与旋转的综合运用及过程记录]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "9f2b8486c1b934fb",
+      "type": "text",
+      "text": "[[问题袋/情境引入-通过平移和旋转将七巧板移入相应位置|情境引入-通过平移和旋转将七巧板移入相应位置]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "cab1b8621bc2b9fa",
+      "fromNode": "9f2b8486c1b934fb",
+      "fromSide": "right",
+      "toNode": "9870f9f8e5d942bf",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6b"
+  }
+}

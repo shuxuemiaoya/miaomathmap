@@ -1,102 +1,102 @@
 {
-	"nodes": [
-		{
-			"id": "5bd4a2e0656f166e",
-			"type": "text",
-			"text": "# 圆的认识（二）\n[课时详图：圆的认识（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "c3f051d6847d90b0",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "5552a4cdec0dba66",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学六年级上册/第二单元 圆/圆的认识（二） 练一练|圆的认识（二） 练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "cd39796c94a42462",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%93%8D%E4%BD%9C%C2%B7%E6%80%9D%E8%80%83-%E6%8A%98%E7%BA%B8%E6%8E%A2%E7%A9%B6%E5%9C%86%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7.md)",
-			"x": -220,
-			"y": 380,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "a98807c7fef6d8a3",
-			"type": "text",
-			"text": "[[知识点/知识点-圆的轴对称性与无数条对称轴|知识点-圆的轴对称性与无数条对称轴]]\n![[概念或公式/重点/重点-圆的轴对称性与无数条对称轴|重点-圆的轴对称性与无数条对称轴]]",
-			"mathmap_file": "知识点/知识点-圆的轴对称性与无数条对称轴.md",
-			"x": 350,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_3_k1"
-		},
-		{
-			"id": "3fc7c3e5b2b259ce",
-			"type": "text",
-			"text": "[[知识点/知识点-圆的旋转对称性|知识点-圆的旋转对称性]]\n![[概念或公式/重点/重点-圆的旋转对称性|重点-圆的旋转对称性]]",
-			"mathmap_file": "知识点/知识点-圆的旋转对称性.md",
-			"x": 350,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_3_k2"
-		},
-		{
-			"id": "40226fe19f61d292",
-			"type": "text",
-			"text": "[[知识点/知识点-扇形的初步认识|知识点-扇形的初步认识]]\n![[概念或公式/重点/重点-扇形的初步认识|重点-扇形的初步认识]]",
-			"mathmap_file": "知识点/知识点-扇形的初步认识.md",
-			"x": 350,
-			"y": 600,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_2_3_k3"
-		}
-	],
-	"edges": [
-		{
-			"id": "4aa42f965db4ab60",
-			"fromNode": "cd39796c94a42462",
-			"fromSide": "right",
-			"toNode": "a98807c7fef6d8a3",
-			"toSide": "left"
-		},
-		{
-			"id": "25d8ec5c4e16c169",
-			"fromNode": "cd39796c94a42462",
-			"fromSide": "right",
-			"toNode": "3fc7c3e5b2b259ce",
-			"toSide": "left"
-		},
-		{
-			"id": "16fa91a122bcf320",
-			"fromNode": "cd39796c94a42462",
-			"fromSide": "right",
-			"toNode": "40226fe19f61d292",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:圆的认识（二）",
-		"source_id": "bsd-primary-6a"
-	}
+  "nodes": [
+    {
+      "id": "5bd4a2e0656f166e",
+      "type": "text",
+      "text": "# 圆的认识（二）\n[课时详图：圆的认识（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E8%AE%A4%E8%AF%86%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%88%E5%9C%86%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7%E4%B8%8E%E6%89%87%E5%BD%A2%E7%9A%84%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c3f051d6847d90b0",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%8C%E5%8D%95%E5%85%83%20%E5%9C%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "5552a4cdec0dba66",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学六年级上册/第二单元 圆/圆的认识（二） 练一练|圆的认识（二） 练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "cd39796c94a42462",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%93%8D%E4%BD%9C%C2%B7%E6%80%9D%E8%80%83-%E6%8A%98%E7%BA%B8%E6%8E%A2%E7%A9%B6%E5%9C%86%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7.md)",
+      "x": -220,
+      "y": 380,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "a98807c7fef6d8a3",
+      "type": "text",
+      "text": "[[知识点/知识点-圆的轴对称性与无数条对称轴|知识点-圆的轴对称性与无数条对称轴]]\n![[概念或公式/重点/重点-圆的轴对称性与无数条对称轴|重点-圆的轴对称性与无数条对称轴]]",
+      "mathmap_file": "知识点/知识点-圆的轴对称性与无数条对称轴.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_k1"
+    },
+    {
+      "id": "3fc7c3e5b2b259ce",
+      "type": "text",
+      "text": "[[知识点/知识点-圆的旋转对称性|知识点-圆的旋转对称性]]\n![[概念或公式/重点/重点-圆的旋转对称性|重点-圆的旋转对称性]]",
+      "mathmap_file": "知识点/知识点-圆的旋转对称性.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_k2"
+    },
+    {
+      "id": "40226fe19f61d292",
+      "type": "text",
+      "text": "[[知识点/知识点-扇形的初步认识|知识点-扇形的初步认识]]\n![[概念或公式/重点/重点-扇形的初步认识|重点-扇形的初步认识]]",
+      "mathmap_file": "知识点/知识点-扇形的初步认识.md",
+      "x": 350,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_2_3_k3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "4aa42f965db4ab60",
+      "fromNode": "cd39796c94a42462",
+      "fromSide": "right",
+      "toNode": "a98807c7fef6d8a3",
+      "toSide": "left"
+    },
+    {
+      "id": "25d8ec5c4e16c169",
+      "fromNode": "cd39796c94a42462",
+      "fromSide": "right",
+      "toNode": "3fc7c3e5b2b259ce",
+      "toSide": "left"
+    },
+    {
+      "id": "16fa91a122bcf320",
+      "fromNode": "cd39796c94a42462",
+      "fromSide": "right",
+      "toNode": "40226fe19f61d292",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:圆的认识（二）",
+    "source_id": "bsd-primary-6a"
+  }
 }

@@ -4,8 +4,8 @@ kind: "knowledge"
 title: "形如 ax±bx=c 的方程及和倍、差倍问题"
 knowledge_number: 855
 learning_objective: "掌握设一个未知数为x、用含x的式子表示另一个未知数，并解形如 ax±bx=c 的方程。"
-被引用: ["[[Mathmap/知识串联/北师大-小学五年级下册/七 用方程解决问题/七 用方程解决问题/邮票的张数.md]]", "[[Mathmap/知识点/知识点-用方程解决相遇问题.md]]", "[[Mathmap/概念或公式/重点/重点-形如 ax±bx=c 的方程及和倍、差倍问题.md]]", "[[Mathmap/问题袋/情境引入-姐弟邮票张数的方程问题.md]]"]
-被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]", "[[Mathmap/canvas/二层/北师大-小学五年级下册/canvas-七 用方程解决问题.canvas]]", "[[Mathmap/canvas/三层/北师大-小学五年级下册/canvas-七 用方程解决问题.canvas]]", "[[Mathmap/canvas/四层/北师大-小学五年级下册/canvas-邮票的张数.canvas]]"]
+被引用: ["[[Mathmap/知识串联/北师大-小学五年级下册/七 用方程解决问题/七 用方程解决问题/邮票的张数（形如ax±bx=c的方程及和倍差倍问题）.md]]", "[[Mathmap/知识点/知识点-用方程解决相遇问题.md]]", "[[Mathmap/概念或公式/重点/重点-形如 ax±bx=c 的方程及和倍、差倍问题.md]]", "[[Mathmap/问题袋/情境引入-姐弟邮票张数的方程问题.md]]"]
+被画布引用: ["[[Mathmap/canvas/miaomathmap.canvas]]", "[[Mathmap/canvas/二层/北师大-小学五年级下册/canvas-七 用方程解决问题.canvas]]", "[[Mathmap/canvas/三层/北师大-小学五年级下册/canvas-七 用方程解决问题.canvas]]", "[[Mathmap/canvas/四层/北师大-小学五年级下册/canvas-邮票的张数（形如ax±bx=c的方程及和倍差倍问题）.canvas]]"]
 ---
 
 找出题中的等量关系，并进行表示。

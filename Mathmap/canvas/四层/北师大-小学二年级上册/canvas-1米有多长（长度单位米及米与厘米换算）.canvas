@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "ca6083888c7d4035",
+      "type": "text",
+      "text": "# 1米有多长（长度单位米及米与厘米换算）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1723ffd9c2522f7b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-1%E7%B1%B3%E6%9C%89%E5%A4%9A%E9%95%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e5ee6b2b809c6de4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-长度单位米与米和厘米的换算|知识点-长度单位米与米和厘米的换算]]\n![[Mathmap/概念或公式/重点/重点-长度单位米与米和厘米的换算|重点-长度单位米与米和厘米的换算]]\n![[Mathmap/概念或公式/公式/公式-米和厘米的换算公式|公式-米和厘米的换算公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "6ae2b57d871c564d",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-长度单位米与米和厘米的换算情境引入|情境引入-长度单位米与米和厘米的换算情境引入]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1b46f9532f59b54c",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-长度单位米与米和厘米的换算试一试|思考-长度单位米与米和厘米的换算试一试]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "56632b48461f366b",
+      "fromNode": "6ae2b57d871c564d",
+      "fromSide": "right",
+      "toNode": "e5ee6b2b809c6de4",
+      "toSide": "left"
+    },
+    {
+      "id": "9708369650cae6b0",
+      "fromNode": "e5ee6b2b809c6de4",
+      "fromSide": "right",
+      "toNode": "1b46f9532f59b54c",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

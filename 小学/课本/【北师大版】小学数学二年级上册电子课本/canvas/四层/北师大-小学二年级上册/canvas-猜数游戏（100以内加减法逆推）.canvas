@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "95e3026b93f26d6f",
+      "type": "text",
+      "text": "# 猜数游戏（100以内加减法逆推）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3a1441cb3514e8ed",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%8C%9C%E6%95%B0%E6%B8%B8%E6%88%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "013e0b4fffe61243",
+      "type": "text",
+      "text": "[[知识点/知识点-猜数游戏中的加减法推理|知识点-猜数游戏中的加减法推理]]\n![[概念或公式/重点/重点-猜数游戏中的加减法推理|重点-猜数游戏中的加减法推理]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "15aacbfa8bca7cd4",
+      "type": "text",
+      "text": "[[问题袋/情境引入-猜数游戏中的加减法推理情境引入|情境引入-猜数游戏中的加减法推理情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "edf2b34c4f13944f",
+      "fromNode": "15aacbfa8bca7cd4",
+      "fromSide": "right",
+      "toNode": "013e0b4fffe61243",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-2a"
+  }
+}

@@ -1,183 +1,183 @@
 {
-	"nodes": [
-		{
-			"id": "6c897334d6a7fe05",
-			"type": "text",
-			"text": "# 三 分数乘法\n[课时详图：分数乘法（一）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89.canvas)\n[课时详图：分数乘法（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)\n[课时详图：分数乘法（三）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%89%EF%BC%89.canvas)\n[课时详图：倒数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%80%92%E6%95%B0.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 178
-		},
-		{
-			"id": "405b6d0d6689484a",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "94127f480d29373c",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A4%9A%E4%B8%AA%E7%9B%B8%E5%90%8C%E5%88%86%E6%95%B0%E7%9B%B8%E5%8A%A0%E7%9A%84%E6%83%85%E5%A2%83%E9%97%AE%E9%A2%98.md)",
-			"x": -220,
-			"y": 282,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "5662a7dbcf6386df",
-			"type": "text",
-			"text": "[[知识点/知识点-分数乘整数的意义与计算方法|知识点-分数乘整数的意义与计算方法]]\n![[概念或公式/重点/重点-分数乘整数的意义与计算方法|重点-分数乘整数的意义与计算方法]]",
-			"mathmap_file": "知识点/知识点-分数乘整数的意义与计算方法.md",
-			"x": 350,
-			"y": 347,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_1_frac_int"
-		},
-		{
-			"id": "0464b13b82727cd6",
-			"type": "text",
-			"text": "[[知识点/知识点-0没有倒数|知识点-0没有倒数]]\n![[概念或公式/重点/重点-0没有倒数|重点-0没有倒数]]",
-			"mathmap_file": "知识点/知识点-0没有倒数.md",
-			"x": 350,
-			"y": 607,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_4_zero"
-		},
-		{
-			"id": "e6aff26295668e2d",
-			"type": "text",
-			"text": "[[知识点/知识点-求一个数的几分之几是多少|知识点-求一个数的几分之几是多少]]\n![[概念或公式/重点/重点-求一个数的几分之几是多少|重点-求一个数的几分之几是多少]]",
-			"mathmap_file": "知识点/知识点-求一个数的几分之几是多少.md",
-			"x": 930,
-			"y": 243,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_2_part_of_whole"
-		},
-		{
-			"id": "ba960356d11153b0",
-			"type": "text",
-			"text": "[[知识点/知识点-分数乘整数的先约分技巧|知识点-分数乘整数的先约分技巧]]\n![[概念或公式/重点/重点-分数乘整数的先约分技巧|重点-分数乘整数的先约分技巧]]",
-			"mathmap_file": "知识点/知识点-分数乘整数的先约分技巧.md",
-			"x": 930,
-			"y": 503,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_1_simplify"
-		},
-		{
-			"id": "69b835e1f5ad8a5e",
-			"type": "text",
-			"text": "[[知识点/知识点-分数乘分数的意义与计算法则|知识点-分数乘分数的意义与计算法则]]\n![[概念或公式/重点/重点-分数乘分数的意义与计算法则|重点-分数乘分数的意义与计算法则]]\n![[概念或公式/公式/公式-分数乘分数计算法则|公式-分数乘分数计算法则]]",
-			"mathmap_file": "知识点/知识点-分数乘分数的意义与计算法则.md",
-			"x": 1510,
-			"y": 113,
-			"width": 330,
-			"height": 265,
-			"mathmap_atom_id": "LK_3_3_frac_frac"
-		},
-		{
-			"id": "04c66e8683316ea5",
-			"type": "text",
-			"text": "[[知识点/知识点-求比一个数多（或少）几分之几的量|知识点-求比一个数多（或少）几分之几的量]]\n![[概念或公式/重点/重点-求比一个数多（或少）几分之几的量|重点-求比一个数多（或少）几分之几的量]]",
-			"mathmap_file": "知识点/知识点-求比一个数多（或少）几分之几的量.md",
-			"x": 1510,
-			"y": 438,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_2_more_less"
-		},
-		{
-			"id": "23c139e3ef811006",
-			"type": "text",
-			"text": "[[知识点/知识点-一个数乘分数时积与原数的大小关系|知识点-一个数乘分数时积与原数的大小关系]]\n![[概念或公式/重点/重点-一个数乘分数时积与原数的大小关系|重点-一个数乘分数时积与原数的大小关系]]",
-			"mathmap_file": "知识点/知识点-一个数乘分数时积与原数的大小关系.md",
-			"x": 2090,
-			"y": 80,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_3_product_size"
-		},
-		{
-			"id": "04232b849510dac4",
-			"type": "text",
-			"text": "[[知识点/知识点-倒数的意义与1的倒数|知识点-倒数的意义与1的倒数]]\n![[概念或公式/重点/重点-倒数的意义与1的倒数|重点-倒数的意义与1的倒数]]",
-			"mathmap_file": "知识点/知识点-倒数的意义与1的倒数.md",
-			"x": 2090,
-			"y": 340,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_3_4_reciprocal"
-		}
-	],
-	"edges": [
-		{
-			"id": "391782b7244bbc83",
-			"fromNode": "94127f480d29373c",
-			"fromSide": "right",
-			"toNode": "5662a7dbcf6386df",
-			"toSide": "left"
-		},
-		{
-			"id": "0891217faeb4e908",
-			"fromNode": "94127f480d29373c",
-			"fromSide": "right",
-			"toNode": "0464b13b82727cd6",
-			"toSide": "left"
-		},
-		{
-			"id": "92fc0e66437604bc",
-			"fromNode": "5662a7dbcf6386df",
-			"fromSide": "right",
-			"toNode": "ba960356d11153b0",
-			"toSide": "left"
-		},
-		{
-			"id": "449e84a2ca1f7cfd",
-			"fromNode": "5662a7dbcf6386df",
-			"fromSide": "right",
-			"toNode": "e6aff26295668e2d",
-			"toSide": "left"
-		},
-		{
-			"id": "42fbbd438f8c0625",
-			"fromNode": "e6aff26295668e2d",
-			"fromSide": "right",
-			"toNode": "04c66e8683316ea5",
-			"toSide": "left"
-		},
-		{
-			"id": "67cf78726ac905ab",
-			"fromNode": "e6aff26295668e2d",
-			"fromSide": "right",
-			"toNode": "69b835e1f5ad8a5e",
-			"toSide": "left"
-		},
-		{
-			"id": "f0e610edca8de9c1",
-			"fromNode": "69b835e1f5ad8a5e",
-			"fromSide": "right",
-			"toNode": "23c139e3ef811006",
-			"toSide": "left"
-		},
-		{
-			"id": "9e10a4519fa88989",
-			"fromNode": "69b835e1f5ad8a5e",
-			"fromSide": "right",
-			"toNode": "04232b849510dac4",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:三 分数乘法",
-		"source_id": "bsd-primary-5b"
-	}
+  "nodes": [
+    {
+      "id": "6c897334d6a7fe05",
+      "type": "text",
+      "text": "# 三 分数乘法\n[课时详图：分数乘法（一）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%88%E5%88%86%E6%95%B0%E4%B9%98%E6%95%B4%E6%95%B0%E7%9A%84%E6%84%8F%E4%B9%89%E3%80%81%E8%AE%A1%E7%AE%97%E4%B8%8E%E5%85%88%E7%BA%A6%E5%88%86%EF%BC%89.canvas)\n[课时详图：分数乘法（二）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%88%E6%B1%82%E4%B8%80%E4%B8%AA%E6%95%B0%E7%9A%84%E5%87%A0%E5%88%86%E4%B9%8B%E5%87%A0%E5%8F%8A%E5%A4%9A%E6%88%96%E5%B0%91%E5%87%A0%E5%88%86%E4%B9%8B%E5%87%A0%EF%BC%89.canvas)\n[课时详图：分数乘法（三）](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95%EF%BC%88%E4%B8%89%EF%BC%89%EF%BC%88%E5%88%86%E6%95%B0%E4%B9%98%E5%88%86%E6%95%B0%E7%9A%84%E8%AE%A1%E7%AE%97%E6%B3%95%E5%88%99%E4%B8%8E%E7%A7%AF%E7%9A%84%E5%A4%A7%E5%B0%8F%E5%85%B3%E7%B3%BB%EF%BC%89.canvas)\n[课时详图：倒数](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%80%92%E6%95%B0%EF%BC%88%E5%80%92%E6%95%B0%E7%9A%84%E6%84%8F%E4%B9%89%E5%8F%8A1%E5%92%8C0%E7%9A%84%E5%80%92%E6%95%B0%E6%80%A7%E8%B4%A8%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 178
+    },
+    {
+      "id": "405b6d0d6689484a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B8%89%20%E5%88%86%E6%95%B0%E4%B9%98%E6%B3%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "94127f480d29373c",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A4%9A%E4%B8%AA%E7%9B%B8%E5%90%8C%E5%88%86%E6%95%B0%E7%9B%B8%E5%8A%A0%E7%9A%84%E6%83%85%E5%A2%83%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 282,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "5662a7dbcf6386df",
+      "type": "text",
+      "text": "[[知识点/知识点-分数乘整数的意义与计算方法|知识点-分数乘整数的意义与计算方法]]\n![[概念或公式/重点/重点-分数乘整数的意义与计算方法|重点-分数乘整数的意义与计算方法]]",
+      "mathmap_file": "知识点/知识点-分数乘整数的意义与计算方法.md",
+      "x": 350,
+      "y": 347,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_1_frac_int"
+    },
+    {
+      "id": "0464b13b82727cd6",
+      "type": "text",
+      "text": "[[知识点/知识点-0没有倒数|知识点-0没有倒数]]\n![[概念或公式/重点/重点-0没有倒数|重点-0没有倒数]]",
+      "mathmap_file": "知识点/知识点-0没有倒数.md",
+      "x": 350,
+      "y": 607,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_4_zero"
+    },
+    {
+      "id": "e6aff26295668e2d",
+      "type": "text",
+      "text": "[[知识点/知识点-求一个数的几分之几是多少|知识点-求一个数的几分之几是多少]]\n![[概念或公式/重点/重点-求一个数的几分之几是多少|重点-求一个数的几分之几是多少]]",
+      "mathmap_file": "知识点/知识点-求一个数的几分之几是多少.md",
+      "x": 930,
+      "y": 243,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_2_part_of_whole"
+    },
+    {
+      "id": "ba960356d11153b0",
+      "type": "text",
+      "text": "[[知识点/知识点-分数乘整数的先约分技巧|知识点-分数乘整数的先约分技巧]]\n![[概念或公式/重点/重点-分数乘整数的先约分技巧|重点-分数乘整数的先约分技巧]]",
+      "mathmap_file": "知识点/知识点-分数乘整数的先约分技巧.md",
+      "x": 930,
+      "y": 503,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_1_simplify"
+    },
+    {
+      "id": "69b835e1f5ad8a5e",
+      "type": "text",
+      "text": "[[知识点/知识点-分数乘分数的意义与计算法则|知识点-分数乘分数的意义与计算法则]]\n![[概念或公式/重点/重点-分数乘分数的意义与计算法则|重点-分数乘分数的意义与计算法则]]\n![[概念或公式/公式/公式-分数乘分数计算法则|公式-分数乘分数计算法则]]",
+      "mathmap_file": "知识点/知识点-分数乘分数的意义与计算法则.md",
+      "x": 1510,
+      "y": 113,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_3_3_frac_frac"
+    },
+    {
+      "id": "04c66e8683316ea5",
+      "type": "text",
+      "text": "[[知识点/知识点-求比一个数多（或少）几分之几的量|知识点-求比一个数多（或少）几分之几的量]]\n![[概念或公式/重点/重点-求比一个数多（或少）几分之几的量|重点-求比一个数多（或少）几分之几的量]]",
+      "mathmap_file": "知识点/知识点-求比一个数多（或少）几分之几的量.md",
+      "x": 1510,
+      "y": 438,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_2_more_less"
+    },
+    {
+      "id": "23c139e3ef811006",
+      "type": "text",
+      "text": "[[知识点/知识点-一个数乘分数时积与原数的大小关系|知识点-一个数乘分数时积与原数的大小关系]]\n![[概念或公式/重点/重点-一个数乘分数时积与原数的大小关系|重点-一个数乘分数时积与原数的大小关系]]",
+      "mathmap_file": "知识点/知识点-一个数乘分数时积与原数的大小关系.md",
+      "x": 2090,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_3_product_size"
+    },
+    {
+      "id": "04232b849510dac4",
+      "type": "text",
+      "text": "[[知识点/知识点-倒数的意义与1的倒数|知识点-倒数的意义与1的倒数]]\n![[概念或公式/重点/重点-倒数的意义与1的倒数|重点-倒数的意义与1的倒数]]",
+      "mathmap_file": "知识点/知识点-倒数的意义与1的倒数.md",
+      "x": 2090,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_3_4_reciprocal"
+    }
+  ],
+  "edges": [
+    {
+      "id": "391782b7244bbc83",
+      "fromNode": "94127f480d29373c",
+      "fromSide": "right",
+      "toNode": "5662a7dbcf6386df",
+      "toSide": "left"
+    },
+    {
+      "id": "0891217faeb4e908",
+      "fromNode": "94127f480d29373c",
+      "fromSide": "right",
+      "toNode": "0464b13b82727cd6",
+      "toSide": "left"
+    },
+    {
+      "id": "92fc0e66437604bc",
+      "fromNode": "5662a7dbcf6386df",
+      "fromSide": "right",
+      "toNode": "ba960356d11153b0",
+      "toSide": "left"
+    },
+    {
+      "id": "449e84a2ca1f7cfd",
+      "fromNode": "5662a7dbcf6386df",
+      "fromSide": "right",
+      "toNode": "e6aff26295668e2d",
+      "toSide": "left"
+    },
+    {
+      "id": "42fbbd438f8c0625",
+      "fromNode": "e6aff26295668e2d",
+      "fromSide": "right",
+      "toNode": "04c66e8683316ea5",
+      "toSide": "left"
+    },
+    {
+      "id": "67cf78726ac905ab",
+      "fromNode": "e6aff26295668e2d",
+      "fromSide": "right",
+      "toNode": "69b835e1f5ad8a5e",
+      "toSide": "left"
+    },
+    {
+      "id": "f0e610edca8de9c1",
+      "fromNode": "69b835e1f5ad8a5e",
+      "fromSide": "right",
+      "toNode": "23c139e3ef811006",
+      "toSide": "left"
+    },
+    {
+      "id": "9e10a4519fa88989",
+      "fromNode": "69b835e1f5ad8a5e",
+      "fromSide": "right",
+      "toNode": "04232b849510dac4",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:三 分数乘法",
+    "source_id": "bsd-primary-5b"
+  }
 }

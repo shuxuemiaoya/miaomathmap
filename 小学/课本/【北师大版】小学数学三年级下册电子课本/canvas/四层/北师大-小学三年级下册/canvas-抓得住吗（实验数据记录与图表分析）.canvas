@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "896a924b8cbb8324",
+      "type": "text",
+      "text": "# 抓得住吗（实验数据记录与图表分析）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3ff8c633b8fe18a7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%8A%93%E5%BE%97%E4%BD%8F%E5%90%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2720777e2ba36a25",
+      "type": "text",
+      "text": "[[知识点/知识点-记录游戏实验数据并用表格和图整理分析|知识点-记录游戏实验数据并用表格和图整理分析]]\n![[概念或公式/重点/重点-记录游戏实验数据并用表格和图整理分析|重点-记录游戏实验数据并用表格和图整理分析]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2ccb27cc0f70100d",
+      "type": "text",
+      "text": "[[问题袋/情境引入-抓反应速度尺游戏规则与尝试|情境引入-抓反应速度尺游戏规则与尝试]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "4e90799ecbf88d94",
+      "fromNode": "2ccb27cc0f70100d",
+      "fromSide": "right",
+      "toNode": "2720777e2ba36a25",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-3b"
+  }
+}

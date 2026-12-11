@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "466ae37eac4c0819",
+      "type": "text",
+      "text": "# 日历中的数量关系（用字母表示日历中的数量关系）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1eb449a6f6d0a5d5",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%85%AD%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%97%A5%E5%8E%86%E4%B8%AD%E7%9A%84%E6%95%B0%E9%87%8F%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ed9ea0049c36a2d4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用字母表示日历中的数量关系|知识点-用字母表示日历中的数量关系]]\n![[Mathmap/概念或公式/重点/重点-用字母表示日历中的数量关系|重点-用字母表示日历中的数量关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "9291c006504c5cd4",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-探究日历中横排、竖排及方框内日期的关系|情境引入-探究日历中横排、竖排及方框内日期的关系]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "1998ae5990ead292",
+      "fromNode": "9291c006504c5cd4",
+      "fromSide": "right",
+      "toNode": "ed9ea0049c36a2d4",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-6a"
+  }
+}

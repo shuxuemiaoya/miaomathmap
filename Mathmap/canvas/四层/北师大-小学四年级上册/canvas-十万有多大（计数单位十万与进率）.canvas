@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "4c7c2be0ebb4fa01",
+      "type": "text",
+      "text": "# 十万有多大（计数单位十万与进率）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c55864cb91330251",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8D%81%E4%B8%87%E6%9C%89%E5%A4%9A%E5%A4%A7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "de65bd759ddb7466",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识十万与一万的进率关系|知识点-认识十万与一万的进率关系]]\n![[Mathmap/概念或公式/重点/重点-认识十万与一万的进率关系|重点-认识十万与一万的进率关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b32745b9f7b6d3bf",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-一万与十万有多大情境引入|情境引入-一万与十万有多大情境引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "68c91a45ddb772c2",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/北师大-小学四年级上册/第一单元 认识更大的数/练一练（十万有多大）|练一练（十万有多大）]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "00c673b4ebd430c9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-认识大数的必要性与表示方法|知识点-认识大数的必要性与表示方法]]\n![[Mathmap/概念或公式/重点/重点-认识大数的必要性与表示方法|重点-认识大数的必要性与表示方法]]",
+      "x": 450,
+      "y": 362,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b1999ccfb0f5c8cf",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-数说祖国大数情境引入|情境引入-数说祖国大数情境引入]]",
+      "x": -50,
+      "y": 312,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "92166c6419628008",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-关于更大的数的问题串|思考-关于更大的数的问题串]]",
+      "x": -50,
+      "y": 432,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "5f2e05dc8ed2d557",
+      "fromNode": "b32745b9f7b6d3bf",
+      "fromSide": "right",
+      "toNode": "de65bd759ddb7466",
+      "toSide": "left"
+    },
+    {
+      "id": "805bf2662b80ab5c",
+      "fromNode": "b1999ccfb0f5c8cf",
+      "fromSide": "right",
+      "toNode": "00c673b4ebd430c9",
+      "toSide": "left"
+    },
+    {
+      "id": "7885497b5f16969d",
+      "fromNode": "92166c6419628008",
+      "fromSide": "right",
+      "toNode": "00c673b4ebd430c9",
+      "toSide": "left"
+    },
+    {
+      "id": "618e1692167b6c79",
+      "fromNode": "b32745b9f7b6d3bf",
+      "fromSide": "right",
+      "toNode": "00c673b4ebd430c9",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "bsd-primary-4a"
+  }
+}

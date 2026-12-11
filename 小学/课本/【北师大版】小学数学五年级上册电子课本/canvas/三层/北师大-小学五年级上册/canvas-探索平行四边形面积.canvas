@@ -1,66 +1,66 @@
 {
-	"nodes": [
-		{
-			"id": "b44a1f19065a30c5",
-			"type": "text",
-			"text": "# 5.3 探索平行四边形面积\n[课时详图：探索平行四边形面积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E9%9D%A2%E7%A7%AF.canvas)",
-			"x": 0,
-			"y": -240,
-			"width": 700,
-			"height": 130
-		},
-		{
-			"id": "ea3ba22bcb69bd40",
-			"type": "text",
-			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
-			"x": 780,
-			"y": -240,
-			"width": 380,
-			"height": 100
-		},
-		{
-			"id": "e9cc1e8fad4280dd",
-			"type": "text",
-			"text": "[[题型/按章节分类/北师大-小学五年级上册/第五单元 多边形的面积/探索平行四边形面积练一练|探索平行四边形面积练一练]]",
-			"x": 1220,
-			"y": -235,
-			"width": 330,
-			"height": 60
-		},
-		{
-			"id": "574fae515daf0910",
-			"type": "text",
-			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E5%81%9C%E8%BD%A6%E4%BD%8D%E9%9D%A2%E7%A7%AF%E9%97%AE%E9%A2%98.md)",
-			"x": -220,
-			"y": 240,
-			"width": 320,
-			"height": 120
-		},
-		{
-			"id": "42ab61038deeed2c",
-			"type": "text",
-			"text": "[[知识点/知识点-平行四边形的面积公式|知识点-平行四边形的面积公式]]\n![[概念或公式/重点/重点-平行四边形的面积公式|重点-平行四边形的面积公式]]",
-			"mathmap_file": "知识点/知识点-平行四边形的面积公式.md",
-			"x": 350,
-			"y": 200,
-			"width": 330,
-			"height": 200,
-			"mathmap_atom_id": "LK_5_3_area"
-		}
-	],
-	"edges": [
-		{
-			"id": "b09ad25882d5be80",
-			"fromNode": "574fae515daf0910",
-			"fromSide": "right",
-			"toNode": "42ab61038deeed2c",
-			"toSide": "left"
-		}
-	],
-	"mathmap": {
-		"contract": "knowledge-canvas/v1",
-		"level": "三层",
-		"scope_key": "section:5.3 探索平行四边形面积",
-		"source_id": "bsd-primary-5a"
-	}
+  "nodes": [
+    {
+      "id": "b44a1f19065a30c5",
+      "type": "text",
+      "text": "# 5.3 探索平行四边形面积\n[课时详图：探索平行四边形面积](../../%E5%9B%9B%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E6%8E%A2%E7%B4%A2%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E9%9D%A2%E7%A7%AF%EF%BC%88%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF%E5%85%AC%E5%BC%8F%E5%8F%8A%E6%8E%A8%E5%AF%BC%EF%BC%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ea3ba22bcb69bd40",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E7%AC%AC%E4%BA%94%E5%8D%95%E5%85%83%20%E5%A4%9A%E8%BE%B9%E5%BD%A2%E7%9A%84%E9%9D%A2%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e9cc1e8fad4280dd",
+      "type": "text",
+      "text": "[[题型/按章节分类/北师大-小学五年级上册/第五单元 多边形的面积/探索平行四边形面积练一练|探索平行四边形面积练一练]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "574fae515daf0910",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%B9%B3%E8%A1%8C%E5%9B%9B%E8%BE%B9%E5%BD%A2%E5%81%9C%E8%BD%A6%E4%BD%8D%E9%9D%A2%E7%A7%AF%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "42ab61038deeed2c",
+      "type": "text",
+      "text": "[[知识点/知识点-平行四边形的面积公式|知识点-平行四边形的面积公式]]\n![[概念或公式/重点/重点-平行四边形的面积公式|重点-平行四边形的面积公式]]",
+      "mathmap_file": "知识点/知识点-平行四边形的面积公式.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_5_3_area"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b09ad25882d5be80",
+      "fromNode": "574fae515daf0910",
+      "fromSide": "right",
+      "toNode": "42ab61038deeed2c",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.3 探索平行四边形面积",
+    "source_id": "bsd-primary-5a"
+  }
 }
