@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "67d25188b40c62ed",
+      "type": "text",
+      "text": "# 1.3 空间向量及其运算的坐标表示\n[课时详图：空间直角坐标系](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E8%A7%92%E5%9D%90%E6%A0%87%E7%B3%BB.canvas)\n[课时详图：空间向量运算的坐标表示](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E8%BF%90%E7%AE%97%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "fd72c7114ec8f502",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bdc5b66940304829",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/习题 1.3|习题 1.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "66e47ff4e0ed66a8",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%BB%8E%E7%A9%BA%E9%97%B4%E5%9F%BA%E5%BA%95%E8%B5%B0%E5%90%91%E7%A9%BA%E9%97%B4%E5%9D%90%E6%A0%87.md)",
+      "x": -220,
+      "y": 315,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "1fb4a5a544d21dfd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间直角坐标系的构建|知识点-空间直角坐标系的构建]]\n![[Mathmap/概念或公式/重点/重点-空间直角坐标系的构建|重点-空间直角坐标系的构建]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间直角坐标系的构建.md",
+      "x": 350,
+      "y": 275,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK1_frame"
+    },
+    {
+      "id": "a0bf80557c5abe55",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间点的坐标|知识点-空间点的坐标]]\n![[Mathmap/概念或公式/重点/重点-空间点的坐标|重点-空间点的坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间点的坐标.md",
+      "x": 930,
+      "y": 145,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK1_pointcoord"
+    },
+    {
+      "id": "0944c1ea8bda3375",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的坐标|知识点-空间向量的坐标]]\n![[Mathmap/概念或公式/重点/重点-空间向量的坐标|重点-空间向量的坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的坐标.md",
+      "x": 930,
+      "y": 405,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK1_vectorcoord"
+    },
+    {
+      "id": "53daa107712adb0b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-通过坐标轴投影确定空间坐标|知识点-通过坐标轴投影确定空间坐标]]\n![[Mathmap/概念或公式/重点/重点-通过坐标轴投影确定空间坐标|重点-通过坐标轴投影确定空间坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-通过坐标轴投影确定空间坐标.md",
+      "x": 1510,
+      "y": 112,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK1_readcoord"
+    },
+    {
+      "id": "e0787602664100a3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量线性运算与数量积的坐标表示|知识点-空间向量线性运算与数量积的坐标表示]]\n![[Mathmap/概念或公式/重点/重点-空间向量线性运算与数量积的坐标表示|重点-空间向量线性运算与数量积的坐标表示]]\n![[Mathmap/概念或公式/公式/公式-空间向量数量积的坐标公式|公式-空间向量数量积的坐标公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量线性运算与数量积的坐标表示.md",
+      "x": 1510,
+      "y": 372,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK1_coordops"
+    },
+    {
+      "id": "77dcca17cf522aa9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间向量的坐标与平行、垂直、模和夹角|知识点-空间向量的坐标与平行、垂直、模和夹角]]\n![[Mathmap/概念或公式/重点/重点-空间向量的坐标与平行、垂直、模和夹角|重点-空间向量的坐标与平行、垂直、模和夹角]]\n![[Mathmap/概念或公式/公式/公式-空间向量的起终点坐标公式|公式-空间向量的起终点坐标公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间向量的坐标与平行、垂直、模和夹角.md",
+      "x": 2090,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK1_coordrel"
+    },
+    {
+      "id": "553e13b17840beb1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-空间两点间的距离公式|知识点-空间两点间的距离公式]]\n![[Mathmap/概念或公式/重点/重点-空间两点间的距离公式|重点-空间两点间的距离公式]]\n![[Mathmap/概念或公式/公式/公式-空间两点间距离公式|公式-空间两点间距离公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-空间两点间的距离公式.md",
+      "x": 2090,
+      "y": 405,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK1_distance"
+    }
+  ],
+  "edges": [
+    {
+      "id": "4ee6ab786a70b5d7",
+      "fromNode": "66e47ff4e0ed66a8",
+      "fromSide": "right",
+      "toNode": "1fb4a5a544d21dfd",
+      "toSide": "left"
+    },
+    {
+      "id": "751954884b889f3a",
+      "fromNode": "1fb4a5a544d21dfd",
+      "fromSide": "right",
+      "toNode": "a0bf80557c5abe55",
+      "toSide": "left",
+      "label": "确定坐标"
+    },
+    {
+      "id": "f366f8d1893fe24f",
+      "fromNode": "1fb4a5a544d21dfd",
+      "fromSide": "right",
+      "toNode": "0944c1ea8bda3375",
+      "toSide": "left",
+      "label": "基底分解"
+    },
+    {
+      "id": "1c4b24e52f8dcee2",
+      "fromNode": "a0bf80557c5abe55",
+      "fromSide": "right",
+      "toNode": "53daa107712adb0b",
+      "toSide": "left",
+      "label": "投影读数"
+    },
+    {
+      "id": "9e6df29de7268f09",
+      "fromNode": "0944c1ea8bda3375",
+      "fromSide": "right",
+      "toNode": "e0787602664100a3",
+      "toSide": "left",
+      "label": "运算代数化"
+    },
+    {
+      "id": "4be9fe31792f44f4",
+      "fromNode": "e0787602664100a3",
+      "fromSide": "right",
+      "toNode": "77dcca17cf522aa9",
+      "toSide": "left",
+      "label": "几何关系"
+    },
+    {
+      "id": "52a39823209fef5c",
+      "fromNode": "e0787602664100a3",
+      "fromSide": "right",
+      "toNode": "553e13b17840beb1",
+      "toSide": "left",
+      "label": "计算模长"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "1.3 空间向量及其运算的坐标表示",
+    "source_id": "rja-selective-1"
+  }
+}

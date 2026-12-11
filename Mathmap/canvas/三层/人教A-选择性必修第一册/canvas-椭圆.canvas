@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "f84074734a5a598c",
+      "type": "text",
+      "text": "# 3.1 椭圆\n[课时详图：椭圆及其标准方程](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%A4%AD%E5%9C%86%E5%8F%8A%E5%85%B6%E6%A0%87%E5%87%86%E6%96%B9%E7%A8%8B.canvas)\n[课时详图：椭圆的简单几何性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%A4%AD%E5%9C%86%E7%9A%84%E7%AE%80%E5%8D%95%E5%87%A0%E4%BD%95%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "55380815914e559d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "433ed66f87a39fd7",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/习题3.1|习题3.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "4e6e617363e2a632",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E5%87%A0%E4%BD%95%E7%89%B9%E5%BE%81%E5%BB%BA%E7%AB%8B%E6%A4%AD%E5%9C%86%E6%96%B9%E7%A8%8B.md)",
+      "x": -220,
+      "y": 640,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "32daa066e09d7f3c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆、焦点与焦距|知识点-椭圆、焦点与焦距]]\n![[Mathmap/概念或公式/重点/重点-椭圆、焦点与焦距|重点-椭圆、焦点与焦距]]\n![[Mathmap/概念或公式/公式/公式-椭圆的距离和条件|公式-椭圆的距离和条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆、焦点与焦距.md",
+      "x": 350,
+      "y": 568,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_ellipse_def"
+    },
+    {
+      "id": "2be32748a8790cad",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆标准方程的建立|知识点-椭圆标准方程的建立]]\n![[Mathmap/概念或公式/重点/重点-椭圆标准方程的建立|重点-椭圆标准方程的建立]]\n![[Mathmap/概念或公式/公式/公式-焦点在x轴上的椭圆标准方程|公式-焦点在x轴上的椭圆标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆标准方程的建立.md",
+      "x": 930,
+      "y": 568,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_ellipse_standard"
+    },
+    {
+      "id": "331f4b55670651b7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的范围|知识点-椭圆的范围]]\n![[Mathmap/概念或公式/重点/重点-椭圆的范围|重点-椭圆的范围]]\n![[Mathmap/概念或公式/公式/公式-椭圆的坐标范围|公式-椭圆的坐标范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的范围.md",
+      "x": 1510,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_ellipse_range"
+    },
+    {
+      "id": "b3343e3ca97e2017",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的对称性与中心|知识点-椭圆的对称性与中心]]\n![[Mathmap/概念或公式/重点/重点-椭圆的对称性与中心|重点-椭圆的对称性与中心]]\n![[Mathmap/概念或公式/公式/公式-标准椭圆对称点的坐标|公式-标准椭圆对称点的坐标]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的对称性与中心.md",
+      "x": 1510,
+      "y": 405,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_ellipse_symmetry"
+    },
+    {
+      "id": "3e2ec1f88c0fea45",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的顶点、长轴与短轴|知识点-椭圆的顶点、长轴与短轴]]\n![[Mathmap/概念或公式/重点/重点-椭圆的顶点、长轴与短轴|重点-椭圆的顶点、长轴与短轴]]\n![[Mathmap/概念或公式/公式/公式-标准椭圆顶点坐标与轴长|公式-标准椭圆顶点坐标与轴长]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的顶点、长轴与短轴.md",
+      "x": 1510,
+      "y": 730,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_ellipse_vertices"
+    },
+    {
+      "id": "a7018791765759fc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-椭圆的离心率与形状|知识点-椭圆的离心率与形状]]\n![[Mathmap/概念或公式/重点/重点-椭圆的离心率与形状|重点-椭圆的离心率与形状]]\n![[Mathmap/概念或公式/公式/公式-椭圆离心率的公式与范围|公式-椭圆离心率的公式与范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-椭圆的离心率与形状.md",
+      "x": 1510,
+      "y": 1055,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_ellipse_eccentricity"
+    }
+  ],
+  "edges": [
+    {
+      "id": "77402cbc55912d6f",
+      "fromNode": "4e6e617363e2a632",
+      "fromSide": "right",
+      "toNode": "32daa066e09d7f3c",
+      "toSide": "left"
+    },
+    {
+      "id": "3f3db3f0ad48b1b7",
+      "fromNode": "32daa066e09d7f3c",
+      "fromSide": "right",
+      "toNode": "2be32748a8790cad",
+      "toSide": "left",
+      "label": "建系与消元"
+    },
+    {
+      "id": "5c4e76b9545dbdb3",
+      "fromNode": "2be32748a8790cad",
+      "fromSide": "right",
+      "toNode": "331f4b55670651b7",
+      "toSide": "left",
+      "label": "坐标范围"
+    },
+    {
+      "id": "260fb1f3f7ef0c71",
+      "fromNode": "2be32748a8790cad",
+      "fromSide": "right",
+      "toNode": "b3343e3ca97e2017",
+      "toSide": "left",
+      "label": "代换不变"
+    },
+    {
+      "id": "f49dafb123848284",
+      "fromNode": "2be32748a8790cad",
+      "fromSide": "right",
+      "toNode": "3e2ec1f88c0fea45",
+      "toSide": "left",
+      "label": "令坐标为零"
+    },
+    {
+      "id": "e978419bbd0a90a0",
+      "fromNode": "2be32748a8790cad",
+      "fromSide": "right",
+      "toNode": "a7018791765759fc",
+      "toSide": "left",
+      "label": "参数关系"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "3.1 椭圆",
+    "source_id": "rja-selective-1"
+  }
+}

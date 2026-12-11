@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "id": "9fb12d7391bb855f",
+      "type": "text",
+      "text": "# 两条直线平行和垂直的判定",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c522de0a00e7bcd3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E5%80%BE%E6%96%9C%E8%A7%92%E4%B8%8E%E6%96%9C%E7%8E%87.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "28fea992aaec4ba4",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/两条直线平行和垂直的判定练习|两条直线平行和垂直的判定练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9519bccb7198283f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线平行的斜率判定|知识点-两条直线平行的斜率判定]]\n![[Mathmap/概念或公式/重点/重点-两条直线平行的斜率判定|重点-两条直线平行的斜率判定]]\n![[Mathmap/概念或公式/公式/公式-两条直线平行的斜率判定|公式-两条直线平行的斜率判定]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "64361c2aa718c16d",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-从斜率研究直线的位置关系|思考-从斜率研究直线的位置关系]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ffdb4bde848d150f",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001325|LQ070000000132]]",
+      "x": 1030,
+      "y": 122,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "64ffe33068ed0466",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001326|LQ070000000133]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "49d21d2677550b23",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-用斜率证明三点共线|小提示-用斜率证明三点共线]]",
+      "x": 1030,
+      "y": 362,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "86b008d30eb5d477",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两条直线垂直的斜率判定|知识点-两条直线垂直的斜率判定]]\n![[Mathmap/概念或公式/重点/重点-两条直线垂直的斜率判定|重点-两条直线垂直的斜率判定]]",
+      "x": 450,
+      "y": 482,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "bcc032fb35fef258",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-互相垂直的直线斜率有何关系|思考-互相垂直的直线斜率有何关系]]",
+      "x": -50,
+      "y": 552,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "60a81382192a7911",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001327|LQ070000000134]]",
+      "x": 1030,
+      "y": 492,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7d01959e4fc9713a",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000001328|LQ070000000135]]",
+      "x": 1030,
+      "y": 612,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "7f97887b93ba7433",
+      "fromNode": "64361c2aa718c16d",
+      "fromSide": "right",
+      "toNode": "9519bccb7198283f",
+      "toSide": "left"
+    },
+    {
+      "id": "ed2e325f28639c9b",
+      "fromNode": "9519bccb7198283f",
+      "fromSide": "right",
+      "toNode": "ffdb4bde848d150f",
+      "toSide": "left"
+    },
+    {
+      "id": "7ef69417c1ebf377",
+      "fromNode": "9519bccb7198283f",
+      "fromSide": "right",
+      "toNode": "64ffe33068ed0466",
+      "toSide": "left"
+    },
+    {
+      "id": "0eba716a1d2d6775",
+      "fromNode": "9519bccb7198283f",
+      "fromSide": "right",
+      "toNode": "49d21d2677550b23",
+      "toSide": "left"
+    },
+    {
+      "id": "31dd51c0b9494cc9",
+      "fromNode": "bcc032fb35fef258",
+      "fromSide": "right",
+      "toNode": "86b008d30eb5d477",
+      "toSide": "left"
+    },
+    {
+      "id": "538310365c32b8a7",
+      "fromNode": "86b008d30eb5d477",
+      "fromSide": "right",
+      "toNode": "60a81382192a7911",
+      "toSide": "left"
+    },
+    {
+      "id": "3107fc07d8b6d54c",
+      "fromNode": "86b008d30eb5d477",
+      "fromSide": "right",
+      "toNode": "7d01959e4fc9713a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l2.1.2",
+    "source_id": "rja-selective-1"
+  }
+}

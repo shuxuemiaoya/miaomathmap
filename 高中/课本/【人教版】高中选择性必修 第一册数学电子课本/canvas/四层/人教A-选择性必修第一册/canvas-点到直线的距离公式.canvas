@@ -1,0 +1,217 @@
+{
+  "nodes": [
+    {
+      "id": "4977b65db9ed891b",
+      "type": "text",
+      "text": "# 点到直线的距离公式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "bbe4038cb0162986",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E7%9A%84%E4%BA%A4%E7%82%B9%E5%9D%90%E6%A0%87%E4%B8%8E%E8%B7%9D%E7%A6%BB%E5%85%AC%E5%BC%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "9b8466c4aeda68d9",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/点到直线的距离公式练习|点到直线的距离公式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3b48ac4a73ebd549",
+      "type": "text",
+      "text": "[[知识点/知识点-点到直线距离公式的代数推导|知识点-点到直线距离公式的代数推导]]\n![[概念或公式/重点/重点-点到直线距离公式的代数推导|重点-点到直线距离公式的代数推导]]\n![[概念或公式/公式/公式-点到直线的距离公式|公式-点到直线的距离公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "1c83507e4d8fda7a",
+      "type": "text",
+      "text": "[[问题袋/探究-怎样求点到直线的距离|探究-怎样求点到直线的距离]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b22f8ca81e3b278b",
+      "type": "text",
+      "text": "[[问题袋/思考-反思点到直线距离的复杂运算与几何意义|思考-反思点到直线距离的复杂运算与几何意义]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "169d10c81c116a8f",
+      "type": "text",
+      "text": "[[知识点/知识点-点线距离与单位法向量的投影表达|知识点-点线距离与单位法向量的投影表达]]\n![[概念或公式/重点/重点-点线距离与单位法向量的投影表达|重点-点线距离与单位法向量的投影表达]]\n![[概念或公式/公式/公式-点到直线距离的向量投影表达式|公式-点到直线距离的向量投影表达式]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "8dafc5459073adec",
+      "type": "text",
+      "text": "[[问题袋/探究-能否用向量求点到直线的距离|探究-能否用向量求点到直线的距离]]",
+      "x": -50,
+      "y": 568,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9217f762d196646a",
+      "type": "text",
+      "text": "[[知识点/知识点-由直线系数求单位法向量并推导距离公式|知识点-由直线系数求单位法向量并推导距离公式]]\n![[概念或公式/重点/重点-由直线系数求单位法向量并推导距离公式|重点-由直线系数求单位法向量并推导距离公式]]\n![[概念或公式/公式/公式-点到直线距离的向量投影表达式|公式-点到直线距离的向量投影表达式]]",
+      "x": 450,
+      "y": 790,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "0806165fa1db946d",
+      "type": "text",
+      "text": "[[问题袋/思考-由一般式方程构造单位法向量|思考-由一般式方程构造单位法向量]]",
+      "x": -50,
+      "y": 892,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2df553ab6239c2d2",
+      "type": "text",
+      "text": "[[问题袋/思考-点到直线距离推导方法的比较|思考-点到直线距离推导方法的比较]]",
+      "x": 1030,
+      "y": 652,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4e224a8931cd5dfd",
+      "type": "text",
+      "text": "[[习题/LQ070000000189|LQ070000000189]]",
+      "x": 1030,
+      "y": 772,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "491905d281bb8ad5",
+      "type": "text",
+      "text": "[[问题袋/思考-竖直直线距离的简便解法|思考-竖直直线距离的简便解法]]",
+      "x": 1030,
+      "y": 892,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "19ca310990b0820e",
+      "type": "text",
+      "text": "[[习题/LQ070000000190|LQ070000000190]]",
+      "x": 1030,
+      "y": 1012,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "76557a319a0b5acb",
+      "type": "text",
+      "text": "[[问题袋/思考-三角形面积的其他求法|思考-三角形面积的其他求法]]",
+      "x": 1030,
+      "y": 1132,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "29c4069dd78d42f8",
+      "fromNode": "1c83507e4d8fda7a",
+      "fromSide": "right",
+      "toNode": "3b48ac4a73ebd549",
+      "toSide": "left"
+    },
+    {
+      "id": "b9d13e72fe952b57",
+      "fromNode": "3b48ac4a73ebd549",
+      "fromSide": "right",
+      "toNode": "b22f8ca81e3b278b",
+      "toSide": "left"
+    },
+    {
+      "id": "0d2b3e572364e064",
+      "fromNode": "8dafc5459073adec",
+      "fromSide": "right",
+      "toNode": "169d10c81c116a8f",
+      "toSide": "left"
+    },
+    {
+      "id": "4db0ce0667f17eb4",
+      "fromNode": "0806165fa1db946d",
+      "fromSide": "right",
+      "toNode": "9217f762d196646a",
+      "toSide": "left"
+    },
+    {
+      "id": "a045ac831ff5eb31",
+      "fromNode": "9217f762d196646a",
+      "fromSide": "right",
+      "toNode": "2df553ab6239c2d2",
+      "toSide": "left"
+    },
+    {
+      "id": "06d73a6d22c88dde",
+      "fromNode": "9217f762d196646a",
+      "fromSide": "right",
+      "toNode": "4e224a8931cd5dfd",
+      "toSide": "left"
+    },
+    {
+      "id": "087a8ae1c134ddc5",
+      "fromNode": "9217f762d196646a",
+      "fromSide": "right",
+      "toNode": "491905d281bb8ad5",
+      "toSide": "left"
+    },
+    {
+      "id": "94869a5ef9ccab3f",
+      "fromNode": "9217f762d196646a",
+      "fromSide": "right",
+      "toNode": "19ca310990b0820e",
+      "toSide": "left"
+    },
+    {
+      "id": "1252238243968683",
+      "fromNode": "9217f762d196646a",
+      "fromSide": "right",
+      "toNode": "76557a319a0b5acb",
+      "toSide": "left"
+    },
+    {
+      "id": "6f7fcfc09c29556c",
+      "fromNode": "169d10c81c116a8f",
+      "fromSide": "bottom",
+      "toNode": "9217f762d196646a",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l2.3.3",
+    "source_id": "rja-selective-1"
+  }
+}

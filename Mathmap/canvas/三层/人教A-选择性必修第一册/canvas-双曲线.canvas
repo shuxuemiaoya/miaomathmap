@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "f1b205430e749d75",
+      "type": "text",
+      "text": "# 3.2 双曲线\n[课时详图：双曲线及其标准方程](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8F%8C%E6%9B%B2%E7%BA%BF%E5%8F%8A%E5%85%B6%E6%A0%87%E5%87%86%E6%96%B9%E7%A8%8B.canvas)\n[课时详图：双曲线的简单几何性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8F%8C%E6%9B%B2%E7%BA%BF%E7%9A%84%E7%AE%80%E5%8D%95%E5%87%A0%E4%BD%95%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "9d04c125902519c3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e812d3ca4d35affe",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/习题3.2|习题3.2]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "8e0bc4b17fb81b95",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E6%A4%AD%E5%9C%86%E7%A0%94%E7%A9%B6%E5%8F%8C%E6%9B%B2%E7%BA%BF.md)",
+      "x": -220,
+      "y": 640,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "c2bd22ce544eedaf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线、焦点与焦距|知识点-双曲线、焦点与焦距]]\n![[Mathmap/概念或公式/重点/重点-双曲线、焦点与焦距|重点-双曲线、焦点与焦距]]\n![[Mathmap/概念或公式/公式/公式-双曲线的距离差条件|公式-双曲线的距离差条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线、焦点与焦距.md",
+      "x": 350,
+      "y": 568,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_hyperbola_def"
+    },
+    {
+      "id": "464833a9065c7c39",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线标准方程的建立|知识点-双曲线标准方程的建立]]\n![[Mathmap/概念或公式/重点/重点-双曲线标准方程的建立|重点-双曲线标准方程的建立]]\n![[Mathmap/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线标准方程的建立.md",
+      "x": 930,
+      "y": 568,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_hyperbola_standard"
+    },
+    {
+      "id": "b0165f80d9b042af",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的范围|知识点-双曲线的范围]]\n![[Mathmap/概念或公式/重点/重点-双曲线的范围|重点-双曲线的范围]]\n![[Mathmap/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的范围.md",
+      "x": 1510,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_hyperbola_range"
+    },
+    {
+      "id": "49c085c7355df752",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的对称性、顶点与轴|知识点-双曲线的对称性、顶点与轴]]\n![[Mathmap/概念或公式/重点/重点-双曲线的对称性、顶点与轴|重点-双曲线的对称性、顶点与轴]]\n![[Mathmap/概念或公式/公式/公式-横轴型双曲线顶点坐标与轴长|公式-横轴型双曲线顶点坐标与轴长]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的对称性、顶点与轴.md",
+      "x": 1510,
+      "y": 405,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_hyperbola_axes"
+    },
+    {
+      "id": "e3744fc027c63756",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的渐近线与等轴双曲线|知识点-双曲线的渐近线与等轴双曲线]]\n![[Mathmap/概念或公式/重点/重点-双曲线的渐近线与等轴双曲线|重点-双曲线的渐近线与等轴双曲线]]\n![[Mathmap/概念或公式/公式/公式-横轴型双曲线渐近线方程|公式-横轴型双曲线渐近线方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的渐近线与等轴双曲线.md",
+      "x": 1510,
+      "y": 730,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_hyperbola_asymptote"
+    },
+    {
+      "id": "1cd466ba53f7fbd7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-双曲线的离心率与张口大小|知识点-双曲线的离心率与张口大小]]\n![[Mathmap/概念或公式/重点/重点-双曲线的离心率与张口大小|重点-双曲线的离心率与张口大小]]\n![[Mathmap/概念或公式/公式/公式-双曲线离心率的公式与范围|公式-双曲线离心率的公式与范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-双曲线的离心率与张口大小.md",
+      "x": 1510,
+      "y": 1055,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK3_hyperbola_eccentricity"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5b093f0edc6942a9",
+      "fromNode": "8e0bc4b17fb81b95",
+      "fromSide": "right",
+      "toNode": "c2bd22ce544eedaf",
+      "toSide": "left"
+    },
+    {
+      "id": "92fb15cb27f425f3",
+      "fromNode": "c2bd22ce544eedaf",
+      "fromSide": "right",
+      "toNode": "464833a9065c7c39",
+      "toSide": "left",
+      "label": "建系与消元"
+    },
+    {
+      "id": "f288f787bc6487ca",
+      "fromNode": "464833a9065c7c39",
+      "fromSide": "right",
+      "toNode": "b0165f80d9b042af",
+      "toSide": "left",
+      "label": "坐标范围"
+    },
+    {
+      "id": "525422f02196a2cc",
+      "fromNode": "464833a9065c7c39",
+      "fromSide": "right",
+      "toNode": "49c085c7355df752",
+      "toSide": "left",
+      "label": "对称与顶点"
+    },
+    {
+      "id": "61975ebf839aeba0",
+      "fromNode": "464833a9065c7c39",
+      "fromSide": "right",
+      "toNode": "e3744fc027c63756",
+      "toSide": "left",
+      "label": "无限趋近"
+    },
+    {
+      "id": "0485a2799241e8f9",
+      "fromNode": "464833a9065c7c39",
+      "fromSide": "right",
+      "toNode": "1cd466ba53f7fbd7",
+      "toSide": "left",
+      "label": "参数关系"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "3.2 双曲线",
+    "source_id": "rja-selective-1"
+  }
+}

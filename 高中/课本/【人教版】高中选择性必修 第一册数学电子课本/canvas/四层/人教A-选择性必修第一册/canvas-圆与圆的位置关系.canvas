@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "d07921ffd0c02ebd",
+      "type": "text",
+      "text": "# 圆与圆的位置关系",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "12fcdc1e7fdced5d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E4%B8%8E%E5%9C%86%E3%80%81%E5%9C%86%E4%B8%8E%E5%9C%86%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d4d663c1864075d0",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/圆与圆的位置关系练习|圆与圆的位置关系练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "16fc4e7ad5e7f0f2",
+      "type": "text",
+      "text": "[[知识点/知识点-两个圆的三类位置关系|知识点-两个圆的三类位置关系]]\n![[概念或公式/重点/重点-两个圆的三类位置关系|重点-两个圆的三类位置关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "e394618c90d7d032",
+      "type": "text",
+      "text": "[[问题袋/情境引入-类比直线与圆研究两圆关系|情境引入-类比直线与圆研究两圆关系]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "03889bccbf9df053",
+      "type": "text",
+      "text": "[[问题袋/思考-利用圆的方程判断两圆位置|思考-利用圆的方程判断两圆位置]]",
+      "x": 1030,
+      "y": -76,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a01ecb9950b5f05e",
+      "type": "text",
+      "text": "[[习题/LQ070000000247|LQ070000000247]]",
+      "x": 1030,
+      "y": 44,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "741b334734a4c908",
+      "type": "text",
+      "text": "[[问题袋/思考-两圆相减所得直线的几何意义|思考-两圆相减所得直线的几何意义]]",
+      "x": 1030,
+      "y": 164,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ec0ff45541463c70",
+      "type": "text",
+      "text": "[[问题袋/思考-判别式为零或负数时两圆的位置关系|思考-判别式为零或负数时两圆的位置关系]]",
+      "x": 1030,
+      "y": 284,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e39e60cedb572156",
+      "type": "text",
+      "text": "[[习题/LQ070000000248|LQ070000000248]]",
+      "x": 1030,
+      "y": 404,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "98b1e1350cc6d665",
+      "type": "text",
+      "text": "[[问题袋/思考-固定距离比由根号二推广为正数|思考-固定距离比由根号二推广为正数]]",
+      "x": 1030,
+      "y": 524,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "95f10d239723ac09",
+      "type": "text",
+      "text": "[[小提示/小提示-判断公共点个数不必求根|小提示-判断公共点个数不必求根]]",
+      "x": 1030,
+      "y": 644,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "f30f2217f639bd9f",
+      "fromNode": "e394618c90d7d032",
+      "fromSide": "right",
+      "toNode": "16fc4e7ad5e7f0f2",
+      "toSide": "left"
+    },
+    {
+      "id": "9000b0ce69006062",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "03889bccbf9df053",
+      "toSide": "left"
+    },
+    {
+      "id": "3df64cbe5956eedf",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "a01ecb9950b5f05e",
+      "toSide": "left"
+    },
+    {
+      "id": "0fbd00402ee9ae3c",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "741b334734a4c908",
+      "toSide": "left"
+    },
+    {
+      "id": "8f94660e8077fa8a",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "ec0ff45541463c70",
+      "toSide": "left"
+    },
+    {
+      "id": "06aad4200177f2b1",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "e39e60cedb572156",
+      "toSide": "left"
+    },
+    {
+      "id": "30db6263168efe2e",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "98b1e1350cc6d665",
+      "toSide": "left"
+    },
+    {
+      "id": "eb7d644fbd13c5ad",
+      "fromNode": "16fc4e7ad5e7f0f2",
+      "fromSide": "right",
+      "toNode": "95f10d239723ac09",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l2.5.2",
+    "source_id": "rja-selective-1"
+  }
+}

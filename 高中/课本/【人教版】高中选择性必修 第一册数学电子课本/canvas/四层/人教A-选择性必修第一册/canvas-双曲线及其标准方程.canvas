@@ -1,0 +1,187 @@
+{
+  "nodes": [
+    {
+      "id": "592bc7d1f8e8068d",
+      "type": "text",
+      "text": "# 双曲线及其标准方程",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "d5497229ea8e0f34",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8F%8C%E6%9B%B2%E7%BA%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "57de4e1ece20991e",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/双曲线及其标准方程练习|双曲线及其标准方程练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f47bd291cc0b3f4e",
+      "type": "text",
+      "text": "[[问题袋/情境引入-类比椭圆研究双曲线|情境引入-类比椭圆研究双曲线]]",
+      "x": -50,
+      "y": 80,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7b9d40a99732f1a0",
+      "type": "text",
+      "text": "[[问题袋/思考-由距离和转向距离差的轨迹|思考-由距离和转向距离差的轨迹]]",
+      "x": -50,
+      "y": 200,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "15fd38b6787cc47d",
+      "type": "text",
+      "text": "[[习题/LQ070000000318|LQ070000000318]]",
+      "x": 1030,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "dbdf9f151494507a",
+      "type": "text",
+      "text": "[[知识点/知识点-双曲线、焦点与焦距|知识点-双曲线、焦点与焦距]]\n![[概念或公式/重点/重点-双曲线、焦点与焦距|重点-双曲线、焦点与焦距]]\n![[概念或公式/公式/公式-双曲线的距离差条件|公式-双曲线的距离差条件]]",
+      "x": 450,
+      "y": 320,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "665d5952c071cef0",
+      "type": "text",
+      "text": "[[知识点/知识点-双曲线标准方程的建立|知识点-双曲线标准方程的建立]]\n![[概念或公式/重点/重点-双曲线标准方程的建立|重点-双曲线标准方程的建立]]\n![[概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "x": 450,
+      "y": 645,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "30ab9ee4a5552569",
+      "type": "text",
+      "text": "[[问题袋/探究-如何建立双曲线标准方程|探究-如何建立双曲线标准方程]]",
+      "x": -50,
+      "y": 748,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c9b7b770b88e14f9",
+      "type": "text",
+      "text": "[[问题袋/思考-表示双曲线参数b的线段|思考-表示双曲线参数b的线段]]",
+      "x": 1030,
+      "y": 508,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "252bd368988f7a5c",
+      "type": "text",
+      "text": "[[问题袋/思考-焦点在y轴的双曲线标准方程|思考-焦点在y轴的双曲线标准方程]]",
+      "x": 1030,
+      "y": 628,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f5b87cef481f3935",
+      "type": "text",
+      "text": "[[习题/LQ070000000319|LQ070000000319]]",
+      "x": 1030,
+      "y": 748,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a9fb9230e7520b48",
+      "type": "text",
+      "text": "[[习题/LQ070000000320|LQ070000000320]]",
+      "x": 1030,
+      "y": 868,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bdc296cf1125eb2a",
+      "type": "text",
+      "text": "[[问题袋/探究-正斜率积与椭圆例题的对比|探究-正斜率积与椭圆例题的对比]]",
+      "x": 1030,
+      "y": 988,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "90603d30356b3022",
+      "fromNode": "30ab9ee4a5552569",
+      "fromSide": "right",
+      "toNode": "665d5952c071cef0",
+      "toSide": "left"
+    },
+    {
+      "id": "fa5dbef7bcee1ec7",
+      "fromNode": "665d5952c071cef0",
+      "fromSide": "right",
+      "toNode": "c9b7b770b88e14f9",
+      "toSide": "left"
+    },
+    {
+      "id": "62811c02ee46a66e",
+      "fromNode": "665d5952c071cef0",
+      "fromSide": "right",
+      "toNode": "252bd368988f7a5c",
+      "toSide": "left"
+    },
+    {
+      "id": "7d7fb03610226461",
+      "fromNode": "665d5952c071cef0",
+      "fromSide": "right",
+      "toNode": "f5b87cef481f3935",
+      "toSide": "left"
+    },
+    {
+      "id": "3b204ba218c7a10c",
+      "fromNode": "665d5952c071cef0",
+      "fromSide": "right",
+      "toNode": "a9fb9230e7520b48",
+      "toSide": "left"
+    },
+    {
+      "id": "e46a5cc3ae9d8e43",
+      "fromNode": "665d5952c071cef0",
+      "fromSide": "right",
+      "toNode": "bdc296cf1125eb2a",
+      "toSide": "left"
+    },
+    {
+      "id": "86786b436b765a53",
+      "fromNode": "dbdf9f151494507a",
+      "fromSide": "bottom",
+      "toNode": "665d5952c071cef0",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l3.2.1",
+    "source_id": "rja-selective-1"
+  }
+}

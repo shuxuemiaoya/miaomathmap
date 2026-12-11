@@ -1,0 +1,142 @@
+{
+  "nodes": [
+    {
+      "id": "3853a19afe2703da",
+      "type": "text",
+      "text": "# 2.4 圆的方程\n[课时详图：圆的标准方程](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E6%A0%87%E5%87%86%E6%96%B9%E7%A8%8B.canvas)\n[课时详图：圆的一般方程](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%9C%86%E7%9A%84%E4%B8%80%E8%88%AC%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4fc3874bc48eafc9",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a06ead7244d7748a",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/习题2.4|习题2.4]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "c49fff481df8ea76",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E7%9B%B4%E7%BA%BF%E6%96%B9%E7%A8%8B%E8%B5%B0%E5%90%91%E5%9C%86%E7%9A%84%E6%96%B9%E7%A8%8B.md)",
+      "x": -220,
+      "y": 380,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "08b58ecf86974c1a",
+      "type": "text",
+      "text": "[[知识点/知识点-圆的标准方程|知识点-圆的标准方程]]\n![[概念或公式/重点/重点-圆的标准方程|重点-圆的标准方程]]",
+      "mathmap_file": "知识点/知识点-圆的标准方程.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_circle_standard"
+    },
+    {
+      "id": "7b299eba64977d43",
+      "type": "text",
+      "text": "[[知识点/知识点-三角形外接圆的圆心|知识点-三角形外接圆的圆心]]\n![[概念或公式/重点/重点-三角形外接圆的圆心|重点-三角形外接圆的圆心]]",
+      "mathmap_file": "知识点/知识点-三角形外接圆的圆心.md",
+      "x": 930,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_circumcenter"
+    },
+    {
+      "id": "b422c4bb40b351cb",
+      "type": "text",
+      "text": "[[知识点/知识点-圆的一般方程及成立条件|知识点-圆的一般方程及成立条件]]\n![[概念或公式/重点/重点-圆的一般方程及成立条件|重点-圆的一般方程及成立条件]]",
+      "mathmap_file": "知识点/知识点-圆的一般方程及成立条件.md",
+      "x": 930,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_circle_general"
+    },
+    {
+      "id": "14f251a812438a75",
+      "type": "text",
+      "text": "[[知识点/知识点-点的轨迹与轨迹方程|知识点-点的轨迹与轨迹方程]]\n![[概念或公式/重点/重点-点的轨迹与轨迹方程|重点-点的轨迹与轨迹方程]]",
+      "mathmap_file": "知识点/知识点-点的轨迹与轨迹方程.md",
+      "x": 930,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_locus"
+    },
+    {
+      "id": "423ad6c093d2562c",
+      "type": "text",
+      "text": "[[知识点/知识点-待定系数法求圆的方程|知识点-待定系数法求圆的方程]]\n![[概念或公式/重点/重点-待定系数法求圆的方程|重点-待定系数法求圆的方程]]",
+      "mathmap_file": "知识点/知识点-待定系数法求圆的方程.md",
+      "x": 1510,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK2_circle_coefficients"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9e7715634e199171",
+      "fromNode": "c49fff481df8ea76",
+      "fromSide": "right",
+      "toNode": "08b58ecf86974c1a",
+      "toSide": "left"
+    },
+    {
+      "id": "b7c6687bce558ccf",
+      "fromNode": "08b58ecf86974c1a",
+      "fromSide": "right",
+      "toNode": "7b299eba64977d43",
+      "toSide": "left",
+      "label": "等距确定圆心"
+    },
+    {
+      "id": "a077cb568793829b",
+      "fromNode": "08b58ecf86974c1a",
+      "fromSide": "right",
+      "toNode": "b422c4bb40b351cb",
+      "toSide": "left",
+      "label": "展开与配方"
+    },
+    {
+      "id": "10b279f22d5ffaa3",
+      "fromNode": "b422c4bb40b351cb",
+      "fromSide": "right",
+      "toNode": "423ad6c093d2562c",
+      "toSide": "left",
+      "label": "待定系数"
+    },
+    {
+      "id": "7a0e3f7f600bded0",
+      "fromNode": "08b58ecf86974c1a",
+      "fromSide": "right",
+      "toNode": "14f251a812438a75",
+      "toSide": "left",
+      "label": "几何条件代数化"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "2.4 圆的方程",
+    "source_id": "rja-selective-1"
+  }
+}

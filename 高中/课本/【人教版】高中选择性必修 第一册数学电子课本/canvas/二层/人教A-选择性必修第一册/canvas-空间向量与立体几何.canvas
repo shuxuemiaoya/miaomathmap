@@ -1,0 +1,407 @@
+{
+  "nodes": [
+    {
+      "id": "ec04d9006602e73b",
+      "type": "text",
+      "text": "# 第一章 空间向量与立体几何\n[1.1 空间向量及其运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97.canvas)\n[1.2 空间向量基本定理](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86.canvas)\n[1.3 空间向量及其运算的坐标表示](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)\n[1.4 空间向量的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8.canvas)\n[阅读与思考 向量概念的推广与应用](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%90%91%E9%87%8F%E6%A6%82%E5%BF%B5%E7%9A%84%E6%8E%A8%E5%B9%BF%E4%B8%8E%E5%BA%94%E7%94%A8%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[第一章 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "7a4c33dd3834768d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "24e869dceda9c93b",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/复习参考题1|复习参考题1]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "2f31dba7f1362f81",
+      "type": "text",
+      "text": "[1.1 空间向量及其运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97.canvas)",
+      "x": 173,
+      "y": 300,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "3775896e6421acea",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量的含义与有向线段表示|定义表示]]",
+      "mathmap_file": "知识点/知识点-空间向量的含义与有向线段表示.md",
+      "x": 0,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_vector"
+    },
+    {
+      "id": "1d941c0da19d2566",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量的线性运算|线性运算]]",
+      "mathmap_file": "知识点/知识点-空间向量的线性运算.md",
+      "x": 170,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_linear"
+    },
+    {
+      "id": "d40e387be4ec0998",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量数量积的定义及基本性质|数量积]]",
+      "mathmap_file": "知识点/知识点-空间向量数量积的定义及基本性质.md",
+      "x": 340,
+      "y": 454,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK1_dot"
+    },
+    {
+      "id": "3960dfda076736e3",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量线性运算的运算律|运算律]]",
+      "mathmap_file": "知识点/知识点-空间向量线性运算的运算律.md",
+      "x": 500,
+      "y": 454,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK1_laws"
+    },
+    {
+      "id": "1e04d9f28408b4ee",
+      "type": "text",
+      "text": "[1.2 空间向量基本定理](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86.canvas)",
+      "x": 683,
+      "y": 300,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "7f8c0d167e70f005",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量基本定理|基本定理]]",
+      "mathmap_file": "知识点/知识点-空间向量基本定理.md",
+      "x": 670,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_basic"
+    },
+    {
+      "id": "80fefc2edc56c03c",
+      "type": "text",
+      "text": "[[知识点/知识点-空间基底与单位正交基底|空间基底]]",
+      "mathmap_file": "知识点/知识点-空间基底与单位正交基底.md",
+      "x": 840,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_basis"
+    },
+    {
+      "id": "7f7e04cb2878c175",
+      "type": "text",
+      "text": "[1.3 空间向量及其运算的坐标表示](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97%E7%9A%84%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 1105,
+      "y": 300,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "1039e7ebde493f44",
+      "type": "text",
+      "text": "[[知识点/知识点-空间直角坐标系的构建|坐标系]]",
+      "mathmap_file": "知识点/知识点-空间直角坐标系的构建.md",
+      "x": 1020,
+      "y": 454,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK1_frame"
+    },
+    {
+      "id": "df64302c0229937d",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量的坐标|向量坐标]]",
+      "mathmap_file": "知识点/知识点-空间向量的坐标.md",
+      "x": 1180,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_vectorcoord"
+    },
+    {
+      "id": "d0398bf1c3554bf3",
+      "type": "text",
+      "text": "[[知识点/知识点-空间向量线性运算与数量积的坐标表示|坐标运算]]",
+      "mathmap_file": "知识点/知识点-空间向量线性运算与数量积的坐标表示.md",
+      "x": 1350,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_coordops"
+    },
+    {
+      "id": "0e5ffb7b3d6a277b",
+      "type": "text",
+      "text": "[1.4 空间向量的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 1731,
+      "y": 300,
+      "width": 246,
+      "height": 64
+    },
+    {
+      "id": "13b288304c056fdc",
+      "type": "text",
+      "text": "[[知识点/知识点-空间点的位置向量|位置向量]]",
+      "mathmap_file": "知识点/知识点-空间点的位置向量.md",
+      "x": 1530,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_position"
+    },
+    {
+      "id": "6b088574494f480c",
+      "type": "text",
+      "text": "[[知识点/知识点-空间直线的向量表示式|直线表示]]",
+      "mathmap_file": "知识点/知识点-空间直线的向量表示式.md",
+      "x": 1700,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_line_repr"
+    },
+    {
+      "id": "9c1ceae509932355",
+      "type": "text",
+      "text": "[[知识点/知识点-空间平面的向量表示式|平面表示]]",
+      "mathmap_file": "知识点/知识点-空间平面的向量表示式.md",
+      "x": 1870,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK1_plane_repr"
+    },
+    {
+      "id": "595c4f66e4ac9e02",
+      "type": "text",
+      "text": "[[知识点/知识点-用空间向量解决立体几何的三步曲|向量三步曲]]",
+      "mathmap_file": "知识点/知识点-用空间向量解决立体几何的三步曲.md",
+      "x": 2040,
+      "y": 454,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK1_three_steps"
+    },
+    {
+      "id": "89c6ab91cf977d8e",
+      "type": "text",
+      "text": "### 空间向量",
+      "x": 999,
+      "y": 130,
+      "width": 180,
+      "height": 64
+    }
+  ],
+  "edges": [
+    {
+      "id": "132041e894655df7",
+      "fromNode": "2f31dba7f1362f81",
+      "fromSide": "bottom",
+      "toNode": "3775896e6421acea",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ece07fb9f8a7d8db",
+      "fromNode": "2f31dba7f1362f81",
+      "fromSide": "bottom",
+      "toNode": "1d941c0da19d2566",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "aa05b89b87de94a5",
+      "fromNode": "2f31dba7f1362f81",
+      "fromSide": "bottom",
+      "toNode": "d40e387be4ec0998",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "87f13494a07b3e02",
+      "fromNode": "2f31dba7f1362f81",
+      "fromSide": "bottom",
+      "toNode": "3960dfda076736e3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "080e15ee8a8cab2a",
+      "fromNode": "1e04d9f28408b4ee",
+      "fromSide": "bottom",
+      "toNode": "7f8c0d167e70f005",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d83f8a53a1a19583",
+      "fromNode": "1e04d9f28408b4ee",
+      "fromSide": "bottom",
+      "toNode": "80fefc2edc56c03c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "131bdb62d1f332a2",
+      "fromNode": "7f7e04cb2878c175",
+      "fromSide": "bottom",
+      "toNode": "1039e7ebde493f44",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "45e77c45469def7a",
+      "fromNode": "7f7e04cb2878c175",
+      "fromSide": "bottom",
+      "toNode": "df64302c0229937d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3443bc8200b6a338",
+      "fromNode": "7f7e04cb2878c175",
+      "fromSide": "bottom",
+      "toNode": "d0398bf1c3554bf3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "cbca333ea34c58ad",
+      "fromNode": "0e5ffb7b3d6a277b",
+      "fromSide": "bottom",
+      "toNode": "13b288304c056fdc",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "c0ddc2d70bc79723",
+      "fromNode": "0e5ffb7b3d6a277b",
+      "fromSide": "bottom",
+      "toNode": "6b088574494f480c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "78a6583a5e20dbcc",
+      "fromNode": "0e5ffb7b3d6a277b",
+      "fromSide": "bottom",
+      "toNode": "9c1ceae509932355",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "23cdf2a0adb44780",
+      "fromNode": "0e5ffb7b3d6a277b",
+      "fromSide": "bottom",
+      "toNode": "595c4f66e4ac9e02",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e86d4cb524b81067",
+      "fromNode": "89c6ab91cf977d8e",
+      "fromSide": "bottom",
+      "toNode": "2f31dba7f1362f81",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "77c7ced8458a2be3",
+      "fromNode": "89c6ab91cf977d8e",
+      "fromSide": "bottom",
+      "toNode": "1e04d9f28408b4ee",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4eda852aaa6f59ca",
+      "fromNode": "89c6ab91cf977d8e",
+      "fromSide": "bottom",
+      "toNode": "7f7e04cb2878c175",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "17111af6114b5d60",
+      "fromNode": "89c6ab91cf977d8e",
+      "fromSide": "bottom",
+      "toNode": "0e5ffb7b3d6a277b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8f861c462267eb8a",
+      "fromNode": "2f31dba7f1362f81",
+      "fromSide": "bottom",
+      "toNode": "1e04d9f28408b4ee",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "58bca032d307d09f",
+      "fromNode": "1e04d9f28408b4ee",
+      "fromSide": "bottom",
+      "toNode": "7f7e04cb2878c175",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "2dd3be50da502ef9",
+      "fromNode": "7f7e04cb2878c175",
+      "fromSide": "bottom",
+      "toNode": "0e5ffb7b3d6a277b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第一章 空间向量与立体几何",
+    "source_id": "rja-selective-1"
+  }
+}
