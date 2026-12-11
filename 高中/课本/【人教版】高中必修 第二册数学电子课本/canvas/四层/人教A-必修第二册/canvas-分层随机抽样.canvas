@@ -1,0 +1,208 @@
+{
+  "nodes": [
+    {
+      "id": "7b25d2c9c04f09e8",
+      "type": "text",
+      "text": "# 分层随机抽样",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "fe0eed259f204878",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f9ba864c29d2cae6",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第九章 统计/分层随机抽样练习|分层随机抽样练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "de8a298f3f8f2ca2",
+      "type": "text",
+      "text": "[[知识点/知识点-按差异特征分层抽样的基本思想|知识点-按差异特征分层抽样的基本思想]]\n![[概念或公式/重点/重点-按差异特征分层抽样的基本思想|重点-按差异特征分层抽样的基本思想]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "8328cc95a85e6e43",
+      "type": "text",
+      "text": "[[问题袋/情境引入-利用总体额外信息避免极端样本|情境引入-利用总体额外信息避免极端样本]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9a80e4ce6d0ae335",
+      "type": "text",
+      "text": "[[问题袋/问题-利用性别辅助信息提高平均身高估计效果|问题-利用性别辅助信息提高平均身高估计效果]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e5aaeab2cf90a2eb",
+      "type": "text",
+      "text": "[[知识点/知识点-分层随机抽样与比例分配|知识点-分层随机抽样与比例分配]]\n![[概念或公式/重点/重点-分层随机抽样与比例分配|重点-分层随机抽样与比例分配]]\n![[概念或公式/公式/公式-比例分配样本量计算公式|公式-比例分配样本量计算公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "7fc2bddd6303137b",
+      "type": "text",
+      "text": "[[问题袋/思考-分层随机抽样中各层样本量的分配方式|思考-分层随机抽样中各层样本量的分配方式]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "19efb7d026412067",
+      "type": "text",
+      "text": "[[小提示/小提示-比例分配分层随机抽样中个体等概率入样|小提示-比例分配分层随机抽样中个体等概率入样]]",
+      "x": 1030,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f960faa036381535",
+      "type": "text",
+      "text": "[[知识点/知识点-分层随机抽样的总体均值与样本均值公式|知识点-分层随机抽样的总体均值与样本均值公式]]\n![[概念或公式/重点/重点-分层随机抽样的总体均值与样本均值公式|重点-分层随机抽样的总体均值与样本均值公式]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7269a65074dc3bd6",
+      "type": "text",
+      "text": "[[知识点/知识点-分层随机抽样的估计效果与优势|知识点-分层随机抽样的估计效果与优势]]\n![[概念或公式/重点/重点-分层随机抽样的估计效果与优势|重点-分层随机抽样的估计效果与优势]]",
+      "x": 450,
+      "y": 985,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "8e4ceb6f157606f4",
+      "type": "text",
+      "text": "[[问题袋/探究-考察比例分配分层随机抽样的估计效果|探究-考察比例分配分层随机抽样的估计效果]]",
+      "x": -50,
+      "y": 1055,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6e12dd41997afbea",
+      "type": "text",
+      "text": "[[问题袋/探究-设计地区电视节目收视率抽样方案|探究-设计地区电视节目收视率抽样方案]]",
+      "x": 1030,
+      "y": 995,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "192c9997bded7946",
+      "type": "text",
+      "text": "[[小提示/小提示-分层随机抽样分层变量的选取原则|小提示-分层随机抽样分层变量的选取原则]]",
+      "x": 1030,
+      "y": 1115,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "a0c29d408bd8f15a",
+      "fromNode": "8328cc95a85e6e43",
+      "fromSide": "right",
+      "toNode": "de8a298f3f8f2ca2",
+      "toSide": "left"
+    },
+    {
+      "id": "93e3bb5244d6673d",
+      "fromNode": "9a80e4ce6d0ae335",
+      "fromSide": "right",
+      "toNode": "de8a298f3f8f2ca2",
+      "toSide": "left"
+    },
+    {
+      "id": "b1df2952ba4c6125",
+      "fromNode": "7fc2bddd6303137b",
+      "fromSide": "right",
+      "toNode": "e5aaeab2cf90a2eb",
+      "toSide": "left"
+    },
+    {
+      "id": "85771e018a376714",
+      "fromNode": "e5aaeab2cf90a2eb",
+      "fromSide": "right",
+      "toNode": "19efb7d026412067",
+      "toSide": "left"
+    },
+    {
+      "id": "5b16f10eed86ddb0",
+      "fromNode": "8e4ceb6f157606f4",
+      "fromSide": "right",
+      "toNode": "7269a65074dc3bd6",
+      "toSide": "left"
+    },
+    {
+      "id": "3b7f78433a781908",
+      "fromNode": "7269a65074dc3bd6",
+      "fromSide": "right",
+      "toNode": "6e12dd41997afbea",
+      "toSide": "left"
+    },
+    {
+      "id": "dd488484da670540",
+      "fromNode": "7269a65074dc3bd6",
+      "fromSide": "right",
+      "toNode": "192c9997bded7946",
+      "toSide": "left"
+    },
+    {
+      "id": "84993d7e8bf92e76",
+      "fromNode": "de8a298f3f8f2ca2",
+      "fromSide": "bottom",
+      "toNode": "e5aaeab2cf90a2eb",
+      "toSide": "top"
+    },
+    {
+      "id": "a30a4fa6bcc99b5b",
+      "fromNode": "e5aaeab2cf90a2eb",
+      "fromSide": "bottom",
+      "toNode": "f960faa036381535",
+      "toSide": "top"
+    },
+    {
+      "id": "c514356c91538eb1",
+      "fromNode": "f960faa036381535",
+      "fromSide": "bottom",
+      "toNode": "7269a65074dc3bd6",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-9.1.3",
+    "source_id": "rja-required-2"
+  }
+}

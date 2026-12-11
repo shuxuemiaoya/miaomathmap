@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "208a3f6998896bdb",
+      "type": "text",
+      "text": "# 茶水冷却函数模型建立实例",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "9c083380c1aec898",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e7ed8d3e204e60f1",
+      "type": "text",
+      "text": "[[知识点/知识点-茶水冷却数据的收集与函数类型选择|知识点-茶水冷却数据的收集与函数类型选择]]\n![[概念或公式/重点/重点-茶水冷却数据的收集与函数类型选择|重点-茶水冷却数据的收集与函数类型选择]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "1a9be9374950cee6",
+      "type": "text",
+      "text": "[[问题袋/情境引入-建立函数模型解决实际问题导语|情境引入-建立函数模型解决实际问题导语]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a6b689298180dc86",
+      "type": "text",
+      "text": "[[问题袋/问题-茶水降至最佳饮用口感所需时间|问题-茶水降至最佳饮用口感所需时间]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cd7339d36a5939e6",
+      "type": "text",
+      "text": "[[小提示/小提示-利用信息技术函数拟合选择函数模型|小提示-利用信息技术函数拟合选择函数模型]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "106be78c6f32c41b",
+      "type": "text",
+      "text": "[[知识点/知识点-茶水冷却函数模型的建立、检验与求解|知识点-茶水冷却函数模型的建立、检验与求解]]\n![[概念或公式/重点/重点-茶水冷却函数模型的建立、检验与求解|重点-茶水冷却函数模型的建立、检验与求解]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "a434836b61810dfb",
+      "type": "text",
+      "text": "[[问题袋/思考-单组数据代入与比值均值估计衰减比例的差异|思考-单组数据代入与比值均值估计衰减比例的差异]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "ffb3d59735ab38db",
+      "fromNode": "1a9be9374950cee6",
+      "fromSide": "right",
+      "toNode": "e7ed8d3e204e60f1",
+      "toSide": "left"
+    },
+    {
+      "id": "670ed24c9ff12128",
+      "fromNode": "a6b689298180dc86",
+      "fromSide": "right",
+      "toNode": "e7ed8d3e204e60f1",
+      "toSide": "left"
+    },
+    {
+      "id": "5e51b4e8873fe507",
+      "fromNode": "e7ed8d3e204e60f1",
+      "fromSide": "right",
+      "toNode": "cd7339d36a5939e6",
+      "toSide": "left"
+    },
+    {
+      "id": "f692f87df4a9419d",
+      "fromNode": "106be78c6f32c41b",
+      "fromSide": "right",
+      "toNode": "a434836b61810dfb",
+      "toSide": "left"
+    },
+    {
+      "id": "2440e2dff701e2f3",
+      "fromNode": "e7ed8d3e204e60f1",
+      "fromSide": "bottom",
+      "toNode": "106be78c6f32c41b",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-modeling-1",
+    "source_id": "rja-required-1"
+  }
+}

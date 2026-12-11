@@ -1,0 +1,320 @@
+{
+  "nodes": [
+    {
+      "id": "c5ba8c4e19b84144",
+      "type": "text",
+      "text": "# 第十章 概率\n[10.1 随机事件与概率](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)\n[10.2 事件的相互独立性](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%BA%8B%E4%BB%B6%E7%9A%84%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B%E6%80%A7.canvas)\n[10.3 频率与概率](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%A2%91%E7%8E%87%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)\n[阅读与思考 孟德尔遗传规律](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%8D%81%E7%AB%A0%20%E6%A6%82%E7%8E%87/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%AD%9F%E5%BE%B7%E5%B0%94%E9%81%97%E4%BC%A0%E8%A7%84%E5%BE%8B%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[概率 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%8D%81%E7%AB%A0%20%E6%A6%82%E7%8E%87/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 208
+    },
+    {
+      "id": "e8519a0c53f816c4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8b44acd1a1e7a25f",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第十章 概率/复习参考题 10|复习参考题 10]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "627aaffb4bad9a1a",
+      "type": "text",
+      "text": "[10.1 随机事件与概率](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+      "x": 238,
+      "y": 300,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "3ed87a539f3f501a",
+      "type": "text",
+      "text": "[[知识点/知识点-随机试验及其特点|随机试验及其特点]]",
+      "mathmap_file": "知识点/知识点-随机试验及其特点.md",
+      "x": 0,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10a_random_trial"
+    },
+    {
+      "id": "3bad4241a28dd032",
+      "type": "text",
+      "text": "[[知识点/知识点-样本点与有限样本空间|样本点]]",
+      "mathmap_file": "知识点/知识点-样本点与有限样本空间.md",
+      "x": 210,
+      "y": 454,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10a_sample_space"
+    },
+    {
+      "id": "a75dd39657aa065d",
+      "type": "text",
+      "text": "[[知识点/知识点-随机事件、基本事件、必然事件与不可能事件|随机事件、基本事]]",
+      "mathmap_file": "知识点/知识点-随机事件、基本事件、必然事件与不可能事件.md",
+      "x": 370,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10a_random_event"
+    },
+    {
+      "id": "60af62657405b8d4",
+      "type": "text",
+      "text": "[[知识点/知识点-事件的包含关系与相等|事件的包含关系]]",
+      "mathmap_file": "知识点/知识点-事件的包含关系与相等.md",
+      "x": 580,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10a_event_inclusion_equality"
+    },
+    {
+      "id": "a294342e7bbcf4a2",
+      "type": "text",
+      "text": "[10.2 事件的相互独立性](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%BA%8B%E4%BB%B6%E7%9A%84%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B%E6%80%A7.canvas)",
+      "x": 843,
+      "y": 300,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "9174408358cc10fb",
+      "type": "text",
+      "text": "[[知识点/知识点-事件的相互独立性|事件的相互独立性]]",
+      "mathmap_file": "知识点/知识点-事件的相互独立性.md",
+      "x": 800,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10b_mutual_independence"
+    },
+    {
+      "id": "a086a1f79c1ae24e",
+      "type": "text",
+      "text": "[[知识点/知识点-相互独立事件的对立事件性质|相互独立事件]]",
+      "mathmap_file": "知识点/知识点-相互独立事件的对立事件性质.md",
+      "x": 1010,
+      "y": 454,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10b_comp_independence"
+    },
+    {
+      "id": "50c07da526552171",
+      "type": "text",
+      "text": "[10.3 频率与概率](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%A2%91%E7%8E%87%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+      "x": 1479,
+      "y": 300,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "679e11dbe1c8efb0",
+      "type": "text",
+      "text": "[[知识点/知识点-频率的稳定性与大数定律|频率的稳定性]]",
+      "mathmap_file": "知识点/知识点-频率的稳定性与大数定律.md",
+      "x": 1226,
+      "y": 454,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10b_freq_stability"
+    },
+    {
+      "id": "0b5987a72e80c7fa",
+      "type": "text",
+      "text": "[[知识点/知识点-随机数与伪随机数|随机数与伪随机数]]",
+      "mathmap_file": "知识点/知识点-随机数与伪随机数.md",
+      "x": 1432,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10b_random_pseudo_random"
+    },
+    {
+      "id": "565c675aae66766b",
+      "type": "text",
+      "text": "[[知识点/知识点-概率的统计解释与长期检验|概率的统计解释]]",
+      "mathmap_file": "知识点/知识点-概率的统计解释与长期检验.md",
+      "x": 1642,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10b_prob_weather_interp"
+    },
+    {
+      "id": "6829aa3e3a403f1b",
+      "type": "text",
+      "text": "[[知识点/知识点-随机模拟与蒙特卡洛方法|随机模拟]]",
+      "mathmap_file": "知识点/知识点-随机模拟与蒙特卡洛方法.md",
+      "x": 1852,
+      "y": 454,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch10b_random_simulation"
+    },
+    {
+      "id": "c3324a0b24cf483c",
+      "type": "text",
+      "text": "### 随机事件与概率模型",
+      "x": 881,
+      "y": 130,
+      "width": 210,
+      "height": 64
+    }
+  ],
+  "edges": [
+    {
+      "id": "cb400c0dfbc8bed2",
+      "fromNode": "627aaffb4bad9a1a",
+      "fromSide": "bottom",
+      "toNode": "3ed87a539f3f501a",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "28a84e241d372d01",
+      "fromNode": "627aaffb4bad9a1a",
+      "fromSide": "bottom",
+      "toNode": "3bad4241a28dd032",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "212daab8d8748a4c",
+      "fromNode": "627aaffb4bad9a1a",
+      "fromSide": "bottom",
+      "toNode": "a75dd39657aa065d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4ea6ac5af56b6c94",
+      "fromNode": "627aaffb4bad9a1a",
+      "fromSide": "bottom",
+      "toNode": "60af62657405b8d4",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5e1fc62d7a7ec239",
+      "fromNode": "a294342e7bbcf4a2",
+      "fromSide": "bottom",
+      "toNode": "9174408358cc10fb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "21046c056f4f044e",
+      "fromNode": "a294342e7bbcf4a2",
+      "fromSide": "bottom",
+      "toNode": "a086a1f79c1ae24e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a917d61c2582fd29",
+      "fromNode": "50c07da526552171",
+      "fromSide": "bottom",
+      "toNode": "679e11dbe1c8efb0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "fe6b386e353063c7",
+      "fromNode": "50c07da526552171",
+      "fromSide": "bottom",
+      "toNode": "0b5987a72e80c7fa",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "145257eb65fee276",
+      "fromNode": "50c07da526552171",
+      "fromSide": "bottom",
+      "toNode": "565c675aae66766b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2f9e17da141825da",
+      "fromNode": "50c07da526552171",
+      "fromSide": "bottom",
+      "toNode": "6829aa3e3a403f1b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "d273dc852bbe4449",
+      "fromNode": "c3324a0b24cf483c",
+      "fromSide": "bottom",
+      "toNode": "627aaffb4bad9a1a",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1bb36eee2d8bc724",
+      "fromNode": "c3324a0b24cf483c",
+      "fromSide": "bottom",
+      "toNode": "a294342e7bbcf4a2",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "0d476d8be2e2d7fd",
+      "fromNode": "c3324a0b24cf483c",
+      "fromSide": "bottom",
+      "toNode": "50c07da526552171",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e8ae7a2abaa3a1d8",
+      "fromNode": "627aaffb4bad9a1a",
+      "fromSide": "right",
+      "toNode": "a294342e7bbcf4a2",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "f164eacb984e68a4",
+      "fromNode": "627aaffb4bad9a1a",
+      "fromSide": "right",
+      "toNode": "50c07da526552171",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第十章 概率",
+    "source_id": "rja-required-2"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "ad56fd21c0de50a2",
+      "type": "text",
+      "text": "# 5.3 诱导公式\n[课时详图：诱导公式二至四](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F%E4%BA%8C%E8%87%B3%E5%9B%9B.canvas)\n[课时详图：诱导公式五至六](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F%E4%BA%94%E8%87%B3%E5%85%AD.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "de90d6ab46af4c7d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "80430aceca1dedb1",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.3|习题5.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "a2de8a1214aea81f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%A9%E7%94%A8%E5%9C%86%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%A0%94%E7%A9%B6%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "70006b918334d2cb",
+      "type": "text",
+      "text": "[[知识点/知识点-诱导公式二至公式四|知识点-诱导公式二至公式四]]\n![[概念或公式/重点/重点-诱导公式二至公式四|重点-诱导公式二至公式四]]",
+      "mathmap_file": "知识点/知识点-诱导公式二至公式四.md",
+      "x": 350,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_induction_2_to_4"
+    },
+    {
+      "id": "b8ae80d56113388c",
+      "type": "text",
+      "text": "[[知识点/知识点-利用公式一至四将任意角化为锐角的步骤|知识点-利用公式一至四将任意角化为锐角的步骤]]\n![[概念或公式/重点/重点-利用公式一至四将任意角化为锐角的步骤|重点-利用公式一至四将任意角化为锐角的步骤]]",
+      "mathmap_file": "知识点/知识点-利用公式一至四将任意角化为锐角的步骤.md",
+      "x": 930,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_arbitrary_to_acute_steps"
+    },
+    {
+      "id": "3170f625b4195b2f",
+      "type": "text",
+      "text": "[[知识点/知识点-诱导公式五|知识点-诱导公式五]]\n![[概念或公式/重点/重点-诱导公式五|重点-诱导公式五]]",
+      "mathmap_file": "知识点/知识点-诱导公式五.md",
+      "x": 930,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_induction_5"
+    },
+    {
+      "id": "0265409536ca094c",
+      "type": "text",
+      "text": "[[知识点/知识点-诱导公式六与诱导公式体系|知识点-诱导公式六与诱导公式体系]]\n![[概念或公式/重点/重点-诱导公式六与诱导公式体系|重点-诱导公式六与诱导公式体系]]",
+      "mathmap_file": "知识点/知识点-诱导公式六与诱导公式体系.md",
+      "x": 1510,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_induction_6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "d3067d811a8125ef",
+      "fromNode": "a2de8a1214aea81f",
+      "fromSide": "right",
+      "toNode": "70006b918334d2cb",
+      "toSide": "left"
+    },
+    {
+      "id": "304a53982edff440",
+      "fromNode": "70006b918334d2cb",
+      "fromSide": "right",
+      "toNode": "b8ae80d56113388c",
+      "toSide": "left",
+      "label": "化归步骤"
+    },
+    {
+      "id": "3bff2fa18d0c28ad",
+      "fromNode": "70006b918334d2cb",
+      "fromSide": "right",
+      "toNode": "3170f625b4195b2f",
+      "toSide": "left",
+      "label": "y=x对称"
+    },
+    {
+      "id": "21fa6eb769842c99",
+      "fromNode": "3170f625b4195b2f",
+      "fromSide": "right",
+      "toNode": "0265409536ca094c",
+      "toSide": "left",
+      "label": "体系总结"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.3 诱导公式",
+    "source_id": "rja-required-1"
+  }
+}

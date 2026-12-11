@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "5c4d82bf9e024bed",
+      "type": "text",
+      "text": "# 用二分法求方程的近似解",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3263af5bb555c1ee",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "519fbebd710687a0",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/用二分法求方程的近似解练习|用二分法求方程的近似解练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b9fb9d15e3ea60fa",
+      "type": "text",
+      "text": "[[知识点/知识点-二分法的思想与概念|知识点-二分法的思想与概念]]\n![[概念或公式/重点/重点-二分法的思想与概念|重点-二分法的思想与概念]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "65deefd72b17bb1e",
+      "type": "text",
+      "text": "[[问题袋/问题-如何求函数在给定区间内的零点|问题-如何求函数在给定区间内的零点]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3f82d26c4baf434f",
+      "type": "text",
+      "text": "[[小提示/小提示-实际问题中用满足精确度的近似解替代精确解|小提示-实际问题中用满足精确度的近似解替代精确解]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f1bb1a423b221213",
+      "type": "text",
+      "text": "[[知识点/知识点-用二分法求方程近似解的一般步骤与精确度|知识点-用二分法求方程近似解的一般步骤与精确度]]\n![[概念或公式/重点/重点-用二分法求方程近似解的一般步骤与精确度|重点-用二分法求方程近似解的一般步骤与精确度]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "dc656963e4468e81",
+      "type": "text",
+      "text": "[[习题/LQ070000000337|LQ070000000337]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "14b749e990c353c6",
+      "type": "text",
+      "text": "[[小提示/小提示-满足精确度时区间内任意点均可作近似值|小提示-满足精确度时区间内任意点均可作近似值]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6838ad525f44d794",
+      "type": "text",
+      "text": "[[知识点/知识点-二分法求方程近似解的程序框图与算法实现|知识点-二分法求方程近似解的程序框图与算法实现]]\n![[概念或公式/重点/重点-二分法求方程近似解的程序框图与算法实现|重点-二分法求方程近似解的程序框图与算法实现]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "f2f5d0f4ac310ec3",
+      "fromNode": "65deefd72b17bb1e",
+      "fromSide": "right",
+      "toNode": "b9fb9d15e3ea60fa",
+      "toSide": "left"
+    },
+    {
+      "id": "5c17da403b91d2e8",
+      "fromNode": "b9fb9d15e3ea60fa",
+      "fromSide": "right",
+      "toNode": "3f82d26c4baf434f",
+      "toSide": "left"
+    },
+    {
+      "id": "978d131dc18bc5ee",
+      "fromNode": "f1bb1a423b221213",
+      "fromSide": "right",
+      "toNode": "dc656963e4468e81",
+      "toSide": "left"
+    },
+    {
+      "id": "b6be3bdd40d5463f",
+      "fromNode": "f1bb1a423b221213",
+      "fromSide": "right",
+      "toNode": "14b749e990c353c6",
+      "toSide": "left"
+    },
+    {
+      "id": "93770c26d4460f9c",
+      "fromNode": "b9fb9d15e3ea60fa",
+      "fromSide": "bottom",
+      "toNode": "f1bb1a423b221213",
+      "toSide": "top"
+    },
+    {
+      "id": "2d23196a063c405b",
+      "fromNode": "f1bb1a423b221213",
+      "fromSide": "bottom",
+      "toNode": "6838ad525f44d794",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-4.5.2",
+    "source_id": "rja-required-1"
+  }
+}

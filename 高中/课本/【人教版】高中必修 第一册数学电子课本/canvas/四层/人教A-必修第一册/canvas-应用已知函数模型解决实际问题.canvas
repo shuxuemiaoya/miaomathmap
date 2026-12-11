@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "d7adea2480b54aaf",
+      "type": "text",
+      "text": "# 应用已知函数模型解决实际问题",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0df1632a29b2aa9e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%8C%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b377bb906b3914a7",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/应用已知函数模型解决实际问题练习|应用已知函数模型解决实际问题练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "47013dfa0c2b343c",
+      "type": "text",
+      "text": "[[问题袋/情境引入-如何选择恰当的函数模型刻画实际问题|情境引入-如何选择恰当的函数模型刻画实际问题]]",
+      "x": -50,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d549447ba9e41dc6",
+      "type": "text",
+      "text": "[[习题/LQ070000000340|LQ070000000340]]",
+      "x": 1030,
+      "y": 80,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f880129109c70f31",
+      "type": "text",
+      "text": "[[问题袋/思考-马尔萨斯人口模型与拓展人口模型|思考-马尔萨斯人口模型与拓展人口模型]]",
+      "x": 1030,
+      "y": 200,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "64c6cd5486c19f98",
+      "type": "text",
+      "text": "[[知识点/知识点-应用已知函数模型与模型的适用条件|知识点-应用已知函数模型与模型的适用条件]]\n![[概念或公式/重点/重点-应用已知函数模型与模型的适用条件|重点-应用已知函数模型与模型的适用条件]]",
+      "x": 450,
+      "y": 320,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "fbc8f59ff1909a37",
+      "type": "text",
+      "text": "[[问题袋/思考-函数模型预测结果与实际不符的原因|思考-函数模型预测结果与实际不符的原因]]",
+      "x": -50,
+      "y": 390,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "32e404b2b9da9305",
+      "type": "text",
+      "text": "[[习题/LQ070000000341|LQ070000000341]]",
+      "x": 1030,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cbac53a494c4cb17",
+      "type": "text",
+      "text": "[[小提示/小提示-应用已知函数模型时需注意适用条件|小提示-应用已知函数模型时需注意适用条件]]",
+      "x": 1030,
+      "y": 450,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "393f388a0d48da94",
+      "fromNode": "fbc8f59ff1909a37",
+      "fromSide": "right",
+      "toNode": "64c6cd5486c19f98",
+      "toSide": "left"
+    },
+    {
+      "id": "607397e499ffbacf",
+      "fromNode": "64c6cd5486c19f98",
+      "fromSide": "right",
+      "toNode": "32e404b2b9da9305",
+      "toSide": "left"
+    },
+    {
+      "id": "3a5b7f58283d2ecc",
+      "fromNode": "64c6cd5486c19f98",
+      "fromSide": "right",
+      "toNode": "cbac53a494c4cb17",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-4.5.3a",
+    "source_id": "rja-required-1"
+  }
+}

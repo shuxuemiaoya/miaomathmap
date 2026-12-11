@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "34848868c7d5937c",
+      "type": "text",
+      "text": "# 二倍角的正弦、余弦、正切公式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "761ffea48ff6e1ec",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E6%81%92%E7%AD%89%E5%8F%98%E6%8D%A2.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ba368cf14145c5c0",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/二倍角的正弦、余弦、正切公式练习|二倍角的正弦、余弦、正切公式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fac8d08afb96ced1",
+      "type": "text",
+      "text": "[[知识点/知识点-二倍角的正弦、余弦和正切公式|知识点-二倍角的正弦、余弦和正切公式]]\n![[概念或公式/重点/重点-二倍角的正弦、余弦和正切公式|重点-二倍角的正弦、余弦和正切公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ad48152ab2246707",
+      "type": "text",
+      "text": "[[问题袋/探究-由和差角公式推导二倍角的正弦余弦正切公式|探究-由和差角公式推导二倍角的正弦余弦正切公式]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f46a9597def1b400",
+      "type": "text",
+      "text": "[[问题袋/回顾与思考-归纳和差角公式与倍角公式的逻辑联系|回顾与思考-归纳和差角公式与倍角公式的逻辑联系]]",
+      "x": 1030,
+      "y": 30,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "34c7efb594bf0fd4",
+      "type": "text",
+      "text": "[[习题/LQ070000000523|LQ070000000523]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3c1639fbc117f1ce",
+      "type": "text",
+      "text": "[[小提示/小提示-倍角关系的相对性与换元思想|小提示-倍角关系的相对性与换元思想]]",
+      "x": 1530,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d62b9719194eb7f3",
+      "type": "text",
+      "text": "[[习题/LQ070000000524|LQ070000000524]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9bde9eaceb956140",
+      "type": "text",
+      "text": "[[问题袋/思考-分析2A+2B与A、B之间的角关系|思考-分析2A+2B与A、B之间的角关系]]",
+      "x": 1030,
+      "y": 390,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "645cc3ad50ac5430",
+      "fromNode": "ad48152ab2246707",
+      "fromSide": "right",
+      "toNode": "fac8d08afb96ced1",
+      "toSide": "left"
+    },
+    {
+      "id": "607ad7f979367fbf",
+      "fromNode": "fac8d08afb96ced1",
+      "fromSide": "right",
+      "toNode": "f46a9597def1b400",
+      "toSide": "left"
+    },
+    {
+      "id": "68e0547fd7410e3c",
+      "fromNode": "fac8d08afb96ced1",
+      "fromSide": "right",
+      "toNode": "34c7efb594bf0fd4",
+      "toSide": "left"
+    },
+    {
+      "id": "aa5b03b5ec7de776",
+      "fromNode": "34c7efb594bf0fd4",
+      "fromSide": "right",
+      "toNode": "3c1639fbc117f1ce",
+      "toSide": "left"
+    },
+    {
+      "id": "f7658842f7b5a40b",
+      "fromNode": "fac8d08afb96ced1",
+      "fromSide": "right",
+      "toNode": "d62b9719194eb7f3",
+      "toSide": "left"
+    },
+    {
+      "id": "44c27fd97f3c69c7",
+      "fromNode": "fac8d08afb96ced1",
+      "fromSide": "right",
+      "toNode": "9bde9eaceb956140",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.5.1-3",
+    "source_id": "rja-required-1"
+  }
+}

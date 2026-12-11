@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "id": "0469bfefb887623b",
+      "type": "text",
+      "text": "# 1.1 集合的概念\n[课时详图：集合的含义与常用数集](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%90%AB%E4%B9%89%E4%B8%8E%E5%B8%B8%E7%94%A8%E6%95%B0%E9%9B%86.canvas)\n[课时详图：集合的表示方法](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E8%A1%A8%E7%A4%BA%E6%96%B9%E6%B3%95.canvas)\n",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8ecfd93131d96bd7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "0bb593c5935d3959",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.1|习题1.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "069f9d188369ca2d",
+      "type": "text",
+      "text": "[[知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]\n![[概念或公式/重点/重点-元素与集合的属于关系|重点-元素与集合的属于关系]]",
+      "mathmap_file": "知识点/知识点-元素与集合的属于关系.md",
+      "mathmap_atom_id": "LK_ch1_membership",
+      "x": 930,
+      "y": 204,
+      "width": 285,
+      "height": 164
+    },
+    {
+      "id": "34c4c1806fbf2529",
+      "type": "text",
+      "text": "[[知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]\n![[概念或公式/重点/重点-常用数集及其记法|重点-常用数集及其记法]]",
+      "mathmap_file": "知识点/知识点-常用数集及其记法.md",
+      "mathmap_atom_id": "LK_ch1_common_number_sets",
+      "x": 930,
+      "y": 0,
+      "width": 330,
+      "height": 144
+    },
+    {
+      "id": "6cd209f57549b48d",
+      "type": "text",
+      "text": "[[知识点/知识点-集合的列举法表示|知识点-集合的列举法表示]]\n![[概念或公式/重点/重点-集合的列举法表示|重点-集合的列举法表示]]",
+      "mathmap_file": "知识点/知识点-集合的列举法表示.md",
+      "mathmap_atom_id": "LK_ch1_roster_method",
+      "x": 930,
+      "y": 428,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "1fd41a2f54827928",
+      "type": "text",
+      "text": "[[知识点/知识点-集合的描述法表示|知识点-集合的描述法表示]]\n![[概念或公式/重点/重点-集合的描述法表示|重点-集合的描述法表示]]",
+      "mathmap_file": "知识点/知识点-集合的描述法表示.md",
+      "mathmap_atom_id": "LK_ch1_set_builder_method",
+      "x": 930,
+      "y": 688,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "1406edac4b9be774",
+      "type": "text",
+      "text": "[[知识点/知识点-有理数集的描述法表达式|知识点-有理数集的描述法表达式]]\n![[概念或公式/重点/重点-有理数集的描述法表达式|重点-有理数集的描述法表达式]]",
+      "mathmap_file": "知识点/知识点-有理数集的描述法表达式.md",
+      "mathmap_atom_id": "LK_ch1_rational_set_builder",
+      "x": 1510,
+      "y": 688,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b8e3d901a4f2511c",
+      "type": "text",
+      "text": "[[问题袋/情境引入-从小学与初中集合认识引入集合概念|情境引入-从小学与初中集合认识引入集合概念]]",
+      "x": -220,
+      "y": 231,
+      "width": 320,
+      "height": 110
+    },
+    {
+      "id": "1ca3db0ce7a1d2cc",
+      "type": "text",
+      "text": "[[知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]\n![[概念或公式/重点/重点-元素与集合的含义及元素特征|重点-元素与集合的含义及元素特征]]",
+      "mathmap_file": "知识点/知识点-元素与集合的含义及元素特征.md",
+      "mathmap_atom_id": "LK_ch1_set_meaning_features",
+      "x": 350,
+      "y": 186,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "e49f2b10c6d371a8",
+      "fromNode": "b8e3d901a4f2511c",
+      "fromSide": "right",
+      "toNode": "1ca3db0ce7a1d2cc",
+      "toSide": "left",
+      "label": "引出"
+    },
+    {
+      "id": "7c54c6cc63aa766d",
+      "fromNode": "1ca3db0ce7a1d2cc",
+      "fromSide": "right",
+      "toNode": "069f9d188369ca2d",
+      "toSide": "left"
+    },
+    {
+      "id": "d8c2625170584bdb",
+      "fromNode": "1ca3db0ce7a1d2cc",
+      "fromSide": "right",
+      "toNode": "6cd209f57549b48d",
+      "toSide": "left"
+    },
+    {
+      "id": "9e3277e78faa29c5",
+      "fromNode": "1ca3db0ce7a1d2cc",
+      "fromSide": "right",
+      "toNode": "1fd41a2f54827928",
+      "toSide": "left"
+    },
+    {
+      "id": "c079da4fecfb3e8d",
+      "fromNode": "1fd41a2f54827928",
+      "fromSide": "right",
+      "toNode": "1406edac4b9be774",
+      "toSide": "left"
+    },
+    {
+      "id": "da0772e60a0c4c6c",
+      "fromNode": "34c4c1806fbf2529",
+      "fromSide": "right",
+      "toNode": "1406edac4b9be774",
+      "toSide": "left"
+    },
+    {
+      "id": "300ecbd322255d8e",
+      "fromNode": "1ca3db0ce7a1d2cc",
+      "fromSide": "right",
+      "toNode": "34c4c1806fbf2529",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.1 集合的概念",
+    "source_id": "rja-required-1"
+  }
+}

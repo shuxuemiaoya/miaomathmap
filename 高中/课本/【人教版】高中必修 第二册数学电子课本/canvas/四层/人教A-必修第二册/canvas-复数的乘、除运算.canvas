@@ -1,0 +1,272 @@
+{
+  "nodes": [
+    {
+      "id": "347f96a098e5c588",
+      "type": "text",
+      "text": "# 7.2.2 复数的乘、除运算",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "849bfb7469faa1a0",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E5%9B%9B%E5%88%99%E8%BF%90%E7%AE%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1927737c19fcb17d",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第七章 复数/7.2.2 复数的乘、除运算练习|7.2.2 复数的乘、除运算练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "83b37828f80c57d1",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的乘法法则|知识点-复数的乘法法则]]\n![[概念或公式/重点/重点-复数的乘法法则|重点-复数的乘法法则]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "cf441d48e35b3951",
+      "type": "text",
+      "text": "[[小提示/小提示-复数乘法与多项式乘法的类比及替换要点|小提示-复数乘法与多项式乘法的类比及替换要点]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "32f5905b4a6d2384",
+      "type": "text",
+      "text": "[[知识点/知识点-复数乘法的运算律|知识点-复数乘法的运算律]]\n![[概念或公式/重点/重点-复数乘法的运算律|重点-复数乘法的运算律]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2c6806f2ed3a9fe7",
+      "type": "text",
+      "text": "[[问题袋/思考-复数乘法的交换律、结合律与分配律猜想|思考-复数乘法的交换律、结合律与分配律猜想]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8e33ca47d3a73686",
+      "type": "text",
+      "text": "[[习题/LQ070000000204|LQ070000000204]]",
+      "x": 1030,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ff439f15d6726da5",
+      "type": "text",
+      "text": "[[习题/LQ070000000205|LQ070000000205]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7b19cba79701b44b",
+      "type": "text",
+      "text": "[[小提示/小提示-复数乘法可沿用实数系中的乘法公式|小提示-复数乘法可沿用实数系中的乘法公式]]",
+      "x": 1530,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "845e74ac826b646b",
+      "type": "text",
+      "text": "[[问题袋/问题-共轭复数乘积的性质|问题-共轭复数乘积的性质]]",
+      "x": 1030,
+      "y": 590,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4567a7bb4bd4f813",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的除法法则与分母实数化|知识点-复数的除法法则与分母实数化]]\n![[概念或公式/重点/重点-复数的除法法则与分母实数化|重点-复数的除法法则与分母实数化]]",
+      "x": 450,
+      "y": 710,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c264ef1591f5c3b0",
+      "type": "text",
+      "text": "[[问题袋/探究-类比实数除法探求复数的除法法则|探究-类比实数除法探求复数的除法法则]]",
+      "x": -50,
+      "y": 780,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "801ac1e03db6805a",
+      "type": "text",
+      "text": "[[习题/LQ070000000206|LQ070000000206]]",
+      "x": 1030,
+      "y": 734,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "29539662f374f80f",
+      "type": "text",
+      "text": "[[习题/LQ070000000207|LQ070000000207]]",
+      "x": 1030,
+      "y": 854,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cbb9be6bf97e0877",
+      "type": "text",
+      "text": "[[小提示/小提示-复数除法中分母实数化因式的应用|小提示-复数除法中分母实数化因式的应用]]",
+      "x": 1030,
+      "y": 974,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7c11cafe7f158d8d",
+      "type": "text",
+      "text": "[[知识点/知识点-复数范围内实系数一元二次方程的求根公式|知识点-复数范围内实系数一元二次方程的求根公式]]\n![[概念或公式/重点/重点-复数范围内实系数一元二次方程的求根公式|重点-复数范围内实系数一元二次方程的求根公式]]",
+      "x": 450,
+      "y": 1094,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "4f7514238d8dc587",
+      "type": "text",
+      "text": "[[问题袋/思考-根据复数加乘法则说明扩充所得新数集即为复数集C|思考-根据复数加乘法则说明扩充所得新数集即为复数集C]]",
+      "x": 1030,
+      "y": 1164,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "ea8b0a2788abeeb6",
+      "fromNode": "83b37828f80c57d1",
+      "fromSide": "right",
+      "toNode": "cf441d48e35b3951",
+      "toSide": "left"
+    },
+    {
+      "id": "5ba350e8a34a69f0",
+      "fromNode": "2c6806f2ed3a9fe7",
+      "fromSide": "right",
+      "toNode": "32f5905b4a6d2384",
+      "toSide": "left"
+    },
+    {
+      "id": "43b3176cf963bffa",
+      "fromNode": "32f5905b4a6d2384",
+      "fromSide": "right",
+      "toNode": "8e33ca47d3a73686",
+      "toSide": "left"
+    },
+    {
+      "id": "c0e0b724a1511daa",
+      "fromNode": "32f5905b4a6d2384",
+      "fromSide": "right",
+      "toNode": "ff439f15d6726da5",
+      "toSide": "left"
+    },
+    {
+      "id": "f3fe8cab54a46bb9",
+      "fromNode": "ff439f15d6726da5",
+      "fromSide": "right",
+      "toNode": "7b19cba79701b44b",
+      "toSide": "left"
+    },
+    {
+      "id": "fa957516cff08633",
+      "fromNode": "32f5905b4a6d2384",
+      "fromSide": "right",
+      "toNode": "845e74ac826b646b",
+      "toSide": "left"
+    },
+    {
+      "id": "3cc93bad0e058b47",
+      "fromNode": "c264ef1591f5c3b0",
+      "fromSide": "right",
+      "toNode": "4567a7bb4bd4f813",
+      "toSide": "left"
+    },
+    {
+      "id": "78bae51c9c5fcaaa",
+      "fromNode": "4567a7bb4bd4f813",
+      "fromSide": "right",
+      "toNode": "801ac1e03db6805a",
+      "toSide": "left"
+    },
+    {
+      "id": "cf79c33e4f57cdcd",
+      "fromNode": "4567a7bb4bd4f813",
+      "fromSide": "right",
+      "toNode": "29539662f374f80f",
+      "toSide": "left"
+    },
+    {
+      "id": "08b531d5e62e7c91",
+      "fromNode": "4567a7bb4bd4f813",
+      "fromSide": "right",
+      "toNode": "cbb9be6bf97e0877",
+      "toSide": "left"
+    },
+    {
+      "id": "e743b6c09edc7d6c",
+      "fromNode": "7c11cafe7f158d8d",
+      "fromSide": "right",
+      "toNode": "4f7514238d8dc587",
+      "toSide": "left"
+    },
+    {
+      "id": "3d7999464bc041b9",
+      "fromNode": "83b37828f80c57d1",
+      "fromSide": "bottom",
+      "toNode": "32f5905b4a6d2384",
+      "toSide": "top"
+    },
+    {
+      "id": "94da25ec4d90aa9b",
+      "fromNode": "83b37828f80c57d1",
+      "fromSide": "bottom",
+      "toNode": "4567a7bb4bd4f813",
+      "toSide": "top"
+    },
+    {
+      "id": "9be855537714e5ef",
+      "fromNode": "83b37828f80c57d1",
+      "fromSide": "bottom",
+      "toNode": "7c11cafe7f158d8d",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-7.2.2",
+    "source_id": "rja-required-2"
+  }
+}

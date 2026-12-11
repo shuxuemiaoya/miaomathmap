@@ -1,0 +1,161 @@
+{
+  "nodes": [
+    {
+      "id": "fa5017167ba24cab",
+      "type": "text",
+      "text": "# 3.1 函数的概念及其表示\n[课时详图：函数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[课时详图：区间、定义域与同一函数](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%8C%BA%E9%97%B4%E3%80%81%E5%AE%9A%E4%B9%89%E5%9F%9F%E4%B8%8E%E5%90%8C%E4%B8%80%E5%87%BD%E6%95%B0.canvas)\n[课时详图：函数的表示法](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E8%A1%A8%E7%A4%BA%E6%B3%95.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 152
+    },
+    {
+      "id": "00c6edb6b0bb9dc4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4c54979d717cdfa2",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/习题3.1|习题3.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "93d8d075706a99ac",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%BB%8E%E5%88%9D%E4%B8%AD%E5%87%BD%E6%95%B0%E5%88%B0%E9%AB%98%E4%B8%AD%E5%87%BD%E6%95%B0%E6%A6%82%E5%BF%B5%E7%9A%84%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "674d90f0e9432a36",
+      "type": "text",
+      "text": "[[知识点/知识点-用集合语言刻画具体问题中的函数关系|知识点-用集合语言刻画具体问题中的函数关系]]\n![[概念或公式/重点/重点-用集合语言刻画具体问题中的函数关系|重点-用集合语言刻画具体问题中的函数关系]]",
+      "mathmap_file": "知识点/知识点-用集合语言刻画具体问题中的函数关系.md",
+      "x": 350,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_func_instances"
+    },
+    {
+      "id": "3533fdb740b7bd91",
+      "type": "text",
+      "text": "[[知识点/知识点-函数的概念、定义域与值域|知识点-函数的概念、定义域与值域]]\n![[概念或公式/重点/重点-函数的概念、定义域与值域|重点-函数的概念、定义域与值域]]\n![[概念或公式/公式/公式-函数符号表示与值域表达式|公式-函数符号表示与值域表达式]]",
+      "mathmap_file": "知识点/知识点-函数的概念、定义域与值域.md",
+      "x": 930,
+      "y": 178,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_ch3_func_concept"
+    },
+    {
+      "id": "f223562aec51e63c",
+      "type": "text",
+      "text": "[[知识点/知识点-区间的概念与数轴表示|知识点-区间的概念与数轴表示]]\n![[概念或公式/重点/重点-区间的概念与数轴表示|重点-区间的概念与数轴表示]]",
+      "mathmap_file": "知识点/知识点-区间的概念与数轴表示.md",
+      "x": 1510,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_intervals"
+    },
+    {
+      "id": "f7497b5812dfe470",
+      "type": "text",
+      "text": "[[知识点/知识点-函数的三种表示法|知识点-函数的三种表示法]]\n![[概念或公式/重点/重点-函数的三种表示法|重点-函数的三种表示法]]",
+      "mathmap_file": "知识点/知识点-函数的三种表示法.md",
+      "x": 1510,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_func_repr_methods"
+    },
+    {
+      "id": "29179f37b26e36b6",
+      "type": "text",
+      "text": "[[知识点/知识点-函数的构成要素与同一函数|知识点-函数的构成要素与同一函数]]\n![[概念或公式/重点/重点-函数的构成要素与同一函数|重点-函数的构成要素与同一函数]]",
+      "mathmap_file": "知识点/知识点-函数的构成要素与同一函数.md",
+      "x": 2090,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_same_func"
+    },
+    {
+      "id": "43b9f89e0fdfb582",
+      "type": "text",
+      "text": "[[知识点/知识点-分段函数|知识点-分段函数]]\n![[概念或公式/重点/重点-分段函数|重点-分段函数]]",
+      "mathmap_file": "知识点/知识点-分段函数.md",
+      "x": 2090,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_piecewise_func"
+    }
+  ],
+  "edges": [
+    {
+      "id": "32b9de4275b5eb9a",
+      "fromNode": "93d8d075706a99ac",
+      "fromSide": "right",
+      "toNode": "674d90f0e9432a36",
+      "toSide": "left"
+    },
+    {
+      "id": "930ec9c1d7af9ff4",
+      "fromNode": "674d90f0e9432a36",
+      "fromSide": "right",
+      "toNode": "3533fdb740b7bd91",
+      "toSide": "left",
+      "label": "抽象概括"
+    },
+    {
+      "id": "40b4ae27d7998397",
+      "fromNode": "3533fdb740b7bd91",
+      "fromSide": "right",
+      "toNode": "f223562aec51e63c",
+      "toSide": "left",
+      "label": "集合简写"
+    },
+    {
+      "id": "e5ecabc04a1d0ca4",
+      "fromNode": "f223562aec51e63c",
+      "fromSide": "right",
+      "toNode": "29179f37b26e36b6",
+      "toSide": "left",
+      "label": "判同标准"
+    },
+    {
+      "id": "c84b66ebbe6bec0d",
+      "fromNode": "3533fdb740b7bd91",
+      "fromSide": "right",
+      "toNode": "f7497b5812dfe470",
+      "toSide": "left",
+      "label": "对应表示"
+    },
+    {
+      "id": "f3c4a0f87a94865a",
+      "fromNode": "f7497b5812dfe470",
+      "fromSide": "right",
+      "toNode": "43b9f89e0fdfb582",
+      "toSide": "left",
+      "label": "分段刻画"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:3.1 函数的概念及其表示",
+    "source_id": "rja-required-1"
+  }
+}

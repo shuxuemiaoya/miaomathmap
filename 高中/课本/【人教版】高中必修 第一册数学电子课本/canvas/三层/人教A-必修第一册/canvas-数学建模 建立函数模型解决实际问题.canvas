@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "f59f52c79a01d43a",
+      "type": "text",
+      "text": "# 数学建模 建立函数模型解决实际问题\n[课时详图：茶水冷却函数模型建立实例](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%8C%B6%E6%B0%B4%E5%86%B7%E5%8D%B4%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E5%BB%BA%E7%AB%8B%E5%AE%9E%E4%BE%8B.canvas)\n[课时详图：数学建模活动的选题、要求与研究报告](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E6%B4%BB%E5%8A%A8%E7%9A%84%E9%80%89%E9%A2%98%E3%80%81%E8%A6%81%E6%B1%82%E4%B8%8E%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "52eaa0a734a4e69f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3a232fd9d7cf4c4f",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%E5%AF%BC%E8%AF%AD.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "f2f24a3708706eeb",
+      "type": "text",
+      "text": "[[知识点/知识点-茶水冷却数据的收集与函数类型选择|知识点-茶水冷却数据的收集与函数类型选择]]\n![[概念或公式/重点/重点-茶水冷却数据的收集与函数类型选择|重点-茶水冷却数据的收集与函数类型选择]]",
+      "mathmap_file": "知识点/知识点-茶水冷却数据的收集与函数类型选择.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_model_tea_data"
+    },
+    {
+      "id": "ca1826c64ac7d7d5",
+      "type": "text",
+      "text": "[[知识点/知识点-茶水冷却函数模型的建立、检验与求解|知识点-茶水冷却函数模型的建立、检验与求解]]\n![[概念或公式/重点/重点-茶水冷却函数模型的建立、检验与求解|重点-茶水冷却函数模型的建立、检验与求解]]",
+      "mathmap_file": "知识点/知识点-茶水冷却函数模型的建立、检验与求解.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_model_tea_build"
+    },
+    {
+      "id": "52d8aec2f0103aa3",
+      "type": "text",
+      "text": "[[知识点/知识点-数学建模活动的选题、实施要求与研究报告规范|知识点-数学建模活动的选题、实施要求与研究报告规范]]\n![[概念或公式/重点/重点-数学建模活动的选题、实施要求与研究报告规范|重点-数学建模活动的选题、实施要求与研究报告规范]]",
+      "mathmap_file": "知识点/知识点-数学建模活动的选题、实施要求与研究报告规范.md",
+      "x": 1510,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_model_activity"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5f280c24d6eb7530",
+      "fromNode": "3a232fd9d7cf4c4f",
+      "fromSide": "right",
+      "toNode": "f2f24a3708706eeb",
+      "toSide": "left"
+    },
+    {
+      "id": "e5f676f4dea80419",
+      "fromNode": "f2f24a3708706eeb",
+      "fromSide": "right",
+      "toNode": "ca1826c64ac7d7d5",
+      "toSide": "left",
+      "label": "建立求解"
+    },
+    {
+      "id": "85c2dd94c91eda7e",
+      "fromNode": "ca1826c64ac7d7d5",
+      "fromSide": "right",
+      "toNode": "52d8aec2f0103aa3",
+      "toSide": "left",
+      "label": "课题规范"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:数学建模 建立函数模型解决实际问题",
+    "source_id": "rja-required-1"
+  }
+}

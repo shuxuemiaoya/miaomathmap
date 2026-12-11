@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "id": "5d797ba65f93982c",
+      "type": "text",
+      "text": "# 4.2.2 指数函数的图象和性质",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "16557a32178cc070",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8d34d49b6ec019d2",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/4.2.2 指数函数的图象和性质练习|4.2.2 指数函数的图象和性质练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4649fe0cf93a6ef3",
+      "type": "text",
+      "text": "[[知识点/知识点-底数互为倒数的指数函数图象对称性|知识点-底数互为倒数的指数函数图象对称性]]\n![[概念或公式/重点/重点-底数互为倒数的指数函数图象对称性|重点-底数互为倒数的指数函数图象对称性]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b4b6e47ace1c91a1",
+      "type": "text",
+      "text": "[[问题袋/情境引入-描点法画指数函数y=2^x的图象|情境引入-描点法画指数函数y=2^x的图象]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "db4895dd7139f274",
+      "type": "text",
+      "text": "[[问题袋/探究-底数互为倒数的指数函数图象关系|探究-底数互为倒数的指数函数图象关系]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b48a87d1faab0509",
+      "type": "text",
+      "text": "[[知识点/知识点-指数函数的图象和性质|知识点-指数函数的图象和性质]]\n![[概念或公式/重点/重点-指数函数的图象和性质|重点-指数函数的图象和性质]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ab38f4a30125124c",
+      "type": "text",
+      "text": "[[问题袋/探究-归纳一般指数函数的图象与性质|探究-归纳一般指数函数的图象与性质]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d788b9687a854e4d",
+      "type": "text",
+      "text": "[[习题/LQ070000000271|LQ070000000271]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6c1475ed8d509e2a",
+      "type": "text",
+      "text": "[[小提示/小提示-利用指数函数单调性比较大小的方法|小提示-利用指数函数单调性比较大小的方法]]",
+      "x": 1530,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9e2c5d6c3b26f00a",
+      "type": "text",
+      "text": "[[习题/LQ070000000272|LQ070000000272]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "47a826c537ecb51c",
+      "fromNode": "b4b6e47ace1c91a1",
+      "fromSide": "right",
+      "toNode": "4649fe0cf93a6ef3",
+      "toSide": "left"
+    },
+    {
+      "id": "e90bf14ea53f3b41",
+      "fromNode": "db4895dd7139f274",
+      "fromSide": "right",
+      "toNode": "4649fe0cf93a6ef3",
+      "toSide": "left"
+    },
+    {
+      "id": "ed5be02a8211c743",
+      "fromNode": "ab38f4a30125124c",
+      "fromSide": "right",
+      "toNode": "b48a87d1faab0509",
+      "toSide": "left"
+    },
+    {
+      "id": "6df3ddac1f135c4f",
+      "fromNode": "b48a87d1faab0509",
+      "fromSide": "right",
+      "toNode": "d788b9687a854e4d",
+      "toSide": "left"
+    },
+    {
+      "id": "cd74192fa1876ecf",
+      "fromNode": "d788b9687a854e4d",
+      "fromSide": "right",
+      "toNode": "6c1475ed8d509e2a",
+      "toSide": "left"
+    },
+    {
+      "id": "f3a08758c094b02c",
+      "fromNode": "b48a87d1faab0509",
+      "fromSide": "right",
+      "toNode": "9e2c5d6c3b26f00a",
+      "toSide": "left"
+    },
+    {
+      "id": "729252b0fffdefdf",
+      "fromNode": "4649fe0cf93a6ef3",
+      "fromSide": "bottom",
+      "toNode": "b48a87d1faab0509",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-4.2.2",
+    "source_id": "rja-required-1"
+  }
+}

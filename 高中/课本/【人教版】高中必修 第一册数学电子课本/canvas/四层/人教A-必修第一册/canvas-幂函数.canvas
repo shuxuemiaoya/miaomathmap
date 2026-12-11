@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "a7595944eac1ec36",
+      "type": "text",
+      "text": "# 幂函数",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5bd2e24960d209dd",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%82%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b1f21d1148f67e9a",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/幂函数练习|幂函数练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2e27e19c8f39842c",
+      "type": "text",
+      "text": "[[知识点/知识点-幂函数的概念|知识点-幂函数的概念]]\n![[概念或公式/重点/重点-幂函数的概念|重点-幂函数的概念]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "51f6d48a6ffb6b89",
+      "type": "text",
+      "text": "[[问题袋/观察-由五个具体实例观察幂函数解析式的共同特征|观察-由五个具体实例观察幂函数解析式的共同特征]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b77bf46fe4d39216",
+      "type": "text",
+      "text": "[[小提示/小提示-幂函数的指数可推广到任意实数|小提示-幂函数的指数可推广到任意实数]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f60f33abd5a0232b",
+      "type": "text",
+      "text": "[[知识点/知识点-五个典型幂函数的图象与性质|知识点-五个典型幂函数的图象与性质]]\n![[概念或公式/重点/重点-五个典型幂函数的图象与性质|重点-五个典型幂函数的图象与性质]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d2f3b1948e2179e2",
+      "type": "text",
+      "text": "[[问题袋/思考-结合已有学习经验规划幂函数的研究方法|思考-结合已有学习经验规划幂函数的研究方法]]",
+      "x": -50,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c93e49b62617aec4",
+      "type": "text",
+      "text": "[[问题袋/探究-结合图象与解析式归纳五个典型幂函数的性质对照表|探究-结合图象与解析式归纳五个典型幂函数的性质对照表]]",
+      "x": -50,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a912f0a181c472d7",
+      "type": "text",
+      "text": "[[习题/LQ070000000216|LQ070000000216]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "cc8ade998756252f",
+      "fromNode": "51f6d48a6ffb6b89",
+      "fromSide": "right",
+      "toNode": "2e27e19c8f39842c",
+      "toSide": "left"
+    },
+    {
+      "id": "ac810492e821d0fd",
+      "fromNode": "2e27e19c8f39842c",
+      "fromSide": "right",
+      "toNode": "b77bf46fe4d39216",
+      "toSide": "left"
+    },
+    {
+      "id": "20781d90ebb05dc4",
+      "fromNode": "d2f3b1948e2179e2",
+      "fromSide": "right",
+      "toNode": "f60f33abd5a0232b",
+      "toSide": "left"
+    },
+    {
+      "id": "05bdf23f5e2b66aa",
+      "fromNode": "c93e49b62617aec4",
+      "fromSide": "right",
+      "toNode": "f60f33abd5a0232b",
+      "toSide": "left"
+    },
+    {
+      "id": "a7a781c311078750",
+      "fromNode": "f60f33abd5a0232b",
+      "fromSide": "right",
+      "toNode": "a912f0a181c472d7",
+      "toSide": "left"
+    },
+    {
+      "id": "58c024030d87051f",
+      "fromNode": "2e27e19c8f39842c",
+      "fromSide": "bottom",
+      "toNode": "f60f33abd5a0232b",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-3.3.1",
+    "source_id": "rja-required-1"
+  }
+}

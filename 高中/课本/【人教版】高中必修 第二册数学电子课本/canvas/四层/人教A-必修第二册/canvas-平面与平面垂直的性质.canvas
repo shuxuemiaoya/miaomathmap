@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "24fb75b9f4c3cab4",
+      "type": "text",
+      "text": "# 平面与平面垂直的性质",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a52fa954c1b6e26e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a7c255f420b2d169",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/平面与平面垂直的性质练习|平面与平面垂直的性质练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3ac13d8ef8ce06a0",
+      "type": "text",
+      "text": "[[知识点/知识点-平面与平面垂直的性质定理|知识点-平面与平面垂直的性质定理]]\n![[概念或公式/重点/重点-平面与平面垂直的性质定理|重点-平面与平面垂直的性质定理]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "e5421a144628e298",
+      "type": "text",
+      "text": "[[问题袋/情境引入-探究平面与平面垂直的性质|情境引入-探究平面与平面垂直的性质]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b4ec980e31cadc5c",
+      "type": "text",
+      "text": "[[问题袋/探究-两垂直平面中一面内直线与另一平面的位置关系|探究-两垂直平面中一面内直线与另一平面的位置关系]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "37b8028072c2c93b",
+      "type": "text",
+      "text": "[[知识点/知识点-两平面垂直时过一点作另一平面垂线的包含关系|知识点-两平面垂直时过一点作另一平面垂线的包含关系]]\n![[概念或公式/重点/重点-两平面垂直时过一点作另一平面垂线的包含关系|重点-两平面垂直时过一点作另一平面垂线的包含关系]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "4568b3ba583fca2f",
+      "type": "text",
+      "text": "[[问题袋/探究-过两垂直平面之一内一点作另一平面垂线的位置|探究-过两垂直平面之一内一点作另一平面垂线的位置]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9300102f21bdff6a",
+      "type": "text",
+      "text": "[[问题袋/思考-两垂直平面性质的拓展猜想|思考-两垂直平面性质的拓展猜想]]",
+      "x": 1030,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7c5cbcacc3943554",
+      "type": "text",
+      "text": "[[习题/LQ070000000392|LQ070000000392]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4f58d52888ac21db",
+      "type": "text",
+      "text": "[[习题/LQ070000000393|LQ070000000393]]",
+      "x": 1030,
+      "y": 590,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7060a15bd83269ba",
+      "type": "text",
+      "text": "[[知识点/知识点-空间垂直关系的相互转化|知识点-空间垂直关系的相互转化]]\n![[概念或公式/重点/重点-空间垂直关系的相互转化|重点-空间垂直关系的相互转化]]",
+      "x": 450,
+      "y": 710,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "aa670bfffb1f9585",
+      "fromNode": "e5421a144628e298",
+      "fromSide": "right",
+      "toNode": "3ac13d8ef8ce06a0",
+      "toSide": "left"
+    },
+    {
+      "id": "be251e092b3da2ea",
+      "fromNode": "b4ec980e31cadc5c",
+      "fromSide": "right",
+      "toNode": "3ac13d8ef8ce06a0",
+      "toSide": "left"
+    },
+    {
+      "id": "074269b9c5a2edb7",
+      "fromNode": "4568b3ba583fca2f",
+      "fromSide": "right",
+      "toNode": "37b8028072c2c93b",
+      "toSide": "left"
+    },
+    {
+      "id": "1cb45d8b13c7cf1d",
+      "fromNode": "37b8028072c2c93b",
+      "fromSide": "right",
+      "toNode": "9300102f21bdff6a",
+      "toSide": "left"
+    },
+    {
+      "id": "29758c282c9af5f1",
+      "fromNode": "37b8028072c2c93b",
+      "fromSide": "right",
+      "toNode": "7c5cbcacc3943554",
+      "toSide": "left"
+    },
+    {
+      "id": "10590c266058eebc",
+      "fromNode": "37b8028072c2c93b",
+      "fromSide": "right",
+      "toNode": "4f58d52888ac21db",
+      "toSide": "left"
+    },
+    {
+      "id": "65d9fe7dc850b7a5",
+      "fromNode": "3ac13d8ef8ce06a0",
+      "fromSide": "bottom",
+      "toNode": "37b8028072c2c93b",
+      "toSide": "top"
+    },
+    {
+      "id": "9d2cfedcaaee7005",
+      "fromNode": "3ac13d8ef8ce06a0",
+      "fromSide": "bottom",
+      "toNode": "7060a15bd83269ba",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.6.3-2",
+    "source_id": "rja-required-2"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "nodes": [
+    {
+      "id": "22dfbccb312d8272",
+      "type": "text",
+      "text": "# 函数的单调性",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "b56dfd7439fc988d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "fa2babaf7bdb3103",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的单调性练习|函数的单调性练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4d2aac114ad751d3",
+      "type": "text",
+      "text": "[[知识点/知识点-二次函数单调性的图象直观与符号刻画|知识点-二次函数单调性的图象直观与符号刻画]]\n![[概念或公式/重点/重点-二次函数单调性的图象直观与符号刻画|重点-二次函数单调性的图象直观与符号刻画]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "96a0311e464ef97a",
+      "type": "text",
+      "text": "[[问题袋/情境引入-观察函数图象引出函数的基本性质|情境引入-观察函数图象引出函数的基本性质]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bd3f007123575e1a",
+      "type": "text",
+      "text": "[[问题袋/问题-用代数推理说明二次函数左右两侧函数值大小关系|问题-用代数推理说明二次函数左右两侧函数值大小关系]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0710a35ce68824e1",
+      "type": "text",
+      "text": "[[小提示/小提示-函数性质是变化中的不变性与规律性|小提示-函数性质是变化中的不变性与规律性]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6d062037b41ccdc1",
+      "type": "text",
+      "text": "[[知识点/知识点-函数单调性与单调区间的定义|知识点-函数单调性与单调区间的定义]]\n![[概念或公式/重点/重点-函数单调性与单调区间的定义|重点-函数单调性与单调区间的定义]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "98c97f3ca76a1305",
+      "type": "text",
+      "text": "[[问题袋/思考-观察绝对值函数与开口向下二次函数的单调性|思考-观察绝对值函数与开口向下二次函数的单调性]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fa105660f9b81226",
+      "type": "text",
+      "text": "[[问题袋/思考-辨析函数单调性定义中的任意性与区间局部性|思考-辨析函数单调性定义中的任意性与区间局部性]]",
+      "x": 1030,
+      "y": 378,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "984f0828bf9cc13b",
+      "type": "text",
+      "text": "[[习题/LQ070000000187|LQ070000000187]]",
+      "x": 1030,
+      "y": 498,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "21586519e71f4c23",
+      "type": "text",
+      "text": "[[小提示/小提示-由图象直观转向定义推理证明单调性|小提示-由图象直观转向定义推理证明单调性]]",
+      "x": 1530,
+      "y": 498,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3e6f327c3c0760ec",
+      "type": "text",
+      "text": "[[习题/LQ070000000188|LQ070000000188]]",
+      "x": 1030,
+      "y": 618,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0d5fef2261ef8153",
+      "type": "text",
+      "text": "[[习题/LQ070000000189|LQ070000000189]]",
+      "x": 1030,
+      "y": 738,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8d19d92a3ee9fbc1",
+      "type": "text",
+      "text": "[[小提示/小提示-先观图猜想再逻辑证明的研究方法|小提示-先观图猜想再逻辑证明的研究方法]]",
+      "x": 1030,
+      "y": 858,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "a07fb4b96764c592",
+      "fromNode": "96a0311e464ef97a",
+      "fromSide": "right",
+      "toNode": "4d2aac114ad751d3",
+      "toSide": "left"
+    },
+    {
+      "id": "b5a4a20ab72cda9b",
+      "fromNode": "4d2aac114ad751d3",
+      "fromSide": "right",
+      "toNode": "bd3f007123575e1a",
+      "toSide": "left"
+    },
+    {
+      "id": "deaf8c8c37ac83dd",
+      "fromNode": "4d2aac114ad751d3",
+      "fromSide": "right",
+      "toNode": "0710a35ce68824e1",
+      "toSide": "left"
+    },
+    {
+      "id": "b0c2dc289cf0e580",
+      "fromNode": "98c97f3ca76a1305",
+      "fromSide": "right",
+      "toNode": "6d062037b41ccdc1",
+      "toSide": "left"
+    },
+    {
+      "id": "d75913ca0c8e77e4",
+      "fromNode": "6d062037b41ccdc1",
+      "fromSide": "right",
+      "toNode": "fa105660f9b81226",
+      "toSide": "left"
+    },
+    {
+      "id": "f5e6ed8aaef7da51",
+      "fromNode": "6d062037b41ccdc1",
+      "fromSide": "right",
+      "toNode": "984f0828bf9cc13b",
+      "toSide": "left"
+    },
+    {
+      "id": "0f3ce58234baea62",
+      "fromNode": "984f0828bf9cc13b",
+      "fromSide": "right",
+      "toNode": "21586519e71f4c23",
+      "toSide": "left"
+    },
+    {
+      "id": "3902013b01f5204c",
+      "fromNode": "6d062037b41ccdc1",
+      "fromSide": "right",
+      "toNode": "3e6f327c3c0760ec",
+      "toSide": "left"
+    },
+    {
+      "id": "c61134e67ed5b392",
+      "fromNode": "6d062037b41ccdc1",
+      "fromSide": "right",
+      "toNode": "0d5fef2261ef8153",
+      "toSide": "left"
+    },
+    {
+      "id": "8f6a32812e72d95b",
+      "fromNode": "6d062037b41ccdc1",
+      "fromSide": "right",
+      "toNode": "8d19d92a3ee9fbc1",
+      "toSide": "left"
+    },
+    {
+      "id": "249f5be725a1a806",
+      "fromNode": "4d2aac114ad751d3",
+      "fromSide": "bottom",
+      "toNode": "6d062037b41ccdc1",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-3.2.1",
+    "source_id": "rja-required-1"
+  }
+}

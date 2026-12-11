@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "c5b4622cc48dd671",
+      "type": "text",
+      "text": "# 8.4.2 空间点、直线、平面之间的位置关系",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "001ef69fe243bac7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%82%B9%E3%80%81%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E4%B9%8B%E9%97%B4%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1f9ecaa1a9a17a83",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/8.4.2 空间点、直线、平面之间的位置关系练习|8.4.2 空间点、直线、平面之间的位置关系练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8eb830f50667ca10",
+      "type": "text",
+      "text": "[[知识点/知识点-空间中点与直线、平面的位置关系|知识点-空间中点与直线、平面的位置关系]]\n![[概念或公式/重点/重点-空间中点与直线、平面的位置关系|重点-空间中点与直线、平面的位置关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "5c642fa7b5cb0f64",
+      "type": "text",
+      "text": "[[问题袋/情境引入-借助长方体进一步研究空间点直线平面位置关系|情境引入-借助长方体进一步研究空间点直线平面位置关系]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "feb8fe1d7638790b",
+      "type": "text",
+      "text": "[[问题袋/观察-长方体中顶点棱面之间的位置关系|观察-长方体中顶点棱面之间的位置关系]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "51c6db9eb07196c8",
+      "type": "text",
+      "text": "[[知识点/知识点-空间中直线与直线的位置关系|知识点-空间中直线与直线的位置关系]]\n![[概念或公式/重点/重点-空间中直线与直线的位置关系|重点-空间中直线与直线的位置关系]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7f0432bef08d0dc2",
+      "type": "text",
+      "text": "[[知识点/知识点-空间中直线与平面的位置关系|知识点-空间中直线与平面的位置关系]]\n![[概念或公式/重点/重点-空间中直线与平面的位置关系|重点-空间中直线与平面的位置关系]]\n![[概念或公式/公式/公式-直线与平面相交、平行的符号表示|公式-直线与平面相交、平行的符号表示]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "daebec8dfc99bf56",
+      "type": "text",
+      "text": "[[知识点/知识点-空间中平面与平面的位置关系|知识点-空间中平面与平面的位置关系]]\n![[概念或公式/重点/重点-空间中平面与平面的位置关系|重点-空间中平面与平面的位置关系]]",
+      "x": 450,
+      "y": 985,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "85f1b5b992a1a231",
+      "type": "text",
+      "text": "[[问题袋/探究-用符号表示长方体中直线与平面的位置关系|探究-用符号表示长方体中直线与平面的位置关系]]",
+      "x": 1030,
+      "y": 935,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1f275ee32a55925d",
+      "type": "text",
+      "text": "[[习题/LQ070000000320|LQ070000000320]]",
+      "x": 1030,
+      "y": 1055,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3e94f232919bae92",
+      "type": "text",
+      "text": "[[习题/LQ070000000321|LQ070000000321]]",
+      "x": 1030,
+      "y": 1175,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3879f8ac674519cc",
+      "type": "text",
+      "text": "[[小提示/小提示-判定异面直线的方法|小提示-判定异面直线的方法]]",
+      "x": 1530,
+      "y": 1175,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "61156acfaf0f833a",
+      "fromNode": "5c642fa7b5cb0f64",
+      "fromSide": "right",
+      "toNode": "8eb830f50667ca10",
+      "toSide": "left"
+    },
+    {
+      "id": "edd5d838b610f821",
+      "fromNode": "feb8fe1d7638790b",
+      "fromSide": "right",
+      "toNode": "8eb830f50667ca10",
+      "toSide": "left"
+    },
+    {
+      "id": "15cdfbfecb02e4b6",
+      "fromNode": "daebec8dfc99bf56",
+      "fromSide": "right",
+      "toNode": "85f1b5b992a1a231",
+      "toSide": "left"
+    },
+    {
+      "id": "ab4e03c356c3202b",
+      "fromNode": "daebec8dfc99bf56",
+      "fromSide": "right",
+      "toNode": "1f275ee32a55925d",
+      "toSide": "left"
+    },
+    {
+      "id": "5e32f96d265f237d",
+      "fromNode": "daebec8dfc99bf56",
+      "fromSide": "right",
+      "toNode": "3e94f232919bae92",
+      "toSide": "left"
+    },
+    {
+      "id": "523807c8cca21154",
+      "fromNode": "3e94f232919bae92",
+      "fromSide": "right",
+      "toNode": "3879f8ac674519cc",
+      "toSide": "left"
+    },
+    {
+      "id": "4f426aace75a2899",
+      "fromNode": "8eb830f50667ca10",
+      "fromSide": "bottom",
+      "toNode": "51c6db9eb07196c8",
+      "toSide": "top"
+    },
+    {
+      "id": "7d463fcbf3a4830c",
+      "fromNode": "51c6db9eb07196c8",
+      "fromSide": "bottom",
+      "toNode": "7f0432bef08d0dc2",
+      "toSide": "top"
+    },
+    {
+      "id": "252314cac7117a12",
+      "fromNode": "7f0432bef08d0dc2",
+      "fromSide": "bottom",
+      "toNode": "daebec8dfc99bf56",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.4.2",
+    "source_id": "rja-required-2"
+  }
+}

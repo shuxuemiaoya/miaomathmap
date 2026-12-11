@@ -1,0 +1,324 @@
+{
+  "nodes": [
+    {
+      "id": "ab8662ee01a53c4a",
+      "type": "text",
+      "text": "# 10.1.3 古典概型",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f433061d0af01044",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c1498847f14230fc",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第十章 概率/10.1.3 古典概型练习|10.1.3 古典概型练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "337c6479db0e806d",
+      "type": "text",
+      "text": "[[知识点/知识点-随机事件的概率|知识点-随机事件的概率]]\n![[概念或公式/重点/重点-随机事件的概率|重点-随机事件的概率]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "85f4b50bf7bd64b5",
+      "type": "text",
+      "text": "[[知识点/知识点-古典概型的特征与定义|知识点-古典概型的特征与定义]]\n![[概念或公式/重点/重点-古典概型的特征与定义|重点-古典概型的特征与定义]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "fcb8f0583db0a59c",
+      "type": "text",
+      "text": "[[问题袋/情境引入-建立概率计算模型的必要性|情境引入-建立概率计算模型的必要性]]",
+      "x": -50,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "edf597b8293cac5b",
+      "type": "text",
+      "text": "[[问题袋/思考-彩票摇号、抛硬币与掷骰子试验的共同特征|思考-彩票摇号、抛硬币与掷骰子试验的共同特征]]",
+      "x": -50,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "45f6ee67347b3207",
+      "type": "text",
+      "text": "[[知识点/知识点-古典概型的概率计算公式|知识点-古典概型的概率计算公式]]\n![[概念或公式/重点/重点-古典概型的概率计算公式|重点-古典概型的概率计算公式]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0279b1d9667dbeca",
+      "type": "text",
+      "text": "[[问题袋/思考-度量古典概型中随机事件发生的可能性大小|思考-度量古典概型中随机事件发生的可能性大小]]",
+      "x": -50,
+      "y": 730,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "25b2045e5ba974c0",
+      "type": "text",
+      "text": "[[习题/LQ070000000515|LQ070000000515]]",
+      "x": 1030,
+      "y": 550,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a9bdebdfc0680aee",
+      "type": "text",
+      "text": "[[问题袋/思考-比较单选题与多选题随机选对的难易程度|思考-比较单选题与多选题随机选对的难易程度]]",
+      "x": 1030,
+      "y": 670,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7cf8d9aba50b6e87",
+      "type": "text",
+      "text": "[[习题/LQ070000000516|LQ070000000516]]",
+      "x": 1030,
+      "y": 790,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6da4150de64a791d",
+      "type": "text",
+      "text": "[[小提示/小提示-拉普拉斯与概率的古典定义|小提示-拉普拉斯与概率的古典定义]]",
+      "x": 1030,
+      "y": 910,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ab89df5b17b98f89",
+      "type": "text",
+      "text": "[[知识点/知识点-古典概型等可能性检验与求解一般思路|知识点-古典概型等可能性检验与求解一般思路]]\n![[概念或公式/重点/重点-古典概型等可能性检验与求解一般思路|重点-古典概型等可能性检验与求解一般思路]]",
+      "x": 450,
+      "y": 1030,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "4a5dac727abec68a",
+      "type": "text",
+      "text": "[[问题袋/思考-抛掷两枚骰子标记号的必要性|思考-抛掷两枚骰子标记号的必要性]]",
+      "x": -50,
+      "y": 980,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fce542b5284b7baa",
+      "type": "text",
+      "text": "[[问题袋/问题-不给两枚骰子标记号时的样本空间与计算结果|问题-不给两枚骰子标记号时的样本空间与计算结果]]",
+      "x": -50,
+      "y": 1100,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7b90c52201e9e908",
+      "type": "text",
+      "text": "[[问题袋/思考-同一事件出现两个不同概率结果的原因|思考-同一事件出现两个不同概率结果的原因]]",
+      "x": -50,
+      "y": 1220,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4b749725dbdefdb4",
+      "type": "text",
+      "text": "[[习题/LQ070000000517|LQ070000000517]]",
+      "x": 1030,
+      "y": 1008,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5003fca9ea70851c",
+      "type": "text",
+      "text": "[[问题袋/思考-同时摸出2个球时事件AB的概率|思考-同时摸出2个球时事件AB的概率]]",
+      "x": 1030,
+      "y": 1128,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "11a4eb06512cc55b",
+      "type": "text",
+      "text": "[[习题/LQ070000000518|LQ070000000518]]",
+      "x": 1030,
+      "y": 1248,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "751749fcced93005",
+      "type": "text",
+      "text": "[[小提示/小提示-借助树状图或表格不重不漏列出样本点|小提示-借助树状图或表格不重不漏列出样本点]]",
+      "x": 1030,
+      "y": 1368,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "44d45f9a817007d6",
+      "type": "text",
+      "text": "[[小提示/小提示-判断样本点等可能性的易错提醒|小提示-判断样本点等可能性的易错提醒]]",
+      "x": 1030,
+      "y": 1488,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c27c63c54b916957",
+      "type": "text",
+      "text": "[[知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响|知识点-抽样方法对样本空间、事件概率与样本代表性的影响]]\n![[概念或公式/重点/重点-抽样方法对样本空间、事件概率与样本代表性的影响|重点-抽样方法对样本空间、事件概率与样本代表性的影响]]",
+      "x": 450,
+      "y": 1608,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "7b3c43db0912e5e5",
+      "fromNode": "fcb8f0583db0a59c",
+      "fromSide": "right",
+      "toNode": "85f4b50bf7bd64b5",
+      "toSide": "left"
+    },
+    {
+      "id": "275a2b5e4cf32b4a",
+      "fromNode": "edf597b8293cac5b",
+      "fromSide": "right",
+      "toNode": "85f4b50bf7bd64b5",
+      "toSide": "left"
+    },
+    {
+      "id": "b64968d2752fc8aa",
+      "fromNode": "0279b1d9667dbeca",
+      "fromSide": "right",
+      "toNode": "45f6ee67347b3207",
+      "toSide": "left"
+    },
+    {
+      "id": "7a4e9761129303c8",
+      "fromNode": "45f6ee67347b3207",
+      "fromSide": "right",
+      "toNode": "25b2045e5ba974c0",
+      "toSide": "left"
+    },
+    {
+      "id": "f8b373e386797f30",
+      "fromNode": "45f6ee67347b3207",
+      "fromSide": "right",
+      "toNode": "a9bdebdfc0680aee",
+      "toSide": "left"
+    },
+    {
+      "id": "774c6d710a8f92ef",
+      "fromNode": "45f6ee67347b3207",
+      "fromSide": "right",
+      "toNode": "7cf8d9aba50b6e87",
+      "toSide": "left"
+    },
+    {
+      "id": "6692b12973e05246",
+      "fromNode": "45f6ee67347b3207",
+      "fromSide": "right",
+      "toNode": "6da4150de64a791d",
+      "toSide": "left"
+    },
+    {
+      "id": "79655cc05bdd6bab",
+      "fromNode": "4a5dac727abec68a",
+      "fromSide": "right",
+      "toNode": "ab89df5b17b98f89",
+      "toSide": "left"
+    },
+    {
+      "id": "00c2ef841890a90f",
+      "fromNode": "fce542b5284b7baa",
+      "fromSide": "right",
+      "toNode": "ab89df5b17b98f89",
+      "toSide": "left"
+    },
+    {
+      "id": "6db78a44c56a7064",
+      "fromNode": "7b90c52201e9e908",
+      "fromSide": "right",
+      "toNode": "ab89df5b17b98f89",
+      "toSide": "left"
+    },
+    {
+      "id": "b69a0dc0d128c289",
+      "fromNode": "ab89df5b17b98f89",
+      "fromSide": "right",
+      "toNode": "4b749725dbdefdb4",
+      "toSide": "left"
+    },
+    {
+      "id": "bbfcc870aedb2bea",
+      "fromNode": "ab89df5b17b98f89",
+      "fromSide": "right",
+      "toNode": "5003fca9ea70851c",
+      "toSide": "left"
+    },
+    {
+      "id": "ac2376346aa628e8",
+      "fromNode": "ab89df5b17b98f89",
+      "fromSide": "right",
+      "toNode": "11a4eb06512cc55b",
+      "toSide": "left"
+    },
+    {
+      "id": "dbe5a8917334f7ab",
+      "fromNode": "ab89df5b17b98f89",
+      "fromSide": "right",
+      "toNode": "751749fcced93005",
+      "toSide": "left"
+    },
+    {
+      "id": "e3654eb22f74bf43",
+      "fromNode": "ab89df5b17b98f89",
+      "fromSide": "right",
+      "toNode": "44d45f9a817007d6",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-10.1.3",
+    "source_id": "rja-required-2"
+  }
+}

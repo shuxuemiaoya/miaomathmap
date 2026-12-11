@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "id": "fbb9cc7b9cd68793",
+      "type": "text",
+      "text": "# 不同函数增长的差异",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "67b08536b672e079",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "0a4459ebd81dfa81",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/不同函数增长的差异练习|不同函数增长的差异练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a571fe59bd23e619",
+      "type": "text",
+      "text": "[[知识点/知识点-指数函数与一次函数的增长差异|知识点-指数函数与一次函数的增长差异]]\n![[概念或公式/重点/重点-指数函数与一次函数的增长差异|重点-指数函数与一次函数的增长差异]]\n![[概念或公式/公式/公式-指数函数与一次函数的增长比较关系|公式-指数函数与一次函数的增长比较关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "f91bd1f2b0828c4b",
+      "type": "text",
+      "text": "[[问题袋/情境引入-不同函数增长差异研究引入|情境引入-不同函数增长差异研究引入]]",
+      "x": -50,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b028e64b4bab87d0",
+      "type": "text",
+      "text": "[[问题袋/探究-指数函数与一次函数的增长差异探究|探究-指数函数与一次函数的增长差异探究]]",
+      "x": -50,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4780d9b99cb478b3",
+      "type": "text",
+      "text": "[[小提示/小提示-指数函数呈爆炸性增长|小提示-指数函数呈爆炸性增长]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f1e7ec40c6573f4c",
+      "type": "text",
+      "text": "[[知识点/知识点-对数函数与一次函数的增长差异|知识点-对数函数与一次函数的增长差异]]\n![[概念或公式/重点/重点-对数函数与一次函数的增长差异|重点-对数函数与一次函数的增长差异]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "fae5b8793b9b7a4b",
+      "type": "text",
+      "text": "[[问题袋/探究-对数函数与一次函数的增长差异探究|探究-对数函数与一次函数的增长差异探究]]",
+      "x": -50,
+      "y": 535,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5aed4ee5ddf244d5",
+      "type": "text",
+      "text": "[[问题袋/思考-放大倍数后对数函数与一次函数增长比较|思考-放大倍数后对数函数与一次函数增长比较]]",
+      "x": 1030,
+      "y": 415,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "21511f9b1117fe86",
+      "type": "text",
+      "text": "[[问题袋/探究-三类函数增长差异综合比较|探究-三类函数增长差异综合比较]]",
+      "x": 1030,
+      "y": 535,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4004399f642e9597",
+      "type": "text",
+      "text": "[[小提示/小提示-对数函数适合描述平缓增长规律|小提示-对数函数适合描述平缓增长规律]]",
+      "x": 1030,
+      "y": 655,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "2b650d3657639fc0",
+      "fromNode": "f91bd1f2b0828c4b",
+      "fromSide": "right",
+      "toNode": "a571fe59bd23e619",
+      "toSide": "left"
+    },
+    {
+      "id": "db221b0a5044c621",
+      "fromNode": "b028e64b4bab87d0",
+      "fromSide": "right",
+      "toNode": "a571fe59bd23e619",
+      "toSide": "left"
+    },
+    {
+      "id": "cdbed4bea05a34f3",
+      "fromNode": "a571fe59bd23e619",
+      "fromSide": "right",
+      "toNode": "4780d9b99cb478b3",
+      "toSide": "left"
+    },
+    {
+      "id": "e898211c542e5bd0",
+      "fromNode": "fae5b8793b9b7a4b",
+      "fromSide": "right",
+      "toNode": "f1e7ec40c6573f4c",
+      "toSide": "left"
+    },
+    {
+      "id": "ea6ecabc2838059f",
+      "fromNode": "f1e7ec40c6573f4c",
+      "fromSide": "right",
+      "toNode": "5aed4ee5ddf244d5",
+      "toSide": "left"
+    },
+    {
+      "id": "2297d67fd51227c0",
+      "fromNode": "f1e7ec40c6573f4c",
+      "fromSide": "right",
+      "toNode": "21511f9b1117fe86",
+      "toSide": "left"
+    },
+    {
+      "id": "da7b4ce589746159",
+      "fromNode": "f1e7ec40c6573f4c",
+      "fromSide": "right",
+      "toNode": "4004399f642e9597",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-4.4.3",
+    "source_id": "rja-required-1"
+  }
+}

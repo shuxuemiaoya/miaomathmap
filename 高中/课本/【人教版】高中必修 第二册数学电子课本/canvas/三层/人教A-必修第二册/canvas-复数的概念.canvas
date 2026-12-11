@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "32571e1d482da899",
+      "type": "text",
+      "text": "# 7.1 复数的概念\n[课时详图：7.1.1 数系的扩充和复数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E7%B3%BB%E7%9A%84%E6%89%A9%E5%85%85%E5%92%8C%E5%A4%8D%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[课时详图：7.1.2 复数的几何意义](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0%E7%9A%84%E5%87%A0%E4%BD%95%E6%84%8F%E4%B9%89.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8cde25d76b18b9ae",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%8D%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4bdc413f3d092de7",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第七章 复数/习题7.1|习题7.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "919bd605df09bde0",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E6%A0%B9%E7%9A%84%E9%97%AE%E9%A2%98%E5%BC%95%E5%87%BA%E5%A4%8D%E6%95%B0%E6%A6%82%E5%BF%B5.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "6bd5b9065c643b4f",
+      "type": "text",
+      "text": "[[知识点/知识点-数系的扩充与虚数单位|知识点-数系的扩充与虚数单位]]\n![[概念或公式/重点/重点-数系的扩充与虚数单位|重点-数系的扩充与虚数单位]]",
+      "mathmap_file": "知识点/知识点-数系的扩充与虚数单位.md",
+      "x": 350,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_711_imag_unit"
+    },
+    {
+      "id": "5cc6f570c04c6885",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的概念、复数集与实部虚部|知识点-复数的概念、复数集与实部虚部]]\n![[概念或公式/重点/重点-复数的概念、复数集与实部虚部|重点-复数的概念、复数集与实部虚部]]",
+      "mathmap_file": "知识点/知识点-复数的概念、复数集与实部虚部.md",
+      "x": 930,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_711_complex_def"
+    },
+    {
+      "id": "21be0e2089ba0a98",
+      "type": "text",
+      "text": "[[知识点/知识点-复数相等与复数的分类条件|知识点-复数相等与复数的分类条件]]\n![[概念或公式/重点/重点-复数相等与复数的分类条件|重点-复数相等与复数的分类条件]]",
+      "mathmap_file": "知识点/知识点-复数相等与复数的分类条件.md",
+      "x": 1510,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_711_equality_and_class"
+    },
+    {
+      "id": "6e619c3a4133ffa6",
+      "type": "text",
+      "text": "[[知识点/知识点-共轭复数|知识点-共轭复数]]\n![[概念或公式/重点/重点-共轭复数|重点-共轭复数]]",
+      "mathmap_file": "知识点/知识点-共轭复数.md",
+      "x": 1510,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_712_conjugate"
+    },
+    {
+      "id": "6f9103ae74f75828",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的分类体系与数集包含关系|知识点-复数的分类体系与数集包含关系]]\n![[概念或公式/重点/重点-复数的分类体系与数集包含关系|重点-复数的分类体系与数集包含关系]]",
+      "mathmap_file": "知识点/知识点-复数的分类体系与数集包含关系.md",
+      "x": 2090,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_711_C_classification_diagram"
+    },
+    {
+      "id": "9437e98a07eaa136",
+      "type": "text",
+      "text": "[[知识点/知识点-复平面与复数和点的一一对应|知识点-复平面与复数和点的一一对应]]\n![[概念或公式/重点/重点-复平面与复数和点的一一对应|重点-复平面与复数和点的一一对应]]",
+      "mathmap_file": "知识点/知识点-复平面与复数和点的一一对应.md",
+      "x": 2090,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_712_complex_plane"
+    },
+    {
+      "id": "3ed41ae8d3e963b0",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的向量表示|知识点-复数的向量表示]]\n![[概念或公式/重点/重点-复数的向量表示|重点-复数的向量表示]]",
+      "mathmap_file": "知识点/知识点-复数的向量表示.md",
+      "x": 2670,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_712_vector_rep"
+    },
+    {
+      "id": "681404ae718833d1",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的模|知识点-复数的模]]\n![[概念或公式/重点/重点-复数的模|重点-复数的模]]",
+      "mathmap_file": "知识点/知识点-复数的模.md",
+      "x": 3250,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch7_712_modulus"
+    }
+  ],
+  "edges": [
+    {
+      "id": "0419ef8735e00943",
+      "fromNode": "919bd605df09bde0",
+      "fromSide": "right",
+      "toNode": "6bd5b9065c643b4f",
+      "toSide": "left"
+    },
+    {
+      "id": "e3bef33ebe7b7680",
+      "fromNode": "6bd5b9065c643b4f",
+      "fromSide": "right",
+      "toNode": "5cc6f570c04c6885",
+      "toSide": "left"
+    },
+    {
+      "id": "9f1a9359cccc3206",
+      "fromNode": "5cc6f570c04c6885",
+      "fromSide": "right",
+      "toNode": "21be0e2089ba0a98",
+      "toSide": "left"
+    },
+    {
+      "id": "9287b0fc4d0a31dc",
+      "fromNode": "21be0e2089ba0a98",
+      "fromSide": "right",
+      "toNode": "6f9103ae74f75828",
+      "toSide": "left"
+    },
+    {
+      "id": "45dd3a8497f44b84",
+      "fromNode": "21be0e2089ba0a98",
+      "fromSide": "right",
+      "toNode": "9437e98a07eaa136",
+      "toSide": "left"
+    },
+    {
+      "id": "d2b7410c237baaff",
+      "fromNode": "9437e98a07eaa136",
+      "fromSide": "right",
+      "toNode": "3ed41ae8d3e963b0",
+      "toSide": "left"
+    },
+    {
+      "id": "769dd1dc9a4f77ab",
+      "fromNode": "3ed41ae8d3e963b0",
+      "fromSide": "right",
+      "toNode": "681404ae718833d1",
+      "toSide": "left"
+    },
+    {
+      "id": "11cceb02193bd716",
+      "fromNode": "5cc6f570c04c6885",
+      "fromSide": "right",
+      "toNode": "6e619c3a4133ffa6",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:7.1 复数的概念",
+    "source_id": "rja-required-2"
+  }
+}

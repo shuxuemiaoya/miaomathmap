@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "e430fb3fae38409f",
+      "type": "text",
+      "text": "# 空间几何体的直观图",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "d3edb13ec49a1ceb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2%E7%9A%84%E7%9B%B4%E8%A7%82%E5%9B%BE.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3d56addfa98a1334",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/空间几何体的直观图练习|空间几何体的直观图练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5489f507321713ac",
+      "type": "text",
+      "text": "[[知识点/知识点-空间几何体的斜二测画法|知识点-空间几何体的斜二测画法]]\n![[概念或公式/重点/重点-空间几何体的斜二测画法|重点-空间几何体的斜二测画法]]\n![[概念或公式/公式/公式-空间几何体斜二测画法 z 轴变换规则|公式-空间几何体斜二测画法 z 轴变换规则]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "635ea3ce2901d467",
+      "type": "text",
+      "text": "[[习题/LQ070000000281|LQ070000000281]]",
+      "x": 1030,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "144bc57fa99f75bc",
+      "type": "text",
+      "text": "[[小提示/小提示-直观图尺寸与角度的灵活选取|小提示-直观图尺寸与角度的灵活选取]]",
+      "x": 1530,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "873b5eb2904c9ed3",
+      "type": "text",
+      "text": "[[习题/LQ070000000282|LQ070000000282]]",
+      "x": 1030,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0f651444bcfd1d92",
+      "type": "text",
+      "text": "[[知识点/知识点-圆锥与球的直观图画法|知识点-圆锥与球的直观图画法]]\n![[概念或公式/重点/重点-圆锥与球的直观图画法|重点-圆锥与球的直观图画法]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "dae77a5c78274b05",
+      "type": "text",
+      "text": "[[习题/LQ070000000283|LQ070000000283]]",
+      "x": 1030,
+      "y": 535,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "a9d2abb300978738",
+      "fromNode": "5489f507321713ac",
+      "fromSide": "right",
+      "toNode": "635ea3ce2901d467",
+      "toSide": "left"
+    },
+    {
+      "id": "b30dd767342536a3",
+      "fromNode": "635ea3ce2901d467",
+      "fromSide": "right",
+      "toNode": "144bc57fa99f75bc",
+      "toSide": "left"
+    },
+    {
+      "id": "98296dc51b243aef",
+      "fromNode": "5489f507321713ac",
+      "fromSide": "right",
+      "toNode": "873b5eb2904c9ed3",
+      "toSide": "left"
+    },
+    {
+      "id": "25843ba91b1d5116",
+      "fromNode": "0f651444bcfd1d92",
+      "fromSide": "right",
+      "toNode": "dae77a5c78274b05",
+      "toSide": "left"
+    },
+    {
+      "id": "55e7ebd58bc43664",
+      "fromNode": "5489f507321713ac",
+      "fromSide": "bottom",
+      "toNode": "0f651444bcfd1d92",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.2.2",
+    "source_id": "rja-required-2"
+  }
+}

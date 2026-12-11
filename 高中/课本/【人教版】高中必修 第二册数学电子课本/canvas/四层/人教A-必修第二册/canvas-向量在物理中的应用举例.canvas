@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "7b2c9966edd34d70",
+      "type": "text",
+      "text": "# 6.4.2 向量在物理中的应用举例",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "eac88a3935b38000",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4ef3cde0c6ea48f3",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/6.4.2 向量在物理中的应用举例练习|6.4.2 向量在物理中的应用举例练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a7434160549dccb7",
+      "type": "text",
+      "text": "[[问题袋/情境引入-向量在物理中的应用引入|情境引入-向量在物理中的应用引入]]",
+      "x": -50,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e4b761c0df0c0f0f",
+      "type": "text",
+      "text": "[[习题/LQ070000000115|LQ070000000115]]",
+      "x": 1030,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8f27af5ea4798b49",
+      "type": "text",
+      "text": "[[知识点/知识点-共提重物中拉力大小随夹角变化的规律|知识点-共提重物中拉力大小随夹角变化的规律]]\n![[概念或公式/重点/重点-共提重物中拉力大小随夹角变化的规律|重点-共提重物中拉力大小随夹角变化的规律]]",
+      "x": 450,
+      "y": 260,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "3aed064f453a3c4b",
+      "type": "text",
+      "text": "[[问题袋/探究-共提重物中拉力夹角与最小值、等力条件探究|探究-共提重物中拉力夹角与最小值、等力条件探究]]",
+      "x": -50,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0f0672f427577ecd",
+      "type": "text",
+      "text": "[[习题/LQ070000000116|LQ070000000116]]",
+      "x": 1030,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "99fb2b6bc927b401",
+      "fromNode": "3aed064f453a3c4b",
+      "fromSide": "right",
+      "toNode": "8f27af5ea4798b49",
+      "toSide": "left"
+    },
+    {
+      "id": "dc0c2d0331c632d4",
+      "fromNode": "8f27af5ea4798b49",
+      "fromSide": "right",
+      "toNode": "0f0672f427577ecd",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-6.4.2",
+    "source_id": "rja-required-2"
+  }
+}

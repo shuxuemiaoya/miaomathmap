@@ -1,0 +1,240 @@
+{
+  "nodes": [
+    {
+      "id": "b7c5fb00009451ec",
+      "type": "text",
+      "text": "# 7.3.2 复数乘、除运算的三角表示及其几何意义",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "3ddb8a78659c7fae",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas--%20%E5%A4%8D%E6%95%B0%E7%9A%84%E4%B8%89%E8%A7%92%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "fa71712eae9748f5",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第七章 复数/7.3.2 复数乘、除运算的三角表示及其几何意义练习|7.3.2 复数乘、除运算的三角表示及其几何意义练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "053cc1d68c489ff7",
+      "type": "text",
+      "text": "[[知识点/知识点-复数乘法的三角表示法则|知识点-复数乘法的三角表示法则]]\n![[概念或公式/重点/重点-复数乘法的三角表示法则|重点-复数乘法的三角表示法则]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2a027d9ae7e2d8f1",
+      "type": "text",
+      "text": "[[问题袋/问题-利用复数的三角表示研究复数乘除运算及其几何意义|问题-利用复数的三角表示研究复数乘除运算及其几何意义]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2058cde5b5990ee3",
+      "type": "text",
+      "text": "[[问题袋/思考-两个三角形式复数乘积的三角形式推导|思考-两个三角形式复数乘积的三角形式推导]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "afcddf8578e45a76",
+      "type": "text",
+      "text": "[[知识点/知识点-复数乘法的几何意义|知识点-复数乘法的几何意义]]\n![[概念或公式/重点/重点-复数乘法的几何意义|重点-复数乘法的几何意义]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "cbf9398d862bddb1",
+      "type": "text",
+      "text": "[[问题袋/探究-由复数乘法三角表示探究复数乘法的几何意义|探究-由复数乘法三角表示探究复数乘法的几何意义]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1bfb379f7b5b8550",
+      "type": "text",
+      "text": "[[问题袋/问题-解释i²=-1和(-1)²=1的几何意义|问题-解释i²=-1和(-1)²=1的几何意义]]",
+      "x": 1030,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "073ec873807d74b3",
+      "type": "text",
+      "text": "[[习题/LQ070000000227|LQ070000000227]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2da363432fd8187b",
+      "type": "text",
+      "text": "[[小提示/小提示-复数三角乘除运算结果表示形式的选择|小提示-复数三角乘除运算结果表示形式的选择]]",
+      "x": 1530,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "75bce775b89f64b3",
+      "type": "text",
+      "text": "[[习题/LQ070000000228|LQ070000000228]]",
+      "x": 1030,
+      "y": 590,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "89414c5ce74bff84",
+      "type": "text",
+      "text": "[[知识点/知识点-复数除法的三角表示法则|知识点-复数除法的三角表示法则]]\n![[概念或公式/重点/重点-复数除法的三角表示法则|重点-复数除法的三角表示法则]]",
+      "x": 450,
+      "y": 710,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0d3d5041eca046ed",
+      "type": "text",
+      "text": "[[问题袋/探究-根据复数乘法三角表示推导除法三角表示|探究-根据复数乘法三角表示推导除法三角表示]]",
+      "x": -50,
+      "y": 780,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1206a59b165d4509",
+      "type": "text",
+      "text": "[[问题袋/探究-类比复数乘法几何意义得出复数除法几何意义|探究-类比复数乘法几何意义得出复数除法几何意义]]",
+      "x": 1030,
+      "y": 720,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3352e220e5da205d",
+      "type": "text",
+      "text": "[[习题/LQ070000000229|LQ070000000229]]",
+      "x": 1030,
+      "y": 840,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "9f512b6ebbadc969",
+      "fromNode": "2a027d9ae7e2d8f1",
+      "fromSide": "right",
+      "toNode": "053cc1d68c489ff7",
+      "toSide": "left"
+    },
+    {
+      "id": "90e359f495827d7b",
+      "fromNode": "2058cde5b5990ee3",
+      "fromSide": "right",
+      "toNode": "053cc1d68c489ff7",
+      "toSide": "left"
+    },
+    {
+      "id": "4a5f3390f98b1fa3",
+      "fromNode": "cbf9398d862bddb1",
+      "fromSide": "right",
+      "toNode": "afcddf8578e45a76",
+      "toSide": "left"
+    },
+    {
+      "id": "fab36eb4ba66fb14",
+      "fromNode": "afcddf8578e45a76",
+      "fromSide": "right",
+      "toNode": "1bfb379f7b5b8550",
+      "toSide": "left"
+    },
+    {
+      "id": "43536e4b2645cb45",
+      "fromNode": "afcddf8578e45a76",
+      "fromSide": "right",
+      "toNode": "073ec873807d74b3",
+      "toSide": "left"
+    },
+    {
+      "id": "00b0670515cf8b81",
+      "fromNode": "073ec873807d74b3",
+      "fromSide": "right",
+      "toNode": "2da363432fd8187b",
+      "toSide": "left"
+    },
+    {
+      "id": "fe3d0ab6c16ec480",
+      "fromNode": "afcddf8578e45a76",
+      "fromSide": "right",
+      "toNode": "75bce775b89f64b3",
+      "toSide": "left"
+    },
+    {
+      "id": "0534d7bdbcb0a3ff",
+      "fromNode": "0d3d5041eca046ed",
+      "fromSide": "right",
+      "toNode": "89414c5ce74bff84",
+      "toSide": "left"
+    },
+    {
+      "id": "ff0dc9eb79ce425b",
+      "fromNode": "89414c5ce74bff84",
+      "fromSide": "right",
+      "toNode": "1206a59b165d4509",
+      "toSide": "left"
+    },
+    {
+      "id": "f91642167b0992f8",
+      "fromNode": "89414c5ce74bff84",
+      "fromSide": "right",
+      "toNode": "3352e220e5da205d",
+      "toSide": "left"
+    },
+    {
+      "id": "4c22eedd7e722b58",
+      "fromNode": "053cc1d68c489ff7",
+      "fromSide": "bottom",
+      "toNode": "afcddf8578e45a76",
+      "toSide": "top"
+    },
+    {
+      "id": "8f4bcb4376fe4b64",
+      "fromNode": "053cc1d68c489ff7",
+      "fromSide": "bottom",
+      "toNode": "89414c5ce74bff84",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-7.3.2",
+    "source_id": "rja-required-2"
+  }
+}

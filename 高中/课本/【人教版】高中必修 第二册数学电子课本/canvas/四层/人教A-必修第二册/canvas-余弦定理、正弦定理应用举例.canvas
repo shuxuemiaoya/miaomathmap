@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "id": "06a078549bb722b1",
+      "type": "text",
+      "text": "# 6.4.3.3 余弦定理、正弦定理应用举例",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "73186b39275684c3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8d227de2c253b97e",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/6.4.3.3 余弦定理、正弦定理应用举例练习|6.4.3.3 余弦定理、正弦定理应用举例练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "acf3e80245b381ee",
+      "type": "text",
+      "text": "[[知识点/知识点-实际测量问题的工具与方案设计原则|知识点-实际测量问题的工具与方案设计原则]]\n![[概念或公式/重点/重点-实际测量问题的工具与方案设计原则|重点-实际测量问题的工具与方案设计原则]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d4d6213c83e6e6bd",
+      "type": "text",
+      "text": "[[习题/LQ070000000130|LQ070000000130]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fabd86f4dfcd8594",
+      "type": "text",
+      "text": "[[问题袋/思考-测量河对岸两点间距离的其他计算方法|思考-测量河对岸两点间距离的其他计算方法]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1d0d73d8664e08e8",
+      "type": "text",
+      "text": "[[知识点/知识点-基线的概念与测量精确度选取原则|知识点-基线的概念与测量精确度选取原则]]\n![[概念或公式/重点/重点-基线的概念与测量精确度选取原则|重点-基线的概念与测量精确度选取原则]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "850c2ff5be638a40",
+      "type": "text",
+      "text": "[[习题/LQ070000000131|LQ070000000131]]",
+      "x": 1030,
+      "y": 364,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "544118810d150cc5",
+      "type": "text",
+      "text": "[[问题袋/问题-测量高度时基线端点与目标底部不共线的替代方案|问题-测量高度时基线端点与目标底部不共线的替代方案]]",
+      "x": 1030,
+      "y": 484,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7b61318e0fbf95d2",
+      "type": "text",
+      "text": "[[问题袋/情境引入-测量角度实际问题引入|情境引入-测量角度实际问题引入]]",
+      "x": 1030,
+      "y": 604,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "497b8362dbcfae2c",
+      "type": "text",
+      "text": "[[习题/LQ070000000132|LQ070000000132]]",
+      "x": 1030,
+      "y": 724,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "077ac2e8da4b47b2",
+      "type": "text",
+      "text": "[[小提示/小提示-无图应用题先理解题意并画示意图|小提示-无图应用题先理解题意并画示意图]]",
+      "x": 1530,
+      "y": 724,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "7583186313dd769d",
+      "fromNode": "acf3e80245b381ee",
+      "fromSide": "right",
+      "toNode": "d4d6213c83e6e6bd",
+      "toSide": "left"
+    },
+    {
+      "id": "24ee6ac79ea2a86d",
+      "fromNode": "acf3e80245b381ee",
+      "fromSide": "right",
+      "toNode": "fabd86f4dfcd8594",
+      "toSide": "left"
+    },
+    {
+      "id": "5e92b7d45a18f5b8",
+      "fromNode": "1d0d73d8664e08e8",
+      "fromSide": "right",
+      "toNode": "850c2ff5be638a40",
+      "toSide": "left"
+    },
+    {
+      "id": "940829d4febe7db0",
+      "fromNode": "1d0d73d8664e08e8",
+      "fromSide": "right",
+      "toNode": "544118810d150cc5",
+      "toSide": "left"
+    },
+    {
+      "id": "e99632b80798fad5",
+      "fromNode": "1d0d73d8664e08e8",
+      "fromSide": "right",
+      "toNode": "7b61318e0fbf95d2",
+      "toSide": "left"
+    },
+    {
+      "id": "5f6eed74b08b9bbc",
+      "fromNode": "1d0d73d8664e08e8",
+      "fromSide": "right",
+      "toNode": "497b8362dbcfae2c",
+      "toSide": "left"
+    },
+    {
+      "id": "f7a2f4092493345d",
+      "fromNode": "497b8362dbcfae2c",
+      "fromSide": "right",
+      "toNode": "077ac2e8da4b47b2",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-6.4.3.3",
+    "source_id": "rja-required-2"
+  }
+}

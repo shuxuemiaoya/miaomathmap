@@ -1,0 +1,224 @@
+{
+  "nodes": [
+    {
+      "id": "3b4ac74c0da592f0",
+      "type": "text",
+      "text": "# 5.1.1 任意角",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "811881f15acdff97",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%BB%BB%E6%84%8F%E8%A7%92%E5%92%8C%E5%BC%A7%E5%BA%A6%E5%88%B6.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d541346a8d3b8573",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/5.1.1 任意角练习|5.1.1 任意角练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a5862143ec99487f",
+      "type": "text",
+      "text": "[[知识点/知识点-任意角的概念|知识点-任意角的概念]]\n![[概念或公式/重点/重点-任意角的概念|重点-任意角的概念]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "5d6f6b6ecb7c1415",
+      "type": "text",
+      "text": "[[问题袋/情境引入-圆周运动与角的范围推广|情境引入-圆周运动与角的范围推广]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7e5d05dfb857c32d",
+      "type": "text",
+      "text": "[[小提示/小提示-钟表指针旋转形成的角总是负角|小提示-钟表指针旋转形成的角总是负角]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ed8f503b581748e2",
+      "type": "text",
+      "text": "[[知识点/知识点-任意角的加法与减法|知识点-任意角的加法与减法]]\n![[概念或公式/重点/重点-任意角的加法与减法|重点-任意角的加法与减法]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "251ddf789da2ae13",
+      "type": "text",
+      "text": "[[知识点/知识点-象限角与轴线角|知识点-象限角与轴线角]]\n![[概念或公式/重点/重点-象限角与轴线角|重点-象限角与轴线角]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "757b31ddeded8ada",
+      "type": "text",
+      "text": "[[问题袋/思考-在直角坐标系内讨论角的好处|思考-在直角坐标系内讨论角的好处]]",
+      "x": 1030,
+      "y": 730,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8a510d30e80375ae",
+      "type": "text",
+      "text": "[[知识点/知识点-终边相同的角|知识点-终边相同的角]]\n![[概念或公式/重点/重点-终边相同的角|重点-终边相同的角]]",
+      "x": 450,
+      "y": 920,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "3dbd2b0b02f23555",
+      "type": "text",
+      "text": "[[问题袋/探究-终边相同的角之间的关系|探究-终边相同的角之间的关系]]",
+      "x": -50,
+      "y": 990,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b7ffc8446828cef3",
+      "type": "text",
+      "text": "[[习题/LQ070000000376|LQ070000000376]]",
+      "x": 1030,
+      "y": 810,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "20d534ee8fd2e39d",
+      "type": "text",
+      "text": "[[习题/LQ070000000377|LQ070000000377]]",
+      "x": 1030,
+      "y": 930,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4ceed0e0ee4ec0a3",
+      "type": "text",
+      "text": "[[习题/LQ070000000378|LQ070000000378]]",
+      "x": 1030,
+      "y": 1050,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "caf3b3b52fae8a53",
+      "type": "text",
+      "text": "[[小提示/小提示-在直角坐标系中讨论角的好处|小提示-在直角坐标系中讨论角的好处]]",
+      "x": 1030,
+      "y": 1170,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "518b197fcf545cf0",
+      "fromNode": "5d6f6b6ecb7c1415",
+      "fromSide": "right",
+      "toNode": "a5862143ec99487f",
+      "toSide": "left"
+    },
+    {
+      "id": "a93bedae5f04a2f6",
+      "fromNode": "a5862143ec99487f",
+      "fromSide": "right",
+      "toNode": "7e5d05dfb857c32d",
+      "toSide": "left"
+    },
+    {
+      "id": "5b9848ad5990c928",
+      "fromNode": "251ddf789da2ae13",
+      "fromSide": "right",
+      "toNode": "757b31ddeded8ada",
+      "toSide": "left"
+    },
+    {
+      "id": "6c399343b8aecd19",
+      "fromNode": "3dbd2b0b02f23555",
+      "fromSide": "right",
+      "toNode": "8a510d30e80375ae",
+      "toSide": "left"
+    },
+    {
+      "id": "2ff76e4a18688fab",
+      "fromNode": "8a510d30e80375ae",
+      "fromSide": "right",
+      "toNode": "b7ffc8446828cef3",
+      "toSide": "left"
+    },
+    {
+      "id": "6ed98de8ae38d63d",
+      "fromNode": "8a510d30e80375ae",
+      "fromSide": "right",
+      "toNode": "20d534ee8fd2e39d",
+      "toSide": "left"
+    },
+    {
+      "id": "704a4162bcd9b880",
+      "fromNode": "8a510d30e80375ae",
+      "fromSide": "right",
+      "toNode": "4ceed0e0ee4ec0a3",
+      "toSide": "left"
+    },
+    {
+      "id": "96ec14043665d2b3",
+      "fromNode": "8a510d30e80375ae",
+      "fromSide": "right",
+      "toNode": "caf3b3b52fae8a53",
+      "toSide": "left"
+    },
+    {
+      "id": "cda1c1becb0c4b4e",
+      "fromNode": "a5862143ec99487f",
+      "fromSide": "bottom",
+      "toNode": "ed8f503b581748e2",
+      "toSide": "top"
+    },
+    {
+      "id": "7f5fde8cf323a1d7",
+      "fromNode": "a5862143ec99487f",
+      "fromSide": "bottom",
+      "toNode": "251ddf789da2ae13",
+      "toSide": "top"
+    },
+    {
+      "id": "5ac9eedc94576911",
+      "fromNode": "251ddf789da2ae13",
+      "fromSide": "bottom",
+      "toNode": "8a510d30e80375ae",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.1.1",
+    "source_id": "rja-required-1"
+  }
+}

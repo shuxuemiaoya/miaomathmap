@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "id": "adb4ccc19c331652",
+      "type": "text",
+      "text": "# 正弦函数、余弦函数的单调性与最值",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "61bf077760120e5f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4a8a6486717f9fcc",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/正弦函数、余弦函数的单调性与最值练习|正弦函数、余弦函数的单调性与最值练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7758c9959f8dcb14",
+      "type": "text",
+      "text": "[[知识点/知识点-正弦函数、余弦函数的单调性|知识点-正弦函数、余弦函数的单调性]]\n![[概念或公式/重点/重点-正弦函数、余弦函数的单调性|重点-正弦函数、余弦函数的单调性]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f43b26047833263c",
+      "type": "text",
+      "text": "[[小提示/小提示-把握一个周期即可掌握三角函数整体规律|小提示-把握一个周期即可掌握三角函数整体规律]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "263b270e2f9bfe13",
+      "type": "text",
+      "text": "[[知识点/知识点-正弦函数、余弦函数的最大值与最小值|知识点-正弦函数、余弦函数的最大值与最小值]]\n![[概念或公式/重点/重点-正弦函数、余弦函数的最大值与最小值|重点-正弦函数、余弦函数的最大值与最小值]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "6f7412267de6d51b",
+      "type": "text",
+      "text": "[[习题/LQ070000000476|LQ070000000476]]",
+      "x": 1030,
+      "y": 304,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "44986cbd7a73648b",
+      "type": "text",
+      "text": "[[习题/LQ070000000477|LQ070000000477]]",
+      "x": 1030,
+      "y": 424,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bd3e86050f06c510",
+      "type": "text",
+      "text": "[[问题袋/问题-借助单位圆直观比较三角函数值大小|问题-借助单位圆直观比较三角函数值大小]]",
+      "x": 1030,
+      "y": 544,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c99f9479051d5051",
+      "type": "text",
+      "text": "[[习题/LQ070000000478|LQ070000000478]]",
+      "x": 1030,
+      "y": 664,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "37f6116185aae44c",
+      "type": "text",
+      "text": "[[问题袋/思考-求x系数为负的正弦型函数的单调递增区间|思考-求x系数为负的正弦型函数的单调递增区间]]",
+      "x": 1030,
+      "y": 784,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "223f3ab9020d944c",
+      "fromNode": "7758c9959f8dcb14",
+      "fromSide": "right",
+      "toNode": "f43b26047833263c",
+      "toSide": "left"
+    },
+    {
+      "id": "61432557438e53ca",
+      "fromNode": "263b270e2f9bfe13",
+      "fromSide": "right",
+      "toNode": "6f7412267de6d51b",
+      "toSide": "left"
+    },
+    {
+      "id": "55c5fd3c56db9646",
+      "fromNode": "263b270e2f9bfe13",
+      "fromSide": "right",
+      "toNode": "44986cbd7a73648b",
+      "toSide": "left"
+    },
+    {
+      "id": "25be15ba715f92f1",
+      "fromNode": "263b270e2f9bfe13",
+      "fromSide": "right",
+      "toNode": "bd3e86050f06c510",
+      "toSide": "left"
+    },
+    {
+      "id": "6df6d22436140b3f",
+      "fromNode": "263b270e2f9bfe13",
+      "fromSide": "right",
+      "toNode": "c99f9479051d5051",
+      "toSide": "left"
+    },
+    {
+      "id": "8061b4f4550bf5a4",
+      "fromNode": "263b270e2f9bfe13",
+      "fromSide": "right",
+      "toNode": "37f6116185aae44c",
+      "toSide": "left"
+    },
+    {
+      "id": "b34aef7ef0a1cb10",
+      "fromNode": "7758c9959f8dcb14",
+      "fromSide": "bottom",
+      "toNode": "263b270e2f9bfe13",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.4.2-2",
+    "source_id": "rja-required-1"
+  }
+}

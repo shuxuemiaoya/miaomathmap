@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "d91ffbe55a3f3567",
+      "type": "text",
+      "text": "# 4.3 对数\n[课时详图：4.3.1 对数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[课时详图：4.3.2 对数的运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c2e0a0a29a90dbf4",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b37f362d197d1d89",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/习题4.3|习题4.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "6345e7787885cf77",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E6%8C%87%E6%95%B0%E6%96%B9%E7%A8%8B%E6%B1%82%E6%8C%87%E6%95%B0%E5%BC%95%E5%87%BA%E5%AF%B9%E6%95%B0.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "39afb32a7e73bec9",
+      "type": "text",
+      "text": "[[知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]\n![[概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
+      "mathmap_file": "知识点/知识点-对数的概念与常用、自然对数.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_log_def"
+    },
+    {
+      "id": "d3d5a38bc1522885",
+      "type": "text",
+      "text": "[[知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]\n![[概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
+      "mathmap_file": "知识点/知识点-指数与对数的互化及对数基本性质.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_exp_log_equiv_props"
+    },
+    {
+      "id": "e2dd625e56349a55",
+      "type": "text",
+      "text": "[[知识点/知识点-对数的运算性质|知识点-对数的运算性质]]\n![[概念或公式/重点/重点-对数的运算性质|重点-对数的运算性质]]",
+      "mathmap_file": "知识点/知识点-对数的运算性质.md",
+      "x": 1510,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_log_op_laws"
+    },
+    {
+      "id": "e936a2acf947cf9b",
+      "type": "text",
+      "text": "[[知识点/知识点-对数换底公式|知识点-对数换底公式]]\n![[概念或公式/重点/重点-对数换底公式|重点-对数换底公式]]",
+      "mathmap_file": "知识点/知识点-对数换底公式.md",
+      "x": 2090,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_log_change_base"
+    }
+  ],
+  "edges": [
+    {
+      "id": "ac918fd12f4e3b8d",
+      "fromNode": "6345e7787885cf77",
+      "fromSide": "right",
+      "toNode": "39afb32a7e73bec9",
+      "toSide": "left"
+    },
+    {
+      "id": "70a79a3f6f23f6de",
+      "fromNode": "39afb32a7e73bec9",
+      "fromSide": "right",
+      "toNode": "d3d5a38bc1522885",
+      "toSide": "left",
+      "label": "指对互化"
+    },
+    {
+      "id": "ffd878f137cc0c7f",
+      "fromNode": "d3d5a38bc1522885",
+      "fromSide": "right",
+      "toNode": "e2dd625e56349a55",
+      "toSide": "left",
+      "label": "指数律转化"
+    },
+    {
+      "id": "f0853a6ac6ad3e15",
+      "fromNode": "e2dd625e56349a55",
+      "fromSide": "right",
+      "toNode": "e936a2acf947cf9b",
+      "toSide": "left",
+      "label": "跨底转化"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.3 对数",
+    "source_id": "rja-required-1"
+  }
+}

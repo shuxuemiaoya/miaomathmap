@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "9e49e8b2a3b7f510",
+      "type": "text",
+      "text": "# 5.2.1 三角函数值的符号与公式一",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "396553bd18f61912",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6e538c1150a3bca8",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/5.2.1 三角函数值的符号与公式一练习|5.2.1 三角函数值的符号与公式一练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "084dc1e9c70b98e0",
+      "type": "text",
+      "text": "[[知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]\n![[概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "97ea746a18dd4742",
+      "type": "text",
+      "text": "[[习题/LQ070000000411|LQ070000000411]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "40d5e8b04ed6f05d",
+      "type": "text",
+      "text": "[[小提示/小提示-各象限三角函数值符号的记忆口诀|小提示-各象限三角函数值符号的记忆口诀]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "780f6b88d0cb4240",
+      "type": "text",
+      "text": "[[知识点/知识点-诱导公式一|知识点-诱导公式一]]\n![[概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ae4beffdfd2f66e7",
+      "type": "text",
+      "text": "[[习题/LQ070000000412|LQ070000000412]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4694cb53a3c5c390",
+      "type": "text",
+      "text": "[[习题/LQ070000000413|LQ070000000413]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "401dfc9db40a7aa8",
+      "type": "text",
+      "text": "[[小提示/小提示-使用计算工具求三角函数值的度量制提醒|小提示-使用计算工具求三角函数值的度量制提醒]]",
+      "x": 1530,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "a51cac042344d27a",
+      "fromNode": "084dc1e9c70b98e0",
+      "fromSide": "right",
+      "toNode": "97ea746a18dd4742",
+      "toSide": "left"
+    },
+    {
+      "id": "d27d5d9cfb856d3a",
+      "fromNode": "084dc1e9c70b98e0",
+      "fromSide": "right",
+      "toNode": "40d5e8b04ed6f05d",
+      "toSide": "left"
+    },
+    {
+      "id": "62d7f78c492eb2bc",
+      "fromNode": "780f6b88d0cb4240",
+      "fromSide": "right",
+      "toNode": "ae4beffdfd2f66e7",
+      "toSide": "left"
+    },
+    {
+      "id": "045d95be7b1dcb40",
+      "fromNode": "780f6b88d0cb4240",
+      "fromSide": "right",
+      "toNode": "4694cb53a3c5c390",
+      "toSide": "left"
+    },
+    {
+      "id": "a3b77f904e6c4223",
+      "fromNode": "4694cb53a3c5c390",
+      "fromSide": "right",
+      "toNode": "401dfc9db40a7aa8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.2.2",
+    "source_id": "rja-required-1"
+  }
+}

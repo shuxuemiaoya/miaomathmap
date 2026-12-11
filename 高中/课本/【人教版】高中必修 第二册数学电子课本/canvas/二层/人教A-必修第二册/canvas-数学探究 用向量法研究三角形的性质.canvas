@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "60c8cebd90776ab8",
+      "type": "text",
+      "text": "# 数学探究 用向量法研究三角形的性质\n[用向量法研究三角形的性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E5%90%91%E9%87%8F%E6%B3%95%E7%A0%94%E7%A9%B6%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2faa630046f90ff2",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4822a9ce79cd2d4f",
+      "type": "text",
+      "text": "[用向量法研究三角形的性质](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E5%90%91%E9%87%8F%E6%B3%95%E7%A0%94%E7%A9%B6%E4%B8%89%E8%A7%92%E5%BD%A2%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 53,
+      "y": 300,
+      "width": 264,
+      "height": 64
+    },
+    {
+      "id": "1f83129798f20032",
+      "type": "text",
+      "text": "[[知识点/知识点-用向量法证明勾股定理|用向量法证明勾股]]",
+      "mathmap_file": "知识点/知识点-用向量法证明勾股定理.md",
+      "x": 0,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch6c_vector_proof_pythagoras"
+    },
+    {
+      "id": "4675e001b90d5e7b",
+      "type": "text",
+      "text": "[[知识点/知识点-用向量法研究三角形重心的性质|用向量法研究三角]]",
+      "mathmap_file": "知识点/知识点-用向量法研究三角形重心的性质.md",
+      "x": 210,
+      "y": 454,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch6c_vector_proof_centroid"
+    },
+    {
+      "id": "3d76177264d9e378",
+      "type": "text",
+      "text": "### 用向量法研究几何图形性质",
+      "x": 55,
+      "y": 130,
+      "width": 260,
+      "height": 64
+    }
+  ],
+  "edges": [
+    {
+      "id": "0e052139e194fd83",
+      "fromNode": "4822a9ce79cd2d4f",
+      "fromSide": "bottom",
+      "toNode": "1f83129798f20032",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "2fd96f5c8715552b",
+      "fromNode": "4822a9ce79cd2d4f",
+      "fromSide": "bottom",
+      "toNode": "4675e001b90d5e7b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "cd82e5ccc4e79fe2",
+      "fromNode": "3d76177264d9e378",
+      "fromSide": "bottom",
+      "toNode": "4822a9ce79cd2d4f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:数学探究 用向量法研究三角形的性质",
+    "source_id": "rja-required-2"
+  }
+}

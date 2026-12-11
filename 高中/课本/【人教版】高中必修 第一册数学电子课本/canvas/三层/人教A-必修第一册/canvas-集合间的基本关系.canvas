@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    {
+      "id": "f2616f1763f2e42a",
+      "type": "text",
+      "text": "# 1.2 集合间的基本关系\n[课时详图：集合间的基本关系](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1b3c3e1958a14cbb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e9263dcecc331b67",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.2|习题1.2]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "e2503444221f988b",
+      "type": "text",
+      "text": "[[知识点/知识点-子集|知识点-子集]]\n![[概念或公式/重点/重点-子集|重点-子集]]",
+      "x": 650,
+      "y": 300,
+      "width": 330,
+      "height": 160
+    },
+    {
+      "id": "f47a528518acf07c",
+      "type": "text",
+      "text": "[[问题袋/情境引入-类比实数关系引入集合间的基本关系|情境引入-类比实数关系引入集合间的基本关系]]",
+      "x": 160,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b7e4c658a241d56c",
+      "type": "text",
+      "text": "[[知识点/知识点-集合相等及其双向包含判定|知识点-集合相等及其双向包含判定]]\n![[概念或公式/重点/重点-集合相等及其双向包含判定|重点-集合相等及其双向包含判定]]",
+      "x": 650,
+      "y": 520,
+      "width": 330,
+      "height": 115
+    },
+    {
+      "id": "2bc01c5bddd2d4e9",
+      "type": "text",
+      "text": "[[知识点/知识点-空集及其规定|知识点-空集及其规定]]\n![[概念或公式/重点/重点-空集及其规定|重点-空集及其规定]]",
+      "x": 650,
+      "y": 695,
+      "width": 330,
+      "height": 150
+    },
+    {
+      "id": "2223999173eec5ba",
+      "type": "text",
+      "text": "[[知识点/知识点-真子集|知识点-真子集]]\n![[概念或公式/重点/重点-真子集|重点-真子集]]",
+      "x": 1220,
+      "y": 305,
+      "width": 330,
+      "height": 150
+    },
+    {
+      "id": "1b2f63e78e48f481",
+      "type": "text",
+      "text": "[[知识点/知识点-集合包含关系的性质|知识点-集合包含关系的性质]]\n![[概念或公式/重点/重点-集合包含关系的性质|重点-集合包含关系的性质]]",
+      "x": 1220,
+      "y": 520,
+      "width": 330,
+      "height": 140
+    },
+    {
+      "id": "a200fcdb5d4b8084",
+      "type": "text",
+      "text": "[[知识点/知识点-Venn图|知识点-Venn图]]\n![[概念或公式/重点/重点-Venn图|重点-Venn图]]",
+      "x": 1220,
+      "y": 105,
+      "width": 330,
+      "height": 140
+    }
+  ],
+  "edges": [
+    {
+      "id": "b313678b6e0e0d71",
+      "fromNode": "f47a528518acf07c",
+      "fromSide": "right",
+      "toNode": "e2503444221f988b",
+      "toSide": "left"
+    },
+    {
+      "id": "ca895ab582f77598",
+      "fromNode": "e2503444221f988b",
+      "fromSide": "right",
+      "toNode": "a200fcdb5d4b8084",
+      "toSide": "left"
+    },
+    {
+      "id": "81877472c2d07310",
+      "fromNode": "e2503444221f988b",
+      "fromSide": "right",
+      "toNode": "2223999173eec5ba",
+      "toSide": "left"
+    },
+    {
+      "id": "0449a17ca426b303",
+      "fromNode": "f47a528518acf07c",
+      "fromSide": "right",
+      "toNode": "2bc01c5bddd2d4e9",
+      "toSide": "left"
+    },
+    {
+      "id": "2c9a0ae5a0807978",
+      "fromNode": "f47a528518acf07c",
+      "fromSide": "right",
+      "toNode": "b7e4c658a241d56c",
+      "toSide": "left"
+    },
+    {
+      "id": "ee1985afe864556d",
+      "fromNode": "e2503444221f988b",
+      "fromSide": "right",
+      "toNode": "1b2f63e78e48f481",
+      "toSide": "left"
+    },
+    {
+      "id": "8db9d44dbda1ba1a",
+      "fromNode": "e2503444221f988b",
+      "fromSide": "bottom",
+      "toNode": "b7e4c658a241d56c",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.2 集合间的基本关系",
+    "source_id": "rja-required-1"
+  }
+}

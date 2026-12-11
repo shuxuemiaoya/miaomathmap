@@ -1,0 +1,318 @@
+{
+  "nodes": [
+    {
+      "id": "1b888a950c8b464c",
+      "type": "text",
+      "text": "# 10.1 随机事件与概率\n[课时详图：10.1.1 有限样本空间与随机事件](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%9C%89%E9%99%90%E6%A0%B7%E6%9C%AC%E7%A9%BA%E9%97%B4%E4%B8%8E%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6.canvas)\n[课时详图：10.1.2 事件的关系和运算](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%BA%8B%E4%BB%B6%E7%9A%84%E5%85%B3%E7%B3%BB%E5%92%8C%E8%BF%90%E7%AE%97.canvas)\n[课时详图：10.1.3 古典概型](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%8F%A4%E5%85%B8%E6%A6%82%E5%9E%8B.canvas)\n[课时详图：10.1.4 概率的基本性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%A6%82%E7%8E%87%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 178
+    },
+    {
+      "id": "928aaf3cf6ebcd20",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%A6%82%E7%8E%87.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "14865f1aa76dd593",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第十章 概率/习题 10.1|习题 10.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "452681a37408d838",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9B%9E%E9%A1%BE%E5%88%9D%E4%B8%AD%E6%A6%82%E7%8E%87%E5%88%9D%E6%AD%A5%E4%B8%8E%E6%9C%AC%E8%8A%82%E7%A0%94%E7%A9%B6%E4%B8%BB%E7%BA%BF.md)",
+      "x": -220,
+      "y": 1940,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "26242288912188ed",
+      "type": "text",
+      "text": "[[知识点/知识点-随机试验及其特点|知识点-随机试验及其特点]]\n![[概念或公式/重点/重点-随机试验及其特点|重点-随机试验及其特点]]",
+      "mathmap_file": "知识点/知识点-随机试验及其特点.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_random_trial"
+    },
+    {
+      "id": "44b57828ab5d1c79",
+      "type": "text",
+      "text": "[[知识点/知识点-样本点与有限样本空间|知识点-样本点与有限样本空间]]\n![[概念或公式/重点/重点-样本点与有限样本空间|重点-样本点与有限样本空间]]",
+      "mathmap_file": "知识点/知识点-样本点与有限样本空间.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_sample_space"
+    },
+    {
+      "id": "2a19b42489c24d47",
+      "type": "text",
+      "text": "[[知识点/知识点-随机事件、基本事件、必然事件与不可能事件|知识点-随机事件、基本事件、必然事件与不可能事件]]\n![[概念或公式/重点/重点-随机事件、基本事件、必然事件与不可能事件|重点-随机事件、基本事件、必然事件与不可能事件]]",
+      "mathmap_file": "知识点/知识点-随机事件、基本事件、必然事件与不可能事件.md",
+      "x": 350,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_random_event"
+    },
+    {
+      "id": "65b3922f28d6ca60",
+      "type": "text",
+      "text": "[[知识点/知识点-事件的包含关系与相等|知识点-事件的包含关系与相等]]\n![[概念或公式/重点/重点-事件的包含关系与相等|重点-事件的包含关系与相等]]",
+      "mathmap_file": "知识点/知识点-事件的包含关系与相等.md",
+      "x": 350,
+      "y": 860,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_event_inclusion_equality"
+    },
+    {
+      "id": "c235f6f7ec0ba3ad",
+      "type": "text",
+      "text": "[[知识点/知识点-事件的并事件与交事件|知识点-事件的并事件与交事件]]\n![[概念或公式/重点/重点-事件的并事件与交事件|重点-事件的并事件与交事件]]",
+      "mathmap_file": "知识点/知识点-事件的并事件与交事件.md",
+      "x": 350,
+      "y": 1120,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_event_union_intersection"
+    },
+    {
+      "id": "d37759ca8c6df084",
+      "type": "text",
+      "text": "[[知识点/知识点-互斥事件、对立事件与多事件运算|知识点-互斥事件、对立事件与多事件运算]]\n![[概念或公式/重点/重点-互斥事件、对立事件与多事件运算|重点-互斥事件、对立事件与多事件运算]]",
+      "mathmap_file": "知识点/知识点-互斥事件、对立事件与多事件运算.md",
+      "x": 350,
+      "y": 1380,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_mutually_exclusive_complementary"
+    },
+    {
+      "id": "576cd2dee84b2ad6",
+      "type": "text",
+      "text": "[[知识点/知识点-随机事件的概率|知识点-随机事件的概率]]\n![[概念或公式/重点/重点-随机事件的概率|重点-随机事件的概率]]",
+      "mathmap_file": "知识点/知识点-随机事件的概率.md",
+      "x": 350,
+      "y": 1640,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_event_probability"
+    },
+    {
+      "id": "7ba1b2e371159786",
+      "type": "text",
+      "text": "[[知识点/知识点-古典概型的特征与定义|知识点-古典概型的特征与定义]]\n![[概念或公式/重点/重点-古典概型的特征与定义|重点-古典概型的特征与定义]]",
+      "mathmap_file": "知识点/知识点-古典概型的特征与定义.md",
+      "x": 350,
+      "y": 1900,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_classical_model"
+    },
+    {
+      "id": "d5037c0d5171fb0c",
+      "type": "text",
+      "text": "[[知识点/知识点-古典概型的概率计算公式|知识点-古典概型的概率计算公式]]\n![[概念或公式/重点/重点-古典概型的概率计算公式|重点-古典概型的概率计算公式]]",
+      "mathmap_file": "知识点/知识点-古典概型的概率计算公式.md",
+      "x": 350,
+      "y": 2160,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_classical_prob_formula"
+    },
+    {
+      "id": "927855c28ba1f7e3",
+      "type": "text",
+      "text": "[[知识点/知识点-古典概型等可能性检验与求解一般思路|知识点-古典概型等可能性检验与求解一般思路]]\n![[概念或公式/重点/重点-古典概型等可能性检验与求解一般思路|重点-古典概型等可能性检验与求解一般思路]]",
+      "mathmap_file": "知识点/知识点-古典概型等可能性检验与求解一般思路.md",
+      "x": 350,
+      "y": 2420,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_classical_prob_general_steps"
+    },
+    {
+      "id": "088e0cf216dfd738",
+      "type": "text",
+      "text": "[[知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响|知识点-抽样方法对样本空间、事件概率与样本代表性的影响]]\n![[概念或公式/重点/重点-抽样方法对样本空间、事件概率与样本代表性的影响|重点-抽样方法对样本空间、事件概率与样本代表性的影响]]",
+      "mathmap_file": "知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响.md",
+      "x": 350,
+      "y": 2680,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_sampling_method_and_sample_space"
+    },
+    {
+      "id": "24399694a190a717",
+      "type": "text",
+      "text": "[[知识点/知识点-概率的非负性与特殊事件的概率|知识点-概率的非负性与特殊事件的概率]]\n![[概念或公式/重点/重点-概率的非负性与特殊事件的概率|重点-概率的非负性与特殊事件的概率]]",
+      "mathmap_file": "知识点/知识点-概率的非负性与特殊事件的概率.md",
+      "x": 350,
+      "y": 2940,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_prob_basic_prop_1_2"
+    },
+    {
+      "id": "66847b93af20b045",
+      "type": "text",
+      "text": "[[知识点/知识点-互斥事件的概率加法公式|知识点-互斥事件的概率加法公式]]\n![[概念或公式/重点/重点-互斥事件的概率加法公式|重点-互斥事件的概率加法公式]]",
+      "mathmap_file": "知识点/知识点-互斥事件的概率加法公式.md",
+      "x": 350,
+      "y": 3200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_prob_additive_prop_3"
+    },
+    {
+      "id": "fe3eaf0bf039ac55",
+      "type": "text",
+      "text": "[[知识点/知识点-对立事件的概率与概率的单调性|知识点-对立事件的概率与概率的单调性]]\n![[概念或公式/重点/重点-对立事件的概率与概率的单调性|重点-对立事件的概率与概率的单调性]]",
+      "mathmap_file": "知识点/知识点-对立事件的概率与概率的单调性.md",
+      "x": 350,
+      "y": 3460,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_prob_complement_monotone_prop_4_5"
+    },
+    {
+      "id": "df1a99e033309be5",
+      "type": "text",
+      "text": "[[知识点/知识点-概率的一般加法公式|知识点-概率的一般加法公式]]\n![[概念或公式/重点/重点-概率的一般加法公式|重点-概率的一般加法公式]]",
+      "mathmap_file": "知识点/知识点-概率的一般加法公式.md",
+      "x": 350,
+      "y": 3720,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10a_prob_general_addition_prop_6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "13ffe6158384e674",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "26242288912188ed",
+      "toSide": "left"
+    },
+    {
+      "id": "fdfc838a085b8c30",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "44b57828ab5d1c79",
+      "toSide": "left"
+    },
+    {
+      "id": "f54566907edcdff1",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "2a19b42489c24d47",
+      "toSide": "left"
+    },
+    {
+      "id": "375b0517a3afe3a1",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "65b3922f28d6ca60",
+      "toSide": "left"
+    },
+    {
+      "id": "f20694f16b1f1a45",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "c235f6f7ec0ba3ad",
+      "toSide": "left"
+    },
+    {
+      "id": "7ad152ac4407c0da",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "d37759ca8c6df084",
+      "toSide": "left"
+    },
+    {
+      "id": "caac9f5359c0694f",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "576cd2dee84b2ad6",
+      "toSide": "left"
+    },
+    {
+      "id": "42cd289ed03d293a",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "7ba1b2e371159786",
+      "toSide": "left"
+    },
+    {
+      "id": "fcc69ccd4e38b602",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "d5037c0d5171fb0c",
+      "toSide": "left"
+    },
+    {
+      "id": "35b4382ee1243783",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "927855c28ba1f7e3",
+      "toSide": "left"
+    },
+    {
+      "id": "1266852cd4c516ee",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "088e0cf216dfd738",
+      "toSide": "left"
+    },
+    {
+      "id": "ba14703c4d5d1168",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "24399694a190a717",
+      "toSide": "left"
+    },
+    {
+      "id": "5a0918ad9fbd77ab",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "66847b93af20b045",
+      "toSide": "left"
+    },
+    {
+      "id": "f505862b956d2084",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "fe3eaf0bf039ac55",
+      "toSide": "left"
+    },
+    {
+      "id": "2bab49e232debecf",
+      "fromNode": "452681a37408d838",
+      "fromSide": "right",
+      "toNode": "df1a99e033309be5",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:10.1 随机事件与概率",
+    "source_id": "rja-required-2"
+  }
+}

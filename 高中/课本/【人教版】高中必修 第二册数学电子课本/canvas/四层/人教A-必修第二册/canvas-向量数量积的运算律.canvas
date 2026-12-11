@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "9652baff7978d952",
+      "type": "text",
+      "text": "# 向量数量积的运算律",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0a25451d2ac0eb3f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "01752db32a143914",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/向量数量积的运算律练习|向量数量积的运算律练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5870d134a7ca63ab",
+      "type": "text",
+      "text": "[[知识点/知识点-向量数量积的运算律及其证明|知识点-向量数量积的运算律及其证明]]\n![[概念或公式/重点/重点-向量数量积的运算律及其证明|重点-向量数量积的运算律及其证明]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7bf399c0fb199397",
+      "type": "text",
+      "text": "[[问题袋/探究-类比数的乘法探究数量积的运算律|探究-类比数的乘法探究数量积的运算律]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ce96a2ca30ae0812",
+      "type": "text",
+      "text": "[[问题袋/思考-向量数量积是否满足结合律|思考-向量数量积是否满足结合律]]",
+      "x": 1030,
+      "y": 30,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2728b9e40394aae9",
+      "type": "text",
+      "text": "[[习题/LQ070000000038|LQ070000000038]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "91f50171f9dc7827",
+      "type": "text",
+      "text": "[[习题/LQ070000000039|LQ070000000039]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a03797e6e44d7b56",
+      "type": "text",
+      "text": "[[习题/LQ070000000040|LQ070000000040]]",
+      "x": 1030,
+      "y": 390,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e7b8b850286e41ec",
+      "fromNode": "7bf399c0fb199397",
+      "fromSide": "right",
+      "toNode": "5870d134a7ca63ab",
+      "toSide": "left"
+    },
+    {
+      "id": "1f6f33175580f6ab",
+      "fromNode": "5870d134a7ca63ab",
+      "fromSide": "right",
+      "toNode": "ce96a2ca30ae0812",
+      "toSide": "left"
+    },
+    {
+      "id": "754d03e76e577957",
+      "fromNode": "5870d134a7ca63ab",
+      "fromSide": "right",
+      "toNode": "2728b9e40394aae9",
+      "toSide": "left"
+    },
+    {
+      "id": "15a40828129608de",
+      "fromNode": "5870d134a7ca63ab",
+      "fromSide": "right",
+      "toNode": "91f50171f9dc7827",
+      "toSide": "left"
+    },
+    {
+      "id": "d162c1707c7303d2",
+      "fromNode": "5870d134a7ca63ab",
+      "fromSide": "right",
+      "toNode": "a03797e6e44d7b56",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-6.2.4.2",
+    "source_id": "rja-required-2"
+  }
+}

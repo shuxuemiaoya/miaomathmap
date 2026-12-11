@@ -14,8 +14,9 @@ knowledge_local_ids: ["LK_ch5c_phi_transform", "LK_ch5c_omega_transform", "LK_ch
 所属组织: ["[[组织层/人教A-必修第一册.md#5.6 函数 y=Asin(ωx+φ)]]"]
 相关练习组织: ["[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/函数 y=Asin(ωx+φ) 的图象练习.md]]"]
 相关练习组织（范围关联）: ["[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.6.md]]"]
+canvas:
+  - "[[canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"
 ---
-
 # 函数 y=Asin(ωx+φ) 的图象
 
 ## 情境引入与思考

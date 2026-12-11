@@ -1,0 +1,224 @@
+{
+  "nodes": [
+    {
+      "id": "544f4924fbdc652d",
+      "type": "text",
+      "text": "# 8.1 基本立体图形\n[课时详图：多面体与棱柱、棱锥、棱台](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%A4%9A%E9%9D%A2%E4%BD%93%E4%B8%8E%E6%A3%B1%E6%9F%B1%E3%80%81%E6%A3%B1%E9%94%A5%E3%80%81%E6%A3%B1%E5%8F%B0.canvas)\n[课时详图：圆柱、圆锥、圆台、球与简单组合体](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%9C%86%E6%9F%B1%E3%80%81%E5%9C%86%E9%94%A5%E3%80%81%E5%9C%86%E5%8F%B0%E3%80%81%E7%90%83%E4%B8%8E%E7%AE%80%E5%8D%95%E7%BB%84%E5%90%88%E4%BD%93.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "759a8e7a06b571c7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "71d7e693102e12ab",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/习题8.1|习题8.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d2640ad114d232ae",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%9F%BA%E6%9C%AC%E7%AB%8B%E4%BD%93%E5%9B%BE%E5%BD%A2%E7%9A%84%E5%BC%95%E5%85%A5%E4%B8%8E%E7%A9%BA%E9%97%B4%E5%87%A0%E4%BD%95%E4%BD%93.md)",
+      "x": -220,
+      "y": 380,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "1bdda0e5a78b9d71",
+      "type": "text",
+      "text": "[[知识点/知识点-多面体与旋转体|知识点-多面体与旋转体]]\n![[概念或公式/重点/重点-多面体与旋转体|重点-多面体与旋转体]]",
+      "mathmap_file": "知识点/知识点-多面体与旋转体.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_polyhedron_rotation"
+    },
+    {
+      "id": "8aa6c6d5b0b0e155",
+      "type": "text",
+      "text": "[[知识点/知识点-棱柱的结构特征与分类|知识点-棱柱的结构特征与分类]]\n![[概念或公式/重点/重点-棱柱的结构特征与分类|重点-棱柱的结构特征与分类]]",
+      "mathmap_file": "知识点/知识点-棱柱的结构特征与分类.md",
+      "x": 930,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_prism"
+    },
+    {
+      "id": "094ab81ebc5ae6fe",
+      "type": "text",
+      "text": "[[知识点/知识点-棱锥的结构特征与正棱锥|知识点-棱锥的结构特征与正棱锥]]\n![[概念或公式/重点/重点-棱锥的结构特征与正棱锥|重点-棱锥的结构特征与正棱锥]]",
+      "mathmap_file": "知识点/知识点-棱锥的结构特征与正棱锥.md",
+      "x": 930,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_pyramid"
+    },
+    {
+      "id": "304e66849784d114",
+      "type": "text",
+      "text": "[[知识点/知识点-圆柱的结构特征与表示|知识点-圆柱的结构特征与表示]]\n![[概念或公式/重点/重点-圆柱的结构特征与表示|重点-圆柱的结构特征与表示]]",
+      "mathmap_file": "知识点/知识点-圆柱的结构特征与表示.md",
+      "x": 930,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_cylinder"
+    },
+    {
+      "id": "56fa87126be19ab8",
+      "type": "text",
+      "text": "[[知识点/知识点-棱台的结构特征与表示|知识点-棱台的结构特征与表示]]\n![[概念或公式/重点/重点-棱台的结构特征与表示|重点-棱台的结构特征与表示]]",
+      "mathmap_file": "知识点/知识点-棱台的结构特征与表示.md",
+      "x": 1510,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_frustum_pyramid"
+    },
+    {
+      "id": "39264f7645d7f3d2",
+      "type": "text",
+      "text": "[[知识点/知识点-圆锥的结构特征与表示|知识点-圆锥的结构特征与表示]]\n![[概念或公式/重点/重点-圆锥的结构特征与表示|重点-圆锥的结构特征与表示]]",
+      "mathmap_file": "知识点/知识点-圆锥的结构特征与表示.md",
+      "x": 1510,
+      "y": 470,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_cone"
+    },
+    {
+      "id": "2f779084f09705f3",
+      "type": "text",
+      "text": "[[知识点/知识点-圆台的结构特征与表示|知识点-圆台的结构特征与表示]]\n![[概念或公式/重点/重点-圆台的结构特征与表示|重点-圆台的结构特征与表示]]",
+      "mathmap_file": "知识点/知识点-圆台的结构特征与表示.md",
+      "x": 2090,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_frustum_cone"
+    },
+    {
+      "id": "e763740c4796a28c",
+      "type": "text",
+      "text": "[[知识点/知识点-球与常见简单几何体的分类|知识点-球与常见简单几何体的分类]]\n![[概念或公式/重点/重点-球与常见简单几何体的分类|重点-球与常见简单几何体的分类]]",
+      "mathmap_file": "知识点/知识点-球与常见简单几何体的分类.md",
+      "x": 2670,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_sphere_and_classification"
+    },
+    {
+      "id": "c00e1937e0b2e83d",
+      "type": "text",
+      "text": "[[知识点/知识点-简单组合体的结构与构成形式|知识点-简单组合体的结构与构成形式]]\n![[概念或公式/重点/重点-简单组合体的结构与构成形式|重点-简单组合体的结构与构成形式]]",
+      "mathmap_file": "知识点/知识点-简单组合体的结构与构成形式.md",
+      "x": 3250,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch8a_composite_solid"
+    }
+  ],
+  "edges": [
+    {
+      "id": "17092519d1e816db",
+      "fromNode": "d2640ad114d232ae",
+      "fromSide": "right",
+      "toNode": "1bdda0e5a78b9d71",
+      "toSide": "left"
+    },
+    {
+      "id": "dddad618ac19db6e",
+      "fromNode": "1bdda0e5a78b9d71",
+      "fromSide": "right",
+      "toNode": "8aa6c6d5b0b0e155",
+      "toSide": "left"
+    },
+    {
+      "id": "c0158e3f4bbdb499",
+      "fromNode": "1bdda0e5a78b9d71",
+      "fromSide": "right",
+      "toNode": "094ab81ebc5ae6fe",
+      "toSide": "left"
+    },
+    {
+      "id": "d1a9ea389d618532",
+      "fromNode": "094ab81ebc5ae6fe",
+      "fromSide": "right",
+      "toNode": "56fa87126be19ab8",
+      "toSide": "left"
+    },
+    {
+      "id": "18004103e3fafdc6",
+      "fromNode": "1bdda0e5a78b9d71",
+      "fromSide": "right",
+      "toNode": "304e66849784d114",
+      "toSide": "left"
+    },
+    {
+      "id": "71e56103029a55c9",
+      "fromNode": "304e66849784d114",
+      "fromSide": "right",
+      "toNode": "39264f7645d7f3d2",
+      "toSide": "left"
+    },
+    {
+      "id": "637a816da9e6d312",
+      "fromNode": "39264f7645d7f3d2",
+      "fromSide": "right",
+      "toNode": "2f779084f09705f3",
+      "toSide": "left"
+    },
+    {
+      "id": "2eb787956239d33d",
+      "fromNode": "8aa6c6d5b0b0e155",
+      "fromSide": "right",
+      "toNode": "e763740c4796a28c",
+      "toSide": "left"
+    },
+    {
+      "id": "332756811b6aee1e",
+      "fromNode": "56fa87126be19ab8",
+      "fromSide": "right",
+      "toNode": "e763740c4796a28c",
+      "toSide": "left"
+    },
+    {
+      "id": "710a514a3340b7eb",
+      "fromNode": "2f779084f09705f3",
+      "fromSide": "right",
+      "toNode": "e763740c4796a28c",
+      "toSide": "left"
+    },
+    {
+      "id": "b0b4093ae451368d",
+      "fromNode": "e763740c4796a28c",
+      "fromSide": "right",
+      "toNode": "c00e1937e0b2e83d",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:8.1 基本立体图形",
+    "source_id": "rja-required-2"
+  }
+}

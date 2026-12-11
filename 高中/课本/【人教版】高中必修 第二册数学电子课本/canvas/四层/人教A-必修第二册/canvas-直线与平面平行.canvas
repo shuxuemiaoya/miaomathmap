@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "f051b2de947c890b",
+      "type": "text",
+      "text": "# 8.5.2 直线与平面平行",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f66e8beed8cfb70e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "88a346ffaa21ad40",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/8.5.2 直线与平面平行练习|8.5.2 直线与平面平行练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "896ee9a9b3955aa9",
+      "type": "text",
+      "text": "[[知识点/知识点-直线与平面平行的判定定理|知识点-直线与平面平行的判定定理]]\n![[概念或公式/重点/重点-直线与平面平行的判定定理|重点-直线与平面平行的判定定理]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ee1c929ae4958245",
+      "type": "text",
+      "text": "[[问题袋/情境引入-怎样判定直线与平面平行|情境引入-怎样判定直线与平面平行]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "56d1c2acd3a104ab",
+      "type": "text",
+      "text": "[[问题袋/观察-门扇转动与矩形硬纸板转动中的线面平行现象|观察-门扇转动与矩形硬纸板转动中的线面平行现象]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "45313a002516c20b",
+      "type": "text",
+      "text": "[[习题/LQ070000000341|LQ070000000341]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2c3c9f3740e561b5",
+      "type": "text",
+      "text": "[[小提示/小提示-证明直线与平面平行的基本思路|小提示-证明直线与平面平行的基本思路]]",
+      "x": 1530,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d6ba09864d74bc24",
+      "type": "text",
+      "text": "[[小提示/小提示-空间平行转化为平面平行的常用方法|小提示-空间平行转化为平面平行的常用方法]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "abbf0bd34b814d3b",
+      "type": "text",
+      "text": "[[知识点/知识点-直线与平面平行的性质定理|知识点-直线与平面平行的性质定理]]\n![[概念或公式/重点/重点-直线与平面平行的性质定理|重点-直线与平面平行的性质定理]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "a170b645423c108e",
+      "type": "text",
+      "text": "[[问题袋/情境引入-直线与平面平行能推出哪些结论|情境引入-直线与平面平行能推出哪些结论]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e95cf57722121802",
+      "type": "text",
+      "text": "[[习题/LQ070000000342|LQ070000000342]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "1cd75dbec7120572",
+      "fromNode": "ee1c929ae4958245",
+      "fromSide": "right",
+      "toNode": "896ee9a9b3955aa9",
+      "toSide": "left"
+    },
+    {
+      "id": "eb271dc19b7b89d2",
+      "fromNode": "56d1c2acd3a104ab",
+      "fromSide": "right",
+      "toNode": "896ee9a9b3955aa9",
+      "toSide": "left"
+    },
+    {
+      "id": "7589ceabb9caf9b9",
+      "fromNode": "896ee9a9b3955aa9",
+      "fromSide": "right",
+      "toNode": "45313a002516c20b",
+      "toSide": "left"
+    },
+    {
+      "id": "4fe2e849c7a124a1",
+      "fromNode": "45313a002516c20b",
+      "fromSide": "right",
+      "toNode": "2c3c9f3740e561b5",
+      "toSide": "left"
+    },
+    {
+      "id": "0109199758d0537c",
+      "fromNode": "896ee9a9b3955aa9",
+      "fromSide": "right",
+      "toNode": "d6ba09864d74bc24",
+      "toSide": "left"
+    },
+    {
+      "id": "8582a8b4adfab052",
+      "fromNode": "a170b645423c108e",
+      "fromSide": "right",
+      "toNode": "abbf0bd34b814d3b",
+      "toSide": "left"
+    },
+    {
+      "id": "b85b561adff84e61",
+      "fromNode": "abbf0bd34b814d3b",
+      "fromSide": "right",
+      "toNode": "e95cf57722121802",
+      "toSide": "left"
+    },
+    {
+      "id": "b806438cb0ce208b",
+      "fromNode": "896ee9a9b3955aa9",
+      "fromSide": "bottom",
+      "toNode": "abbf0bd34b814d3b",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.5.2",
+    "source_id": "rja-required-2"
+  }
+}

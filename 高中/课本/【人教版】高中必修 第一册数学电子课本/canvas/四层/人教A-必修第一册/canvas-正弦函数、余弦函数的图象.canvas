@@ -1,0 +1,256 @@
+{
+  "nodes": [
+    {
+      "id": "e619cf384da763a3",
+      "type": "text",
+      "text": "# 正弦函数、余弦函数的图象",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "555670a8cb0671a6",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e38feebf2ba7dd6a",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/正弦函数、余弦函数的图象练习|正弦函数、余弦函数的图象练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "198dcbe011e400b4",
+      "type": "text",
+      "text": "[[知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象|知识点-利用单位圆画正弦函数在[0,2π]上的图象]]\n![[概念或公式/重点/重点-利用单位圆画正弦函数在[0,2π]上的图象|重点-利用单位圆画正弦函数在[0,2π]上的图象]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "5398240054f4b826",
+      "type": "text",
+      "text": "[[问题袋/情境引入-三角函数图象与性质的研究思路|情境引入-三角函数图象与性质的研究思路]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8ecc30978541f128",
+      "type": "text",
+      "text": "[[问题袋/思考-利用单位圆确定正弦函数图象上的点|思考-利用单位圆确定正弦函数图象上的点]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "945c572435b4c369",
+      "type": "text",
+      "text": "[[知识点/知识点-正弦曲线的形成与特征|知识点-正弦曲线的形成与特征]]\n![[概念或公式/重点/重点-正弦曲线的形成与特征|重点-正弦曲线的形成与特征]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ce9a712f041f2c23",
+      "type": "text",
+      "text": "[[问题袋/思考-由[0,2π]上图象想象正弦函数在R上的图象|思考-由[0,2π]上图象想象正弦函数在R上的图象]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e35d455bd4fcfa9c",
+      "type": "text",
+      "text": "[[知识点/知识点-正弦函数的五点画图法|知识点-正弦函数的五点画图法]]\n![[概念或公式/重点/重点-正弦函数的五点画图法|重点-正弦函数的五点画图法]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "81edf11b4078c157",
+      "type": "text",
+      "text": "[[问题袋/思考-确定正弦函数图象形状的五个关键点|思考-确定正弦函数图象形状的五个关键点]]",
+      "x": -50,
+      "y": 730,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2b504b75a90f82e1",
+      "type": "text",
+      "text": "[[知识点/知识点-余弦函数的图象与余弦曲线|知识点-余弦函数的图象与余弦曲线]]\n![[概念或公式/重点/重点-余弦函数的图象与余弦曲线|重点-余弦函数的图象与余弦曲线]]",
+      "x": 450,
+      "y": 920,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b401b3bb7f8f56bb",
+      "type": "text",
+      "text": "[[问题袋/思考-由正弦曲线通过图形变换得到余弦曲线|思考-由正弦曲线通过图形变换得到余弦曲线]]",
+      "x": -50,
+      "y": 990,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "18b90d75bac690ef",
+      "type": "text",
+      "text": "[[问题袋/问题-说明正弦曲线向左平移二分之π得到余弦曲线的理由|问题-说明正弦曲线向左平移二分之π得到余弦曲线的理由]]",
+      "x": 1030,
+      "y": 750,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ee8afa52c9d15949",
+      "type": "text",
+      "text": "[[问题袋/探究-用五点法画余弦函数在[-π,π]上的简图|探究-用五点法画余弦函数在[-π,π]上的简图]]",
+      "x": 1030,
+      "y": 870,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "578583d5619cff93",
+      "type": "text",
+      "text": "[[习题/LQ070000000466|LQ070000000466]]",
+      "x": 1030,
+      "y": 990,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e0c4f1ca31b2637f",
+      "type": "text",
+      "text": "[[问题袋/思考-通过图象变换画出变形正弦与余弦函数简图|思考-通过图象变换画出变形正弦与余弦函数简图]]",
+      "x": 1030,
+      "y": 1110,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bdcafd56d0dae9be",
+      "type": "text",
+      "text": "[[小提示/小提示-五点画图法与图象平移结合校验|小提示-五点画图法与图象平移结合校验]]",
+      "x": 1030,
+      "y": 1230,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "02c99304135cb8f4",
+      "fromNode": "5398240054f4b826",
+      "fromSide": "right",
+      "toNode": "198dcbe011e400b4",
+      "toSide": "left"
+    },
+    {
+      "id": "386c560230da12e3",
+      "fromNode": "8ecc30978541f128",
+      "fromSide": "right",
+      "toNode": "198dcbe011e400b4",
+      "toSide": "left"
+    },
+    {
+      "id": "95ef55324f1e6b85",
+      "fromNode": "ce9a712f041f2c23",
+      "fromSide": "right",
+      "toNode": "945c572435b4c369",
+      "toSide": "left"
+    },
+    {
+      "id": "dbe8fa60aa93fad1",
+      "fromNode": "81edf11b4078c157",
+      "fromSide": "right",
+      "toNode": "e35d455bd4fcfa9c",
+      "toSide": "left"
+    },
+    {
+      "id": "6a75558495cdb361",
+      "fromNode": "b401b3bb7f8f56bb",
+      "fromSide": "right",
+      "toNode": "2b504b75a90f82e1",
+      "toSide": "left"
+    },
+    {
+      "id": "7ce9cfac2b300b85",
+      "fromNode": "2b504b75a90f82e1",
+      "fromSide": "right",
+      "toNode": "18b90d75bac690ef",
+      "toSide": "left"
+    },
+    {
+      "id": "e7e5e17c1f2c5cb6",
+      "fromNode": "2b504b75a90f82e1",
+      "fromSide": "right",
+      "toNode": "ee8afa52c9d15949",
+      "toSide": "left"
+    },
+    {
+      "id": "45a8dcc5f2ca9884",
+      "fromNode": "2b504b75a90f82e1",
+      "fromSide": "right",
+      "toNode": "578583d5619cff93",
+      "toSide": "left"
+    },
+    {
+      "id": "1a44dac224c955bd",
+      "fromNode": "2b504b75a90f82e1",
+      "fromSide": "right",
+      "toNode": "e0c4f1ca31b2637f",
+      "toSide": "left"
+    },
+    {
+      "id": "8f25817f201daca6",
+      "fromNode": "2b504b75a90f82e1",
+      "fromSide": "right",
+      "toNode": "bdcafd56d0dae9be",
+      "toSide": "left"
+    },
+    {
+      "id": "82553f3f591da682",
+      "fromNode": "198dcbe011e400b4",
+      "fromSide": "bottom",
+      "toNode": "945c572435b4c369",
+      "toSide": "top"
+    },
+    {
+      "id": "757dce404883482a",
+      "fromNode": "945c572435b4c369",
+      "fromSide": "bottom",
+      "toNode": "e35d455bd4fcfa9c",
+      "toSide": "top"
+    },
+    {
+      "id": "acb2436a5076bebc",
+      "fromNode": "945c572435b4c369",
+      "fromSide": "bottom",
+      "toNode": "2b504b75a90f82e1",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.4.1",
+    "source_id": "rja-required-1"
+  }
+}

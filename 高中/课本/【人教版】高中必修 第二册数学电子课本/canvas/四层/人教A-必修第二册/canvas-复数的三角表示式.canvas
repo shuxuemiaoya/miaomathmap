@@ -1,0 +1,240 @@
+{
+  "nodes": [
+    {
+      "id": "8d92a51fe771ab28",
+      "type": "text",
+      "text": "# 7.3.1 复数的三角表示式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "16f9b334acdf5397",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas--%20%E5%A4%8D%E6%95%B0%E7%9A%84%E4%B8%89%E8%A7%92%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a72626653376602e",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第七章 复数/7.3.1 复数的三角表示式练习|7.3.1 复数的三角表示式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bfe62c6095a3e5d8",
+      "type": "text",
+      "text": "[[知识点/知识点-用向量的模与方向角表示复数|知识点-用向量的模与方向角表示复数]]\n![[概念或公式/重点/重点-用向量的模与方向角表示复数|重点-用向量的模与方向角表示复数]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "da04c1ee5d312db1",
+      "type": "text",
+      "text": "[[问题袋/情境引入-引入复数的三角表示|情境引入-引入复数的三角表示]]",
+      "x": -50,
+      "y": 30,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "98f0a86d834f7ad8",
+      "type": "text",
+      "text": "[[问题袋/问题-借助复数的几何意义探索复数的其他表示形式|问题-借助复数的几何意义探索复数的其他表示形式]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8cecd2ab1db8f03d",
+      "type": "text",
+      "text": "[[问题袋/探究-借助向量的大小和方向表示复数|探究-借助向量的大小和方向表示复数]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1b57911bef389742",
+      "type": "text",
+      "text": "[[问题袋/思考-用向量的模和角θ表示复数z|思考-用向量的模和角θ表示复数z]]",
+      "x": -50,
+      "y": 390,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4a48d26209f2a260",
+      "type": "text",
+      "text": "[[问题袋/问题-复数三角表示结论在实轴或虚轴上的成立性|问题-复数三角表示结论在实轴或虚轴上的成立性]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "235040cd35635b60",
+      "type": "text",
+      "text": "[[知识点/知识点-复数的三角表示式、辐角与辐角主值|知识点-复数的三角表示式、辐角与辐角主值]]\n![[概念或公式/重点/重点-复数的三角表示式、辐角与辐角主值|重点-复数的三角表示式、辐角与辐角主值]]",
+      "x": 450,
+      "y": 510,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0b1e784c3202dcef",
+      "type": "text",
+      "text": "[[习题/LQ070000000222|LQ070000000222]]",
+      "x": 1030,
+      "y": 460,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f0b43d720a0c208f",
+      "type": "text",
+      "text": "[[小提示/小提示-三角形式中辐角不必一定取主值|小提示-三角形式中辐角不必一定取主值]]",
+      "x": 1530,
+      "y": 460,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bbeb54ed389a9649",
+      "type": "text",
+      "text": "[[习题/LQ070000000223|LQ070000000223]]",
+      "x": 1030,
+      "y": 580,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4e856f7237d87e97",
+      "type": "text",
+      "text": "[[小提示/小提示-非零复数辐角的多值性与零向量辐角的任意性|小提示-非零复数辐角的多值性与零向量辐角的任意性]]",
+      "x": 1030,
+      "y": 700,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f9faf5011f0fdc69",
+      "type": "text",
+      "text": "[[知识点/知识点-复数三角形式相等的充要条件|知识点-复数三角形式相等的充要条件]]\n![[概念或公式/重点/重点-复数三角形式相等的充要条件|重点-复数三角形式相等的充要条件]]",
+      "x": 450,
+      "y": 820,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c6642d23aa8ed3bc",
+      "type": "text",
+      "text": "[[问题袋/思考-三角形式表示的两个复数相等的条件|思考-三角形式表示的两个复数相等的条件]]",
+      "x": -50,
+      "y": 890,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d98ad0f56e734d43",
+      "fromNode": "da04c1ee5d312db1",
+      "fromSide": "right",
+      "toNode": "bfe62c6095a3e5d8",
+      "toSide": "left"
+    },
+    {
+      "id": "010a41f685b7d601",
+      "fromNode": "98f0a86d834f7ad8",
+      "fromSide": "right",
+      "toNode": "bfe62c6095a3e5d8",
+      "toSide": "left"
+    },
+    {
+      "id": "afd3916eaa16c211",
+      "fromNode": "8cecd2ab1db8f03d",
+      "fromSide": "right",
+      "toNode": "bfe62c6095a3e5d8",
+      "toSide": "left"
+    },
+    {
+      "id": "af6074fcf5b4ef76",
+      "fromNode": "1b57911bef389742",
+      "fromSide": "right",
+      "toNode": "bfe62c6095a3e5d8",
+      "toSide": "left"
+    },
+    {
+      "id": "31db292feb3c62db",
+      "fromNode": "bfe62c6095a3e5d8",
+      "fromSide": "right",
+      "toNode": "4a48d26209f2a260",
+      "toSide": "left"
+    },
+    {
+      "id": "0e98cd181eebcf73",
+      "fromNode": "235040cd35635b60",
+      "fromSide": "right",
+      "toNode": "0b1e784c3202dcef",
+      "toSide": "left"
+    },
+    {
+      "id": "38f745906579f5ff",
+      "fromNode": "0b1e784c3202dcef",
+      "fromSide": "right",
+      "toNode": "f0b43d720a0c208f",
+      "toSide": "left"
+    },
+    {
+      "id": "eb001dfbdf791149",
+      "fromNode": "235040cd35635b60",
+      "fromSide": "right",
+      "toNode": "bbeb54ed389a9649",
+      "toSide": "left"
+    },
+    {
+      "id": "599b1255ab096476",
+      "fromNode": "235040cd35635b60",
+      "fromSide": "right",
+      "toNode": "4e856f7237d87e97",
+      "toSide": "left"
+    },
+    {
+      "id": "ca2574284f9e58ae",
+      "fromNode": "c6642d23aa8ed3bc",
+      "fromSide": "right",
+      "toNode": "f9faf5011f0fdc69",
+      "toSide": "left"
+    },
+    {
+      "id": "82ba62dbe76204fb",
+      "fromNode": "bfe62c6095a3e5d8",
+      "fromSide": "bottom",
+      "toNode": "235040cd35635b60",
+      "toSide": "top"
+    },
+    {
+      "id": "79a441b9aefe1112",
+      "fromNode": "235040cd35635b60",
+      "fromSide": "bottom",
+      "toNode": "f9faf5011f0fdc69",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-7.3.1",
+    "source_id": "rja-required-2"
+  }
+}

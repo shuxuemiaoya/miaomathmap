@@ -13,7 +13,6 @@ knowledge_local_id: "LK_ch3_hook_func"
 knowledge_local_ids: ["LK_ch3_hook_func"]
 所属组织: ["[[组织层/人教A-必修第一册.md#第三章 函数的概念与性质]]"]
 ---
-
 # 探究与发现 探究函数y=x+1/x的图象与性质
 
 ## 知识讲解

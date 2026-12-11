@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "004fbbdd726b54cd",
+      "type": "text",
+      "text": "# 1.5 全称量词与存在量词\n[课时详图：全称量词与存在量词](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)\n[课时详图：全称量词命题和存在量词命题的否定](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E5%91%BD%E9%A2%98%E5%92%8C%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D%E5%91%BD%E9%A2%98%E7%9A%84%E5%90%A6%E5%AE%9A.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "fafa056e6a7c9e36",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1fc2eae1f97584fa",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.5|习题1.5]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "7a79c95434607565",
+      "type": "text",
+      "text": "[[知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]\n![[概念或公式/重点/重点-全称量词命题的否定|重点-全称量词命题的否定]]",
+      "mathmap_file": "知识点/知识点-全称量词命题的否定.md",
+      "mathmap_atom_id": "LK_ch1_univ_negation",
+      "x": 1280,
+      "y": 80,
+      "width": 330,
+      "height": 160
+    },
+    {
+      "id": "13584190fa44dcc8",
+      "type": "text",
+      "text": "[[知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]\n![[概念或公式/重点/重点-存在量词命题的否定|重点-存在量词命题的否定]]",
+      "mathmap_file": "知识点/知识点-存在量词命题的否定.md",
+      "mathmap_atom_id": "LK_ch1_exist_negation",
+      "x": 1280,
+      "y": 300,
+      "width": 330,
+      "height": 160
+    },
+    {
+      "id": "b102fdff7ca2210f",
+      "type": "text",
+      "text": "![[知识点/知识点-量词的概念与作用|知识点-量词的概念与作用]]",
+      "x": -65,
+      "y": 150,
+      "width": 515,
+      "height": 240
+    },
+    {
+      "id": "3b86932eb19e1971",
+      "type": "text",
+      "text": "[[知识点/知识点-存在量词与存在量词命题|知识点-存在量词与存在量词命题]]\n![[概念或公式/重点/重点-存在量词与存在量词命题|重点-存在量词与存在量词命题]]",
+      "mathmap_file": "知识点/知识点-存在量词与存在量词命题.md",
+      "mathmap_atom_id": "LK_ch1_existential_quantifier",
+      "x": 700,
+      "y": 300,
+      "width": 330,
+      "height": 160
+    },
+    {
+      "id": "fe0c09ee2143b769",
+      "type": "text",
+      "text": "[[知识点/知识点-全称量词与全称量词命题|知识点-全称量词与全称量词命题]]\n![[概念或公式/重点/重点-全称量词与全称量词命题|重点-全称量词与全称量词命题]]",
+      "mathmap_file": "知识点/知识点-全称量词与全称量词命题.md",
+      "mathmap_atom_id": "LK_ch1_universal_quantifier",
+      "x": 700,
+      "y": 80,
+      "width": 330,
+      "height": 160
+    }
+  ],
+  "edges": [
+    {
+      "id": "f1a60c7daec61db0",
+      "fromNode": "fe0c09ee2143b769",
+      "fromSide": "right",
+      "toNode": "7a79c95434607565",
+      "toSide": "left"
+    },
+    {
+      "id": "ac300fb837e53ec6",
+      "fromNode": "3b86932eb19e1971",
+      "fromSide": "right",
+      "toNode": "7a79c95434607565",
+      "toSide": "left"
+    },
+    {
+      "id": "1ce7a1fb292dfff7",
+      "fromNode": "3b86932eb19e1971",
+      "fromSide": "right",
+      "toNode": "13584190fa44dcc8",
+      "toSide": "left"
+    },
+    {
+      "id": "6a28573b482acb24",
+      "fromNode": "fe0c09ee2143b769",
+      "fromSide": "right",
+      "toNode": "13584190fa44dcc8",
+      "toSide": "left"
+    },
+    {
+      "id": "acf6ec2c23b8ca7f",
+      "fromNode": "b102fdff7ca2210f",
+      "fromSide": "right",
+      "toNode": "fe0c09ee2143b769",
+      "toSide": "left"
+    },
+    {
+      "id": "d90cc1d9154272ee",
+      "fromNode": "b102fdff7ca2210f",
+      "fromSide": "right",
+      "toNode": "3b86932eb19e1971",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.5 全称量词与存在量词",
+    "source_id": "rja-required-1"
+  }
+}

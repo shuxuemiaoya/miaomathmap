@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "f1a04a57de812e78",
+      "type": "text",
+      "text": "# 8.5.3 平面与平面平行",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "764cae54437893e7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2e7e5fad8952a216",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/8.5.3 平面与平面平行练习|8.5.3 平面与平面平行练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1d09f5888ef71914",
+      "type": "text",
+      "text": "[[知识点/知识点-平面与平面平行的判定定理|知识点-平面与平面平行的判定定理]]\n![[概念或公式/重点/重点-平面与平面平行的判定定理|重点-平面与平面平行的判定定理]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "63b6bf1c3936a085",
+      "type": "text",
+      "text": "[[问题袋/情境引入-如何简便判定平面与平面平行|情境引入-如何简便判定平面与平面平行]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "474b835874e8d137",
+      "type": "text",
+      "text": "[[问题袋/探究-用两条平行或相交直线能否判定平面与平面平行|探究-用两条平行或相交直线能否判定平面与平面平行]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "55b10100d1f514b7",
+      "type": "text",
+      "text": "[[习题/LQ070000000347|LQ070000000347]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d3069fde82fddfad",
+      "type": "text",
+      "text": "[[小提示/小提示-两条平行直线不能判定面面平行|小提示-两条平行直线不能判定面面平行]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ecfcdca161a70a3b",
+      "type": "text",
+      "text": "[[知识点/知识点-平面与平面平行的性质定理|知识点-平面与平面平行的性质定理]]\n![[概念或公式/重点/重点-平面与平面平行的性质定理|重点-平面与平面平行的性质定理]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "8bffe29df3886298",
+      "type": "text",
+      "text": "[[问题袋/情境引入-平面与平面平行能推出哪些结论|情境引入-平面与平面平行能推出哪些结论]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ce3acc33d1c4ed2c",
+      "type": "text",
+      "text": "[[问题袋/思考-由平面与平面平行还能得出哪些结论|思考-由平面与平面平行还能得出哪些结论]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a4cc30befb0fabf2",
+      "type": "text",
+      "text": "[[习题/LQ070000000348|LQ070000000348]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b6afa7e7ce60caae",
+      "type": "text",
+      "text": "[[知识点/知识点-空间平行关系的相互转化|知识点-空间平行关系的相互转化]]\n![[概念或公式/重点/重点-空间平行关系的相互转化|重点-空间平行关系的相互转化]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "88087d032aff4262",
+      "fromNode": "63b6bf1c3936a085",
+      "fromSide": "right",
+      "toNode": "1d09f5888ef71914",
+      "toSide": "left"
+    },
+    {
+      "id": "afe6b977fcf27e18",
+      "fromNode": "474b835874e8d137",
+      "fromSide": "right",
+      "toNode": "1d09f5888ef71914",
+      "toSide": "left"
+    },
+    {
+      "id": "d45a09831908a868",
+      "fromNode": "1d09f5888ef71914",
+      "fromSide": "right",
+      "toNode": "55b10100d1f514b7",
+      "toSide": "left"
+    },
+    {
+      "id": "ea52b1fb3b5c7553",
+      "fromNode": "1d09f5888ef71914",
+      "fromSide": "right",
+      "toNode": "d3069fde82fddfad",
+      "toSide": "left"
+    },
+    {
+      "id": "58fa82324da8bb02",
+      "fromNode": "8bffe29df3886298",
+      "fromSide": "right",
+      "toNode": "ecfcdca161a70a3b",
+      "toSide": "left"
+    },
+    {
+      "id": "2db06c3d0e047077",
+      "fromNode": "ecfcdca161a70a3b",
+      "fromSide": "right",
+      "toNode": "ce3acc33d1c4ed2c",
+      "toSide": "left"
+    },
+    {
+      "id": "6afd16fd94ea67c7",
+      "fromNode": "ecfcdca161a70a3b",
+      "fromSide": "right",
+      "toNode": "a4cc30befb0fabf2",
+      "toSide": "left"
+    },
+    {
+      "id": "39c3e04921a44adc",
+      "fromNode": "1d09f5888ef71914",
+      "fromSide": "bottom",
+      "toNode": "ecfcdca161a70a3b",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.5.3",
+    "source_id": "rja-required-2"
+  }
+}

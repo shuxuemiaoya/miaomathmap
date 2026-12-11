@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "920417350e941395",
+      "type": "text",
+      "text": "# 5.2.2 同角三角函数的基本关系",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "81d351f8b253a7ef",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d2c8796e6d60615a",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/5.2.2 同角三角函数的基本关系练习|5.2.2 同角三角函数的基本关系练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8f480fe91b36aaf5",
+      "type": "text",
+      "text": "[[知识点/知识点-同角三角函数的基本关系|知识点-同角三角函数的基本关系]]\n![[概念或公式/重点/重点-同角三角函数的基本关系|重点-同角三角函数的基本关系]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "85c3e111ed5180cd",
+      "type": "text",
+      "text": "[[问题袋/探究-同角三角函数之间的内在关系|探究-同角三角函数之间的内在关系]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "db5aa33e994753ba",
+      "type": "text",
+      "text": "[[习题/LQ070000000419|LQ070000000419]]",
+      "x": 1030,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f4d4901a8dea4fcf",
+      "type": "text",
+      "text": "[[习题/LQ070000000420|LQ070000000420]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "dfc1c1fb43ca6dfc",
+      "type": "text",
+      "text": "[[小提示/小提示-轴线角同样满足同角平方关系|小提示-轴线角同样满足同角平方关系]]",
+      "x": 1030,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "be44cd3aa2548ad0",
+      "fromNode": "85c3e111ed5180cd",
+      "fromSide": "right",
+      "toNode": "8f480fe91b36aaf5",
+      "toSide": "left"
+    },
+    {
+      "id": "d401a896476c788a",
+      "fromNode": "8f480fe91b36aaf5",
+      "fromSide": "right",
+      "toNode": "db5aa33e994753ba",
+      "toSide": "left"
+    },
+    {
+      "id": "c54f636716fd7296",
+      "fromNode": "8f480fe91b36aaf5",
+      "fromSide": "right",
+      "toNode": "f4d4901a8dea4fcf",
+      "toSide": "left"
+    },
+    {
+      "id": "235d199944ca7ec4",
+      "fromNode": "8f480fe91b36aaf5",
+      "fromSide": "right",
+      "toNode": "dfc1c1fb43ca6dfc",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.2.3",
+    "source_id": "rja-required-1"
+  }
+}

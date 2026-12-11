@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "b97478a94df42e38",
+      "type": "text",
+      "text": "# 集合的表示方法",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1d3bc647f4c0d917",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ea27592b9b68745e",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/集合的表示方法练习|集合的表示方法练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d11546000864e7d3",
+      "type": "text",
+      "text": "[[问题袋/思考-比较自然语言、列举法与描述法的特点|思考-比较自然语言、列举法与描述法的特点]]",
+      "x": 1280,
+      "y": 720,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "68fd0bb9fc26fff7",
+      "type": "text",
+      "text": "[[小提示/小提示-理解描述法中代表元素与共同特征的对应|小提示-理解描述法中代表元素与共同特征的对应]]",
+      "x": 1287,
+      "y": 82,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6baed4614356cee6",
+      "type": "text",
+      "text": "[[问题袋/问题-用描述法表示偶数集|问题-用描述法表示偶数集]]",
+      "x": 1287,
+      "y": 890,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fc724e715008874d",
+      "type": "text",
+      "text": "[[问题袋/情境引入-集合表示方法的引入|情境引入-集合表示方法的引入]]",
+      "x": 100,
+      "y": 200,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c6101aa286bd7da0",
+      "type": "text",
+      "text": "[[问题袋/思考-列举法的局限性与描述法的引入|思考-列举法的局限性与描述法的引入]]",
+      "x": 350,
+      "y": 540,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9de2fe0be68584dc",
+      "type": "text",
+      "text": "[[知识点/知识点-集合的列举法表示|知识点-集合的列举法表示]]\n![[概念或公式/重点/重点-集合的列举法表示|重点-集合的列举法表示]]",
+      "x": 700,
+      "y": 130,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "02451b8f91a9b84e",
+      "type": "text",
+      "text": "[[知识点/知识点-集合的描述法表示|知识点-集合的描述法表示]]\n![[概念或公式/重点/重点-集合的描述法表示|重点-集合的描述法表示]]",
+      "x": 700,
+      "y": 460,
+      "width": 330,
+      "height": 220
+    },
+    {
+      "id": "5f911d2ff2563a9f",
+      "type": "text",
+      "text": "[[知识点/知识点-有理数集的描述法表达式|知识点-有理数集的描述法表达式]]\n![[概念或公式/重点/重点-有理数集的描述法表达式|重点-有理数集的描述法表达式]]",
+      "x": 700,
+      "y": 820,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b15e31bff3962b7e",
+      "type": "text",
+      "text": "![[习题/LQ070000000001|LQ070000000001]]",
+      "x": 1287,
+      "y": 200,
+      "width": 460,
+      "height": 100
+    },
+    {
+      "id": "92ee5ea86c671586",
+      "type": "text",
+      "text": "![[习题/LQ070000000002|LQ070000000002]]",
+      "x": 1287,
+      "y": 513,
+      "width": 460,
+      "height": 120
+    }
+  ],
+  "edges": [
+    {
+      "id": "cb5c2588ac1d28bb",
+      "fromNode": "fc724e715008874d",
+      "fromSide": "right",
+      "toNode": "9de2fe0be68584dc",
+      "toSide": "left"
+    },
+    {
+      "id": "7e59f128744f03d4",
+      "fromNode": "9de2fe0be68584dc",
+      "fromSide": "right",
+      "toNode": "b15e31bff3962b7e",
+      "toSide": "left"
+    },
+    {
+      "id": "f946833222430f6a",
+      "fromNode": "c6101aa286bd7da0",
+      "fromSide": "right",
+      "toNode": "02451b8f91a9b84e",
+      "toSide": "left"
+    },
+    {
+      "id": "0d1ead29b78f2bd5",
+      "fromNode": "5f911d2ff2563a9f",
+      "fromSide": "right",
+      "toNode": "6baed4614356cee6",
+      "toSide": "left"
+    },
+    {
+      "id": "35643e4ec15d3e30",
+      "fromNode": "02451b8f91a9b84e",
+      "fromSide": "right",
+      "toNode": "92ee5ea86c671586",
+      "toSide": "left"
+    },
+    {
+      "id": "ee75b4a39d9e31cb",
+      "fromNode": "02451b8f91a9b84e",
+      "fromSide": "right",
+      "toNode": "d11546000864e7d3",
+      "toSide": "left"
+    },
+    {
+      "id": "ca05e45e921209b8",
+      "fromNode": "fc724e715008874d",
+      "fromSide": "right",
+      "toNode": "02451b8f91a9b84e",
+      "toSide": "left"
+    },
+    {
+      "id": "84153c84f50aaf1e",
+      "fromNode": "02451b8f91a9b84e",
+      "fromSide": "bottom",
+      "toNode": "5f911d2ff2563a9f",
+      "toSide": "top"
+    },
+    {
+      "id": "723c3dd569a0d925",
+      "fromNode": "9de2fe0be68584dc",
+      "fromSide": "right",
+      "toNode": "68fd0bb9fc26fff7",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-1.1.2",
+    "source_id": "rja-required-1"
+  }
+}

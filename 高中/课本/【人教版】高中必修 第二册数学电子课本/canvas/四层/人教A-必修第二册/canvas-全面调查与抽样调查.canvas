@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "389162f3e6bd44d8",
+      "type": "text",
+      "text": "# 全面调查与抽样调查",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2f5108acd0560dfb",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8a2e5a25dbcb126f",
+      "type": "text",
+      "text": "[[知识点/知识点-全面调查与抽样调查|知识点-全面调查与抽样调查]]\n![[概念或公式/重点/重点-全面调查与抽样调查|重点-全面调查与抽样调查]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "fed26212a3ef3e96",
+      "type": "text",
+      "text": "[[问题袋/情境引入-获取与问题有关的数据|情境引入-获取与问题有关的数据]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "75a9d565a1420589",
+      "type": "text",
+      "text": "[[小提示/小提示-全面调查与抽样调查的适用场景|小提示-全面调查与抽样调查的适用场景]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "3374f1a6bd93e7f2",
+      "fromNode": "fed26212a3ef3e96",
+      "fromSide": "right",
+      "toNode": "8a2e5a25dbcb126f",
+      "toSide": "left"
+    },
+    {
+      "id": "c03c544e8762c976",
+      "fromNode": "8a2e5a25dbcb126f",
+      "fromSide": "right",
+      "toNode": "75a9d565a1420589",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-9.1.0",
+    "source_id": "rja-required-2"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "4b55da0f6c49e186",
+      "type": "text",
+      "text": "# 总体百分位数的估计",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "65caf0c57019588a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E6%A0%B7%E6%9C%AC%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "115902194fdca5e9",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第九章 统计/总体百分位数的估计练习|总体百分位数的估计练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "59aa9958f57f4bff",
+      "type": "text",
+      "text": "[[知识点/知识点-第80百分位数实例与阶梯水价决策|知识点-第80百分位数实例与阶梯水价决策]]\n![[概念或公式/重点/重点-第80百分位数实例与阶梯水价决策|重点-第80百分位数实例与阶梯水价决策]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "94872c345189d605",
+      "type": "text",
+      "text": "[[问题袋/情境引入-由居民月均用水量数据确定阶梯水价标准|情境引入-由居民月均用水量数据确定阶梯水价标准]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "817fe57f07a4232b",
+      "type": "text",
+      "text": "[[问题袋/问题-调查所在地区的阶梯水价标准|问题-调查所在地区的阶梯水价标准]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "72f2b231ba695b61",
+      "type": "text",
+      "text": "[[问题袋/问题-14t标准能否保证80%居民用水不超标及误差来源|问题-14t标准能否保证80%居民用水不超标及误差来源]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8e0a71fd0ddf0459",
+      "type": "text",
+      "text": "[[知识点/知识点-第p百分位数的定义、计算步骤与四分位数|知识点-第p百分位数的定义、计算步骤与四分位数]]\n![[概念或公式/重点/重点-第p百分位数的定义、计算步骤与四分位数|重点-第p百分位数的定义、计算步骤与四分位数]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "78cc570ed8ef7efe",
+      "type": "text",
+      "text": "[[习题/LQ070000000467|LQ070000000467]]",
+      "x": 1030,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8fd05db8784e4057",
+      "type": "text",
+      "text": "[[小提示/小提示-小样本估计总体的误差风险|小提示-小样本估计总体的误差风险]]",
+      "x": 1530,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6136f5d2681186ed",
+      "type": "text",
+      "text": "[[习题/LQ070000000468|LQ070000000468]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "03882a4aa48792c8",
+      "type": "text",
+      "text": "[[小提示/小提示-第p百分位数的不唯一性与计算方法选择|小提示-第p百分位数的不唯一性与计算方法选择]]",
+      "x": 1030,
+      "y": 590,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "df8b14792eb737ee",
+      "fromNode": "94872c345189d605",
+      "fromSide": "right",
+      "toNode": "59aa9958f57f4bff",
+      "toSide": "left"
+    },
+    {
+      "id": "04bed4c4379d84b6",
+      "fromNode": "817fe57f07a4232b",
+      "fromSide": "right",
+      "toNode": "59aa9958f57f4bff",
+      "toSide": "left"
+    },
+    {
+      "id": "e8b71a034419af77",
+      "fromNode": "59aa9958f57f4bff",
+      "fromSide": "right",
+      "toNode": "72f2b231ba695b61",
+      "toSide": "left"
+    },
+    {
+      "id": "38200929bdb5d863",
+      "fromNode": "8e0a71fd0ddf0459",
+      "fromSide": "right",
+      "toNode": "78cc570ed8ef7efe",
+      "toSide": "left"
+    },
+    {
+      "id": "56bc58855b4b827e",
+      "fromNode": "78cc570ed8ef7efe",
+      "fromSide": "right",
+      "toNode": "8fd05db8784e4057",
+      "toSide": "left"
+    },
+    {
+      "id": "cdffa6985c765582",
+      "fromNode": "8e0a71fd0ddf0459",
+      "fromSide": "right",
+      "toNode": "6136f5d2681186ed",
+      "toSide": "left"
+    },
+    {
+      "id": "a4bedc68c2003dfb",
+      "fromNode": "8e0a71fd0ddf0459",
+      "fromSide": "right",
+      "toNode": "03882a4aa48792c8",
+      "toSide": "left"
+    },
+    {
+      "id": "2ff094a4da0bc822",
+      "fromNode": "59aa9958f57f4bff",
+      "fromSide": "bottom",
+      "toNode": "8e0a71fd0ddf0459",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-9.2.2",
+    "source_id": "rja-required-2"
+  }
+}

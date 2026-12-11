@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "id": "ecf6a6e76abeb180",
+      "type": "text",
+      "text": "# 8.5.1 直线与直线平行",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e5ad7751239e5b1c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "35ddbc871c81481b",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/8.5.1 直线与直线平行练习|8.5.1 直线与直线平行练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "33deb058c2a5596a",
+      "type": "text",
+      "text": "[[知识点/知识点-基本事实4与平行线的传递性|知识点-基本事实4与平行线的传递性]]\n![[概念或公式/重点/重点-基本事实4与平行线的传递性|重点-基本事实4与平行线的传递性]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "e5304268dc3ae293",
+      "type": "text",
+      "text": "[[问题袋/情境引入-类比平面几何研究空间直线与平面的平行关系|情境引入-类比平面几何研究空间直线与平面的平行关系]]",
+      "x": -50,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b050812410516a0d",
+      "type": "text",
+      "text": "[[问题袋/情境引入-空间中平行直线是否具有传递性|情境引入-空间中平行直线是否具有传递性]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "69ce513a77572667",
+      "type": "text",
+      "text": "[[问题袋/观察-长方体及教室中平行线的传递实例|观察-长方体及教室中平行线的传递实例]]",
+      "x": -50,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "407f16a14543265b",
+      "type": "text",
+      "text": "[[习题/LQ070000000336|LQ070000000336]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "375f18de21d15eb0",
+      "type": "text",
+      "text": "[[问题袋/思考-空间四边形对角线相等时中点四边形的形状|思考-空间四边形对角线相等时中点四边形的形状]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "09f076f3c5027cb1",
+      "type": "text",
+      "text": "[[知识点/知识点-空间等角定理及其证明|知识点-空间等角定理及其证明]]\n![[概念或公式/重点/重点-空间等角定理及其证明|重点-空间等角定理及其证明]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "3bd1df7355d3d13f",
+      "type": "text",
+      "text": "[[问题袋/思考-空间中两边分别对应平行的两角关系|思考-空间中两边分别对应平行的两角关系]]",
+      "x": -50,
+      "y": 520,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "b25486f201cdd3f2",
+      "fromNode": "e5304268dc3ae293",
+      "fromSide": "right",
+      "toNode": "33deb058c2a5596a",
+      "toSide": "left"
+    },
+    {
+      "id": "a8faeae0f5f55cc4",
+      "fromNode": "b050812410516a0d",
+      "fromSide": "right",
+      "toNode": "33deb058c2a5596a",
+      "toSide": "left"
+    },
+    {
+      "id": "d6773e3143359e51",
+      "fromNode": "69ce513a77572667",
+      "fromSide": "right",
+      "toNode": "33deb058c2a5596a",
+      "toSide": "left"
+    },
+    {
+      "id": "7ee7d2c67843f9a2",
+      "fromNode": "33deb058c2a5596a",
+      "fromSide": "right",
+      "toNode": "407f16a14543265b",
+      "toSide": "left"
+    },
+    {
+      "id": "da279149def0f5c1",
+      "fromNode": "33deb058c2a5596a",
+      "fromSide": "right",
+      "toNode": "375f18de21d15eb0",
+      "toSide": "left"
+    },
+    {
+      "id": "0f833545b94289fc",
+      "fromNode": "3bd1df7355d3d13f",
+      "fromSide": "right",
+      "toNode": "09f076f3c5027cb1",
+      "toSide": "left"
+    },
+    {
+      "id": "f65890df0b626b24",
+      "fromNode": "33deb058c2a5596a",
+      "fromSide": "bottom",
+      "toNode": "09f076f3c5027cb1",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.5.1",
+    "source_id": "rja-required-2"
+  }
+}

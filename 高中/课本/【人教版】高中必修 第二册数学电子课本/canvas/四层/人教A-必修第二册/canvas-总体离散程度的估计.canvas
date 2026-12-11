@@ -1,0 +1,208 @@
+{
+  "nodes": [
+    {
+      "id": "9bad5591cc14b18b",
+      "type": "text",
+      "text": "# 总体离散程度的估计",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "a35025c03ddb6d55",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E6%A0%B7%E6%9C%AC%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "903825f970d13260",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第九章 统计/总体离散程度的估计练习|总体离散程度的估计练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "428346cbc5ff0184",
+      "type": "text",
+      "text": "[[知识点/知识点-极差与数据离散程度的度量引入|知识点-极差与数据离散程度的度量引入]]\n![[概念或公式/重点/重点-极差与数据离散程度的度量引入|重点-极差与数据离散程度的度量引入]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c9c48b46079c1364",
+      "type": "text",
+      "text": "[[问题袋/情境引入-由射击运动员环数比较引入数据离散程度|情境引入-由射击运动员环数比较引入数据离散程度]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "afaf500fe6a8f63c",
+      "type": "text",
+      "text": "[[知识点/知识点-方差与标准差的定义及计算变形|知识点-方差与标准差的定义及计算变形]]\n![[概念或公式/重点/重点-方差与标准差的定义及计算变形|重点-方差与标准差的定义及计算变形]]\n![[概念或公式/公式/公式-标准差计算公式|公式-标准差计算公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "856f47552a191163",
+      "type": "text",
+      "text": "[[问题袋/思考-如何定义平均距离|思考-如何定义平均距离]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "01505284f62385df",
+      "type": "text",
+      "text": "[[问题袋/问题-为何用平均距离而非总距离刻画离散程度|问题-为何用平均距离而非总距离刻画离散程度]]",
+      "x": 1030,
+      "y": 322,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "528c480bf952e781",
+      "type": "text",
+      "text": "[[问题袋/问题-标准差的取值范围及标准差为0的数据特点|问题-标准差的取值范围及标准差为0的数据特点]]",
+      "x": 1030,
+      "y": 442,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "00e62084545d046e",
+      "type": "text",
+      "text": "[[小提示/小提示-刻画数据离散程度的其他思考方向|小提示-刻画数据离散程度的其他思考方向]]",
+      "x": 1030,
+      "y": 562,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "15bd37a081fac394",
+      "type": "text",
+      "text": "[[小提示/小提示-使用计算器求方差时的自由度调整|小提示-使用计算器求方差时的自由度调整]]",
+      "x": 1030,
+      "y": 682,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "863011d480a31ece",
+      "type": "text",
+      "text": "[[知识点/知识点-总体方差、样本方差与标准差的应用|知识点-总体方差、样本方差与标准差的应用]]\n![[概念或公式/重点/重点-总体方差、样本方差与标准差的应用|重点-总体方差、样本方差与标准差的应用]]",
+      "x": 450,
+      "y": 802,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "6814de6ce6fb7c17",
+      "type": "text",
+      "text": "[[习题/LQ070000000477|LQ070000000477]]",
+      "x": 1030,
+      "y": 872,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2a75895ee31ab5fb",
+      "type": "text",
+      "text": "[[知识点/知识点-平均数与标准差共同反映数据分布范围|知识点-平均数与标准差共同反映数据分布范围]]\n![[概念或公式/重点/重点-平均数与标准差共同反映数据分布范围|重点-平均数与标准差共同反映数据分布范围]]",
+      "x": 450,
+      "y": 1062,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "7cff4c37a0cb1e73",
+      "fromNode": "c9c48b46079c1364",
+      "fromSide": "right",
+      "toNode": "428346cbc5ff0184",
+      "toSide": "left"
+    },
+    {
+      "id": "96258b6a57343fda",
+      "fromNode": "856f47552a191163",
+      "fromSide": "right",
+      "toNode": "afaf500fe6a8f63c",
+      "toSide": "left"
+    },
+    {
+      "id": "1f12febef359d433",
+      "fromNode": "afaf500fe6a8f63c",
+      "fromSide": "right",
+      "toNode": "01505284f62385df",
+      "toSide": "left"
+    },
+    {
+      "id": "d0d60c4f9e86ff71",
+      "fromNode": "afaf500fe6a8f63c",
+      "fromSide": "right",
+      "toNode": "528c480bf952e781",
+      "toSide": "left"
+    },
+    {
+      "id": "61ef3a1cc4b0345d",
+      "fromNode": "afaf500fe6a8f63c",
+      "fromSide": "right",
+      "toNode": "00e62084545d046e",
+      "toSide": "left"
+    },
+    {
+      "id": "a2377c7fefdbad28",
+      "fromNode": "afaf500fe6a8f63c",
+      "fromSide": "right",
+      "toNode": "15bd37a081fac394",
+      "toSide": "left"
+    },
+    {
+      "id": "c914faa995419693",
+      "fromNode": "863011d480a31ece",
+      "fromSide": "right",
+      "toNode": "6814de6ce6fb7c17",
+      "toSide": "left"
+    },
+    {
+      "id": "c97f35a3c33fb8b2",
+      "fromNode": "428346cbc5ff0184",
+      "fromSide": "bottom",
+      "toNode": "afaf500fe6a8f63c",
+      "toSide": "top"
+    },
+    {
+      "id": "78cad52538927dcb",
+      "fromNode": "afaf500fe6a8f63c",
+      "fromSide": "bottom",
+      "toNode": "863011d480a31ece",
+      "toSide": "top"
+    },
+    {
+      "id": "66523b42b02b000b",
+      "fromNode": "863011d480a31ece",
+      "fromSide": "bottom",
+      "toNode": "2a75895ee31ab5fb",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-9.2.4",
+    "source_id": "rja-required-2"
+  }
+}

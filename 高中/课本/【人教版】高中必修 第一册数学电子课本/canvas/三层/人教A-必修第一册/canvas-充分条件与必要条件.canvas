@@ -1,0 +1,145 @@
+{
+  "nodes": [
+    {
+      "id": "785faf2e6b02faf6",
+      "type": "text",
+      "text": "# 1.4 充分条件与必要条件\n[课时详图：充分条件与必要条件](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)\n[课时详图：充要条件](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8fa68f35fd73fa2b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "53e717fd55c1f554",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.4|习题1.4]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "7d6b405d33626469",
+      "type": "text",
+      "text": "[[知识点/知识点-充分条件的不唯一性与判定定理|知识点-充分条件的不唯一性与判定定理]]\n![[概念或公式/重点/重点-充分条件的不唯一性与判定定理|重点-充分条件的不唯一性与判定定理]]",
+      "mathmap_file": "知识点/知识点-充分条件的不唯一性与判定定理.md",
+      "mathmap_atom_id": "LK_ch1_judgment_theorem_suff",
+      "x": 1280,
+      "y": -110,
+      "width": 345,
+      "height": 160
+    },
+    {
+      "id": "4e9bbceeabf62e83",
+      "type": "text",
+      "text": "[[知识点/知识点-必要条件的不唯一性与性质定理|知识点-必要条件的不唯一性与性质定理]]\n![[概念或公式/重点/重点-必要条件的不唯一性与性质定理|重点-必要条件的不唯一性与性质定理]]",
+      "mathmap_file": "知识点/知识点-必要条件的不唯一性与性质定理.md",
+      "mathmap_atom_id": "LK_ch1_property_theorem_nec",
+      "x": 1280,
+      "y": 110,
+      "width": 337,
+      "height": 160
+    },
+    {
+      "id": "f0d5eba8e569029f",
+      "type": "text",
+      "text": "[[知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]\n![[概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
+      "mathmap_file": "知识点/知识点-充要条件与概念的等价定义.md",
+      "mathmap_atom_id": "LK_ch1_iff_equiv_def",
+      "x": 1280,
+      "y": 330,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d8fd0082c573f9ff",
+      "type": "text",
+      "text": "[[知识点/知识点-充分条件与必要条件的定义|知识点-充分条件与必要条件的定义]]\n![[概念或公式/重点/重点-充分条件与必要条件的定义|重点-充分条件与必要条件的定义]]",
+      "mathmap_file": "知识点/知识点-充分条件与必要条件的定义.md",
+      "mathmap_atom_id": "LK_ch1_suff_nec_def",
+      "x": 700,
+      "y": 0,
+      "width": 330,
+      "height": 160
+    },
+    {
+      "id": "6d0a4089cbbc04e9",
+      "type": "text",
+      "text": "[[知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]\n![[概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
+      "mathmap_file": "知识点/知识点-逆命题与充要条件的定义.md",
+      "mathmap_atom_id": "LK_ch1_iff_def",
+      "x": 700,
+      "y": 365,
+      "width": 330,
+      "height": 130
+    },
+    {
+      "id": "a121d2c74cb15056",
+      "type": "text",
+      "text": "![[问题袋/情境引入-回顾命题结构引出充分条件与必要条件|情境引入-回顾命题结构引出充分条件与必要条件]]",
+      "x": -35,
+      "y": 110,
+      "width": 485,
+      "height": 260
+    }
+  ],
+  "edges": [
+    {
+      "id": "e193bee492edabfb",
+      "fromNode": "d8fd0082c573f9ff",
+      "fromSide": "right",
+      "toNode": "7d6b405d33626469",
+      "toSide": "left"
+    },
+    {
+      "id": "6465fc2c75edd7b5",
+      "fromNode": "d8fd0082c573f9ff",
+      "fromSide": "right",
+      "toNode": "4e9bbceeabf62e83",
+      "toSide": "left"
+    },
+    {
+      "id": "5f09bbd8cc78f2ab",
+      "fromNode": "d8fd0082c573f9ff",
+      "fromSide": "bottom",
+      "toNode": "6d0a4089cbbc04e9",
+      "toSide": "top"
+    },
+    {
+      "id": "b291c67f1ea36967",
+      "fromNode": "6d0a4089cbbc04e9",
+      "fromSide": "right",
+      "toNode": "f0d5eba8e569029f",
+      "toSide": "left"
+    },
+    {
+      "id": "bd5cefc321c09de5",
+      "fromNode": "a121d2c74cb15056",
+      "fromSide": "right",
+      "toNode": "d8fd0082c573f9ff",
+      "toSide": "left"
+    },
+    {
+      "id": "86baf05cc9a1766b",
+      "fromNode": "a121d2c74cb15056",
+      "fromSide": "right",
+      "toNode": "6d0a4089cbbc04e9",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.4 充分条件与必要条件",
+    "source_id": "rja-required-1"
+  }
+}

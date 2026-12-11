@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "64bcff0d9491a32c",
+      "type": "text",
+      "text": "# 3.3 幂函数\n[课时详图：幂函数](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%82%E5%87%BD%E6%95%B0.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "43a82012f9145365",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f7b9fcd19fb6ccfa",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/习题3.3|习题3.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "e1ee904b57fdf082",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E8%A7%82%E5%AF%9F-%E7%94%B1%E4%BA%94%E4%B8%AA%E5%85%B7%E4%BD%93%E5%AE%9E%E4%BE%8B%E8%A7%82%E5%AF%9F%E5%B9%82%E5%87%BD%E6%95%B0%E8%A7%A3%E6%9E%90%E5%BC%8F%E7%9A%84%E5%85%B1%E5%90%8C%E7%89%B9%E5%BE%81.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "f35c71a69fe45902",
+      "type": "text",
+      "text": "[[知识点/知识点-幂函数的概念|知识点-幂函数的概念]]\n![[概念或公式/重点/重点-幂函数的概念|重点-幂函数的概念]]",
+      "mathmap_file": "知识点/知识点-幂函数的概念.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_power_def"
+    },
+    {
+      "id": "66f2d9f47d8322cf",
+      "type": "text",
+      "text": "[[知识点/知识点-五个典型幂函数的图象与性质|知识点-五个典型幂函数的图象与性质]]\n![[概念或公式/重点/重点-五个典型幂函数的图象与性质|重点-五个典型幂函数的图象与性质]]",
+      "mathmap_file": "知识点/知识点-五个典型幂函数的图象与性质.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch3_power_props"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3254ec7fd310b9e0",
+      "fromNode": "e1ee904b57fdf082",
+      "fromSide": "right",
+      "toNode": "f35c71a69fe45902",
+      "toSide": "left"
+    },
+    {
+      "id": "e8f16cc5fdcf714e",
+      "fromNode": "f35c71a69fe45902",
+      "fromSide": "right",
+      "toNode": "66f2d9f47d8322cf",
+      "toSide": "left",
+      "label": "由式及图"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:3.3 幂函数",
+    "source_id": "rja-required-1"
+  }
+}

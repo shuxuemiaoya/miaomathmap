@@ -1,0 +1,224 @@
+{
+  "nodes": [
+    {
+      "id": "eec8022526c561e2",
+      "type": "text",
+      "text": "# 8.3.2 圆柱、圆锥、圆台、球的表面积和体积",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4d3425c836ef93d8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AE%80%E5%8D%95%E5%87%A0%E4%BD%95%E4%BD%93%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF%E4%B8%8E%E4%BD%93%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f76839c53ad63c11",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/8.3.2 圆柱、圆锥、圆台、球的表面积和体积练习|8.3.2 圆柱、圆锥、圆台、球的表面积和体积练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7de8a9672c32f3b9",
+      "type": "text",
+      "text": "[[知识点/知识点-圆柱、圆锥、圆台的表面积公式|知识点-圆柱、圆锥、圆台的表面积公式]]\n![[概念或公式/重点/重点-圆柱、圆锥、圆台的表面积公式|重点-圆柱、圆锥、圆台的表面积公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "6c0fea95bf91e476",
+      "type": "text",
+      "text": "[[问题袋/思考-圆柱、圆锥、圆台表面积公式的关系|思考-圆柱、圆锥、圆台表面积公式的关系]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9fb52d0931f285aa",
+      "type": "text",
+      "text": "[[知识点/知识点-圆柱、圆锥、圆台的体积公式|知识点-圆柱、圆锥、圆台的体积公式]]\n![[概念或公式/重点/重点-圆柱、圆锥、圆台的体积公式|重点-圆柱、圆锥、圆台的体积公式]]\n![[概念或公式/公式/公式-圆柱的体积公式|公式-圆柱的体积公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c5364fcc4645e68d",
+      "type": "text",
+      "text": "[[问题袋/思考-柱体、锥体、台体体积公式的统一与关系|思考-柱体、锥体、台体体积公式的统一与关系]]",
+      "x": 1030,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f35479751ce4dd37",
+      "type": "text",
+      "text": "[[知识点/知识点-柱体、锥体、台体的统一体积公式|知识点-柱体、锥体、台体的统一体积公式]]\n![[概念或公式/重点/重点-柱体、锥体、台体的统一体积公式|重点-柱体、锥体、台体的统一体积公式]]\n![[概念或公式/公式/公式-柱体的体积公式|公式-柱体的体积公式]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "2503aae272fc184b",
+      "type": "text",
+      "text": "[[知识点/知识点-球的表面积公式|知识点-球的表面积公式]]\n![[概念或公式/重点/重点-球的表面积公式|重点-球的表面积公式]]",
+      "x": 450,
+      "y": 1050,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2cf7729f757be076",
+      "type": "text",
+      "text": "[[习题/LQ070000000301|LQ070000000301]]",
+      "x": 1030,
+      "y": 1120,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8a552da3eafd7fae",
+      "type": "text",
+      "text": "[[知识点/知识点-球的体积公式及其推导|知识点-球的体积公式及其推导]]\n![[概念或公式/重点/重点-球的体积公式及其推导|重点-球的体积公式及其推导]]",
+      "x": 450,
+      "y": 1310,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "1bd7f69accfcc1f4",
+      "type": "text",
+      "text": "[[问题袋/思考-由球的表面积公式推导球的体积公式|思考-由球的表面积公式推导球的体积公式]]",
+      "x": -50,
+      "y": 1380,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f828a59a34379d7f",
+      "type": "text",
+      "text": "[[习题/LQ070000000302|LQ070000000302]]",
+      "x": 1030,
+      "y": 1320,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2a06166190ba0bee",
+      "type": "text",
+      "text": "[[小提示/小提示-类比圆面积求法推导球的体积|小提示-类比圆面积求法推导球的体积]]",
+      "x": 1030,
+      "y": 1440,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4d376bd6c5601973",
+      "type": "text",
+      "text": "[[知识点/知识点-简单组合体的表面积与体积计算思路|知识点-简单组合体的表面积与体积计算思路]]\n![[概念或公式/重点/重点-简单组合体的表面积与体积计算思路|重点-简单组合体的表面积与体积计算思路]]",
+      "x": 450,
+      "y": 1570,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "5ba0462efb294438",
+      "fromNode": "7de8a9672c32f3b9",
+      "fromSide": "right",
+      "toNode": "6c0fea95bf91e476",
+      "toSide": "left"
+    },
+    {
+      "id": "23fcb91d4c296087",
+      "fromNode": "9fb52d0931f285aa",
+      "fromSide": "right",
+      "toNode": "c5364fcc4645e68d",
+      "toSide": "left"
+    },
+    {
+      "id": "f4efdb1eb489806f",
+      "fromNode": "2503aae272fc184b",
+      "fromSide": "right",
+      "toNode": "2cf7729f757be076",
+      "toSide": "left"
+    },
+    {
+      "id": "ac3f19d9bbc00aaa",
+      "fromNode": "1bd7f69accfcc1f4",
+      "fromSide": "right",
+      "toNode": "8a552da3eafd7fae",
+      "toSide": "left"
+    },
+    {
+      "id": "6a8fde5c13c785ea",
+      "fromNode": "8a552da3eafd7fae",
+      "fromSide": "right",
+      "toNode": "f828a59a34379d7f",
+      "toSide": "left"
+    },
+    {
+      "id": "295c43ab69df65f9",
+      "fromNode": "8a552da3eafd7fae",
+      "fromSide": "right",
+      "toNode": "2a06166190ba0bee",
+      "toSide": "left"
+    },
+    {
+      "id": "3ff6902f908f2694",
+      "fromNode": "7de8a9672c32f3b9",
+      "fromSide": "bottom",
+      "toNode": "9fb52d0931f285aa",
+      "toSide": "top"
+    },
+    {
+      "id": "1a4bd8eb33507a15",
+      "fromNode": "9fb52d0931f285aa",
+      "fromSide": "bottom",
+      "toNode": "f35479751ce4dd37",
+      "toSide": "top"
+    },
+    {
+      "id": "d8a33f4729b60f41",
+      "fromNode": "2503aae272fc184b",
+      "fromSide": "bottom",
+      "toNode": "8a552da3eafd7fae",
+      "toSide": "top"
+    },
+    {
+      "id": "990cbf05b2856784",
+      "fromNode": "f35479751ce4dd37",
+      "fromSide": "bottom",
+      "toNode": "4d376bd6c5601973",
+      "toSide": "top"
+    },
+    {
+      "id": "3f11b561e13db86b",
+      "fromNode": "8a552da3eafd7fae",
+      "fromSide": "bottom",
+      "toNode": "4d376bd6c5601973",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.3.2",
+    "source_id": "rja-required-2"
+  }
+}

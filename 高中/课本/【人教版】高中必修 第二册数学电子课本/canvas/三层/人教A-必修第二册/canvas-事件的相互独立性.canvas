@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "3f9853a8bb219469",
+      "type": "text",
+      "text": "# 10.2 事件的相互独立性\n[课时详图：10.2 事件的相互独立性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%BA%8B%E4%BB%B6%E7%9A%84%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B%E6%80%A7.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1461d115bef1bc2b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%A6%82%E7%8E%87.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "7d407b02db785b69",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第十章 概率/习题 10.2|习题 10.2]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "6f57fd5d2cfbbcac",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%A7%AF%E4%BA%8B%E4%BB%B6%E7%9A%84%E6%A6%82%E7%8E%87%E4%B8%8E%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B%E6%80%A7%E9%97%AE%E9%A2%98.md)",
+      "x": -220,
+      "y": 240,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "bc3b1edcdf193125",
+      "type": "text",
+      "text": "[[知识点/知识点-事件的相互独立性|知识点-事件的相互独立性]]\n![[概念或公式/重点/重点-事件的相互独立性|重点-事件的相互独立性]]",
+      "mathmap_file": "知识点/知识点-事件的相互独立性.md",
+      "x": 350,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10b_mutual_independence"
+    },
+    {
+      "id": "b06c3de2f97b74d8",
+      "type": "text",
+      "text": "[[知识点/知识点-相互独立事件的对立事件性质|知识点-相互独立事件的对立事件性质]]\n![[概念或公式/重点/重点-相互独立事件的对立事件性质|重点-相互独立事件的对立事件性质]]",
+      "mathmap_file": "知识点/知识点-相互独立事件的对立事件性质.md",
+      "x": 930,
+      "y": 200,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10b_comp_independence"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e80c0c596b66ed9f",
+      "fromNode": "6f57fd5d2cfbbcac",
+      "fromSide": "right",
+      "toNode": "bc3b1edcdf193125",
+      "toSide": "left"
+    },
+    {
+      "id": "54bbc6920a4ab686",
+      "fromNode": "bc3b1edcdf193125",
+      "fromSide": "right",
+      "toNode": "b06c3de2f97b74d8",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:10.2 事件的相互独立性",
+    "source_id": "rja-required-2"
+  }
+}

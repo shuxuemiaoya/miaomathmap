@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "id": "c55263af24ca3916",
+      "type": "text",
+      "text": "# 4.1 指数\n[课时详图：4.1.1 n次方根与分数指数幂](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-n%E6%AC%A1%E6%96%B9%E6%A0%B9%E4%B8%8E%E5%88%86%E6%95%B0%E6%8C%87%E6%95%B0%E5%B9%82.canvas)\n[课时详图：4.1.2 无理数指数幂及其运算性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%97%A0%E7%90%86%E6%95%B0%E6%8C%87%E6%95%B0%E5%B9%82%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "d607ca69541fe90a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4f91593840ff98b5",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/习题4.1|习题4.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d0530d173e11f4c9",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%88%86%E6%95%B0%E6%8C%87%E6%95%B0%E5%B9%82%E6%84%8F%E4%B9%89%E7%9A%84%E5%BC%95%E5%87%BA.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "8c77a5b1c276aef7",
+      "type": "text",
+      "text": "[[知识点/知识点-n次方根与根式的概念|知识点-n次方根与根式的概念]]\n![[概念或公式/重点/重点-n次方根与根式的概念|重点-n次方根与根式的概念]]",
+      "mathmap_file": "知识点/知识点-n次方根与根式的概念.md",
+      "x": 350,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_nth_root_radical"
+    },
+    {
+      "id": "f7f3a7e9b86cb9a2",
+      "type": "text",
+      "text": "[[知识点/知识点-根式的化简性质|知识点-根式的化简性质]]\n![[概念或公式/重点/重点-根式的化简性质|重点-根式的化简性质]]",
+      "mathmap_file": "知识点/知识点-根式的化简性质.md",
+      "x": 930,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_radical_an_prop"
+    },
+    {
+      "id": "f0f1b8dc8544fc11",
+      "type": "text",
+      "text": "[[知识点/知识点-分数指数幂的意义|知识点-分数指数幂的意义]]\n![[概念或公式/重点/重点-分数指数幂的意义|重点-分数指数幂的意义]]",
+      "mathmap_file": "知识点/知识点-分数指数幂的意义.md",
+      "x": 930,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_frac_exp"
+    },
+    {
+      "id": "67a52939f74ff55e",
+      "type": "text",
+      "text": "[[知识点/知识点-有理数指数幂的运算性质|知识点-有理数指数幂的运算性质]]\n![[概念或公式/重点/重点-有理数指数幂的运算性质|重点-有理数指数幂的运算性质]]",
+      "mathmap_file": "知识点/知识点-有理数指数幂的运算性质.md",
+      "x": 1510,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_rational_exp_laws"
+    },
+    {
+      "id": "f60817a99a97b840",
+      "type": "text",
+      "text": "[[知识点/知识点-无理数指数幂的意义|知识点-无理数指数幂的意义]]\n![[概念或公式/重点/重点-无理数指数幂的意义|重点-无理数指数幂的意义]]",
+      "mathmap_file": "知识点/知识点-无理数指数幂的意义.md",
+      "x": 1510,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_irrational_exp"
+    },
+    {
+      "id": "70007954ecb7f50e",
+      "type": "text",
+      "text": "[[知识点/知识点-实数指数幂的运算性质|知识点-实数指数幂的运算性质]]\n![[概念或公式/重点/重点-实数指数幂的运算性质|重点-实数指数幂的运算性质]]",
+      "mathmap_file": "知识点/知识点-实数指数幂的运算性质.md",
+      "x": 2090,
+      "y": 210,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4a_real_exp_laws"
+    }
+  ],
+  "edges": [
+    {
+      "id": "30ccd65484749cbc",
+      "fromNode": "d0530d173e11f4c9",
+      "fromSide": "right",
+      "toNode": "8c77a5b1c276aef7",
+      "toSide": "left"
+    },
+    {
+      "id": "d3ec000be1bdd09c",
+      "fromNode": "8c77a5b1c276aef7",
+      "fromSide": "right",
+      "toNode": "f7f3a7e9b86cb9a2",
+      "toSide": "left",
+      "label": "根式化简"
+    },
+    {
+      "id": "2dc74667ac50275a",
+      "fromNode": "8c77a5b1c276aef7",
+      "fromSide": "right",
+      "toNode": "f0f1b8dc8544fc11",
+      "toSide": "left",
+      "label": "根式改幂"
+    },
+    {
+      "id": "f06459c9e75b50d9",
+      "fromNode": "f0f1b8dc8544fc11",
+      "fromSide": "right",
+      "toNode": "67a52939f74ff55e",
+      "toSide": "left",
+      "label": "推广性质"
+    },
+    {
+      "id": "cfe96f0e2ed3ec6f",
+      "fromNode": "f0f1b8dc8544fc11",
+      "fromSide": "right",
+      "toNode": "f60817a99a97b840",
+      "toSide": "left",
+      "label": "逼近拓展"
+    },
+    {
+      "id": "086b08b01f82a113",
+      "fromNode": "67a52939f74ff55e",
+      "fromSide": "right",
+      "toNode": "70007954ecb7f50e",
+      "toSide": "left",
+      "label": "统一运算"
+    },
+    {
+      "id": "8f0c5cba0753d16c",
+      "fromNode": "f60817a99a97b840",
+      "fromSide": "right",
+      "toNode": "70007954ecb7f50e",
+      "toSide": "left",
+      "label": "实数完备"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.1 指数",
+    "source_id": "rja-required-1"
+  }
+}

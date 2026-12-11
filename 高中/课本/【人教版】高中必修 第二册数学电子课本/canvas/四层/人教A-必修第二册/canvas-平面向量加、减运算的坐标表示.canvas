@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "id": "61e51dfc34518ab5",
+      "type": "text",
+      "text": "# 平面向量加、减运算的坐标表示",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "d9ad5e1821e57968",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86%E5%8F%8A%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "9501e3e6f5e15378",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/平面向量加、减运算的坐标表示练习|平面向量加、减运算的坐标表示练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fafbbd7bdbc248ec",
+      "type": "text",
+      "text": "[[知识点/知识点-平面向量加、减运算的坐标表示|知识点-平面向量加、减运算的坐标表示]]\n![[概念或公式/重点/重点-平面向量加、减运算的坐标表示|重点-平面向量加、减运算的坐标表示]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7943d6488a5637fb",
+      "type": "text",
+      "text": "[[问题袋/思考-思考平面向量和与差的坐标表示|思考-思考平面向量和与差的坐标表示]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "db599d2b33d1996e",
+      "type": "text",
+      "text": "[[习题/LQ070000000074|LQ070000000074]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "989efb26820e3284",
+      "type": "text",
+      "text": "[[知识点/知识点-有向线段表示的向量的坐标公式|知识点-有向线段表示的向量的坐标公式]]\n![[概念或公式/重点/重点-有向线段表示的向量的坐标公式|重点-有向线段表示的向量的坐标公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b80257bbb830c271",
+      "type": "text",
+      "text": "[[问题袋/探究-探究由有向线段起点与终点坐标求向量坐标|探究-探究由有向线段起点与终点坐标求向量坐标]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a494e006a22e97a3",
+      "type": "text",
+      "text": "[[习题/LQ070000000075|LQ070000000075]]",
+      "x": 1030,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b0f50ff80ba89fb7",
+      "type": "text",
+      "text": "[[问题袋/思考-比较平行四边形顶点坐标两种解法的思想方法|思考-比较平行四边形顶点坐标两种解法的思想方法]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8663d8ec5cbf233c",
+      "type": "text",
+      "text": "[[小提示/小提示-向量坐标与有向线段起终点坐标的区分|小提示-向量坐标与有向线段起终点坐标的区分]]",
+      "x": 1030,
+      "y": 590,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "33efafb3a1865817",
+      "fromNode": "7943d6488a5637fb",
+      "fromSide": "right",
+      "toNode": "fafbbd7bdbc248ec",
+      "toSide": "left"
+    },
+    {
+      "id": "fd1862deadc4941b",
+      "fromNode": "fafbbd7bdbc248ec",
+      "fromSide": "right",
+      "toNode": "db599d2b33d1996e",
+      "toSide": "left"
+    },
+    {
+      "id": "5e9b45d0b9c42562",
+      "fromNode": "b80257bbb830c271",
+      "fromSide": "right",
+      "toNode": "989efb26820e3284",
+      "toSide": "left"
+    },
+    {
+      "id": "f781a916c24f8d92",
+      "fromNode": "989efb26820e3284",
+      "fromSide": "right",
+      "toNode": "a494e006a22e97a3",
+      "toSide": "left"
+    },
+    {
+      "id": "6eb658bf5ec884cd",
+      "fromNode": "989efb26820e3284",
+      "fromSide": "right",
+      "toNode": "b0f50ff80ba89fb7",
+      "toSide": "left"
+    },
+    {
+      "id": "0172c34bd8e3c450",
+      "fromNode": "989efb26820e3284",
+      "fromSide": "right",
+      "toNode": "8663d8ec5cbf233c",
+      "toSide": "left"
+    },
+    {
+      "id": "52a83a05bf4ce893",
+      "fromNode": "fafbbd7bdbc248ec",
+      "fromSide": "bottom",
+      "toNode": "989efb26820e3284",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-6.3.3",
+    "source_id": "rja-required-2"
+  }
+}

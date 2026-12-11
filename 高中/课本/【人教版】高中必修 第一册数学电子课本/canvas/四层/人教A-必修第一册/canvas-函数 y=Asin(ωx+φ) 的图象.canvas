@@ -1,0 +1,254 @@
+{
+  "nodes": [
+    {
+      "id": "89144efdfbccc5df",
+      "type": "text",
+      "text": "# 函数 y=Asin(ωx+φ) 的图象",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5517f8abe319bfe2",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%20y%3DAsin%28%CF%89x%2B%CF%86%29.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a6730179d134ce30",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/函数 y=Asin(ωx+φ) 的图象练习|函数 y=Asin(ωx+φ) 的图象练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3da0835f9d0fc324",
+      "type": "text",
+      "text": "[[知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]\n![[概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "af5d60a07adffd8d",
+      "type": "text",
+      "text": "[[问题袋/思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路|思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ca11cd3dfb03e809",
+      "type": "text",
+      "text": "[[问题袋/探究-参数 φ 对函数 y=sin(x+φ) 图象影响的实验探究|探究-参数 φ 对函数 y=sin(x+φ) 图象影响的实验探究]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "96c4205d4cb6153a",
+      "type": "text",
+      "text": "[[知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]\n![[概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "36c3be39716a716e",
+      "type": "text",
+      "text": "[[问题袋/探究-参数 ω 对函数 y=sin(ωx+φ) 图象影响的实验探究|探究-参数 ω 对函数 y=sin(ωx+φ) 图象影响的实验探究]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "aad099523e09264e",
+      "type": "text",
+      "text": "[[知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]\n![[概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "9cd03ca685aea2af",
+      "type": "text",
+      "text": "[[问题袋/探究-参数 A 对函数 y=Asin(ωx+φ) 图象影响的实验探究|探究-参数 A 对函数 y=Asin(ωx+φ) 图象影响的实验探究]]",
+      "x": -50,
+      "y": 730,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "08d152028ec3ffa4",
+      "type": "text",
+      "text": "[[知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]\n![[概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
+      "x": 450,
+      "y": 920,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ea426d90a0e00d68",
+      "type": "text",
+      "text": "[[问题袋/思考-由正弦曲线变换得到 y=Asin(ωx+φ) 图象的过程与方法|思考-由正弦曲线变换得到 y=Asin(ωx+φ) 图象的过程与方法]]",
+      "x": -50,
+      "y": 990,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d67ed424871291e7",
+      "type": "text",
+      "text": "[[习题/LQ070000000562|LQ070000000562]]",
+      "x": 1030,
+      "y": 870,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b5bc87f955b4d9a0",
+      "type": "text",
+      "text": "[[小提示/小提示-用五点法画 y=Asin(ωx+φ) 简图的列表技巧|小提示-用五点法画 y=Asin(ωx+φ) 简图的列表技巧]]",
+      "x": 1530,
+      "y": 870,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "97873458a20caa70",
+      "type": "text",
+      "text": "[[习题/LQ070000000563|LQ070000000563]]",
+      "x": 1030,
+      "y": 990,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d84aea0721c454f3",
+      "type": "text",
+      "text": "[[小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析|小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析]]",
+      "x": 1030,
+      "y": 1110,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d383707c9c725949",
+      "fromNode": "af5d60a07adffd8d",
+      "fromSide": "right",
+      "toNode": "3da0835f9d0fc324",
+      "toSide": "left"
+    },
+    {
+      "id": "8a31cefe1d846f91",
+      "fromNode": "ca11cd3dfb03e809",
+      "fromSide": "right",
+      "toNode": "3da0835f9d0fc324",
+      "toSide": "left"
+    },
+    {
+      "id": "27197b1b15cd521b",
+      "fromNode": "36c3be39716a716e",
+      "fromSide": "right",
+      "toNode": "96c4205d4cb6153a",
+      "toSide": "left"
+    },
+    {
+      "id": "b5d6fdf13a049275",
+      "fromNode": "9cd03ca685aea2af",
+      "fromSide": "right",
+      "toNode": "aad099523e09264e",
+      "toSide": "left"
+    },
+    {
+      "id": "93467f2443ea5721",
+      "fromNode": "ea426d90a0e00d68",
+      "fromSide": "right",
+      "toNode": "08d152028ec3ffa4",
+      "toSide": "left"
+    },
+    {
+      "id": "0e5d3e6ce57b375d",
+      "fromNode": "08d152028ec3ffa4",
+      "fromSide": "right",
+      "toNode": "d67ed424871291e7",
+      "toSide": "left"
+    },
+    {
+      "id": "cdea5338e3467d9f",
+      "fromNode": "d67ed424871291e7",
+      "fromSide": "right",
+      "toNode": "b5bc87f955b4d9a0",
+      "toSide": "left"
+    },
+    {
+      "id": "5511515c64dcf546",
+      "fromNode": "08d152028ec3ffa4",
+      "fromSide": "right",
+      "toNode": "97873458a20caa70",
+      "toSide": "left"
+    },
+    {
+      "id": "b96671ac4327a26b",
+      "fromNode": "08d152028ec3ffa4",
+      "fromSide": "right",
+      "toNode": "d84aea0721c454f3",
+      "toSide": "left"
+    },
+    {
+      "id": "a175d8f757b3b56c",
+      "fromNode": "3da0835f9d0fc324",
+      "fromSide": "bottom",
+      "toNode": "96c4205d4cb6153a",
+      "toSide": "top"
+    },
+    {
+      "id": "ca230562f06e6338",
+      "fromNode": "96c4205d4cb6153a",
+      "fromSide": "bottom",
+      "toNode": "aad099523e09264e",
+      "toSide": "top"
+    },
+    {
+      "id": "521047bb1e704bde",
+      "fromNode": "3da0835f9d0fc324",
+      "fromSide": "bottom",
+      "toNode": "08d152028ec3ffa4",
+      "toSide": "top"
+    },
+    {
+      "id": "44cd043fb9230753",
+      "fromNode": "96c4205d4cb6153a",
+      "fromSide": "bottom",
+      "toNode": "08d152028ec3ffa4",
+      "toSide": "top"
+    },
+    {
+      "id": "d7aaf35f6e8e78a6",
+      "fromNode": "aad099523e09264e",
+      "fromSide": "bottom",
+      "toNode": "08d152028ec3ffa4",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.6.2",
+    "source_id": "rja-required-1"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "d7aefffb553d9521",
+      "type": "text",
+      "text": "# 4.1.2 无理数指数幂及其运算性质",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "623cc64ae7e736de",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8b3bb60cbf7e9019",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/4.1.2 无理数指数幂及其运算性质练习|4.1.2 无理数指数幂及其运算性质练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "da902bff154ef1a5",
+      "type": "text",
+      "text": "[[知识点/知识点-无理数指数幂的意义|知识点-无理数指数幂的意义]]\n![[概念或公式/重点/重点-无理数指数幂的意义|重点-无理数指数幂的意义]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "55b1145593bcf920",
+      "type": "text",
+      "text": "[[问题袋/问题-无理数指数幂的意义与运算性质引出|问题-无理数指数幂的意义与运算性质引出]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b28ec38c5924b38b",
+      "type": "text",
+      "text": "[[问题袋/探究-用有理数指数幂逼近无理数指数幂|探究-用有理数指数幂逼近无理数指数幂]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6a50f090b72a059c",
+      "type": "text",
+      "text": "[[问题袋/思考-说明无理数指数幂是确定的实数|思考-说明无理数指数幂是确定的实数]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3d57c23eaa6013a4",
+      "type": "text",
+      "text": "[[知识点/知识点-实数指数幂的运算性质|知识点-实数指数幂的运算性质]]\n![[概念或公式/重点/重点-实数指数幂的运算性质|重点-实数指数幂的运算性质]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "36a6b396462f8777",
+      "fromNode": "55b1145593bcf920",
+      "fromSide": "right",
+      "toNode": "da902bff154ef1a5",
+      "toSide": "left"
+    },
+    {
+      "id": "ecad56d548741550",
+      "fromNode": "b28ec38c5924b38b",
+      "fromSide": "right",
+      "toNode": "da902bff154ef1a5",
+      "toSide": "left"
+    },
+    {
+      "id": "846f45762a370445",
+      "fromNode": "da902bff154ef1a5",
+      "fromSide": "right",
+      "toNode": "6a50f090b72a059c",
+      "toSide": "left"
+    },
+    {
+      "id": "9a1f41a6b39f701d",
+      "fromNode": "da902bff154ef1a5",
+      "fromSide": "bottom",
+      "toNode": "3d57c23eaa6013a4",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-4.1.2",
+    "source_id": "rja-required-1"
+  }
+}

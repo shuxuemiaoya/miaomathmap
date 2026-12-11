@@ -1,0 +1,217 @@
+{
+  "nodes": [
+    {
+      "id": "eda04bb3747db33f",
+      "type": "text",
+      "text": "# 频率分布表与频率分布直方图",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f232ccbfa52ec944",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%94%A8%E6%A0%B7%E6%9C%AC%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "505a0d90f23381be",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第九章 统计/频率分布表与频率分布直方图练习|频率分布表与频率分布直方图练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e100936590328b7e",
+      "type": "text",
+      "text": "[[知识点/知识点-频率分布表的制作步骤|知识点-频率分布表的制作步骤]]\n![[概念或公式/重点/重点-频率分布表的制作步骤|重点-频率分布表的制作步骤]]\n![[概念或公式/公式/公式-极差计算公式|公式-极差计算公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "189b731eba3cde8d",
+      "type": "text",
+      "text": "[[问题袋/情境引入-随机抽样数据的整理与分析方法|情境引入-随机抽样数据的整理与分析方法]]",
+      "x": -50,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "029fe2e4f7448d4f",
+      "type": "text",
+      "text": "[[问题袋/情境引入-阶梯水价标准制定与居民月均用水量调查|情境引入-阶梯水价标准制定与居民月均用水量调查]]",
+      "x": -50,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e0148c5ecdb86b14",
+      "type": "text",
+      "text": "[[小提示/小提示-统计表与统计图整理数据的作用|小提示-统计表与统计图整理数据的作用]]",
+      "x": 1030,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "05008154c534ca69",
+      "type": "text",
+      "text": "[[小提示/小提示-数据分组的等距与不等距选择|小提示-数据分组的等距与不等距选择]]",
+      "x": 1030,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e45e6f8f5c722e9b",
+      "type": "text",
+      "text": "[[知识点/知识点-频率分布直方图的绘制与面积含义|知识点-频率分布直方图的绘制与面积含义]]\n![[概念或公式/重点/重点-频率分布直方图的绘制与面积含义|重点-频率分布直方图的绘制与面积含义]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "e55e01ff63c6ea9d",
+      "type": "text",
+      "text": "[[小提示/小提示-频率分布直方图与频数分布直方图的区别|小提示-频率分布直方图与频数分布直方图的区别]]",
+      "x": 1030,
+      "y": 475,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "50b0354c39ad3a88",
+      "type": "text",
+      "text": "[[小提示/小提示-利用统计软件绘制频率分布直方图|小提示-利用统计软件绘制频率分布直方图]]",
+      "x": 1030,
+      "y": 595,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e8802ad01102d25f",
+      "type": "text",
+      "text": "[[知识点/知识点-用样本频率分布估计总体取值规律|知识点-用样本频率分布估计总体取值规律]]\n![[概念或公式/重点/重点-用样本频率分布估计总体取值规律|重点-用样本频率分布估计总体取值规律]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "67a3e6729ab5f4c3",
+      "type": "text",
+      "text": "[[问题袋/观察-从频率分布表与直方图发现分布规律|观察-从频率分布表与直方图发现分布规律]]",
+      "x": -50,
+      "y": 795,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2a1b4ea84ed13eb9",
+      "type": "text",
+      "text": "[[知识点/知识点-组数与组距对频率分布直方图的影响|知识点-组数与组距对频率分布直方图的影响]]\n![[概念或公式/重点/重点-组数与组距对频率分布直方图的影响|重点-组数与组距对频率分布直方图的影响]]",
+      "x": 450,
+      "y": 985,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b0f71427a4012d5e",
+      "type": "text",
+      "text": "[[问题袋/探究-不同组数对直方图呈现数据分布规律的影响|探究-不同组数对直方图呈现数据分布规律的影响]]",
+      "x": -50,
+      "y": 1055,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "b562b912e1f6ac6c",
+      "fromNode": "189b731eba3cde8d",
+      "fromSide": "right",
+      "toNode": "e100936590328b7e",
+      "toSide": "left"
+    },
+    {
+      "id": "be51ae58583a9f00",
+      "fromNode": "029fe2e4f7448d4f",
+      "fromSide": "right",
+      "toNode": "e100936590328b7e",
+      "toSide": "left"
+    },
+    {
+      "id": "3c05c1e4c0328c5e",
+      "fromNode": "e100936590328b7e",
+      "fromSide": "right",
+      "toNode": "e0148c5ecdb86b14",
+      "toSide": "left"
+    },
+    {
+      "id": "e732424e972875df",
+      "fromNode": "e100936590328b7e",
+      "fromSide": "right",
+      "toNode": "05008154c534ca69",
+      "toSide": "left"
+    },
+    {
+      "id": "3c55be9bf9d2b7a9",
+      "fromNode": "e45e6f8f5c722e9b",
+      "fromSide": "right",
+      "toNode": "e55e01ff63c6ea9d",
+      "toSide": "left"
+    },
+    {
+      "id": "0700bd31e6ff221e",
+      "fromNode": "e45e6f8f5c722e9b",
+      "fromSide": "right",
+      "toNode": "50b0354c39ad3a88",
+      "toSide": "left"
+    },
+    {
+      "id": "c00d59839ea5a4d1",
+      "fromNode": "67a3e6729ab5f4c3",
+      "fromSide": "right",
+      "toNode": "e8802ad01102d25f",
+      "toSide": "left"
+    },
+    {
+      "id": "17e0268a3956ec94",
+      "fromNode": "b0f71427a4012d5e",
+      "fromSide": "right",
+      "toNode": "2a1b4ea84ed13eb9",
+      "toSide": "left"
+    },
+    {
+      "id": "5bcb311c2aa03dce",
+      "fromNode": "e100936590328b7e",
+      "fromSide": "bottom",
+      "toNode": "e45e6f8f5c722e9b",
+      "toSide": "top"
+    },
+    {
+      "id": "85c670f64fc2d548",
+      "fromNode": "e45e6f8f5c722e9b",
+      "fromSide": "bottom",
+      "toNode": "e8802ad01102d25f",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-9.2.1-1",
+    "source_id": "rja-required-2"
+  }
+}

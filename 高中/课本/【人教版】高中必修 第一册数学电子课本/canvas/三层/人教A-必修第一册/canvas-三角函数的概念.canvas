@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "id": "f922707edb55ceb9",
+      "type": "text",
+      "text": "# 5.2 三角函数的概念\n[课时详图：5.2.1 三角函数的定义](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%AE%9A%E4%B9%89.canvas)\n[课时详图：5.2.1 三角函数值的符号与公式一](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%80%BC%E7%9A%84%E7%AC%A6%E5%8F%B7%E4%B8%8E%E5%85%AC%E5%BC%8F%E4%B8%80.canvas)\n[课时详图：5.2.2 同角三角函数的基本关系](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%90%8C%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 152
+    },
+    {
+      "id": "483bb14a2f928b7a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4b52ad672c872050",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.2|习题5.2]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "901a30824c8ae259",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%8D%95%E4%BD%8D%E5%9C%86%E4%B8%8A%E7%82%B9%E8%BF%90%E5%8A%A8%E4%BD%8D%E7%BD%AE%E7%9A%84%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E4%BB%BB%E5%8A%A1.md)",
+      "x": -220,
+      "y": 380,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "cd61fca2951973c6",
+      "type": "text",
+      "text": "[[知识点/知识点-三角函数的定义|知识点-三角函数的定义]]\n![[概念或公式/重点/重点-三角函数的定义|重点-三角函数的定义]]",
+      "mathmap_file": "知识点/知识点-三角函数的定义.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_trig_func_def"
+    },
+    {
+      "id": "a32b1d9925ea1deb",
+      "type": "text",
+      "text": "[[知识点/知识点-终边上任意一点的三角函数坐标公式|知识点-终边上任意一点的三角函数坐标公式]]\n![[概念或公式/重点/重点-终边上任意一点的三角函数坐标公式|重点-终边上任意一点的三角函数坐标公式]]",
+      "mathmap_file": "知识点/知识点-终边上任意一点的三角函数坐标公式.md",
+      "x": 930,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_terminal_ray_coord_formula"
+    },
+    {
+      "id": "3336d1b856329c78",
+      "type": "text",
+      "text": "[[知识点/知识点-三角函数的定义域与各象限值的符号|知识点-三角函数的定义域与各象限值的符号]]\n![[概念或公式/重点/重点-三角函数的定义域与各象限值的符号|重点-三角函数的定义域与各象限值的符号]]",
+      "mathmap_file": "知识点/知识点-三角函数的定义域与各象限值的符号.md",
+      "x": 930,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_trig_domain_signs"
+    },
+    {
+      "id": "ec81be6995fb4f47",
+      "type": "text",
+      "text": "[[知识点/知识点-诱导公式一|知识点-诱导公式一]]\n![[概念或公式/重点/重点-诱导公式一|重点-诱导公式一]]",
+      "mathmap_file": "知识点/知识点-诱导公式一.md",
+      "x": 930,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_induction_formula_1"
+    },
+    {
+      "id": "31bc4306990a7a87",
+      "type": "text",
+      "text": "[[知识点/知识点-同角三角函数的基本关系|知识点-同角三角函数的基本关系]]\n![[概念或公式/重点/重点-同角三角函数的基本关系|重点-同角三角函数的基本关系]]",
+      "mathmap_file": "知识点/知识点-同角三角函数的基本关系.md",
+      "x": 1510,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch5a_same_angle_relations"
+    }
+  ],
+  "edges": [
+    {
+      "id": "8611d68e4ea8518b",
+      "fromNode": "901a30824c8ae259",
+      "fromSide": "right",
+      "toNode": "cd61fca2951973c6",
+      "toSide": "left"
+    },
+    {
+      "id": "a1b80dbc46a57d32",
+      "fromNode": "cd61fca2951973c6",
+      "fromSide": "right",
+      "toNode": "a32b1d9925ea1deb",
+      "toSide": "left",
+      "label": "相似推广"
+    },
+    {
+      "id": "30d15dd123636dfe",
+      "fromNode": "cd61fca2951973c6",
+      "fromSide": "right",
+      "toNode": "3336d1b856329c78",
+      "toSide": "left",
+      "label": "符号规律"
+    },
+    {
+      "id": "b4b67da4245464fa",
+      "fromNode": "cd61fca2951973c6",
+      "fromSide": "right",
+      "toNode": "ec81be6995fb4f47",
+      "toSide": "left",
+      "label": "终边相同"
+    },
+    {
+      "id": "e7691c5ae0197a45",
+      "fromNode": "cd61fca2951973c6",
+      "fromSide": "right",
+      "toNode": "31bc4306990a7a87",
+      "toSide": "left",
+      "label": "单位圆方程"
+    },
+    {
+      "id": "d25530c8f613f764",
+      "fromNode": "ec81be6995fb4f47",
+      "fromSide": "right",
+      "toNode": "31bc4306990a7a87",
+      "toSide": "left",
+      "label": "同角恒等"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:5.2 三角函数的概念",
+    "source_id": "rja-required-1"
+  }
+}

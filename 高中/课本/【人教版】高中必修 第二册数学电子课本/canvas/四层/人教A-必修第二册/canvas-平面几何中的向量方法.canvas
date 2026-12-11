@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "004190541a78b0d3",
+      "type": "text",
+      "text": "# 6.4.1 平面几何中的向量方法",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "f0f3e5c6997f1d9f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ac494dc1832b9742",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/6.4.1 平面几何中的向量方法练习|6.4.1 平面几何中的向量方法练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9e39c69d727a91e9",
+      "type": "text",
+      "text": "[[问题袋/情境引入-平面几何中向量方法的引入|情境引入-平面几何中向量方法的引入]]",
+      "x": -50,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "37c00a0386b79556",
+      "type": "text",
+      "text": "[[习题/LQ070000000110|LQ070000000110]]",
+      "x": 1030,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4254d1ca36c7a6a1",
+      "type": "text",
+      "text": "[[知识点/知识点-用向量方法解决平面几何问题的三步曲|知识点-用向量方法解决平面几何问题的三步曲]]\n![[概念或公式/重点/重点-用向量方法解决平面几何问题的三步曲|重点-用向量方法解决平面几何问题的三步曲]]",
+      "x": 450,
+      "y": 260,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b3fc7c3fbc18a56a",
+      "type": "text",
+      "text": "[[习题/LQ070000000111|LQ070000000111]]",
+      "x": 1030,
+      "y": 284,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bdb9deb48a56c647",
+      "type": "text",
+      "text": "[[问题袋/问题-用自然语言叙述平行四边形对角线与邻边平方和关系|问题-用自然语言叙述平行四边形对角线与邻边平方和关系]]",
+      "x": 1030,
+      "y": 404,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a177de6719a10b88",
+      "type": "text",
+      "text": "[[小提示/小提示-向量运算的核心地位|小提示-向量运算的核心地位]]",
+      "x": 1030,
+      "y": 524,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "fbb55cff39fac92e",
+      "fromNode": "4254d1ca36c7a6a1",
+      "fromSide": "right",
+      "toNode": "b3fc7c3fbc18a56a",
+      "toSide": "left"
+    },
+    {
+      "id": "53172168b9565c2b",
+      "fromNode": "4254d1ca36c7a6a1",
+      "fromSide": "right",
+      "toNode": "bdb9deb48a56c647",
+      "toSide": "left"
+    },
+    {
+      "id": "0c6b4ade7d34604c",
+      "fromNode": "4254d1ca36c7a6a1",
+      "fromSide": "right",
+      "toNode": "a177de6719a10b88",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-6.4.1",
+    "source_id": "rja-required-2"
+  }
+}

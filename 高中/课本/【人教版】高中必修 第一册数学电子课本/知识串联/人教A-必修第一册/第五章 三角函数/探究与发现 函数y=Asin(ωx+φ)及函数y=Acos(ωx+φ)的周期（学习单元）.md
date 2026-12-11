@@ -13,7 +13,6 @@ knowledge_local_id: "LK_ch5b_ext_period_formula"
 knowledge_local_ids: ["LK_ch5b_ext_period_formula"]
 所属组织: ["[[组织层/人教A-必修第一册.md#第五章 三角函数]]"]
 ---
-
 # 探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期
 
 ## 知识讲解

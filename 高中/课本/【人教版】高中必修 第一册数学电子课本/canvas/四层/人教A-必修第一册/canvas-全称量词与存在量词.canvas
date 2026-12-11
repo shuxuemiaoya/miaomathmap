@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "27fd3b00555434dd",
+      "type": "text",
+      "text": "# 全称量词与存在量词",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "9fdfb942fada1dc6",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "4919ce23a7af1287",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/全称量词与存在量词练习|全称量词与存在量词练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "de5940b5b43ebbd1",
+      "type": "text",
+      "text": "[[问题袋/思考-用全称量词限定变量构造命题|思考-用全称量词限定变量构造命题]]",
+      "x": 0,
+      "y": 70,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "137168b9312a6510",
+      "type": "text",
+      "text": "[[知识点/知识点-全称量词与全称量词命题|知识点-全称量词与全称量词命题]]\n![[概念或公式/重点/重点-全称量词与全称量词命题|重点-全称量词与全称量词命题]]",
+      "x": 500,
+      "y": 0,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "ade52ddab47f2222",
+      "type": "text",
+      "text": "[[习题/LQ070000000057|LQ070000000057]]",
+      "x": 1080,
+      "y": 70,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b1a0c9aa060e9a6e",
+      "type": "text",
+      "text": "[[知识点/知识点-存在量词与存在量词命题|知识点-存在量词与存在量词命题]]\n![[概念或公式/重点/重点-存在量词与存在量词命题|重点-存在量词与存在量词命题]]",
+      "x": 500,
+      "y": 260,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "3bc9ab3d1a31629b",
+      "type": "text",
+      "text": "[[问题袋/思考-用存在量词限定变量构造命题|思考-用存在量词限定变量构造命题]]",
+      "x": 0,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "93ad17191cd7cfee",
+      "type": "text",
+      "text": "[[习题/LQ070000000058|LQ070000000058]]",
+      "x": 1080,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "dd866dc8825a6b41",
+      "x": 1580,
+      "y": 70,
+      "width": 250,
+      "height": 60,
+      "type": "text",
+      "text": "[[小提示/小提示-判断全称量词命题真假的方法|小提示-判断全称量词命题真假的方法]]"
+    },
+    {
+      "id": "2a9a15b4bd40fcff",
+      "x": 1580,
+      "y": 330,
+      "width": 250,
+      "height": 60,
+      "type": "text",
+      "text": "[[小提示/小提示-判断存在量词命题真假的方法|小提示-判断存在量词命题真假的方法]]"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9b7a62bab2063834",
+      "fromNode": "de5940b5b43ebbd1",
+      "fromSide": "right",
+      "toNode": "137168b9312a6510",
+      "toSide": "left"
+    },
+    {
+      "id": "ebd2b8b2925ecfac",
+      "fromNode": "137168b9312a6510",
+      "fromSide": "right",
+      "toNode": "ade52ddab47f2222",
+      "toSide": "left"
+    },
+    {
+      "id": "d20c7dc5c10b11cc",
+      "fromNode": "3bc9ab3d1a31629b",
+      "fromSide": "right",
+      "toNode": "b1a0c9aa060e9a6e",
+      "toSide": "left"
+    },
+    {
+      "id": "16209d97884216ed",
+      "fromNode": "b1a0c9aa060e9a6e",
+      "fromSide": "right",
+      "toNode": "93ad17191cd7cfee",
+      "toSide": "left"
+    },
+    {
+      "id": "d7a3bd98381fed1f",
+      "fromNode": "ade52ddab47f2222",
+      "fromSide": "right",
+      "toNode": "dd866dc8825a6b41",
+      "toSide": "left"
+    },
+    {
+      "id": "9b1501f9fa6e05b4",
+      "fromNode": "93ad17191cd7cfee",
+      "fromSide": "right",
+      "toNode": "2a9a15b4bd40fcff",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-1.5.1",
+    "source_id": "rja-required-1"
+  }
+}

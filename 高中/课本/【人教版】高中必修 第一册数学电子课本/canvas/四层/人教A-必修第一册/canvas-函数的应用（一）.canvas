@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "afc0762b806222e2",
+      "type": "text",
+      "text": "# 函数的应用（一）",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "748b44082dbecc0e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%BA%94%E7%94%A8%EF%BC%88%E4%B8%80%EF%BC%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8f0037a32f1a19d6",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数的应用（一）练习|函数的应用（一）练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "db152ca04469803e",
+      "type": "text",
+      "text": "[[问题袋/情境引入-一次二次幂函数模型应用引入|情境引入-一次二次幂函数模型应用引入]]",
+      "x": -50,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "20690025189ffdf5",
+      "type": "text",
+      "text": "[[习题/LQ070000000223|LQ070000000223]]",
+      "x": 1030,
+      "y": 20,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7abc6afcd57869b6",
+      "type": "text",
+      "text": "[[习题/LQ070000000224|LQ070000000224]]",
+      "x": 1030,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3ba03916954b227a",
+      "type": "text",
+      "text": "[[小提示/小提示-重视读图能力与分段函数建模|小提示-重视读图能力与分段函数建模]]",
+      "x": 1530,
+      "y": 140,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fafe83f082c2393e",
+      "type": "text",
+      "text": "[[问题袋/思考-根据平均速率图绘制汽车行驶路程变化图象|思考-根据平均速率图绘制汽车行驶路程变化图象]]",
+      "x": 1030,
+      "y": 260,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "720d5e89c7458b22",
+      "fromNode": "7abc6afcd57869b6",
+      "fromSide": "right",
+      "toNode": "3ba03916954b227a",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-3.4.1",
+    "source_id": "rja-required-1"
+  }
+}

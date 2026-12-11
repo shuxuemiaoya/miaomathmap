@@ -1,0 +1,179 @@
+{
+  "nodes": [
+    {
+      "id": "b193248616ed8c9a",
+      "type": "text",
+      "text": "# 4.4 对数函数\n[课时详图：对数函数的概念](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[课时详图：对数函数的图象和性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E5%9B%BE%E8%B1%A1%E5%92%8C%E6%80%A7%E8%B4%A8.canvas)\n[课时详图：不同函数增长的差异](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E4%B8%8D%E5%90%8C%E5%87%BD%E6%95%B0%E5%A2%9E%E9%95%BF%E7%9A%84%E5%B7%AE%E5%BC%82.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 152
+    },
+    {
+      "id": "0d20b5436dfa88b3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "efd5e90ed56da75b",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第四章 指数函数与对数函数/习题4.4|习题4.4]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "012aac50b562a5d7",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0%E7%A0%94%E7%A9%B6%E8%A7%86%E8%A7%92%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 282,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "cf07409be3f7eb45",
+      "type": "text",
+      "text": "[[知识点/知识点-对数函数的概念|知识点-对数函数的概念]]\n![[概念或公式/重点/重点-对数函数的概念|重点-对数函数的概念]]",
+      "mathmap_file": "知识点/知识点-对数函数的概念.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_441_log_concept"
+    },
+    {
+      "id": "4f81ebdf541551cd",
+      "type": "text",
+      "text": "[[知识点/知识点-指数函数与一次函数的增长差异|知识点-指数函数与一次函数的增长差异]]\n![[概念或公式/重点/重点-指数函数与一次函数的增长差异|重点-指数函数与一次函数的增长差异]]\n![[概念或公式/公式/公式-指数函数与一次函数的增长比较关系|公式-指数函数与一次函数的增长比较关系]]",
+      "mathmap_file": "知识点/知识点-指数函数与一次函数的增长差异.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_ch4b_443_exp_lin"
+    },
+    {
+      "id": "51599bd439b73be5",
+      "type": "text",
+      "text": "[[知识点/知识点-用描点法画对数函数的图象|知识点-用描点法画对数函数的图象]]\n![[概念或公式/重点/重点-用描点法画对数函数的图象|重点-用描点法画对数函数的图象]]",
+      "mathmap_file": "知识点/知识点-用描点法画对数函数的图象.md",
+      "x": 930,
+      "y": 112,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_442_plot_log2"
+    },
+    {
+      "id": "0c560010365c1e28",
+      "type": "text",
+      "text": "[[知识点/知识点-反函数的概念与指对数互为反函数|知识点-反函数的概念与指对数互为反函数]]\n![[概念或公式/重点/重点-反函数的概念与指对数互为反函数|重点-反函数的概念与指对数互为反函数]]",
+      "mathmap_file": "知识点/知识点-反函数的概念与指对数互为反函数.md",
+      "x": 930,
+      "y": 372,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_442_inverse"
+    },
+    {
+      "id": "facfdc1d8283a7a2",
+      "type": "text",
+      "text": "[[知识点/知识点-底数互为倒数的对数函数图象对称性|知识点-底数互为倒数的对数函数图象对称性]]\n![[概念或公式/重点/重点-底数互为倒数的对数函数图象对称性|重点-底数互为倒数的对数函数图象对称性]]",
+      "mathmap_file": "知识点/知识点-底数互为倒数的对数函数图象对称性.md",
+      "x": 1510,
+      "y": 242,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_442_sym_x"
+    },
+    {
+      "id": "8cb8128e4fe5352f",
+      "type": "text",
+      "text": "[[知识点/知识点-对数函数的图象和性质|知识点-对数函数的图象和性质]]\n![[概念或公式/重点/重点-对数函数的图象和性质|重点-对数函数的图象和性质]]",
+      "mathmap_file": "知识点/知识点-对数函数的图象和性质.md",
+      "x": 2090,
+      "y": 112,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_442_props"
+    },
+    {
+      "id": "dd16d74710e997db",
+      "type": "text",
+      "text": "[[知识点/知识点-对数函数与一次函数的增长差异|知识点-对数函数与一次函数的增长差异]]\n![[概念或公式/重点/重点-对数函数与一次函数的增长差异|重点-对数函数与一次函数的增长差异]]",
+      "mathmap_file": "知识点/知识点-对数函数与一次函数的增长差异.md",
+      "x": 2090,
+      "y": 372,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch4b_443_log_lin"
+    }
+  ],
+  "edges": [
+    {
+      "id": "5d2bd4bfed14ea31",
+      "fromNode": "012aac50b562a5d7",
+      "fromSide": "right",
+      "toNode": "cf07409be3f7eb45",
+      "toSide": "left"
+    },
+    {
+      "id": "5276efff4b08953d",
+      "fromNode": "012aac50b562a5d7",
+      "fromSide": "right",
+      "toNode": "4f81ebdf541551cd",
+      "toSide": "left"
+    },
+    {
+      "id": "0a14dfad762aec09",
+      "fromNode": "cf07409be3f7eb45",
+      "fromSide": "right",
+      "toNode": "51599bd439b73be5",
+      "toSide": "left",
+      "label": "画图研究"
+    },
+    {
+      "id": "5a2b50424dd0abd2",
+      "fromNode": "cf07409be3f7eb45",
+      "fromSide": "right",
+      "toNode": "0c560010365c1e28",
+      "toSide": "left",
+      "label": "互为反函数"
+    },
+    {
+      "id": "bfa2cfc1d7fa053a",
+      "fromNode": "51599bd439b73be5",
+      "fromSide": "right",
+      "toNode": "facfdc1d8283a7a2",
+      "toSide": "left",
+      "label": "图象对称"
+    },
+    {
+      "id": "50fe90b5bf1786ac",
+      "fromNode": "facfdc1d8283a7a2",
+      "fromSide": "right",
+      "toNode": "8cb8128e4fe5352f",
+      "toSide": "left",
+      "label": "归纳性质"
+    },
+    {
+      "id": "79e078f0ac238fb8",
+      "fromNode": "8cb8128e4fe5352f",
+      "fromSide": "bottom",
+      "toNode": "dd16d74710e997db",
+      "toSide": "top",
+      "label": "增长对比"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:4.4 对数函数",
+    "source_id": "rja-required-1"
+  }
+}

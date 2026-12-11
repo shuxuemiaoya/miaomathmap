@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "bc48ab047aa5b0db",
+      "type": "text",
+      "text": "# 8.3.1 棱柱、棱锥、棱台的表面积和体积",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1b3332718b2c24c7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AE%80%E5%8D%95%E5%87%A0%E4%BD%95%E4%BD%93%E7%9A%84%E8%A1%A8%E9%9D%A2%E7%A7%AF%E4%B8%8E%E4%BD%93%E7%A7%AF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "20ce6684d0407ee4",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/8.3.1 棱柱、棱锥、棱台的表面积和体积练习|8.3.1 棱柱、棱锥、棱台的表面积和体积练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "30ff0295c74e3c48",
+      "type": "text",
+      "text": "[[知识点/知识点-棱柱、棱锥、棱台的表面积|知识点-棱柱、棱锥、棱台的表面积]]\n![[概念或公式/重点/重点-棱柱、棱锥、棱台的表面积|重点-棱柱、棱锥、棱台的表面积]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "45fead7572b76ae6",
+      "type": "text",
+      "text": "[[问题袋/情境引入-简单几何体的表面积与体积引入|情境引入-简单几何体的表面积与体积引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a78d600b430388cb",
+      "type": "text",
+      "text": "[[习题/LQ070000000295|LQ070000000295]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ade024adad8b1c29",
+      "type": "text",
+      "text": "[[知识点/知识点-棱柱、棱锥、棱台的体积公式与高|知识点-棱柱、棱锥、棱台的体积公式与高]]\n![[概念或公式/重点/重点-棱柱、棱锥、棱台的体积公式与高|重点-棱柱、棱锥、棱台的体积公式与高]]\n![[概念或公式/公式/公式-正方体与长方体的体积公式|公式-正方体与长方体的体积公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "723335c8f6e662e6",
+      "type": "text",
+      "text": "[[问题袋/思考-棱柱、棱锥、棱台体积公式之间的关系|思考-棱柱、棱锥、棱台体积公式之间的关系]]",
+      "x": 1030,
+      "y": 382,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1b0423bc04d58338",
+      "type": "text",
+      "text": "[[习题/LQ070000000296|LQ070000000296]]",
+      "x": 1030,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "484cae76f0e0bc8b",
+      "type": "text",
+      "text": "[[小提示/小提示-棱柱、棱锥与棱台高的定义辨析|小提示-棱柱、棱锥与棱台高的定义辨析]]",
+      "x": 1030,
+      "y": 622,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "7d8a23e216287253",
+      "fromNode": "45fead7572b76ae6",
+      "fromSide": "right",
+      "toNode": "30ff0295c74e3c48",
+      "toSide": "left"
+    },
+    {
+      "id": "3aa55794ca6dce9f",
+      "fromNode": "30ff0295c74e3c48",
+      "fromSide": "right",
+      "toNode": "a78d600b430388cb",
+      "toSide": "left"
+    },
+    {
+      "id": "9135bae982f8af96",
+      "fromNode": "ade024adad8b1c29",
+      "fromSide": "right",
+      "toNode": "723335c8f6e662e6",
+      "toSide": "left"
+    },
+    {
+      "id": "bcff76f3f9d45bc6",
+      "fromNode": "ade024adad8b1c29",
+      "fromSide": "right",
+      "toNode": "1b0423bc04d58338",
+      "toSide": "left"
+    },
+    {
+      "id": "e8ae3fa34ee302cc",
+      "fromNode": "ade024adad8b1c29",
+      "fromSide": "right",
+      "toNode": "484cae76f0e0bc8b",
+      "toSide": "left"
+    },
+    {
+      "id": "57838573fcd0472d",
+      "fromNode": "30ff0295c74e3c48",
+      "fromSide": "bottom",
+      "toNode": "ade024adad8b1c29",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.3.1",
+    "source_id": "rja-required-2"
+  }
+}

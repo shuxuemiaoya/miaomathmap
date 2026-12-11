@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "ce00cd07d03fddb2",
+      "type": "text",
+      "text": "# 数学建模 建立函数模型解决实际问题\n[数学建模 建立函数模型解决实际问题](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "cb49d8f7ed01ddf8",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "42045b6ebd6eee76",
+      "type": "text",
+      "text": "[数学建模 建立函数模型解决实际问题](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+      "x": 146,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "0d8677a07f0e0fa5",
+      "type": "text",
+      "text": "[[知识点/知识点-茶水冷却数据的收集与函数类型选择|茶水冷却数据]]",
+      "mathmap_file": "知识点/知识点-茶水冷却数据的收集与函数类型选择.md",
+      "x": 0,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch4b_model_tea_data"
+    },
+    {
+      "id": "66504d0f40e98b30",
+      "type": "text",
+      "text": "[[知识点/知识点-茶水冷却函数模型的建立、检验与求解|茶水冷却函数模型]]",
+      "mathmap_file": "知识点/知识点-茶水冷却函数模型的建立、检验与求解.md",
+      "x": 206,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch4b_model_tea_build"
+    },
+    {
+      "id": "dd73b7403e97b52f",
+      "type": "text",
+      "text": "[[知识点/知识点-数学建模活动的选题、实施要求与研究报告规范|数学建模活动]]",
+      "mathmap_file": "知识点/知识点-数学建模活动的选题、实施要求与研究报告规范.md",
+      "x": 416,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_atom_id": "LK_ch4b_model_activity"
+    }
+  ],
+  "edges": [
+    {
+      "id": "fa89051611edeb70",
+      "fromNode": "42045b6ebd6eee76",
+      "fromSide": "bottom",
+      "toNode": "0d8677a07f0e0fa5",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8e7e6e2130a3d559",
+      "fromNode": "42045b6ebd6eee76",
+      "fromSide": "bottom",
+      "toNode": "66504d0f40e98b30",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "8348ba5ac7ba4e80",
+      "fromNode": "42045b6ebd6eee76",
+      "fromSide": "bottom",
+      "toNode": "dd73b7403e97b52f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:数学建模 建立函数模型解决实际问题",
+    "source_id": "rja-required-1"
+  }
+}

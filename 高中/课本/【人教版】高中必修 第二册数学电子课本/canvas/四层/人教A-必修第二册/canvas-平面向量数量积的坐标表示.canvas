@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "527f0db98c224476",
+      "type": "text",
+      "text": "# 平面向量数量积的坐标表示",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4dbef0bff2798e4f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%B9%B3%E9%9D%A2%E5%90%91%E9%87%8F%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86%E5%8F%8A%E5%9D%90%E6%A0%87%E8%A1%A8%E7%A4%BA.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "34df0787e1459a0e",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第六章 平面向量及其应用/平面向量数量积的坐标表示练习|平面向量数量积的坐标表示练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "57e229f77b1332e8",
+      "type": "text",
+      "text": "[[知识点/知识点-平面向量数量积的坐标表示|知识点-平面向量数量积的坐标表示]]\n![[概念或公式/重点/重点-平面向量数量积的坐标表示|重点-平面向量数量积的坐标表示]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f3f3569204abae2d",
+      "type": "text",
+      "text": "[[问题袋/探究-探究平面向量数量积的坐标表示|探究-探究平面向量数量积的坐标表示]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e8f3fe5731ceb7e0",
+      "type": "text",
+      "text": "[[知识点/知识点-向量模、两点间距离及向量垂直的坐标表示|知识点-向量模、两点间距离及向量垂直的坐标表示]]\n![[概念或公式/重点/重点-向量模、两点间距离及向量垂直的坐标表示|重点-向量模、两点间距离及向量垂直的坐标表示]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d502dba4f0e93bfe",
+      "type": "text",
+      "text": "[[习题/LQ070000000088|LQ070000000088]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "97b13848ad7d6edd",
+      "type": "text",
+      "text": "[[小提示/小提示-辨析向量垂直与向量共线的坐标公式|小提示-辨析向量垂直与向量共线的坐标公式]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a0f6578901b7c7bc",
+      "type": "text",
+      "text": "[[知识点/知识点-平面向量夹角的坐标表示|知识点-平面向量夹角的坐标表示]]\n![[概念或公式/重点/重点-平面向量夹角的坐标表示|重点-平面向量夹角的坐标表示]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2cc98f5efaa55080",
+      "type": "text",
+      "text": "[[习题/LQ070000000089|LQ070000000089]]",
+      "x": 1030,
+      "y": 670,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6dc7e04482f9c882",
+      "type": "text",
+      "text": "[[习题/LQ070000000090|LQ070000000090]]",
+      "x": 1030,
+      "y": 790,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "59025bc95bbc1f20",
+      "fromNode": "f3f3569204abae2d",
+      "fromSide": "right",
+      "toNode": "57e229f77b1332e8",
+      "toSide": "left"
+    },
+    {
+      "id": "adcf8fe487858cd5",
+      "fromNode": "e8f3fe5731ceb7e0",
+      "fromSide": "right",
+      "toNode": "d502dba4f0e93bfe",
+      "toSide": "left"
+    },
+    {
+      "id": "5397038413414c74",
+      "fromNode": "e8f3fe5731ceb7e0",
+      "fromSide": "right",
+      "toNode": "97b13848ad7d6edd",
+      "toSide": "left"
+    },
+    {
+      "id": "06331a135e3a2f99",
+      "fromNode": "a0f6578901b7c7bc",
+      "fromSide": "right",
+      "toNode": "2cc98f5efaa55080",
+      "toSide": "left"
+    },
+    {
+      "id": "947e53908eadf2bd",
+      "fromNode": "a0f6578901b7c7bc",
+      "fromSide": "right",
+      "toNode": "6dc7e04482f9c882",
+      "toSide": "left"
+    },
+    {
+      "id": "34ec511880f4b144",
+      "fromNode": "57e229f77b1332e8",
+      "fromSide": "bottom",
+      "toNode": "e8f3fe5731ceb7e0",
+      "toSide": "top"
+    },
+    {
+      "id": "32e995c293b5c80a",
+      "fromNode": "57e229f77b1332e8",
+      "fromSide": "bottom",
+      "toNode": "a0f6578901b7c7bc",
+      "toSide": "top"
+    },
+    {
+      "id": "eb7d9d5b82c44fe4",
+      "fromNode": "e8f3fe5731ceb7e0",
+      "fromSide": "bottom",
+      "toNode": "a0f6578901b7c7bc",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-6.3.5",
+    "source_id": "rja-required-2"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "7ef590a0e563346a",
+      "type": "text",
+      "text": "# 直线与直线垂直",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "d8b26a261cf44c2d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "12844e20563e0d76",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第八章 立体几何初步/直线与直线垂直练习|直线与直线垂直练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "de00d11453ed4091",
+      "type": "text",
+      "text": "[[知识点/知识点-异面直线所成的角与空间直线垂直|知识点-异面直线所成的角与空间直线垂直]]\n![[概念或公式/重点/重点-异面直线所成的角与空间直线垂直|重点-异面直线所成的角与空间直线垂直]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "b60695b9241a67f0",
+      "type": "text",
+      "text": "[[问题袋/情境引入-空间直线、平面的垂直关系引入|情境引入-空间直线、平面的垂直关系引入]]",
+      "x": -50,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b25498051555f33d",
+      "type": "text",
+      "text": "[[问题袋/情境引入-异面直线位置关系的刻画引入|情境引入-异面直线位置关系的刻画引入]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "989bb08e309ca8db",
+      "type": "text",
+      "text": "[[问题袋/观察-正方体中异面直线相对位置的差异|观察-正方体中异面直线相对位置的差异]]",
+      "x": -50,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c0728649a11cd848",
+      "type": "text",
+      "text": "[[问题袋/思考-异面直线所成角的大小与点O位置的关系|思考-异面直线所成角的大小与点O位置的关系]]",
+      "x": 1030,
+      "y": 30,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c5d7dbb6d604d647",
+      "type": "text",
+      "text": "[[习题/LQ070000000368|LQ070000000368]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cc6eba9a222dd3c6",
+      "type": "text",
+      "text": "[[习题/LQ070000000369|LQ070000000369]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fb0c1a2fb644c05f",
+      "type": "text",
+      "text": "[[小提示/小提示-研究异面直线所成角的转化思想|小提示-研究异面直线所成角的转化思想]]",
+      "x": 1030,
+      "y": 390,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ae6d47832d8f86ed",
+      "type": "text",
+      "text": "[[知识点/知识点-求异面直线所成角的取点方法|知识点-求异面直线所成角的取点方法]]\n![[概念或公式/重点/重点-求异面直线所成角的取点方法|重点-求异面直线所成角的取点方法]]",
+      "x": 450,
+      "y": 510,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "caf46480c199ddf1",
+      "type": "text",
+      "text": "[[小提示/小提示-求异面直线所成角的取点技巧|小提示-求异面直线所成角的取点技巧]]",
+      "x": 1030,
+      "y": 580,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "b829be20b4b8c52a",
+      "fromNode": "b60695b9241a67f0",
+      "fromSide": "right",
+      "toNode": "de00d11453ed4091",
+      "toSide": "left"
+    },
+    {
+      "id": "7c4c390d6cb86bf3",
+      "fromNode": "b25498051555f33d",
+      "fromSide": "right",
+      "toNode": "de00d11453ed4091",
+      "toSide": "left"
+    },
+    {
+      "id": "7f09193cb7793a81",
+      "fromNode": "989bb08e309ca8db",
+      "fromSide": "right",
+      "toNode": "de00d11453ed4091",
+      "toSide": "left"
+    },
+    {
+      "id": "6ae182636782f262",
+      "fromNode": "de00d11453ed4091",
+      "fromSide": "right",
+      "toNode": "c0728649a11cd848",
+      "toSide": "left"
+    },
+    {
+      "id": "4ebe497366338626",
+      "fromNode": "de00d11453ed4091",
+      "fromSide": "right",
+      "toNode": "c5d7dbb6d604d647",
+      "toSide": "left"
+    },
+    {
+      "id": "85b8e7ea56d26ce6",
+      "fromNode": "de00d11453ed4091",
+      "fromSide": "right",
+      "toNode": "cc6eba9a222dd3c6",
+      "toSide": "left"
+    },
+    {
+      "id": "39f532152fbee6dc",
+      "fromNode": "de00d11453ed4091",
+      "fromSide": "right",
+      "toNode": "fb0c1a2fb644c05f",
+      "toSide": "left"
+    },
+    {
+      "id": "124d97b351faa645",
+      "fromNode": "ae6d47832d8f86ed",
+      "fromSide": "right",
+      "toNode": "caf46480c199ddf1",
+      "toSide": "left"
+    },
+    {
+      "id": "cf5761fdf58adcea",
+      "fromNode": "de00d11453ed4091",
+      "fromSide": "bottom",
+      "toNode": "ae6d47832d8f86ed",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-8.6.1",
+    "source_id": "rja-required-2"
+  }
+}

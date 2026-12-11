@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "83a7bd7cc2182fe9",
+      "type": "text",
+      "text": "# 1.3 集合的基本运算\n[课时详图：并集与交集](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%B9%B6%E9%9B%86%E4%B8%8E%E4%BA%A4%E9%9B%86.canvas)\n[课时详图：全集与补集](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E9%9B%86%E4%B8%8E%E8%A1%A5%E9%9B%86.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "702b8a62417011ce",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e4893930f932cce5",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/习题1.3|习题1.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "3e21380092ed1271",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%B1%BB%E6%AF%94%E5%AE%9E%E6%95%B0%E8%BF%90%E7%AE%97%E5%BC%95%E5%85%A5%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.md)",
+      "x": 261,
+      "y": 270,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "b52d1e0a55d683d6",
+      "type": "text",
+      "text": "[[知识点/知识点-交集的概念与基本运算性质|知识点-交集的概念与基本运算性质]]\n![[概念或公式/重点/重点-交集的概念与基本运算性质|重点-交集的概念与基本运算性质]]",
+      "mathmap_file": "知识点/知识点-交集的概念与基本运算性质.md",
+      "mathmap_atom_id": "LK_ch1_intersection",
+      "x": 830,
+      "y": 260,
+      "width": 330,
+      "height": 140
+    },
+    {
+      "id": "f2d627da1a47f388",
+      "type": "text",
+      "text": "[[知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]\n![[概念或公式/重点/重点-补集的概念与表示|重点-补集的概念与表示]]",
+      "mathmap_file": "知识点/知识点-补集的概念与表示.md",
+      "mathmap_atom_id": "LK_ch1_complement_set",
+      "x": 830,
+      "y": 460,
+      "width": 330,
+      "height": 140
+    },
+    {
+      "id": "b3b92bd590945b3c",
+      "type": "text",
+      "text": "[[知识点/知识点-并集的概念与基本运算性质|知识点-并集的概念与基本运算性质]]\n![[概念或公式/重点/重点-并集的概念与基本运算性质|重点-并集的概念与基本运算性质]]",
+      "mathmap_file": "知识点/知识点-并集的概念与基本运算性质.md",
+      "mathmap_atom_id": "LK_ch1_union",
+      "x": 830,
+      "y": 60,
+      "width": 330,
+      "height": 140
+    },
+    {
+      "id": "619dca04012c01dc",
+      "type": "text",
+      "text": "[[知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]\n![[概念或公式/重点/重点-全集的概念与研究范围|重点-全集的概念与研究范围]]",
+      "mathmap_file": "知识点/知识点-全集的概念与研究范围.md",
+      "mathmap_atom_id": "LK_ch1_universal_set",
+      "x": 256,
+      "y": 460,
+      "width": 330,
+      "height": 140
+    }
+  ],
+  "edges": [
+    {
+      "id": "bea922152baf6d11",
+      "fromNode": "3e21380092ed1271",
+      "fromSide": "right",
+      "toNode": "b3b92bd590945b3c",
+      "toSide": "left"
+    },
+    {
+      "id": "e2022fcb20d2c206",
+      "fromNode": "3e21380092ed1271",
+      "fromSide": "right",
+      "toNode": "b52d1e0a55d683d6",
+      "toSide": "left"
+    },
+    {
+      "id": "f781294169f6c952",
+      "fromNode": "3e21380092ed1271",
+      "fromSide": "right",
+      "toNode": "f2d627da1a47f388",
+      "toSide": "left"
+    },
+    {
+      "id": "71d77394cd206ed0",
+      "fromNode": "619dca04012c01dc",
+      "fromSide": "right",
+      "toNode": "f2d627da1a47f388",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:1.3 集合的基本运算",
+    "source_id": "rja-required-1"
+  }
+}

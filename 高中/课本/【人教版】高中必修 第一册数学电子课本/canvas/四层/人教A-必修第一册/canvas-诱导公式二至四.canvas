@@ -1,0 +1,192 @@
+{
+  "nodes": [
+    {
+      "id": "7e9d56b10ff46b29",
+      "type": "text",
+      "text": "# 诱导公式二至四",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5b0292eace1ff8b7",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E8%AF%B1%E5%AF%BC%E5%85%AC%E5%BC%8F.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "89301bf9674dad0f",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第一册/第五章 三角函数/诱导公式二至四练习|诱导公式二至四练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "df60137f463bce1e",
+      "type": "text",
+      "text": "[[知识点/知识点-诱导公式二至公式四|知识点-诱导公式二至公式四]]\n![[概念或公式/重点/重点-诱导公式二至公式四|重点-诱导公式二至公式四]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2724680cc1707722",
+      "type": "text",
+      "text": "[[问题袋/情境引入-利用圆的对称性研究三角函数的对称性|情境引入-利用圆的对称性研究三角函数的对称性]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "73d59b15672b5d38",
+      "type": "text",
+      "text": "[[问题袋/探究-利用单位圆关于原点和坐标轴的对称性探究三角函数关系|探究-利用单位圆关于原点和坐标轴的对称性探究三角函数关系]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6a22a7d16167cd9f",
+      "type": "text",
+      "text": "[[问题袋/思考-类比公式二证明公式三和公式四|思考-类比公式二证明公式三和公式四]]",
+      "x": 1030,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3b4eb275f8643b5f",
+      "type": "text",
+      "text": "[[习题/LQ070000000444|LQ070000000444]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b16a174b6e21f312",
+      "type": "text",
+      "text": "[[小提示/小提示-从旋转视角理解角π加α与诱导公式二|小提示-从旋转视角理解角π加α与诱导公式二]]",
+      "x": 1030,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d534029a3202e587",
+      "type": "text",
+      "text": "[[知识点/知识点-利用公式一至四将任意角化为锐角的步骤|知识点-利用公式一至四将任意角化为锐角的步骤]]\n![[概念或公式/重点/重点-利用公式一至四将任意角化为锐角的步骤|重点-利用公式一至四将任意角化为锐角的步骤]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d8f3c28b67f0ef85",
+      "type": "text",
+      "text": "[[问题袋/思考-归纳用公式一至四将任意角转化为锐角的步骤|思考-归纳用公式一至四将任意角转化为锐角的步骤]]",
+      "x": -50,
+      "y": 520,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "49f16104d8c71ea2",
+      "type": "text",
+      "text": "[[习题/LQ070000000445|LQ070000000445]]",
+      "x": 1030,
+      "y": 460,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "761ae454ad62e3b6",
+      "type": "text",
+      "text": "[[小提示/小提示-诱导公式的现代核心价值在于刻画对称性|小提示-诱导公式的现代核心价值在于刻画对称性]]",
+      "x": 1030,
+      "y": 580,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "abcc467f6f5ffed6",
+      "fromNode": "2724680cc1707722",
+      "fromSide": "right",
+      "toNode": "df60137f463bce1e",
+      "toSide": "left"
+    },
+    {
+      "id": "f17e56ffd3b53f18",
+      "fromNode": "73d59b15672b5d38",
+      "fromSide": "right",
+      "toNode": "df60137f463bce1e",
+      "toSide": "left"
+    },
+    {
+      "id": "dc4669c9a6064606",
+      "fromNode": "df60137f463bce1e",
+      "fromSide": "right",
+      "toNode": "6a22a7d16167cd9f",
+      "toSide": "left"
+    },
+    {
+      "id": "273255e3c5d16d0e",
+      "fromNode": "df60137f463bce1e",
+      "fromSide": "right",
+      "toNode": "3b4eb275f8643b5f",
+      "toSide": "left"
+    },
+    {
+      "id": "898f1289ece0d3d5",
+      "fromNode": "df60137f463bce1e",
+      "fromSide": "right",
+      "toNode": "b16a174b6e21f312",
+      "toSide": "left"
+    },
+    {
+      "id": "bdd67d7bc581959c",
+      "fromNode": "d8f3c28b67f0ef85",
+      "fromSide": "right",
+      "toNode": "d534029a3202e587",
+      "toSide": "left"
+    },
+    {
+      "id": "661ee2c733050fda",
+      "fromNode": "d534029a3202e587",
+      "fromSide": "right",
+      "toNode": "49f16104d8c71ea2",
+      "toSide": "left"
+    },
+    {
+      "id": "d29ce672b1982195",
+      "fromNode": "d534029a3202e587",
+      "fromSide": "right",
+      "toNode": "761ae454ad62e3b6",
+      "toSide": "left"
+    },
+    {
+      "id": "7169b7183169c3d0",
+      "fromNode": "df60137f463bce1e",
+      "fromSide": "bottom",
+      "toNode": "d534029a3202e587",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-5.3.1",
+    "source_id": "rja-required-1"
+  }
+}

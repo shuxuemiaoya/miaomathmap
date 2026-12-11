@@ -1,0 +1,208 @@
+{
+  "nodes": [
+    {
+      "id": "58ab7b3964f9e9b6",
+      "type": "text",
+      "text": "# 10.3.1 频率的稳定性",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "eb3e5ed958080ae1",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%A2%91%E7%8E%87%E4%B8%8E%E6%A6%82%E7%8E%87.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "8ca051b4752be3f4",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第十章 概率/10.3.1 频率的稳定性练习|10.3.1 频率的稳定性练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e074ba159d993c57",
+      "type": "text",
+      "text": "[[知识点/知识点-频率的稳定性与大数定律|知识点-频率的稳定性与大数定律]]\n![[概念或公式/重点/重点-频率的稳定性与大数定律|重点-频率的稳定性与大数定律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "df0e4f2f447c759a",
+      "type": "text",
+      "text": "[[问题袋/情境引入-非等可能随机试验的概率求解方法|情境引入-非等可能随机试验的概率求解方法]]",
+      "x": -50,
+      "y": 30,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f377f7e00758919b",
+      "type": "text",
+      "text": "[[问题袋/问题-频率与概率的关系疑问|问题-频率与概率的关系疑问]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9ac868a63490ccbb",
+      "type": "text",
+      "text": "[[问题袋/探究-重复抛掷两枚硬币试验的频率统计|探究-重复抛掷两枚硬币试验的频率统计]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4968a2180bfda0af",
+      "type": "text",
+      "text": "[[问题袋/思考-试验次数增加时频率的变化规律|思考-试验次数增加时频率的变化规律]]",
+      "x": -50,
+      "y": 390,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "18dad82210ebbad4",
+      "type": "text",
+      "text": "[[习题/LQ070000000557|LQ070000000557]]",
+      "x": 1030,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2f2d3553ccff4445",
+      "type": "text",
+      "text": "[[小提示/小提示-用假设检验科学判断等可能性|小提示-用假设检验科学判断等可能性]]",
+      "x": 1530,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bc881b201dcdf2b0",
+      "type": "text",
+      "text": "[[习题/LQ070000000558|LQ070000000558]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b57a1d5fe7e62c14",
+      "type": "text",
+      "text": "[[小提示/小提示-试验次数较多时频率波动幅度的理解|小提示-试验次数较多时频率波动幅度的理解]]",
+      "x": 1030,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "da89c6ed2cf10560",
+      "type": "text",
+      "text": "[[知识点/知识点-概率的统计解释与长期检验|知识点-概率的统计解释与长期检验]]\n![[概念或公式/重点/重点-概率的统计解释与长期检验|重点-概率的统计解释与长期检验]]",
+      "x": 450,
+      "y": 510,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0d1914f892d9af2b",
+      "type": "text",
+      "text": "[[问题袋/思考-如何理解与评价降水概率预报|思考-如何理解与评价降水概率预报]]",
+      "x": -50,
+      "y": 580,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "52d5a12f796d312d",
+      "fromNode": "df0e4f2f447c759a",
+      "fromSide": "right",
+      "toNode": "e074ba159d993c57",
+      "toSide": "left"
+    },
+    {
+      "id": "bd57752dbcc2a641",
+      "fromNode": "f377f7e00758919b",
+      "fromSide": "right",
+      "toNode": "e074ba159d993c57",
+      "toSide": "left"
+    },
+    {
+      "id": "4dbcc3c1385c641c",
+      "fromNode": "9ac868a63490ccbb",
+      "fromSide": "right",
+      "toNode": "e074ba159d993c57",
+      "toSide": "left"
+    },
+    {
+      "id": "a9b5fecd99e22a87",
+      "fromNode": "4968a2180bfda0af",
+      "fromSide": "right",
+      "toNode": "e074ba159d993c57",
+      "toSide": "left"
+    },
+    {
+      "id": "f9bce5f168680f22",
+      "fromNode": "e074ba159d993c57",
+      "fromSide": "right",
+      "toNode": "18dad82210ebbad4",
+      "toSide": "left"
+    },
+    {
+      "id": "3fe0a3f177aa3597",
+      "fromNode": "18dad82210ebbad4",
+      "fromSide": "right",
+      "toNode": "2f2d3553ccff4445",
+      "toSide": "left"
+    },
+    {
+      "id": "e7503109586337a5",
+      "fromNode": "e074ba159d993c57",
+      "fromSide": "right",
+      "toNode": "bc881b201dcdf2b0",
+      "toSide": "left"
+    },
+    {
+      "id": "d0f66b9c113fdbfa",
+      "fromNode": "e074ba159d993c57",
+      "fromSide": "right",
+      "toNode": "b57a1d5fe7e62c14",
+      "toSide": "left"
+    },
+    {
+      "id": "ed9f7ff56985bd92",
+      "fromNode": "0d1914f892d9af2b",
+      "fromSide": "right",
+      "toNode": "da89c6ed2cf10560",
+      "toSide": "left"
+    },
+    {
+      "id": "f18f5c5c81f37612",
+      "fromNode": "e074ba159d993c57",
+      "fromSide": "bottom",
+      "toNode": "da89c6ed2cf10560",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-10.3.1",
+    "source_id": "rja-required-2"
+  }
+}

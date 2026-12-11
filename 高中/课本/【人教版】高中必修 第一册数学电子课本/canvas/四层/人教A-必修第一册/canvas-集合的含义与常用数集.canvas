@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "550c7aa669a41dc8",
+      "type": "text",
+      "text": "# 集合的含义与常用数集",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "c8b8c4162a93bd4d",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "706eeade28b6c1ff",
+      "type": "text",
+      "text": "[[问题袋/情境引入-从具体实例认识集合与元素|情境引入-从具体实例认识集合与元素]]",
+      "x": -36,
+      "y": 329,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e7cd66a1b7cb57fc",
+      "type": "text",
+      "text": "[[知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]\n![[概念或公式/重点/重点-元素与集合的含义及元素特征|重点-元素与集合的含义及元素特征]]",
+      "x": 420,
+      "y": 258,
+      "width": 360,
+      "height": 202
+    },
+    {
+      "id": "f1e20f06c742f79c",
+      "type": "text",
+      "text": "[[知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]\n![[概念或公式/重点/重点-元素与集合的属于关系|重点-元素与集合的属于关系]]",
+      "x": 1030,
+      "y": 80,
+      "width": 311,
+      "height": 178
+    },
+    {
+      "id": "29b6f806991ead20",
+      "type": "text",
+      "text": "[[知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]\n![[概念或公式/重点/重点-常用数集及其记法|重点-常用数集及其记法]]",
+      "x": 1030,
+      "y": 460,
+      "width": 311,
+      "height": 206
+    }
+  ],
+  "edges": [
+    {
+      "id": "972c08d7a1a06063",
+      "fromNode": "706eeade28b6c1ff",
+      "fromSide": "right",
+      "toNode": "e7cd66a1b7cb57fc",
+      "toSide": "left"
+    },
+    {
+      "id": "f386f9ee8a398ddb",
+      "fromNode": "e7cd66a1b7cb57fc",
+      "fromSide": "right",
+      "toNode": "f1e20f06c742f79c",
+      "toSide": "left"
+    },
+    {
+      "id": "b333ea662a3ad87e",
+      "fromNode": "e7cd66a1b7cb57fc",
+      "fromSide": "right",
+      "toNode": "29b6f806991ead20",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-1.1.1",
+    "source_id": "rja-required-1"
+  }
+}

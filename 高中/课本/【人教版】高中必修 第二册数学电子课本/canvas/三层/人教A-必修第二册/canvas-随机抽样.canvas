@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "3a0056dd902eebfc",
+      "type": "text",
+      "text": "# 9.1 随机抽样\n[课时详图：全面调查与抽样调查](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%85%A8%E9%9D%A2%E8%B0%83%E6%9F%A5%E4%B8%8E%E6%8A%BD%E6%A0%B7%E8%B0%83%E6%9F%A5.canvas)\n[课时详图：简单随机抽样的概念与方法](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AE%80%E5%8D%95%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%96%B9%E6%B3%95.canvas)\n[课时详图：总体均值与样本均值](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%80%BB%E4%BD%93%E5%9D%87%E5%80%BC%E4%B8%8E%E6%A0%B7%E6%9C%AC%E5%9D%87%E5%80%BC.canvas)\n[课时详图：分层随机抽样](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%88%86%E5%B1%82%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7.canvas)\n[课时详图：获取数据的途径](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E8%8E%B7%E5%8F%96%E6%95%B0%E6%8D%AE%E7%9A%84%E9%80%94%E5%BE%84.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 204
+    },
+    {
+      "id": "2f943bf1b2704eac",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%9F%E8%AE%A1.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "bc9c710fcf6e5d04",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第九章 统计/习题9.1|习题9.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "929085c26466223c",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E8%8E%B7%E5%8F%96%E4%B8%8E%E9%97%AE%E9%A2%98%E6%9C%89%E5%85%B3%E7%9A%84%E6%95%B0%E6%8D%AE.md)",
+      "x": -220,
+      "y": 672,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "ddfdebd5fef71be2",
+      "type": "text",
+      "text": "[[知识点/知识点-全面调查与抽样调查|知识点-全面调查与抽样调查]]\n![[概念或公式/重点/重点-全面调查与抽样调查|重点-全面调查与抽样调查]]",
+      "mathmap_file": "知识点/知识点-全面调查与抽样调查.md",
+      "x": 350,
+      "y": 632,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_census_sampling"
+    },
+    {
+      "id": "41fa4ce21363b1d6",
+      "type": "text",
+      "text": "[[知识点/知识点-简单随机抽样|知识点-简单随机抽样]]\n![[概念或公式/重点/重点-简单随机抽样|重点-简单随机抽样]]",
+      "mathmap_file": "知识点/知识点-简单随机抽样.md",
+      "x": 930,
+      "y": 632,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_simple_random_sampling"
+    },
+    {
+      "id": "bfb12fb8d41a4887",
+      "type": "text",
+      "text": "[[知识点/知识点-抽签法|知识点-抽签法]]\n![[概念或公式/重点/重点-抽签法|重点-抽签法]]",
+      "mathmap_file": "知识点/知识点-抽签法.md",
+      "x": 1510,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_drawing_lots"
+    },
+    {
+      "id": "0b202c28f0fe1fd0",
+      "type": "text",
+      "text": "[[知识点/知识点-随机数法|知识点-随机数法]]\n![[概念或公式/重点/重点-随机数法|重点-随机数法]]",
+      "mathmap_file": "知识点/知识点-随机数法.md",
+      "x": 1510,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_random_number_method"
+    },
+    {
+      "id": "b452c10f70492e7c",
+      "type": "text",
+      "text": "[[知识点/知识点-简单随机抽样中样本量的选择|知识点-简单随机抽样中样本量的选择]]\n![[概念或公式/重点/重点-简单随机抽样中样本量的选择|重点-简单随机抽样中样本量的选择]]",
+      "mathmap_file": "知识点/知识点-简单随机抽样中样本量的选择.md",
+      "x": 1510,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_sample_size_choice"
+    },
+    {
+      "id": "d102433df14f52b9",
+      "type": "text",
+      "text": "[[知识点/知识点-总体均值与样本均值|知识点-总体均值与样本均值]]\n![[概念或公式/重点/重点-总体均值与样本均值|重点-总体均值与样本均值]]\n![[概念或公式/公式/公式-求和符号表达式|公式-求和符号表达式]]",
+      "mathmap_file": "知识点/知识点-总体均值与样本均值.md",
+      "x": 1510,
+      "y": 860,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_ch9a_pop_and_sample_mean"
+    },
+    {
+      "id": "84d3415858a708b5",
+      "type": "text",
+      "text": "[[知识点/知识点-按差异特征分层抽样的基本思想|知识点-按差异特征分层抽样的基本思想]]\n![[概念或公式/重点/重点-按差异特征分层抽样的基本思想|重点-按差异特征分层抽样的基本思想]]",
+      "mathmap_file": "知识点/知识点-按差异特征分层抽样的基本思想.md",
+      "x": 1510,
+      "y": 1185,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_stratified_idea"
+    },
+    {
+      "id": "b24bac408188a084",
+      "type": "text",
+      "text": "[[知识点/知识点-样本均值的随机性与简单随机抽样的估计效果|知识点-样本均值的随机性与简单随机抽样的估计效果]]\n![[概念或公式/重点/重点-样本均值的随机性与简单随机抽样的估计效果|重点-样本均值的随机性与简单随机抽样的估计效果]]",
+      "mathmap_file": "知识点/知识点-样本均值的随机性与简单随机抽样的估计效果.md",
+      "x": 2090,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_srs_estimation_effect"
+    },
+    {
+      "id": "bc30a35e58aca4f0",
+      "type": "text",
+      "text": "[[知识点/知识点-用样本比例估计总体比例及简单随机抽样的局限性|知识点-用样本比例估计总体比例及简单随机抽样的局限性]]\n![[概念或公式/重点/重点-用样本比例估计总体比例及简单随机抽样的局限性|重点-用样本比例估计总体比例及简单随机抽样的局限性]]",
+      "mathmap_file": "知识点/知识点-用样本比例估计总体比例及简单随机抽样的局限性.md",
+      "x": 2090,
+      "y": 600,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_sample_proportion_and_srs_limits"
+    },
+    {
+      "id": "d416b96ee1e0e7ba",
+      "type": "text",
+      "text": "[[知识点/知识点-分层随机抽样与比例分配|知识点-分层随机抽样与比例分配]]\n![[概念或公式/重点/重点-分层随机抽样与比例分配|重点-分层随机抽样与比例分配]]\n![[概念或公式/公式/公式-比例分配样本量计算公式|公式-比例分配样本量计算公式]]",
+      "mathmap_file": "知识点/知识点-分层随机抽样与比例分配.md",
+      "x": 2090,
+      "y": 860,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK_ch9a_stratified_and_proportional"
+    },
+    {
+      "id": "1e223e2402f72a65",
+      "type": "text",
+      "text": "[[知识点/知识点-分层随机抽样的总体均值与样本均值公式|知识点-分层随机抽样的总体均值与样本均值公式]]\n![[概念或公式/重点/重点-分层随机抽样的总体均值与样本均值公式|重点-分层随机抽样的总体均值与样本均值公式]]",
+      "mathmap_file": "知识点/知识点-分层随机抽样的总体均值与样本均值公式.md",
+      "x": 2670,
+      "y": 502,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_stratified_mean_formulas"
+    },
+    {
+      "id": "4393f3ec5dbda2f0",
+      "type": "text",
+      "text": "[[知识点/知识点-获取数据的四种基本途径|知识点-获取数据的四种基本途径]]\n![[概念或公式/重点/重点-获取数据的四种基本途径|重点-获取数据的四种基本途径]]",
+      "mathmap_file": "知识点/知识点-获取数据的四种基本途径.md",
+      "x": 2670,
+      "y": 762,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_data_acquisition_ways"
+    },
+    {
+      "id": "c5940ab1dbf23996",
+      "type": "text",
+      "text": "[[知识点/知识点-分层随机抽样的估计效果与优势|知识点-分层随机抽样的估计效果与优势]]\n![[概念或公式/重点/重点-分层随机抽样的估计效果与优势|重点-分层随机抽样的估计效果与优势]]",
+      "mathmap_file": "知识点/知识点-分层随机抽样的估计效果与优势.md",
+      "x": 3250,
+      "y": 632,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch9a_stratified_effect_and_advantage"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a705c57b5c810541",
+      "fromNode": "929085c26466223c",
+      "fromSide": "right",
+      "toNode": "ddfdebd5fef71be2",
+      "toSide": "left"
+    },
+    {
+      "id": "a496ed1a6b75e07d",
+      "fromNode": "ddfdebd5fef71be2",
+      "fromSide": "right",
+      "toNode": "41fa4ce21363b1d6",
+      "toSide": "left"
+    },
+    {
+      "id": "aa4c3d4d8ef23711",
+      "fromNode": "41fa4ce21363b1d6",
+      "fromSide": "right",
+      "toNode": "bfb12fb8d41a4887",
+      "toSide": "left"
+    },
+    {
+      "id": "8008102525da9045",
+      "fromNode": "41fa4ce21363b1d6",
+      "fromSide": "right",
+      "toNode": "0b202c28f0fe1fd0",
+      "toSide": "left"
+    },
+    {
+      "id": "bdb1b6b646bfe31d",
+      "fromNode": "41fa4ce21363b1d6",
+      "fromSide": "right",
+      "toNode": "b452c10f70492e7c",
+      "toSide": "left"
+    },
+    {
+      "id": "4401ea2dfc85ecec",
+      "fromNode": "41fa4ce21363b1d6",
+      "fromSide": "right",
+      "toNode": "d102433df14f52b9",
+      "toSide": "left"
+    },
+    {
+      "id": "68afc2e94c22a7a2",
+      "fromNode": "d102433df14f52b9",
+      "fromSide": "right",
+      "toNode": "b24bac408188a084",
+      "toSide": "left"
+    },
+    {
+      "id": "e30409cbaa6a58d2",
+      "fromNode": "d102433df14f52b9",
+      "fromSide": "right",
+      "toNode": "bc30a35e58aca4f0",
+      "toSide": "left"
+    },
+    {
+      "id": "c856c8dbb40eecb5",
+      "fromNode": "41fa4ce21363b1d6",
+      "fromSide": "right",
+      "toNode": "84d3415858a708b5",
+      "toSide": "left"
+    },
+    {
+      "id": "50c9798acc835a55",
+      "fromNode": "84d3415858a708b5",
+      "fromSide": "right",
+      "toNode": "d416b96ee1e0e7ba",
+      "toSide": "left"
+    },
+    {
+      "id": "eac13cfb32ce3b50",
+      "fromNode": "d416b96ee1e0e7ba",
+      "fromSide": "right",
+      "toNode": "1e223e2402f72a65",
+      "toSide": "left"
+    },
+    {
+      "id": "07602b7eb0590389",
+      "fromNode": "d102433df14f52b9",
+      "fromSide": "right",
+      "toNode": "1e223e2402f72a65",
+      "toSide": "left"
+    },
+    {
+      "id": "1f3794192c633b89",
+      "fromNode": "1e223e2402f72a65",
+      "fromSide": "right",
+      "toNode": "c5940ab1dbf23996",
+      "toSide": "left"
+    },
+    {
+      "id": "8d0249e1e00408e5",
+      "fromNode": "d416b96ee1e0e7ba",
+      "fromSide": "right",
+      "toNode": "4393f3ec5dbda2f0",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:9.1 随机抽样",
+    "source_id": "rja-required-2"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "364d6bd2ccdca54a",
+      "type": "text",
+      "text": "# 10.3 频率与概率\n[课时详图：10.3.1 频率的稳定性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%A2%91%E7%8E%87%E7%9A%84%E7%A8%B3%E5%AE%9A%E6%80%A7.canvas)\n[课时详图：10.3.2 随机模拟](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E6%A8%A1%E6%8B%9F.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "69bc268c7c746c53",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%A6%82%E7%8E%87.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "fa5c8a858865a580",
+      "type": "text",
+      "text": "[[题型/按章节分类/人教A-必修第二册/第十章 概率/习题 10.3|习题 10.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "d69d0e99cbc5a77c",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E9%9D%9E%E7%AD%89%E5%8F%AF%E8%83%BD%E9%9A%8F%E6%9C%BA%E8%AF%95%E9%AA%8C%E7%9A%84%E6%A6%82%E7%8E%87%E6%B1%82%E8%A7%A3%E6%96%B9%E6%B3%95.md)",
+      "x": -220,
+      "y": 250,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "c6ae67225180106e",
+      "type": "text",
+      "text": "[[知识点/知识点-频率的稳定性与大数定律|知识点-频率的稳定性与大数定律]]\n![[概念或公式/重点/重点-频率的稳定性与大数定律|重点-频率的稳定性与大数定律]]",
+      "mathmap_file": "知识点/知识点-频率的稳定性与大数定律.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10b_freq_stability"
+    },
+    {
+      "id": "bb87561550989ef5",
+      "type": "text",
+      "text": "[[知识点/知识点-随机数与伪随机数|知识点-随机数与伪随机数]]\n![[概念或公式/重点/重点-随机数与伪随机数|重点-随机数与伪随机数]]",
+      "mathmap_file": "知识点/知识点-随机数与伪随机数.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10b_random_pseudo_random"
+    },
+    {
+      "id": "70d0da7fd3b724a8",
+      "type": "text",
+      "text": "[[知识点/知识点-概率的统计解释与长期检验|知识点-概率的统计解释与长期检验]]\n![[概念或公式/重点/重点-概率的统计解释与长期检验|重点-概率的统计解释与长期检验]]",
+      "mathmap_file": "知识点/知识点-概率的统计解释与长期检验.md",
+      "x": 930,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10b_prob_weather_interp"
+    },
+    {
+      "id": "aa5ef7c79ffa7182",
+      "type": "text",
+      "text": "[[知识点/知识点-随机模拟与蒙特卡洛方法|知识点-随机模拟与蒙特卡洛方法]]\n![[概念或公式/重点/重点-随机模拟与蒙特卡洛方法|重点-随机模拟与蒙特卡洛方法]]",
+      "mathmap_file": "知识点/知识点-随机模拟与蒙特卡洛方法.md",
+      "x": 930,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK_ch10b_random_simulation"
+    }
+  ],
+  "edges": [
+    {
+      "id": "1f489aa26d4e19f0",
+      "fromNode": "d69d0e99cbc5a77c",
+      "fromSide": "right",
+      "toNode": "c6ae67225180106e",
+      "toSide": "left"
+    },
+    {
+      "id": "439f3b113380d52d",
+      "fromNode": "d69d0e99cbc5a77c",
+      "fromSide": "right",
+      "toNode": "bb87561550989ef5",
+      "toSide": "left"
+    },
+    {
+      "id": "9e6dbd3bb5a42d11",
+      "fromNode": "c6ae67225180106e",
+      "fromSide": "right",
+      "toNode": "70d0da7fd3b724a8",
+      "toSide": "left"
+    },
+    {
+      "id": "d13dae59d31baac3",
+      "fromNode": "c6ae67225180106e",
+      "fromSide": "right",
+      "toNode": "aa5ef7c79ffa7182",
+      "toSide": "left"
+    },
+    {
+      "id": "bc36184df6dd1d99",
+      "fromNode": "bb87561550989ef5",
+      "fromSide": "right",
+      "toNode": "aa5ef7c79ffa7182",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:10.3 频率与概率",
+    "source_id": "rja-required-2"
+  }
+}
