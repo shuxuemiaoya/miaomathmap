@@ -1,0 +1,156 @@
+{
+	"nodes": [
+		{
+			"id": "2a974e836e0c1ee0",
+			"type": "text",
+			"text": "# 6.1 分类加法计数原理与分步乘法计数原理\n[课时详图：分类加法计数原理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%88%86%E7%B1%BB%E5%8A%A0%E6%B3%95%E8%AE%A1%E6%95%B0%E5%8E%9F%E7%90%86.canvas)\n[课时详图：分步乘法计数原理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%88%86%E6%AD%A5%E4%B9%98%E6%B3%95%E8%AE%A1%E6%95%B0%E5%8E%9F%E7%90%86.canvas)\n[课时详图：两个基本计数原理的综合应用](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E4%B8%A4%E4%B8%AA%E5%9F%BA%E6%9C%AC%E8%AE%A1%E6%95%B0%E5%8E%9F%E7%90%86%E7%9A%84%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 152
+		},
+		{
+			"id": "7c53ec4950bb79b4",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E8%AE%A1%E6%95%B0%E5%8E%9F%E7%90%86.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "ed48218ae002dd0b",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第三册/第六章 计数原理/习题6.1|习题6.1]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "8699ec740e6bcef8",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%80%9D%E8%80%83-%E7%BB%99%E5%BA%A7%E4%BD%8D%E5%88%86%E5%88%AB%E7%94%A8%E5%AD%97%E6%AF%8D%E5%92%8C%E6%95%B0%E5%AD%97%E7%BC%96%E5%8F%B7.md)",
+			"x": -220,
+			"y": 835,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "41666cc4a7153a43",
+			"type": "text",
+			"text": "[[知识点/知识点-按编号形式区分座位方案|知识点-按编号形式区分座位方案]]\n![[概念或公式/重点/重点-按编号形式区分座位方案|重点-按编号形式区分座位方案]]",
+			"mathmap_file": "知识点/知识点-按编号形式区分座位方案.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK6_149"
+		},
+		{
+			"id": "3d786d78933f0e88",
+			"type": "text",
+			"text": "[[知识点/知识点-分类加法计数原理及分类步骤|知识点-分类加法计数原理及分类步骤]]\n![[概念或公式/重点/重点-分类加法计数原理及分类步骤|重点-分类加法计数原理及分类步骤]]\n![[概念或公式/公式/公式-分类加法计数公式|公式-分类加法计数公式]]",
+			"mathmap_file": "知识点/知识点-分类加法计数原理及分类步骤.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK6_161"
+		},
+		{
+			"id": "175965bc02cb4f0c",
+			"type": "text",
+			"text": "[[知识点/知识点-用树状图表示分步组合并计数|知识点-用树状图表示分步组合并计数]]\n![[概念或公式/重点/重点-用树状图表示分步组合并计数|重点-用树状图表示分步组合并计数]]",
+			"mathmap_file": "知识点/知识点-用树状图表示分步组合并计数.md",
+			"x": 350,
+			"y": 665,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK6_213"
+		},
+		{
+			"id": "9451dc695c5edb90",
+			"type": "text",
+			"text": "[[知识点/知识点-分步乘法计数原理及其使用条件|知识点-分步乘法计数原理及其使用条件]]\n![[概念或公式/重点/重点-分步乘法计数原理及其使用条件|重点-分步乘法计数原理及其使用条件]]\n![[概念或公式/公式/公式-分步乘法计数公式|公式-分步乘法计数公式]]",
+			"mathmap_file": "知识点/知识点-分步乘法计数原理及其使用条件.md",
+			"x": 350,
+			"y": 925,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK6_234"
+		},
+		{
+			"id": "8fbe8d00090662c6",
+			"type": "text",
+			"text": "[[知识点/知识点-以完成任务的条件区分分类和分步|知识点-以完成任务的条件区分分类和分步]]\n![[概念或公式/重点/重点-以完成任务的条件区分分类和分步|重点-以完成任务的条件区分分类和分步]]",
+			"mathmap_file": "知识点/知识点-以完成任务的条件区分分类和分步.md",
+			"x": 350,
+			"y": 1250,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK6_323"
+		},
+		{
+			"id": "d3ef23a3b8abcf84",
+			"type": "text",
+			"text": "[[知识点/知识点-先明确计数任务再选分类或分步|知识点-先明确计数任务再选分类或分步]]\n![[概念或公式/重点/重点-先明确计数任务再选分类或分步|重点-先明确计数任务再选分类或分步]]",
+			"mathmap_file": "知识点/知识点-先明确计数任务再选分类或分步.md",
+			"x": 350,
+			"y": 1510,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK6_504"
+		}
+	],
+	"edges": [
+		{
+			"id": "e4f53d4fa445f6b0",
+			"fromNode": "8699ec740e6bcef8",
+			"fromSide": "right",
+			"toNode": "41666cc4a7153a43",
+			"toSide": "left"
+		},
+		{
+			"id": "d70e8f8b079c0d22",
+			"fromNode": "8699ec740e6bcef8",
+			"fromSide": "right",
+			"toNode": "3d786d78933f0e88",
+			"toSide": "left"
+		},
+		{
+			"id": "e8c39b24bc6024f8",
+			"fromNode": "8699ec740e6bcef8",
+			"fromSide": "right",
+			"toNode": "175965bc02cb4f0c",
+			"toSide": "left"
+		},
+		{
+			"id": "0a8586e6586c4d4f",
+			"fromNode": "8699ec740e6bcef8",
+			"fromSide": "right",
+			"toNode": "9451dc695c5edb90",
+			"toSide": "left"
+		},
+		{
+			"id": "712143717c155935",
+			"fromNode": "8699ec740e6bcef8",
+			"fromSide": "right",
+			"toNode": "8fbe8d00090662c6",
+			"toSide": "left"
+		},
+		{
+			"id": "4248db74661d0b08",
+			"fromNode": "8699ec740e6bcef8",
+			"fromSide": "right",
+			"toNode": "d3ef23a3b8abcf84",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:6.1 分类加法计数原理与分步乘法计数原理",
+		"source_id": "rja-selective-3"
+	}
+}

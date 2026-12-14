@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "54a59910fec768bf",
+      "type": "text",
+      "text": "# 第八章 成对数据的统计分析\n[8.1 成对数据的统计相关性](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E7%9B%B8%E5%85%B3%E6%80%A7.canvas)\n[8.2 一元线性回归模型及其应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E6%A8%A1%E5%9E%8B%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)\n[8.3 列联表与独立性检验](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%88%97%E8%81%94%E8%A1%A8%E4%B8%8E%E7%8B%AC%E7%AB%8B%E6%80%A7%E6%A3%80%E9%AA%8C.canvas)\n[阅读与思考 回归与相关](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%9B%9E%E5%BD%92%E4%B8%8E%E7%9B%B8%E5%85%B3%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[成对数据的统计分析 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[数学建模 建立统计模型进行预测](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/%E7%AC%AC%E5%85%AB%E7%AB%A0%20%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E7%BB%9F%E8%AE%A1%E6%A8%A1%E5%9E%8B%E8%BF%9B%E8%A1%8C%E9%A2%84%E6%B5%8B%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "b1133e4ca2dfe10b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "526c48fb0b7ffe95",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第三册/第八章 成对数据的统计分析/复习参考题8|复习参考题8]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "80899887b1300c98",
+      "type": "text",
+      "text": "[8.1 成对数据的统计相关性](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E7%9B%B8%E5%85%B3%E6%80%A7.canvas)",
+      "x": 235,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "49c594df4b690a5b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-相关关系与函数关系|相关关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-相关关系与函数关系.md",
+      "x": 0,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK8_3998"
+    },
+    {
+      "id": "e163ceea29067c08",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-成对数据中心化与象限特征|成对数据中心化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-成对数据中心化与象限特征.md",
+      "x": 170,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4088"
+    },
+    {
+      "id": "c40ac02459dbc6f2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-成对数据的散点图|成对数据的散点图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-成对数据的散点图.md",
+      "x": 380,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4022"
+    },
+    {
+      "id": "4108150379b6a1be",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正相关与负相关|正相关与负相关]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正相关与负相关.md",
+      "x": 590,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4031"
+    },
+    {
+      "id": "3931fe82f87b91f6",
+      "type": "text",
+      "text": "[8.2 一元线性回归模型及其应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E6%A8%A1%E5%9E%8B%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+      "x": 974,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "1a692e7cbf5644fb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以竖直距离的平方和度量拟合误差|以竖直距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以竖直距离的平方和度量拟合误差.md",
+      "x": 750,
+      "y": 358,
+      "width": 138,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4475"
+    },
+    {
+      "id": "20e8c66268b198de",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由父子身高关系建立一元线性回归模型|由父子身高关系建]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由父子身高关系建立一元线性回归模型.md",
+      "x": 938,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4414"
+    },
+    {
+      "id": "78a70037f5e7245e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元线性回归模型的随机误差来源|一元线性回归模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元线性回归模型的随机误差来源.md",
+      "x": 1148,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4434"
+    },
+    {
+      "id": "785ec830bfc2686c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-拟合直线的三种直观思路|拟合直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-拟合直线的三种直观思路.md",
+      "x": 1358,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4458"
+    },
+    {
+      "id": "576e9563135ef957",
+      "type": "text",
+      "text": "[8.3 列联表与独立性检验](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%88%97%E8%81%94%E8%A1%A8%E4%B8%8E%E7%8B%AC%E7%AB%8B%E6%80%A7%E6%A3%80%E9%AA%8C.canvas)",
+      "x": 1708,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "4b0ed704486c52c7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分类变量的含义|分类变量的含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分类变量的含义.md",
+      "x": 1478,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4971"
+    },
+    {
+      "id": "3254bab7d1803b2b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-零假设与两个二值分类变量独立|零假设]]",
+      "mathmap_file": "Mathmap/知识点/知识点-零假设与两个二值分类变量独立.md",
+      "x": 1688,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_atom_id": "LK8_5118"
+    },
+    {
+      "id": "56bc90c0b926953e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用普查分组频率比较学生体育锻炼比例|用普查分组频率比]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用普查分组频率比较学生体育锻炼比例.md",
+      "x": 1848,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_4979"
+    },
+    {
+      "id": "0325fc7f07f61c43",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用条件概率表达分类变量的关联|用条件概率表达分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用条件概率表达分类变量的关联.md",
+      "x": 2058,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_atom_id": "LK8_5003"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e235be6978884970",
+      "fromNode": "80899887b1300c98",
+      "fromSide": "bottom",
+      "toNode": "49c594df4b690a5b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "dd9ebc8f6d5b4df5",
+      "fromNode": "80899887b1300c98",
+      "fromSide": "bottom",
+      "toNode": "e163ceea29067c08",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "9710ba4e6317ed3c",
+      "fromNode": "80899887b1300c98",
+      "fromSide": "bottom",
+      "toNode": "c40ac02459dbc6f2",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "66531b75fd99599f",
+      "fromNode": "80899887b1300c98",
+      "fromSide": "bottom",
+      "toNode": "4108150379b6a1be",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "c83cf36ba9639daa",
+      "fromNode": "3931fe82f87b91f6",
+      "fromSide": "bottom",
+      "toNode": "1a692e7cbf5644fb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4e345642795a33d0",
+      "fromNode": "3931fe82f87b91f6",
+      "fromSide": "bottom",
+      "toNode": "20e8c66268b198de",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "93cedf78b3823cec",
+      "fromNode": "3931fe82f87b91f6",
+      "fromSide": "bottom",
+      "toNode": "78a70037f5e7245e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "767b3f31b5499c79",
+      "fromNode": "3931fe82f87b91f6",
+      "fromSide": "bottom",
+      "toNode": "785ec830bfc2686c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b0284eb6d60f7b44",
+      "fromNode": "576e9563135ef957",
+      "fromSide": "bottom",
+      "toNode": "4b0ed704486c52c7",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "5fb04481edaf05a7",
+      "fromNode": "576e9563135ef957",
+      "fromSide": "bottom",
+      "toNode": "3254bab7d1803b2b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "7e16f8338ded423a",
+      "fromNode": "576e9563135ef957",
+      "fromSide": "bottom",
+      "toNode": "56bc90c0b926953e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "1f8abc7b6c43f700",
+      "fromNode": "576e9563135ef957",
+      "fromSide": "bottom",
+      "toNode": "0325fc7f07f61c43",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第八章 成对数据的统计分析",
+    "source_id": "rja-selective-3"
+  }
+}

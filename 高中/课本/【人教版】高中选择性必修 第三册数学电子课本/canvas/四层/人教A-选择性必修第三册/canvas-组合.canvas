@@ -1,0 +1,153 @@
+{
+	"nodes": [
+		{
+			"id": "daa06423b117b51f",
+			"type": "text",
+			"text": "# 组合",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "a482859362d91981",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%8E%92%E5%88%97%E4%B8%8E%E7%BB%84%E5%90%88.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "07e1c974241c4a91",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第三册/第六章 计数原理/组合练习|组合练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "b04e4f79743a06dc",
+			"type": "text",
+			"text": "[[知识点/知识点-把无序选取抽象为组合概念|知识点-把无序选取抽象为组合概念]]\n![[概念或公式/重点/重点-把无序选取抽象为组合概念|重点-把无序选取抽象为组合概念]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "941bdd25f1de7abf",
+			"type": "text",
+			"text": "[[问题袋/探究-比较先取后排与只选不排|探究-比较先取后排与只选不排]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9a837340bc711013",
+			"type": "text",
+			"text": "[[问题袋/思考-从三个元素取两个能得到几组|思考-从三个元素取两个能得到几组]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8e2bf02fc9f1c0a6",
+			"type": "text",
+			"text": "[[问题袋/思考-辨析排列与组合的异同|思考-辨析排列与组合的异同]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3058544f9d19806f",
+			"type": "text",
+			"text": "[[知识点/知识点-建立同元素组合与不同排列的对应|知识点-建立同元素组合与不同排列的对应]]\n![[概念或公式/重点/重点-建立同元素组合与不同排列的对应|重点-建立同元素组合与不同排列的对应]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d2f58ae07f08f6c4",
+			"type": "text",
+			"text": "[[问题袋/思考-自行车按选出和分给人两种要求计数|思考-自行车按选出和分给人两种要求计数]]",
+			"x": 1030,
+			"y": 350,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1b7a35d3a6075b03",
+			"type": "text",
+			"text": "[[习题/LQ070000000044|LQ070000000044]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d3f70d55f6d672e4",
+			"type": "text",
+			"text": "[[问题袋/思考-怎样由该例进一步计算组合数|思考-怎样由该例进一步计算组合数]]",
+			"x": 1030,
+			"y": 590,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "a81344f0434f47ef",
+			"fromNode": "941bdd25f1de7abf",
+			"fromSide": "right",
+			"toNode": "b04e4f79743a06dc",
+			"toSide": "left"
+		},
+		{
+			"id": "a5b4286db7bddd1c",
+			"fromNode": "b04e4f79743a06dc",
+			"fromSide": "right",
+			"toNode": "9a837340bc711013",
+			"toSide": "left"
+		},
+		{
+			"id": "66b292538be33276",
+			"fromNode": "b04e4f79743a06dc",
+			"fromSide": "right",
+			"toNode": "8e2bf02fc9f1c0a6",
+			"toSide": "left"
+		},
+		{
+			"id": "104265de4a893bd7",
+			"fromNode": "3058544f9d19806f",
+			"fromSide": "right",
+			"toNode": "d2f58ae07f08f6c4",
+			"toSide": "left"
+		},
+		{
+			"id": "e14735ee8f210c25",
+			"fromNode": "3058544f9d19806f",
+			"fromSide": "right",
+			"toNode": "1b7a35d3a6075b03",
+			"toSide": "left"
+		},
+		{
+			"id": "5fe745cdafcae7a3",
+			"fromNode": "3058544f9d19806f",
+			"fromSide": "right",
+			"toNode": "d3f70d55f6d672e4",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "rja-selective-3"
+	}
+}

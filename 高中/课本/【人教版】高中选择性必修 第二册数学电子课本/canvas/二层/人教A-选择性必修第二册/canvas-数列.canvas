@@ -1,0 +1,375 @@
+{
+	"nodes": [
+		{
+			"id": "226b2a83bb1f0d5d",
+			"type": "text",
+			"text": "# 第四章 数列\n[4.1 数列的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%88%97%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[4.2 等差数列](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E5%B7%AE%E6%95%B0%E5%88%97.canvas)\n[4.3 等比数列](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E6%AF%94%E6%95%B0%E5%88%97.canvas)\n[4.4 数学归纳法](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BD%92%E7%BA%B3%E6%B3%95.canvas)\n[阅读与思考 斐波那契数列](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%95%B0%E5%88%97/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%95%B0%E5%88%97%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 中国古代数学家求数列和的方法](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%95%B0%E5%88%97/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%AE%B6%E6%B1%82%E6%95%B0%E5%88%97%E5%92%8C%E7%9A%84%E6%96%B9%E6%B3%95%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[数列 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%95%B0%E5%88%97/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 256
+		},
+		{
+			"id": "07be1198e4677144",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "a2ca3e1beda1dd91",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第二册/第四章 数列/复习参考题4|复习参考题4]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "048139838737fd3b",
+			"type": "text",
+			"text": "[4.1 数列的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%88%97%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 253,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "956c7be738506885",
+			"type": "text",
+			"text": "[[知识点/知识点-数列、项及数列的函数意义|数列、项及数列]]",
+			"mathmap_file": "知识点/知识点-数列、项及数列的函数意义.md",
+			"x": 0,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK2_seq"
+		},
+		{
+			"id": "ec9fd239e42bfc3d",
+			"type": "text",
+			"text": "[[知识点/知识点-数列的表格与图象表示|数列的表格]]",
+			"mathmap_file": "知识点/知识点-数列的表格与图象表示.md",
+			"x": 210,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK2_seq_represent"
+		},
+		{
+			"id": "eaab7e6a1bb8c5a7",
+			"type": "text",
+			"text": "[[知识点/知识点-递增、递减与常数数列|递增、递减]]",
+			"mathmap_file": "知识点/知识点-递增、递减与常数数列.md",
+			"x": 398,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK2_seq_mono"
+		},
+		{
+			"id": "9fc936d20b6a739f",
+			"type": "text",
+			"text": "[[知识点/知识点-通项公式的含义|通项公式的含义]]",
+			"mathmap_file": "知识点/知识点-通项公式的含义.md",
+			"x": 586,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK2_seq_general"
+		},
+		{
+			"id": "681fc81d58f35c5c",
+			"type": "text",
+			"text": "[4.2 等差数列](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E5%B7%AE%E6%95%B0%E5%88%97.canvas)",
+			"x": 961,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "14a99abd6980b1b7",
+			"type": "text",
+			"text": "[[知识点/知识点-等差数列与公差|等差数列与公差]]",
+			"mathmap_file": "知识点/知识点-等差数列与公差.md",
+			"x": 746,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK2_arith_definition"
+		},
+		{
+			"id": "e8846b4960763fb7",
+			"type": "text",
+			"text": "[[知识点/知识点-等差中项|等差中项]]",
+			"mathmap_file": "知识点/知识点-等差中项.md",
+			"x": 956,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK2_arith_mean"
+		},
+		{
+			"id": "109d601c6b419f3d",
+			"type": "text",
+			"text": "[[知识点/知识点-等差数列的通项公式|等差数列]]",
+			"mathmap_file": "知识点/知识点-等差数列的通项公式.md",
+			"x": 1126,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK2_arith_general"
+		},
+		{
+			"id": "9000bb2d903c22cd",
+			"type": "text",
+			"text": "[[知识点/知识点-等差数列与一次函数|等差数列]]",
+			"mathmap_file": "知识点/知识点-等差数列与一次函数.md",
+			"x": 1296,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK2_arith_linear"
+		},
+		{
+			"id": "378a61c18ebe7eee",
+			"type": "text",
+			"text": "[4.3 等比数列](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E6%AF%94%E6%95%B0%E5%88%97.canvas)",
+			"x": 1631,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "1dd0c00a54994a2d",
+			"type": "text",
+			"text": "[[知识点/知识点-用相邻项的比发现数列规律|用相邻项]]",
+			"mathmap_file": "知识点/知识点-用相邻项的比发现数列规律.md",
+			"x": 1416,
+			"y": 358,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK2_geometric_ratio_example"
+		},
+		{
+			"id": "e6803b12d3825921",
+			"type": "text",
+			"text": "[[知识点/知识点-等比数列与公比|等比数列与公比]]",
+			"mathmap_file": "知识点/知识点-等比数列与公比.md",
+			"x": 1586,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK2_geometric_definition"
+		},
+		{
+			"id": "fe67c32ec02815eb",
+			"type": "text",
+			"text": "[[知识点/知识点-等比中项|等比中项]]",
+			"mathmap_file": "知识点/知识点-等比中项.md",
+			"x": 1796,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK2_geometric_mean"
+		},
+		{
+			"id": "88b534bd4ba8c136",
+			"type": "text",
+			"text": "[[知识点/知识点-等比数列的通项公式|等比数列]]",
+			"mathmap_file": "知识点/知识点-等比数列的通项公式.md",
+			"x": 1966,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK2_geometric_general"
+		},
+		{
+			"id": "3da9ffcb5d31c980",
+			"type": "text",
+			"text": "[4.4 数学归纳法](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BD%92%E7%BA%B3%E6%B3%95.canvas)",
+			"x": 2245,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "57da4f54c66a5fc7",
+			"type": "text",
+			"text": "[[知识点/知识点-从骨牌递推推导数列恒等的证明|从骨牌递推推导数]]",
+			"mathmap_file": "知识点/知识点-从骨牌递推推导数列恒等的证明.md",
+			"x": 2086,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK2_induction_motivation"
+		},
+		{
+			"id": "1dd0c1fb44647cd5",
+			"type": "text",
+			"text": "[[知识点/知识点-数学归纳法的奠基与递推|数学归纳法的奠基]]",
+			"mathmap_file": "知识点/知识点-数学归纳法的奠基与递推.md",
+			"x": 2296,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK2_induction_definition"
+		},
+		{
+			"id": "3b5041e022ef42ee",
+			"type": "text",
+			"text": "[[知识点/知识点-数学归纳法的命题表达|数学归纳法]]",
+			"mathmap_file": "知识点/知识点-数学归纳法的命题表达.md",
+			"x": 2506,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK2_induction_logical_form"
+		}
+	],
+	"edges": [
+		{
+			"id": "9f4d76d52da10945",
+			"fromNode": "048139838737fd3b",
+			"fromSide": "bottom",
+			"toNode": "956c7be738506885",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "661c34bf9795fca8",
+			"fromNode": "048139838737fd3b",
+			"fromSide": "bottom",
+			"toNode": "ec9fd239e42bfc3d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "12a6506fffe769e3",
+			"fromNode": "048139838737fd3b",
+			"fromSide": "bottom",
+			"toNode": "eaab7e6a1bb8c5a7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "272f035c29d5ee2b",
+			"fromNode": "048139838737fd3b",
+			"fromSide": "bottom",
+			"toNode": "9fc936d20b6a739f",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0ce390334f0ff3df",
+			"fromNode": "681fc81d58f35c5c",
+			"fromSide": "bottom",
+			"toNode": "14a99abd6980b1b7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "ccac57c8ee545369",
+			"fromNode": "681fc81d58f35c5c",
+			"fromSide": "bottom",
+			"toNode": "e8846b4960763fb7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1dc45eb207174665",
+			"fromNode": "681fc81d58f35c5c",
+			"fromSide": "bottom",
+			"toNode": "109d601c6b419f3d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "011e9f7b3c9f4814",
+			"fromNode": "681fc81d58f35c5c",
+			"fromSide": "bottom",
+			"toNode": "9000bb2d903c22cd",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "9f54e34913c0f05e",
+			"fromNode": "378a61c18ebe7eee",
+			"fromSide": "bottom",
+			"toNode": "1dd0c00a54994a2d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "400e5e5ad0c5926f",
+			"fromNode": "378a61c18ebe7eee",
+			"fromSide": "bottom",
+			"toNode": "e6803b12d3825921",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "4fad20d29c434f12",
+			"fromNode": "378a61c18ebe7eee",
+			"fromSide": "bottom",
+			"toNode": "fe67c32ec02815eb",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "9bef3e5ff6cba5ba",
+			"fromNode": "378a61c18ebe7eee",
+			"fromSide": "bottom",
+			"toNode": "88b534bd4ba8c136",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "c487e17df85d3669",
+			"fromNode": "3da9ffcb5d31c980",
+			"fromSide": "bottom",
+			"toNode": "57da4f54c66a5fc7",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "119b2fc3a77c33b4",
+			"fromNode": "3da9ffcb5d31c980",
+			"fromSide": "bottom",
+			"toNode": "1dd0c1fb44647cd5",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "14dd5b21ab50ee2d",
+			"fromNode": "3da9ffcb5d31c980",
+			"fromSide": "bottom",
+			"toNode": "3b5041e022ef42ee",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第四章 数列",
+		"source_id": "rja-selective-2"
+	}
+}

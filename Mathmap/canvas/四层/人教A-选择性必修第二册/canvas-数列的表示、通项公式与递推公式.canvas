@@ -1,0 +1,187 @@
+{
+  "nodes": [
+    {
+      "id": "4598d7d400b71e85",
+      "type": "text",
+      "text": "# 数列的表示、通项公式与递推公式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "1da090543540083b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%88%97%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "469a619e8a0035b3",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/数列的表示、通项公式与递推公式练习|数列的表示、通项公式与递推公式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4bb1ed42ad129791",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数列的表格与图象表示|知识点-数列的表格与图象表示]]\n![[Mathmap/概念或公式/重点/重点-数列的表格与图象表示|重点-数列的表格与图象表示]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2d8d2cbfbf8cb511",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-观察身高数列项值的变化|思考-观察身高数列项值的变化]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "15a95c881078069c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-递增、递减与常数数列|知识点-递增、递减与常数数列]]\n![[Mathmap/概念或公式/重点/重点-递增、递减与常数数列|重点-递增、递减与常数数列]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7ec8b63070edf215",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-通项公式的含义|知识点-通项公式的含义]]\n![[Mathmap/概念或公式/重点/重点-通项公式的含义|重点-通项公式的含义]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "fead31d905a23725",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003523|LQ070000000001]]",
+      "x": 1030,
+      "y": 550,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3ea98a3477c056af",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003524|LQ070000000002]]",
+      "x": 1030,
+      "y": 670,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2c79c51c0af63be1",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-用负一的整数次幂表示交错符号|小提示-用负一的整数次幂表示交错符号]]",
+      "x": 1530,
+      "y": 670,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e83176723769b7d4",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003529|LQ070000000007]]",
+      "x": 1030,
+      "y": 790,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "99e90d6e5532a267",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003530|LQ070000000008]]",
+      "x": 1030,
+      "y": 910,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7636bad620f1ebcb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-递推公式与初始项|知识点-递推公式与初始项]]\n![[Mathmap/概念或公式/重点/重点-递推公式与初始项|重点-递推公式与初始项]]",
+      "x": 450,
+      "y": 1030,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "787e308fb102c046",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003531|LQ070000000009]]",
+      "x": 1030,
+      "y": 1100,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "bbeae04cef2fdd48",
+      "fromNode": "4bb1ed42ad129791",
+      "fromSide": "right",
+      "toNode": "2d8d2cbfbf8cb511",
+      "toSide": "left"
+    },
+    {
+      "id": "1e79b4f443fe9efa",
+      "fromNode": "7ec8b63070edf215",
+      "fromSide": "right",
+      "toNode": "fead31d905a23725",
+      "toSide": "left"
+    },
+    {
+      "id": "90a9a49e0aff6a14",
+      "fromNode": "7ec8b63070edf215",
+      "fromSide": "right",
+      "toNode": "3ea98a3477c056af",
+      "toSide": "left"
+    },
+    {
+      "id": "a256fd8b9c1e30d6",
+      "fromNode": "3ea98a3477c056af",
+      "fromSide": "right",
+      "toNode": "2c79c51c0af63be1",
+      "toSide": "left"
+    },
+    {
+      "id": "d2f24197afcd2e1e",
+      "fromNode": "7ec8b63070edf215",
+      "fromSide": "right",
+      "toNode": "e83176723769b7d4",
+      "toSide": "left"
+    },
+    {
+      "id": "d156b1ea87e671f0",
+      "fromNode": "7ec8b63070edf215",
+      "fromSide": "right",
+      "toNode": "99e90d6e5532a267",
+      "toSide": "left"
+    },
+    {
+      "id": "644071f7f3252dcb",
+      "fromNode": "7636bad620f1ebcb",
+      "fromSide": "right",
+      "toNode": "787e308fb102c046",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2"
+  }
+}

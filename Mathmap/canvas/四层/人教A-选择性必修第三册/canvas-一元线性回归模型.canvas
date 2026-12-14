@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "30ff760bf2db920b",
+      "type": "text",
+      "text": "# 一元线性回归模型",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "cc6c79de6b9b8d6b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E6%A8%A1%E5%9E%8B%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6947b58ed65c9b60",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第三册/第八章 成对数据的统计分析/一元线性回归模型练习|一元线性回归模型练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c868a30a39c24181",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由父子身高关系建立一元线性回归模型|知识点-由父子身高关系建立一元线性回归模型]]\n![[Mathmap/概念或公式/重点/重点-由父子身高关系建立一元线性回归模型|重点-由父子身高关系建立一元线性回归模型]]\n![[Mathmap/概念或公式/公式/公式-一元线性回归模型形式|公式-一元线性回归模型形式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c08710a324a9eacb",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-父亲与儿子的身高成对数据和散点图|情境引入-父亲与儿子的身高成对数据和散点图]]",
+      "x": -50,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "89cc12d796ecb4ef",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-能否用函数模型刻画父子身高关系|思考-能否用函数模型刻画父子身高关系]]",
+      "x": -50,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ca1ca546b2d17447",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元线性回归模型的变量和参数|知识点-一元线性回归模型的变量和参数]]\n![[Mathmap/概念或公式/重点/重点-一元线性回归模型的变量和参数|重点-一元线性回归模型的变量和参数]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "bf7b5c3405bdb246",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-为什么假设随机误差的均值为零|思考-为什么假设随机误差的均值为零]]",
+      "x": -50,
+      "y": 535,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "650b1f99f176f953",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元线性回归模型的随机误差来源|知识点-一元线性回归模型的随机误差来源]]\n![[Mathmap/概念或公式/重点/重点-一元线性回归模型的随机误差来源|重点-一元线性回归模型的随机误差来源]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "414b924cb551aa6b",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-结合实际例子解释随机误差来源|思考-结合实际例子解释随机误差来源]]",
+      "x": -50,
+      "y": 795,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "db54dfaf337e1b56",
+      "fromNode": "c08710a324a9eacb",
+      "fromSide": "right",
+      "toNode": "c868a30a39c24181",
+      "toSide": "left"
+    },
+    {
+      "id": "b0994a9eef67583a",
+      "fromNode": "89cc12d796ecb4ef",
+      "fromSide": "right",
+      "toNode": "c868a30a39c24181",
+      "toSide": "left"
+    },
+    {
+      "id": "05d6253c378fe7ce",
+      "fromNode": "bf7b5c3405bdb246",
+      "fromSide": "right",
+      "toNode": "ca1ca546b2d17447",
+      "toSide": "left"
+    },
+    {
+      "id": "d976071590035ab2",
+      "fromNode": "414b924cb551aa6b",
+      "fromSide": "right",
+      "toNode": "650b1f99f176f953",
+      "toSide": "left"
+    },
+    {
+      "id": "ef53b43780fb2a51",
+      "fromNode": "c868a30a39c24181",
+      "fromSide": "bottom",
+      "toNode": "ca1ca546b2d17447",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3"
+  }
+}

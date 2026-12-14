@@ -1,0 +1,300 @@
+{
+	"nodes": [
+		{
+			"id": "5c663d1eda00e98f",
+			"type": "text",
+			"text": "# 5.3 导数在研究函数中的应用\n[课时详图：函数的单调性](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E5%8D%95%E8%B0%83%E6%80%A7.canvas)\n[课时详图：函数的极值](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%9E%81%E5%80%BC.canvas)\n[课时详图：函数的最大值与最小值](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%9C%80%E5%A4%A7%E5%80%BC%E4%B8%8E%E6%9C%80%E5%B0%8F%E5%80%BC.canvas)\n[课时详图：综合利用导数研究函数与解决实际问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%BB%BC%E5%90%88%E5%88%A9%E7%94%A8%E5%AF%BC%E6%95%B0%E7%A0%94%E7%A9%B6%E5%87%BD%E6%95%B0%E4%B8%8E%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 178
+		},
+		{
+			"id": "6bab02cd49d7f0dd",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "81d9b408a44742eb",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/习题5.3|习题5.3]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "693a101b180625c1",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%AF%BC%E6%95%B0%E4%B8%BA%E9%9B%B6%E6%97%B6%E9%99%84%E8%BF%91%E7%9A%84%E5%87%BD%E6%95%B0%E6%80%8E%E6%A0%B7%E5%8F%98%E5%8C%96.md)",
+			"x": -220,
+			"y": 1842,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "84582791a772b97b",
+			"type": "text",
+			"text": "[[知识点/知识点-跳水高度的增减与速度的正负|知识点-跳水高度的增减与速度的正负]]\n![[概念或公式/重点/重点-跳水高度的增减与速度的正负|重点-跳水高度的增减与速度的正负]]",
+			"mathmap_file": "知识点/知识点-跳水高度的增减与速度的正负.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_dive_monotone"
+		},
+		{
+			"id": "b1c281280ca101d0",
+			"type": "text",
+			"text": "[[知识点/知识点-用导数符号判定函数单调性|知识点-用导数符号判定函数单调性]]\n![[概念或公式/重点/重点-用导数符号判定函数单调性|重点-用导数符号判定函数单调性]]",
+			"mathmap_file": "知识点/知识点-用导数符号判定函数单调性.md",
+			"x": 350,
+			"y": 340,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_derivative_sign"
+		},
+		{
+			"id": "d3898008d141a04c",
+			"type": "text",
+			"text": "[[知识点/知识点-利用导数求单调区间的步骤|知识点-利用导数求单调区间的步骤]]\n![[概念或公式/重点/重点-利用导数求单调区间的步骤|重点-利用导数求单调区间的步骤]]",
+			"mathmap_file": "知识点/知识点-利用导数求单调区间的步骤.md",
+			"x": 350,
+			"y": 600,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_monotone_steps"
+		},
+		{
+			"id": "b379ec3ea76b3698",
+			"type": "text",
+			"text": "[[知识点/知识点-导数绝对值及图像的陡缓|知识点-导数绝对值及图像的陡缓]]\n![[概念或公式/重点/重点-导数绝对值及图像的陡缓|重点-导数绝对值及图像的陡缓]]",
+			"mathmap_file": "知识点/知识点-导数绝对值及图像的陡缓.md",
+			"x": 350,
+			"y": 860,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_steepness"
+		},
+		{
+			"id": "8f93fc871f843db5",
+			"type": "text",
+			"text": "[[知识点/知识点-最高点附近的导数符号变化|知识点-最高点附近的导数符号变化]]\n![[概念或公式/重点/重点-最高点附近的导数符号变化|重点-最高点附近的导数符号变化]]",
+			"mathmap_file": "知识点/知识点-最高点附近的导数符号变化.md",
+			"x": 350,
+			"y": 1120,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_dive_maximum"
+		},
+		{
+			"id": "74f69b4172fa24f6",
+			"type": "text",
+			"text": "[[知识点/知识点-极小值、极大值和极值点|知识点-极小值、极大值和极值点]]\n![[概念或公式/重点/重点-极小值、极大值和极值点|重点-极小值、极大值和极值点]]",
+			"mathmap_file": "知识点/知识点-极小值、极大值和极值点.md",
+			"x": 350,
+			"y": 1380,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_local_extremum"
+		},
+		{
+			"id": "89ab4f7f25cbfc91",
+			"type": "text",
+			"text": "[[知识点/知识点-用导数在零点两侧的符号判断极值|知识点-用导数在零点两侧的符号判断极值]]\n![[概念或公式/重点/重点-用导数在零点两侧的符号判断极值|重点-用导数在零点两侧的符号判断极值]]",
+			"mathmap_file": "知识点/知识点-用导数在零点两侧的符号判断极值.md",
+			"x": 350,
+			"y": 1640,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_extremum_sign"
+		},
+		{
+			"id": "4863391fc42dea28",
+			"type": "text",
+			"text": "[[知识点/知识点-在闭区间图像上识别多个局部极值|知识点-在闭区间图像上识别多个局部极值]]\n![[概念或公式/重点/重点-在闭区间图像上识别多个局部极值|重点-在闭区间图像上识别多个局部极值]]",
+			"mathmap_file": "知识点/知识点-在闭区间图像上识别多个局部极值.md",
+			"x": 350,
+			"y": 1900,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_reading_local_values"
+		},
+		{
+			"id": "d8590b4ad5401fe1",
+			"type": "text",
+			"text": "[[知识点/知识点-在闭区间图像中区别最值与极值|知识点-在闭区间图像中区别最值与极值]]\n![[概念或公式/重点/重点-在闭区间图像中区别最值与极值|重点-在闭区间图像中区别最值与极值]]",
+			"mathmap_file": "知识点/知识点-在闭区间图像中区别最值与极值.md",
+			"x": 350,
+			"y": 2160,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_global_extreme_read"
+		},
+		{
+			"id": "fba19df19fc1947e",
+			"type": "text",
+			"text": "[[知识点/知识点-连续函数在闭区间的最值存在性|知识点-连续函数在闭区间的最值存在性]]\n![[概念或公式/重点/重点-连续函数在闭区间的最值存在性|重点-连续函数在闭区间的最值存在性]]",
+			"mathmap_file": "知识点/知识点-连续函数在闭区间的最值存在性.md",
+			"x": 350,
+			"y": 2420,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_continuous_extreme"
+		},
+		{
+			"id": "9c96ceb2a5752e63",
+			"type": "text",
+			"text": "[[知识点/知识点-比较极值和端点值求闭区间最值|知识点-比较极值和端点值求闭区间最值]]\n![[概念或公式/重点/重点-比较极值和端点值求闭区间最值|重点-比较极值和端点值求闭区间最值]]",
+			"mathmap_file": "知识点/知识点-比较极值和端点值求闭区间最值.md",
+			"x": 350,
+			"y": 2680,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_global_extreme_steps"
+		},
+		{
+			"id": "7b6b8cd300caa6b8",
+			"type": "text",
+			"text": "[[知识点/知识点-用辅助函数的最小值证明对数不等式|知识点-用辅助函数的最小值证明对数不等式]]\n![[概念或公式/重点/重点-用辅助函数的最小值证明对数不等式|重点-用辅助函数的最小值证明对数不等式]]\n![[概念或公式/公式/公式-对数与倒数的不等式|公式-对数与倒数的不等式]]",
+			"mathmap_file": "知识点/知识点-用辅助函数的最小值证明对数不等式.md",
+			"x": 350,
+			"y": 2940,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_inequality_via_minimum"
+		},
+		{
+			"id": "c0a9ca444f9791f2",
+			"type": "text",
+			"text": "[[知识点/知识点-应用导数描绘函数图像的步骤|知识点-应用导数描绘函数图像的步骤]]\n![[概念或公式/重点/重点-应用导数描绘函数图像的步骤|重点-应用导数描绘函数图像的步骤]]",
+			"mathmap_file": "知识点/知识点-应用导数描绘函数图像的步骤.md",
+			"x": 350,
+			"y": 3265,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_sketch_steps"
+		},
+		{
+			"id": "d6afc5707ddd2a72",
+			"type": "text",
+			"text": "[[知识点/知识点-利用利润图像理解盈亏与单调区间|知识点-利用利润图像理解盈亏与单调区间]]\n![[概念或公式/重点/重点-利用利润图像理解盈亏与单调区间|重点-利用利润图像理解盈亏与单调区间]]",
+			"mathmap_file": "知识点/知识点-利用利润图像理解盈亏与单调区间.md",
+			"x": 350,
+			"y": 3525,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_profit_graph"
+		}
+	],
+	"edges": [
+		{
+			"id": "089a317ccf51e35c",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "84582791a772b97b",
+			"toSide": "left"
+		},
+		{
+			"id": "6d5fdfa9edc99887",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "b1c281280ca101d0",
+			"toSide": "left"
+		},
+		{
+			"id": "23596cd8f11f2c45",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "d3898008d141a04c",
+			"toSide": "left"
+		},
+		{
+			"id": "6d5dbe910dd4166a",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "b379ec3ea76b3698",
+			"toSide": "left"
+		},
+		{
+			"id": "d10978b707ad29aa",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "8f93fc871f843db5",
+			"toSide": "left"
+		},
+		{
+			"id": "95a2020387bf0952",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "74f69b4172fa24f6",
+			"toSide": "left"
+		},
+		{
+			"id": "17cd86ba07485cfb",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "89ab4f7f25cbfc91",
+			"toSide": "left"
+		},
+		{
+			"id": "ba511aab9eed0ba1",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "4863391fc42dea28",
+			"toSide": "left"
+		},
+		{
+			"id": "77245c717f7c1085",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "d8590b4ad5401fe1",
+			"toSide": "left"
+		},
+		{
+			"id": "8cf4b33769f025a2",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "fba19df19fc1947e",
+			"toSide": "left"
+		},
+		{
+			"id": "ab50ec10697e6b76",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "9c96ceb2a5752e63",
+			"toSide": "left"
+		},
+		{
+			"id": "720ca134d21525c8",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "7b6b8cd300caa6b8",
+			"toSide": "left"
+		},
+		{
+			"id": "f815c6cf13903f67",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "c0a9ca444f9791f2",
+			"toSide": "left"
+		},
+		{
+			"id": "d2c8f4a815eacb7c",
+			"fromNode": "693a101b180625c1",
+			"fromSide": "right",
+			"toNode": "d6afc5707ddd2a72",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.3 导数在研究函数中的应用",
+		"source_id": "rja-selective-2"
+	}
+}

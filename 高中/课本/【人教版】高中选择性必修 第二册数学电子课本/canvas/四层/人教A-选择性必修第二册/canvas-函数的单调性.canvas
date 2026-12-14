@@ -1,0 +1,267 @@
+{
+	"nodes": [
+		{
+			"id": "0c4804277e299e95",
+			"type": "text",
+			"text": "# 函数的单调性",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "6dc3a3dad7b9a69e",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E5%9C%A8%E7%A0%94%E7%A9%B6%E5%87%BD%E6%95%B0%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e5a034abc06822f1",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/函数的单调性练习|函数的单调性练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bc282b5262bb2986",
+			"type": "text",
+			"text": "[[知识点/知识点-跳水高度的增减与速度的正负|知识点-跳水高度的增减与速度的正负]]\n![[概念或公式/重点/重点-跳水高度的增减与速度的正负|重点-跳水高度的增减与速度的正负]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "d25a3c33fd30989b",
+			"type": "text",
+			"text": "[[问题袋/思考-观察跳水运动的上升和下降阶段|思考-观察跳水运动的上升和下降阶段]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "4fce488fc2085d48",
+			"type": "text",
+			"text": "[[问题袋/思考-能否用导数符号判断函数的单调性|思考-能否用导数符号判断函数的单调性]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "bb219d7b832ee940",
+			"type": "text",
+			"text": "[[问题袋/观察-从几个函数图像观察导数符号与增减规律|观察-从几个函数图像观察导数符号与增减规律]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "81633f366abf784b",
+			"type": "text",
+			"text": "[[知识点/知识点-用导数符号判定函数单调性|知识点-用导数符号判定函数单调性]]\n![[概念或公式/重点/重点-用导数符号判定函数单调性|重点-用导数符号判定函数单调性]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "dc98e2d81d8d3572",
+			"type": "text",
+			"text": "[[问题袋/思考-导数在整个区间恒为零时会怎样|思考-导数在整个区间恒为零时会怎样]]",
+			"x": 1030,
+			"y": 406,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "193e47cb19bc1e77",
+			"type": "text",
+			"text": "[[习题/LQ070000000201|LQ070000000201]]",
+			"x": 1030,
+			"y": 526,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "45ed54654cf69a6c",
+			"type": "text",
+			"text": "[[习题/LQ070000000202|LQ070000000202]]",
+			"x": 1030,
+			"y": 646,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5ef107b7a43819da",
+			"type": "text",
+			"text": "[[问题袋/思考-回顾单调性定义与差商几何意义|思考-回顾单调性定义与差商几何意义]]",
+			"x": 1030,
+			"y": 766,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5e4953805c2d4311",
+			"type": "text",
+			"text": "[[问题袋/情境引入-怎样借助导数研究三次函数|情境引入-怎样借助导数研究三次函数]]",
+			"x": 1030,
+			"y": 886,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "0152bdea891be982",
+			"type": "text",
+			"text": "[[习题/LQ070000000206|LQ070000000206]]",
+			"x": 1030,
+			"y": 1006,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "c9beca7b42ec56f3",
+			"type": "text",
+			"text": "[[问题袋/思考-不用导数怎样求同一三次函数的单调区间|思考-不用导数怎样求同一三次函数的单调区间]]",
+			"x": 1030,
+			"y": 1126,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3068a9d090cfea34",
+			"type": "text",
+			"text": "[[知识点/知识点-利用导数求单调区间的步骤|知识点-利用导数求单调区间的步骤]]\n![[概念或公式/重点/重点-利用导数求单调区间的步骤|重点-利用导数求单调区间的步骤]]",
+			"x": 450,
+			"y": 1246,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "435d564926e09cb6",
+			"type": "text",
+			"text": "[[问题袋/探究-比较对数函数与幂函数的增长速度|探究-比较对数函数与幂函数的增长速度]]",
+			"x": 1030,
+			"y": 1316,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "9bb525acc2f4d9d8",
+			"type": "text",
+			"text": "[[知识点/知识点-导数绝对值及图像的陡缓|知识点-导数绝对值及图像的陡缓]]\n![[概念或公式/重点/重点-导数绝对值及图像的陡缓|重点-导数绝对值及图像的陡缓]]",
+			"x": 450,
+			"y": 1506,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "60485140b171e3d8",
+			"type": "text",
+			"text": "[[习题/LQ070000000207|LQ070000000207]]",
+			"x": 1030,
+			"y": 1576,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "b8f0a6c50b004bf7",
+			"fromNode": "d25a3c33fd30989b",
+			"fromSide": "right",
+			"toNode": "bc282b5262bb2986",
+			"toSide": "left"
+		},
+		{
+			"id": "c57c47bf241a2c45",
+			"fromNode": "bc282b5262bb2986",
+			"fromSide": "right",
+			"toNode": "4fce488fc2085d48",
+			"toSide": "left"
+		},
+		{
+			"id": "73e30142e5c4c91b",
+			"fromNode": "bc282b5262bb2986",
+			"fromSide": "right",
+			"toNode": "bb219d7b832ee940",
+			"toSide": "left"
+		},
+		{
+			"id": "f06e39620679a3aa",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "dc98e2d81d8d3572",
+			"toSide": "left"
+		},
+		{
+			"id": "5bdaea4eb2c791ab",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "193e47cb19bc1e77",
+			"toSide": "left"
+		},
+		{
+			"id": "b9a31aca23c808d1",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "45ed54654cf69a6c",
+			"toSide": "left"
+		},
+		{
+			"id": "91197dd617963485",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "5ef107b7a43819da",
+			"toSide": "left"
+		},
+		{
+			"id": "fa9effee11ae528c",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "5e4953805c2d4311",
+			"toSide": "left"
+		},
+		{
+			"id": "42fdcdc6e42ed59b",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "0152bdea891be982",
+			"toSide": "left"
+		},
+		{
+			"id": "638557ee577ac1d3",
+			"fromNode": "81633f366abf784b",
+			"fromSide": "right",
+			"toNode": "c9beca7b42ec56f3",
+			"toSide": "left"
+		},
+		{
+			"id": "6892adc081cdeae7",
+			"fromNode": "3068a9d090cfea34",
+			"fromSide": "right",
+			"toNode": "435d564926e09cb6",
+			"toSide": "left"
+		},
+		{
+			"id": "fe20e3364b9e1fe9",
+			"fromNode": "9bb525acc2f4d9d8",
+			"fromSide": "right",
+			"toNode": "60485140b171e3d8",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "rja-selective-2"
+	}
+}

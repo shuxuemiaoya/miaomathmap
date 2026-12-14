@@ -1,0 +1,162 @@
+{
+	"nodes": [
+		{
+			"id": "0d869131d2fa6668",
+			"type": "text",
+			"text": "# 函数的极值",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "79510b19f06724d5",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E5%9C%A8%E7%A0%94%E7%A9%B6%E5%87%BD%E6%95%B0%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "e00bc64664266042",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/函数的极值练习|函数的极值练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "80e146e39d8637d5",
+			"type": "text",
+			"text": "[[知识点/知识点-最高点附近的导数符号变化|知识点-最高点附近的导数符号变化]]\n![[概念或公式/重点/重点-最高点附近的导数符号变化|重点-最高点附近的导数符号变化]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "a037c5155b4281ed",
+			"type": "text",
+			"text": "[[问题袋/情境引入-导数为零时附近的函数怎样变化|情境引入-导数为零时附近的函数怎样变化]]",
+			"x": -50,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "16cb3abe44970cbc",
+			"type": "text",
+			"text": "[[问题袋/思考-跳水最高点处的导数和两侧变化|思考-跳水最高点处的导数和两侧变化]]",
+			"x": -50,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7c93ca5e3663baf0",
+			"type": "text",
+			"text": "[[问题袋/探究-观察一般函数在五个特殊点的局部取值|探究-观察一般函数在五个特殊点的局部取值]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "775b62faac01be01",
+			"type": "text",
+			"text": "[[知识点/知识点-极小值、极大值和极值点|知识点-极小值、极大值和极值点]]\n![[概念或公式/重点/重点-极小值、极大值和极值点|重点-极小值、极大值和极值点]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "262e3012547cb18a",
+			"type": "text",
+			"text": "[[习题/LQ070000000211|LQ070000000211]]",
+			"x": 1030,
+			"y": 350,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "3a267f3967fa1c6f",
+			"type": "text",
+			"text": "[[问题袋/思考-极大值一定大于极小值吗|思考-极大值一定大于极小值吗]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7187a051143e16e2",
+			"type": "text",
+			"text": "[[问题袋/思考-导数零点一定是极值点吗|思考-导数零点一定是极值点吗]]",
+			"x": 1030,
+			"y": 590,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "70ae71a8e80818d9",
+			"type": "text",
+			"text": "[[知识点/知识点-用导数在零点两侧的符号判断极值|知识点-用导数在零点两侧的符号判断极值]]\n![[概念或公式/重点/重点-用导数在零点两侧的符号判断极值|重点-用导数在零点两侧的符号判断极值]]",
+			"x": 450,
+			"y": 710,
+			"width": 330,
+			"height": 200
+		}
+	],
+	"edges": [
+		{
+			"id": "a2ce77c4e85a7b76",
+			"fromNode": "a037c5155b4281ed",
+			"fromSide": "right",
+			"toNode": "80e146e39d8637d5",
+			"toSide": "left"
+		},
+		{
+			"id": "2343684eb93750b9",
+			"fromNode": "16cb3abe44970cbc",
+			"fromSide": "right",
+			"toNode": "80e146e39d8637d5",
+			"toSide": "left"
+		},
+		{
+			"id": "1600dbfabba5935e",
+			"fromNode": "80e146e39d8637d5",
+			"fromSide": "right",
+			"toNode": "7c93ca5e3663baf0",
+			"toSide": "left"
+		},
+		{
+			"id": "7c457f45b25eb27f",
+			"fromNode": "775b62faac01be01",
+			"fromSide": "right",
+			"toNode": "262e3012547cb18a",
+			"toSide": "left"
+		},
+		{
+			"id": "6a9e555a1b7df85d",
+			"fromNode": "775b62faac01be01",
+			"fromSide": "right",
+			"toNode": "3a267f3967fa1c6f",
+			"toSide": "left"
+		},
+		{
+			"id": "b4435b2f1e715f13",
+			"fromNode": "775b62faac01be01",
+			"fromSide": "right",
+			"toNode": "7187a051143e16e2",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "rja-selective-2"
+	}
+}

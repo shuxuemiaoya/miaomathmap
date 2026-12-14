@@ -1,0 +1,38 @@
+{
+	"nodes": [
+		{
+			"id": "446f4e85c2441e99",
+			"type": "text",
+			"text": "# 人教A-选择性必修第二册\n\n全书知识图谱总览",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 120
+		},
+		{
+			"id": "e26d48ed08bd0754",
+			"type": "text",
+			"text": "[第四章 数列](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E6%95%B0%E5%88%97.canvas)",
+			"x": 0,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		},
+		{
+			"id": "44bb08108336e1a3",
+			"type": "text",
+			"text": "[第五章 一元函数的导数及其应用](../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+			"x": 400,
+			"y": 80,
+			"width": 340,
+			"height": 84
+		}
+	],
+	"edges": [],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "一层",
+		"scope_key": "一层:人教A-选择性必修第二册",
+		"source_id": "rja-selective-2"
+	}
+}

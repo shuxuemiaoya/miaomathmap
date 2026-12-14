@@ -1,0 +1,300 @@
+{
+	"nodes": [
+		{
+			"id": "69c40429ec957589",
+			"type": "text",
+			"text": "# 5.1 导数的概念及其意义\n[课时详图：变化率问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%8F%98%E5%8C%96%E7%8E%87%E9%97%AE%E9%A2%98.canvas)\n[课时详图：导数的概念及其几何意义](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E5%87%A0%E4%BD%95%E6%84%8F%E4%B9%89.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "95a3572baa50363d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "d4b829c369981f06",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/习题5.1|习题5.1]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "2e5d9afd72474984",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%94%B1%E4%B8%A4%E7%A7%8D%E5%8F%98%E5%8C%96%E7%8E%87%E8%BF%87%E6%B8%A1%E5%88%B0%E4%B8%80%E8%88%AC%E5%AF%BC%E6%95%B0.md)",
+			"x": -220,
+			"y": 2005,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "eec03b045e225085",
+			"type": "text",
+			"text": "[[知识点/知识点-利用平均速度描述跳水运动|知识点-利用平均速度描述跳水运动]]\n![[概念或公式/重点/重点-利用平均速度描述跳水运动|重点-利用平均速度描述跳水运动]]\n![[概念或公式/公式/公式-平均速度|公式-平均速度]]",
+			"mathmap_file": "知识点/知识点-利用平均速度描述跳水运动.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_average_velocity"
+		},
+		{
+			"id": "68a499529917dae5",
+			"type": "text",
+			"text": "[[知识点/知识点-平均速度的局限与瞬时速度|知识点-平均速度的局限与瞬时速度]]\n![[概念或公式/重点/重点-平均速度的局限与瞬时速度|重点-平均速度的局限与瞬时速度]]",
+			"mathmap_file": "知识点/知识点-平均速度的局限与瞬时速度.md",
+			"x": 350,
+			"y": 405,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_instantaneous_velocity"
+		},
+		{
+			"id": "5bfbc7c7fa4390f8",
+			"type": "text",
+			"text": "[[知识点/知识点-用缩小时间间隔逼近瞬时速度|知识点-用缩小时间间隔逼近瞬时速度]]\n![[概念或公式/重点/重点-用缩小时间间隔逼近瞬时速度|重点-用缩小时间间隔逼近瞬时速度]]",
+			"mathmap_file": "知识点/知识点-用缩小时间间隔逼近瞬时速度.md",
+			"x": 350,
+			"y": 665,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_velocity_approximation"
+		},
+		{
+			"id": "66914ecca2c6ace1",
+			"type": "text",
+			"text": "[[知识点/知识点-平均速度的极限给出瞬时速度|知识点-平均速度的极限给出瞬时速度]]\n![[概念或公式/重点/重点-平均速度的极限给出瞬时速度|重点-平均速度的极限给出瞬时速度]]\n![[概念或公式/公式/公式-瞬时速度的差商极限|公式-瞬时速度的差商极限]]",
+			"mathmap_file": "知识点/知识点-平均速度的极限给出瞬时速度.md",
+			"x": 350,
+			"y": 925,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_velocity_limit"
+		},
+		{
+			"id": "bd6f07b84ae2f154",
+			"type": "text",
+			"text": "[[知识点/知识点-用邻点构造抛物线的割线|知识点-用邻点构造抛物线的割线]]\n![[概念或公式/重点/重点-用邻点构造抛物线的割线|重点-用邻点构造抛物线的割线]]",
+			"mathmap_file": "知识点/知识点-用邻点构造抛物线的割线.md",
+			"x": 350,
+			"y": 1250,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_parabola_secant"
+		},
+		{
+			"id": "d52d6f51b53261f5",
+			"type": "text",
+			"text": "[[知识点/知识点-抛物线在一点处的切线|知识点-抛物线在一点处的切线]]\n![[概念或公式/重点/重点-抛物线在一点处的切线|重点-抛物线在一点处的切线]]",
+			"mathmap_file": "知识点/知识点-抛物线在一点处的切线.md",
+			"x": 350,
+			"y": 1510,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_parabola_tangent"
+		},
+		{
+			"id": "c0e31c836155cbc8",
+			"type": "text",
+			"text": "[[知识点/知识点-用割线斜率近似切线斜率|知识点-用割线斜率近似切线斜率]]\n![[概念或公式/重点/重点-用割线斜率近似切线斜率|重点-用割线斜率近似切线斜率]]",
+			"mathmap_file": "知识点/知识点-用割线斜率近似切线斜率.md",
+			"x": 350,
+			"y": 1770,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_secant_slope"
+		},
+		{
+			"id": "7fc6211415ee9d9c",
+			"type": "text",
+			"text": "[[知识点/知识点-割线斜率的极限给出切线斜率|知识点-割线斜率的极限给出切线斜率]]\n![[概念或公式/重点/重点-割线斜率的极限给出切线斜率|重点-割线斜率的极限给出切线斜率]]\n![[概念或公式/公式/公式-切线斜率的差商极限|公式-切线斜率的差商极限]]",
+			"mathmap_file": "知识点/知识点-割线斜率的极限给出切线斜率.md",
+			"x": 350,
+			"y": 2030,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_tangent_slope_limit"
+		},
+		{
+			"id": "a5c09741a91e8243",
+			"type": "text",
+			"text": "[[知识点/知识点-函数的平均变化率|知识点-函数的平均变化率]]\n![[概念或公式/重点/重点-函数的平均变化率|重点-函数的平均变化率]]\n![[概念或公式/公式/公式-函数的平均变化率公式|公式-函数的平均变化率公式]]",
+			"mathmap_file": "知识点/知识点-函数的平均变化率.md",
+			"x": 350,
+			"y": 2355,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_average_change"
+		},
+		{
+			"id": "186d2472e301e10f",
+			"type": "text",
+			"text": "[[知识点/知识点-函数在一点处的导数|知识点-函数在一点处的导数]]\n![[概念或公式/重点/重点-函数在一点处的导数|重点-函数在一点处的导数]]\n![[概念或公式/公式/公式-函数在一点处的导数公式|公式-函数在一点处的导数公式]]",
+			"mathmap_file": "知识点/知识点-函数在一点处的导数.md",
+			"x": 350,
+			"y": 2680,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_derivative_point"
+		},
+		{
+			"id": "9a5f5eade5d14c4d",
+			"type": "text",
+			"text": "[[知识点/知识点-割线斜率与一般曲线的切线定义|知识点-割线斜率与一般曲线的切线定义]]\n![[概念或公式/重点/重点-割线斜率与一般曲线的切线定义|重点-割线斜率与一般曲线的切线定义]]",
+			"mathmap_file": "知识点/知识点-割线斜率与一般曲线的切线定义.md",
+			"x": 350,
+			"y": 3005,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_tangent_general"
+		},
+		{
+			"id": "04fc82d755163e02",
+			"type": "text",
+			"text": "[[知识点/知识点-导数的几何意义与切线斜率|知识点-导数的几何意义与切线斜率]]\n![[概念或公式/重点/重点-导数的几何意义与切线斜率|重点-导数的几何意义与切线斜率]]",
+			"mathmap_file": "知识点/知识点-导数的几何意义与切线斜率.md",
+			"x": 350,
+			"y": 3265,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_derivative_geometry"
+		},
+		{
+			"id": "921aba312333f568",
+			"type": "text",
+			"text": "[[知识点/知识点-用切线近似局部曲线|知识点-用切线近似局部曲线]]\n![[概念或公式/重点/重点-用切线近似局部曲线|重点-用切线近似局部曲线]]",
+			"mathmap_file": "知识点/知识点-用切线近似局部曲线.md",
+			"x": 350,
+			"y": 3525,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_local_linear"
+		},
+		{
+			"id": "8c10efc16f7e2f6a",
+			"type": "text",
+			"text": "[[知识点/知识点-函数的导函数|知识点-函数的导函数]]\n![[概念或公式/重点/重点-函数的导函数|重点-函数的导函数]]\n![[概念或公式/公式/公式-导函数的差商极限|公式-导函数的差商极限]]",
+			"mathmap_file": "知识点/知识点-函数的导函数.md",
+			"x": 350,
+			"y": 3785,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_derived_function"
+		}
+	],
+	"edges": [
+		{
+			"id": "67302a69fe4a35be",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "eec03b045e225085",
+			"toSide": "left"
+		},
+		{
+			"id": "98db08a435c20961",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "68a499529917dae5",
+			"toSide": "left"
+		},
+		{
+			"id": "f10b0b9efe99e1fa",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "5bfbc7c7fa4390f8",
+			"toSide": "left"
+		},
+		{
+			"id": "cb1b4b1410953bb1",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "66914ecca2c6ace1",
+			"toSide": "left"
+		},
+		{
+			"id": "55c7ee387ad2316b",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "bd6f07b84ae2f154",
+			"toSide": "left"
+		},
+		{
+			"id": "1a3dcfe6da5b5608",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "d52d6f51b53261f5",
+			"toSide": "left"
+		},
+		{
+			"id": "accfb90e9b09eeb4",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "c0e31c836155cbc8",
+			"toSide": "left"
+		},
+		{
+			"id": "a2cb98225f145110",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "7fc6211415ee9d9c",
+			"toSide": "left"
+		},
+		{
+			"id": "100eb7522fe62412",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "a5c09741a91e8243",
+			"toSide": "left"
+		},
+		{
+			"id": "cc66be43581f3a3a",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "186d2472e301e10f",
+			"toSide": "left"
+		},
+		{
+			"id": "c340e4c1e6efe8db",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "9a5f5eade5d14c4d",
+			"toSide": "left"
+		},
+		{
+			"id": "de6eb568af233084",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "04fc82d755163e02",
+			"toSide": "left"
+		},
+		{
+			"id": "378bcb60fdd386ce",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "921aba312333f568",
+			"toSide": "left"
+		},
+		{
+			"id": "82738c1e3606f723",
+			"fromNode": "2e5d9afd72474984",
+			"fromSide": "right",
+			"toNode": "8c10efc16f7e2f6a",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.1 导数的概念及其意义",
+		"source_id": "rja-selective-2"
+	}
+}

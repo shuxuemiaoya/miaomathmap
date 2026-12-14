@@ -1,0 +1,265 @@
+{
+  "nodes": [
+    {
+      "id": "e39ec881131e654f",
+      "type": "text",
+      "text": "# 等比数列的前 n 项和公式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "426bf23270967837",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E6%AF%94%E6%95%B0%E5%88%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "10470e6a4a36db0c",
+      "type": "text",
+      "text": "[[Mathmap/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/等比数列的前 n 项和公式练习|等比数列的前 n 项和公式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8cad26261b55ad96",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等比数列的前 n 项和与错位相减|知识点-等比数列的前 n 项和与错位相减]]\n![[Mathmap/概念或公式/重点/重点-等比数列的前 n 项和与错位相减|重点-等比数列的前 n 项和与错位相减]]\n![[Mathmap/概念或公式/公式/公式-等比数列的前若干项和公式|公式-等比数列的前若干项和公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "3ffa8f11fe8e6edc",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/情境引入-估算棋盘麦粒的总质量|情境引入-估算棋盘麦粒的总质量]]",
+      "x": -50,
+      "y": 182,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9347a13fffe666e2",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/问题-求一般等比数列的前 n 项和|问题-求一般等比数列的前 n 项和]]",
+      "x": -50,
+      "y": 302,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "78cb2f3ad666c193",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-当公比等于1时求部分和|思考-当公比等于1时求部分和]]",
+      "x": 1030,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4083581fcbb7ea06",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由部分和估算棋盘麦粒总量|知识点-由部分和估算棋盘麦粒总量]]\n![[Mathmap/概念或公式/重点/重点-由部分和估算棋盘麦粒总量|重点-由部分和估算棋盘麦粒总量]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "4cf91afd6f940078",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003600|LQ070000000078]]",
+      "x": 1030,
+      "y": 55,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1b4ed37c57b75ff5",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/问题-思考确定等比数列相关量所需的已知量|问题-思考确定等比数列相关量所需的已知量]]",
+      "x": 1030,
+      "y": 323,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "aeae7ac95c4fc6fa",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003601|LQ070000000079]]",
+      "x": 1030,
+      "y": 443,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cdd6fd893e08dcb2",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003602|LQ070000000080]]",
+      "x": 1030,
+      "y": 563,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "dcefc17d6a898fe0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-成段和成等比的无分类证明|思考-成段和成等比的无分类证明]]",
+      "x": 1030,
+      "y": 683,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4256bcb623938d89",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003608|LQ070000000086]]",
+      "x": 1030,
+      "y": 803,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8b4f3ad67f8b80a0",
+      "type": "text",
+      "text": "[[Mathmap/问题袋/思考-说明相邻正方形面积之比的理由|思考-说明相邻正方形面积之比的理由]]",
+      "x": 1030,
+      "y": 923,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0c52fc7916a36019",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003609|LQ070000000087]]",
+      "x": 1030,
+      "y": 1043,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5bc32c3fbe1b25ef",
+      "type": "text",
+      "text": "[[Mathmap/习题/Q070000003610|LQ070000000088]]",
+      "x": 1030,
+      "y": 1163,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4eb726b4406c85c5",
+      "type": "text",
+      "text": "[[Mathmap/小提示/小提示-用电子表格计算递推结果|小提示-用电子表格计算递推结果]]",
+      "x": 1530,
+      "y": 1163,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "5af42ba2fb759cb5",
+      "fromNode": "3ffa8f11fe8e6edc",
+      "fromSide": "right",
+      "toNode": "8cad26261b55ad96",
+      "toSide": "left"
+    },
+    {
+      "id": "bb7c5983196516ee",
+      "fromNode": "9347a13fffe666e2",
+      "fromSide": "right",
+      "toNode": "8cad26261b55ad96",
+      "toSide": "left"
+    },
+    {
+      "id": "e386764d51f1db2a",
+      "fromNode": "8cad26261b55ad96",
+      "fromSide": "right",
+      "toNode": "78cb2f3ad666c193",
+      "toSide": "left"
+    },
+    {
+      "id": "7a3a976e73854c23",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "4cf91afd6f940078",
+      "toSide": "left"
+    },
+    {
+      "id": "a2101682b03ab5c5",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "1b4ed37c57b75ff5",
+      "toSide": "left"
+    },
+    {
+      "id": "dc03cc5465753436",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "aeae7ac95c4fc6fa",
+      "toSide": "left"
+    },
+    {
+      "id": "ffbd5cc6286e1315",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "cdd6fd893e08dcb2",
+      "toSide": "left"
+    },
+    {
+      "id": "78f15521729d2ea0",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "dcefc17d6a898fe0",
+      "toSide": "left"
+    },
+    {
+      "id": "260bf83b6e6d13d3",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "4256bcb623938d89",
+      "toSide": "left"
+    },
+    {
+      "id": "863e54ddfa4fcfd0",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "8b4f3ad67f8b80a0",
+      "toSide": "left"
+    },
+    {
+      "id": "a88de0374a837349",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "0c52fc7916a36019",
+      "toSide": "left"
+    },
+    {
+      "id": "b0cf914025956103",
+      "fromNode": "4083581fcbb7ea06",
+      "fromSide": "right",
+      "toNode": "5bc32c3fbe1b25ef",
+      "toSide": "left"
+    },
+    {
+      "id": "980b38ffc23fbf49",
+      "fromNode": "5bc32c3fbe1b25ef",
+      "fromSide": "right",
+      "toNode": "4eb726b4406c85c5",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2"
+  }
+}

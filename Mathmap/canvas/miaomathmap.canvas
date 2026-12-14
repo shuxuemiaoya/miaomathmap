@@ -12763,6 +12763,2262 @@
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K8e77f49fddd764"
+    },
+    {
+      "id": "9eb03f313f3422cc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-先分类第一次试验结果再求第二次概率|先分类第一次试验结果再求第二次概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-先分类第一次试验结果再求第二次概率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 0,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kae29fe3e0b27dc"
+    },
+    {
+      "id": "f6e519384b210b96",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-事件划分、条件概率与全概率公式|事件划分、条件概率与全概率公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-事件划分、条件概率与全概率公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 106,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K3eb908ed72afb7"
+    },
+    {
+      "id": "d62dc8fc72a58e2b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-区分已知观察条件前后的先验与后验|区分已知观察条件前后的先验与后验]]",
+      "mathmap_file": "Mathmap/知识点/知识点-区分已知观察条件前后的先验与后验.md",
+      "color": "2",
+      "x": 22924,
+      "y": 212,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kc2fb8e6cf17a2b"
+    },
+    {
+      "id": "03ce3af9d37fd148",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用全概率公式与乘法公式推导贝叶斯公式|用全概率公式与乘法公式推导贝叶斯公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用全概率公式与乘法公式推导贝叶斯公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 318,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb3ec2d229ec63c"
+    },
+    {
+      "id": "4d8d44c39bdf568e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用条件样本空间确定相应的计数比例|用条件样本空间确]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用条件样本空间确定相应的计数比例.md",
+      "color": "2",
+      "x": 22924,
+      "y": 424,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb69dff16698b34"
+    },
+    {
+      "id": "9bd16d14380e4209",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比较家庭问题的无条件和条件样本空间|比较家庭问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比较家庭问题的无条件和条件样本空间.md",
+      "color": "2",
+      "x": 22924,
+      "y": 516,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K3fefa527ac92c0"
+    },
+    {
+      "id": "5f7b95fbea8dd7a1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从样本空间缩减一般化条件概率的定义|从样本空间缩减一]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从样本空间缩减一般化条件概率的定义.md",
+      "color": "2",
+      "x": 22924,
+      "y": 608,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K896266f427701f"
+    },
+    {
+      "id": "0a6d23251c5850f7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-证明独立性的条件概率等价刻画|证明独立性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-证明独立性的条件概率等价刻画.md",
+      "color": "2",
+      "x": 22924,
+      "y": 700,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K0c0acad5ab6531"
+    },
+    {
+      "id": "93142d5a175f8c93",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由条件概率的定义推出乘法公式|由条件概率的定义推出乘法公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由条件概率的定义推出乘法公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 792,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kdfb57c407c3e47"
+    },
+    {
+      "id": "5e120521689fba70",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-辨认条件计数和乘法公式两种计算路径|辨认条件计数和乘法公式两种计算路径]]",
+      "mathmap_file": "Mathmap/知识点/知识点-辨认条件计数和乘法公式两种计算路径.md",
+      "color": "2",
+      "x": 22924,
+      "y": 898,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K08ff1c026fe2e8"
+    },
+    {
+      "id": "919003664943e3f4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-条件概率的归一性、可加性与补事件性质|条件概率的归一性、可加性与补事件性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-条件概率的归一性、可加性与补事件性质.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1004,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K25a9d4ccfce9df"
+    },
+    {
+      "id": "f6aefb6918ac1e18",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由三次抽取推广到同类顺序问题|由三次抽取推广到同类顺序问题]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由三次抽取推广到同类顺序问题.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1110,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kdc3147617d666c"
+    },
+    {
+      "id": "8e8871fea4aa7a63",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从骰子各结果的概率建立分布列及其图形表示|从骰子各结果]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从骰子各结果的概率建立分布列及其图形表示.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1216,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "Kacce86b917e72c"
+    },
+    {
+      "id": "7609f74631486a58",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-离散型随机变量分布列的非负性与归一性|离散型随机变量分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-离散型随机变量分布列的非负性与归一性.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1308,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ka57b0ec844870a"
+    },
+    {
+      "id": "de07de9ae7739ad5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按事件对应的随机变量取值求概率|按事件对应的随机变量取值求概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按事件对应的随机变量取值求概率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1400,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K0188867bad43c8"
+    },
+    {
+      "id": "c034f953c79a5dcf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两点分布的条件、概率和取值|两点分布的条件、概率和取值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两点分布的条件、概率和取值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1506,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K7660bf679a1dbd"
+    },
+    {
+      "id": "710dd741096b4981",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-给随机试验结果直接取值或约定编码|给随机试验结果直]]",
+      "mathmap_file": "Mathmap/知识点/知识点-给随机试验结果直接取值或约定编码.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1598,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kffcf2089d194b0"
+    },
+    {
+      "id": "b5eaf14791a94589",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由环数频率稳定于概率刻画长时期平均|由环数频率稳定于]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由环数频率稳定于概率刻画长时期平均.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1690,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K76eb2f58d4a18d"
+    },
+    {
+      "id": "a2c521c829ae152c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-离散型随机变量均值的定义与加权和公式|离散型随机变量均]]",
+      "mathmap_file": "Mathmap/知识点/知识点-离散型随机变量均值的定义与加权和公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1782,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kbeb39003c8d85c"
+    },
+    {
+      "id": "76a84fe17dfa542e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用取值0和1的分布列求两点分布的均值|用取值0和1]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用取值0和1的分布列求两点分布的均值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1874,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K507cf22cf5d9a3"
+    },
+    {
+      "id": "6442ff571307add4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-区分模拟样本均值与随机变量的均值|区分模拟样本均值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-区分模拟样本均值与随机变量的均值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 1966,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K344b18f6c6467e"
+    },
+    {
+      "id": "42a69f1519becc08",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从重复试验的角度解释期望损失|从重复试验的角度解释期望损失]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从重复试验的角度解释期望损失.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2058,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K4cbde3ba2d08d5"
+    },
+    {
+      "id": "f39eeb877e15aef2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-在均值相同的条件下比较分布图的波动|在均值相同的条件下比较分布图的波动]]",
+      "mathmap_file": "Mathmap/知识点/知识点-在均值相同的条件下比较分布图的波动.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2164,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb569fd0c9b58b9"
+    },
+    {
+      "id": "a0e5f8a8a79052c7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方差与标准差分别度量波动|方差与标准差分别度量波动]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方差与标准差分别度量波动.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2270,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K5aa82900526510"
+    },
+    {
+      "id": "b5fc64d302193da7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用分布列计算方差并比较稳定程度|利用分布列计算方差并比较稳定程度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用分布列计算方差并比较稳定程度.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2362,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kefc6c4df0a141a"
+    },
+    {
+      "id": "611ec6a8d2b6a46f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用二阶矩与均值平方的差计算方差|用二阶矩与均值平方的差计算方差]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用二阶矩与均值平方的差计算方差.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2468,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K44567d3d843902"
+    },
+    {
+      "id": "89e6af808d439024",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-方差的平移不变性及缩放平方性质|方差的平移不变性及缩放平方性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-方差的平移不变性及缩放平方性质.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2574,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kd49b7ba3565e8c"
+    },
+    {
+      "id": "af737c26799f5a5a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用标准差说明随机变量取值的波动|用标准差说明随机变量取值的波动]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用标准差说明随机变量取值的波动.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2680,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K207350988fdc45"
+    },
+    {
+      "id": "4bcac86db88b34c7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-伯努利试验及独立重复试验|伯努利试验]]",
+      "mathmap_file": "Mathmap/知识点/知识点-伯努利试验及独立重复试验.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2786,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K7027751344e0d4"
+    },
+    {
+      "id": "ea5c8eece06afdfd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-把独立重复试验的结果转成成功次数|把独立重复试验]]",
+      "mathmap_file": "Mathmap/知识点/知识点-把独立重复试验的结果转成成功次数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2878,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K436bcdaa054ddf"
+    },
+    {
+      "id": "174b167f48d9ac78",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按成功次数分类并用乘法计算各类概率|按成功次数分类并]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按成功次数分类并用乘法计算各类概率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 2970,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5b9e1ae5e19c0d"
+    },
+    {
+      "id": "2796ccd62263a0aa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-确定二项分布模型的三个步骤|确定二项分布模型的三个步骤]]",
+      "mathmap_file": "Mathmap/知识点/知识点-确定二项分布模型的三个步骤.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3062,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kdde09d949e368a"
+    },
+    {
+      "id": "af07bdfe837f93fe",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由次数特例推出二项分布均值与方差|由次数特例推出二项分布均值与方差]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由次数特例推出二项分布均值与方差.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3154,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K3e1273d206a5a2"
+    },
+    {
+      "id": "9671c6b53ecce590",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-辨认二项模型在重复试验中的适用情景|辨认二项模型在重复试验中的适用情景]]",
+      "mathmap_file": "Mathmap/知识点/知识点-辨认二项模型在重复试验中的适用情景.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3260,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K5ccab76a3d6914"
+    },
+    {
+      "id": "0e1ac96e010947d1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-超几何分布的参数、取值范围和概率公式|超几何分布的参数、取值范围和概率公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-超几何分布的参数、取值范围和概率公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3366,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K5efc963eff9c46"
+    },
+    {
+      "id": "3cce05cd1f22c756",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用组合恒等式推出超几何分布的均值|利用组合恒等式推出超几何分布的均值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用组合恒等式推出超几何分布的均值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3472,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K1a25c8084ee163"
+    },
+    {
+      "id": "e7465775630b56e8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比较二项和超几何模型以及近似条件|比较二项和超几何模型以及近似条件]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比较二项和超几何模型以及近似条件.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3578,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kcc33c09fc9b5b8"
+    },
+    {
+      "id": "5af31889e21ea075",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连续型随机变量的取值特征|连续型随机变量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连续型随机变量的取值特征.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3684,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kcf9d0eba9b07cd"
+    },
+    {
+      "id": "21ea71f3b59b7745",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从频率直方图过渡到概率密度曲线|从频率直方图过渡]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从频率直方图过渡到概率密度曲线.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3776,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kd58aa30eb99453"
+    },
+    {
+      "id": "ad51457ba0bebb9a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正态密度的式子、曲线与区间概率|正态密度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正态密度的式子、曲线与区间概率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3868,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kad115166b46958"
+    },
+    {
+      "id": "e323468a8f77d73d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正态分布的历史与常见名称|正态分布的历史]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正态分布的历史与常见名称.md",
+      "color": "2",
+      "x": 22924,
+      "y": 3960,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kf955e9875a5c05"
+    },
+    {
+      "id": "2b24f3ecffccc724",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-使用软件或积分求正态概率|使用软件或积分求正态概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-使用软件或积分求正态概率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 4052,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb02b77f5e05707"
+    },
+    {
+      "id": "2ea358008651e64c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正态曲线的峰值、对称性及尾部行为|正态曲线的峰值、对称性及尾部行为]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正态曲线的峰值、对称性及尾部行为.md",
+      "color": "2",
+      "x": 22924,
+      "y": 4144,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kacaee06d2daab7"
+    },
+    {
+      "id": "51ba43ac13ec1f2f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正态模型两参数的图形意义、均值和方差|正态模型两参数的图形意义、均值和方差]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正态模型两参数的图形意义、均值和方差.md",
+      "color": "2",
+      "x": 22924,
+      "y": 4250,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K868ea772f57257"
+    },
+    {
+      "id": "1e31c5401d5dcb6d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-标准差区间的概率与三倍标准差原则|标准差区间的概率与三倍标准差原则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-标准差区间的概率与三倍标准差原则.md",
+      "color": "2",
+      "x": 22924,
+      "y": 4356,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K4498a291c4dafd"
+    },
+    {
+      "id": "afdc2e4fa9e524d1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用软件选择概率分布绘图和计算功能|用软件选择概率分布绘图和计算功能]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用软件选择概率分布绘图和计算功能.md",
+      "color": "5",
+      "x": 22924,
+      "y": 4462,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K8d72ba502d2818"
+    },
+    {
+      "id": "23f8123436fb6f53",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-借助软件绘二项分布并计算区间概率|借助软件绘二项分布并计算区间概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-借助软件绘二项分布并计算区间概率.md",
+      "color": "5",
+      "x": 22924,
+      "y": 4568,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kbb1280f71c7e82"
+    },
+    {
+      "id": "35d255ee7059730b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-借助软件绘超几何概率分布|借助软件绘超几何概率分布]]",
+      "mathmap_file": "Mathmap/知识点/知识点-借助软件绘超几何概率分布.md",
+      "color": "5",
+      "x": 22924,
+      "y": 4674,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kbf3e5bba7c6b08"
+    },
+    {
+      "id": "e56cc182388c5257",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-借助软件绘正态曲线并求单边或双边概率|借助软件绘正态曲线并求单边或双边概率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-借助软件绘正态曲线并求单边或双边概率.md",
+      "color": "5",
+      "x": 22924,
+      "y": 4766,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K959d39a2c0fb9c"
+    },
+    {
+      "id": "b4bd5f59372f7a20",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比较二项分布概率图的形状|比较二项分布概率图的形状]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比较二项分布概率图的形状.md",
+      "color": "5",
+      "x": 22924,
+      "y": 4872,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K5aba0819dc246e"
+    },
+    {
+      "id": "6d5b592db43adf42",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用比值确定二项分布的峰值位置|用比值确定二项分布的峰值位置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用比值确定二项分布的峰值位置.md",
+      "color": "5",
+      "x": 22924,
+      "y": 4964,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kc34fdd6817121f"
+    },
+    {
+      "id": "ea1394b0f4eb3242",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-条件概率及随机变量分布的全章知识结构|条件概率及随机变量分布的全章知识结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-条件概率及随机变量分布的全章知识结构.md",
+      "color": "4",
+      "x": 22924,
+      "y": 5070,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K62dbc3f59ced92"
+    },
+    {
+      "id": "8f94878ace51c6ae",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用平均速度描述跳水运动|利用平均速度描述]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用平均速度描述跳水运动.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5176,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kdcd9e33ff053d3"
+    },
+    {
+      "id": "e3477d63fb2e83a0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均速度的局限与瞬时速度|平均速度的局限]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均速度的局限与瞬时速度.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5268,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kfc8083af4efc4f"
+    },
+    {
+      "id": "6c270f93956c693e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用缩小时间间隔逼近瞬时速度|用缩小时间间隔逼]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用缩小时间间隔逼近瞬时速度.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5360,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K7c4ff399eb3f99"
+    },
+    {
+      "id": "0e278b903d155887",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平均速度的极限给出瞬时速度|平均速度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平均速度的极限给出瞬时速度.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5452,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kad65c22c17b4a0"
+    },
+    {
+      "id": "8c8a272a1bb988a9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用邻点构造抛物线的割线|用邻点构造抛物线的割线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用邻点构造抛物线的割线.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5544,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kc9e2eae46adbf8"
+    },
+    {
+      "id": "49a2b32358c47b68",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抛物线在一点处的切线|抛物线在一点处的切线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抛物线在一点处的切线.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5636,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "Ka493fe0da945c2"
+    },
+    {
+      "id": "4c111f8aa155d1ec",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用割线斜率近似切线斜率|用割线斜率近似切线斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用割线斜率近似切线斜率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5728,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb27127fb724fb2"
+    },
+    {
+      "id": "e6c7b930e502c6ef",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-割线斜率的极限给出切线斜率|割线斜率的极限给出切线斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-割线斜率的极限给出切线斜率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5820,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kf32bd24dae4701"
+    },
+    {
+      "id": "a56a531540b88d17",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的平均变化率|函数的平均变化率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的平均变化率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 5912,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K245332416ae706"
+    },
+    {
+      "id": "e372231a58e70433",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数在一点处的导数|函数在一点处的导数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数在一点处的导数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6004,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kad24b6c331b543"
+    },
+    {
+      "id": "c39dcd9dfd0a8cc8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-割线斜率与一般曲线的切线定义|割线斜率与一般曲线的切线定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-割线斜率与一般曲线的切线定义.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6096,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K8f1ef0532cabc0"
+    },
+    {
+      "id": "84d8e062dd348caa",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-导数的几何意义与切线斜率|导数的几何意义与切线斜率]]",
+      "mathmap_file": "Mathmap/知识点/知识点-导数的几何意义与切线斜率.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6202,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kf81be70e0f3456"
+    },
+    {
+      "id": "fa46e6d2533fb920",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用切线近似局部曲线|用切线近似局部曲线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用切线近似局部曲线.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6294,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K7048f7672984a1"
+    },
+    {
+      "id": "070cb66907031c94",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的导函数|函数的导函数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的导函数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6386,
+      "width": 152,
+      "height": 54,
+      "mathmap_atom_id": "K52a39ea1b6cb1f"
+    },
+    {
+      "id": "8a8e4cf6bd3e209d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-常数函数和恒等函数的导数|常数函数和恒等函]]",
+      "mathmap_file": "Mathmap/知识点/知识点-常数函数和恒等函数的导数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6478,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K095c7ab5c31c0c"
+    },
+    {
+      "id": "df36402f4d372194",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平方函数和立方函数的导数|平方函数和立方函]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平方函数和立方函数的导数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6570,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kfe754652d6237b"
+    },
+    {
+      "id": "fefbb5d797d29851",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-倒数函数的导数|倒数函数的导数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-倒数函数的导数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6662,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K76a57117445547"
+    },
+    {
+      "id": "f6bef109822a871e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-平方根函数的导数|平方根函数的导数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-平方根函数的导数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6754,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K9d81aa3c72f8d9"
+    },
+    {
+      "id": "fefc92a96741af61",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-基本初等函数的导数公式表|基本初等函数的导数公式表]]",
+      "mathmap_file": "Mathmap/知识点/知识点-基本初等函数的导数公式表.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6846,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kc6b8ef68c054b8"
+    },
+    {
+      "id": "968648a7a9666963",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数和与差的求导法则|函数和与差的求导法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数和与差的求导法则.md",
+      "color": "2",
+      "x": 22924,
+      "y": 6938,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K11885faf8dd64c"
+    },
+    {
+      "id": "d33a7ae73d84682b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-函数的乘积与商的求导法则|函数的乘积与商的求导法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-函数的乘积与商的求导法则.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7030,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K7c34c1840477c7"
+    },
+    {
+      "id": "05b98b64a45adcfe",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-常数与函数乘积的求导法则|常数与函数乘积的求导法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-常数与函数乘积的求导法则.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7122,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kac4e2b2e0a4946"
+    },
+    {
+      "id": "0768ffd7d744759f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复合函数与中间变量|复合函数与中间变量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复合函数与中间变量.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7214,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kef35947157666c"
+    },
+    {
+      "id": "eaf6c972158b9ef0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-复合函数的求导法则|复合函数的求导法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-复合函数的求导法则.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7306,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "Kb6d74310ae67ff"
+    },
+    {
+      "id": "8e7985e5c15811f3",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用导数符号判定函数单调性|用导数符号判定函]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用导数符号判定函数单调性.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7398,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K8b5d178ef6320f"
+    },
+    {
+      "id": "b7a0e0397e06d03d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用导数求单调区间的步骤|利用导数求单调区]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用导数求单调区间的步骤.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7490,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K998451d9308644"
+    },
+    {
+      "id": "e91d6bb958e26b14",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-导数绝对值及图像的陡缓|导数绝对值及图像]]",
+      "mathmap_file": "Mathmap/知识点/知识点-导数绝对值及图像的陡缓.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7582,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K40380c923f1a07"
+    },
+    {
+      "id": "c7df753da74bd774",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-连续函数在闭区间的最值存在性|连续函数在闭区间的最值存在性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-连续函数在闭区间的最值存在性.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7674,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb2d52524dc7abf"
+    },
+    {
+      "id": "f30b782fed7b58a8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-比较极值和端点值求闭区间最值|比较极值和端点值求闭区间最值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-比较极值和端点值求闭区间最值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7780,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kd7a5dc29b767a7"
+    },
+    {
+      "id": "c3801962318ed0d2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用辅助函数的最小值证明对数不等式|用辅助函数的最小值证明对数不等式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用辅助函数的最小值证明对数不等式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7886,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K29e5be73628275"
+    },
+    {
+      "id": "b93e7fb6d6a24069",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-最高点附近的导数符号变化|最高点附近的导数符号变化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-最高点附近的导数符号变化.md",
+      "color": "2",
+      "x": 22924,
+      "y": 7992,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kcb35aceede8ea8"
+    },
+    {
+      "id": "b9ee7ff8652ec9da",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-极小值、极大值和极值点|极小值、极大值和极值点]]",
+      "mathmap_file": "Mathmap/知识点/知识点-极小值、极大值和极值点.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8084,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K6d62fbe636c3ae"
+    },
+    {
+      "id": "7900a26a9e963ef4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用导数在零点两侧的符号判断极值|用导数在零点两侧的符号判断极值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用导数在零点两侧的符号判断极值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8176,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kdb157c8029493b"
+    },
+    {
+      "id": "3b65aeb7402eef4c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-应用导数描绘函数图像的步骤|应用导数描绘函数图像的步骤]]",
+      "mathmap_file": "Mathmap/知识点/知识点-应用导数描绘函数图像的步骤.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8282,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K1381039d90949c"
+    },
+    {
+      "id": "e0e6cb81a89f7d0c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-利用利润图像理解盈亏与单调区间|利用利润图像理解盈亏与单调区间]]",
+      "mathmap_file": "Mathmap/知识点/知识点-利用利润图像理解盈亏与单调区间.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8374,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K7043291d6c6b2c"
+    },
+    {
+      "id": "ed2f9f823b0b5e4c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用图形技术研究函数的性质|用图形技术研究函数的性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用图形技术研究函数的性质.md",
+      "color": "5",
+      "x": 22924,
+      "y": 8480,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K039c785fb2a287"
+    },
+    {
+      "id": "dea80e9c95133997",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用切线迭代逼近方程的根|用切线迭代逼近方程的根]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用切线迭代逼近方程的根.md",
+      "color": "5",
+      "x": 22924,
+      "y": 8572,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kc63bf7f0bd2879"
+    },
+    {
+      "id": "269309c842ea99ea",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-相关关系与函数关系|相关关系]]",
+      "mathmap_file": "Mathmap/知识点/知识点-相关关系与函数关系.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8664,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K47506400ca5859"
+    },
+    {
+      "id": "5c2e65126610fcc5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-成对数据的散点图|成对数据的散点图]]",
+      "mathmap_file": "Mathmap/知识点/知识点-成对数据的散点图.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8756,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb8500f2136e9ee"
+    },
+    {
+      "id": "bb2ce9bc4a5a7b33",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-正相关与负相关|正相关与负相关]]",
+      "mathmap_file": "Mathmap/知识点/知识点-正相关与负相关.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8848,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kdbc1f7beb23f1a"
+    },
+    {
+      "id": "3c7703c5be37c72a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-线性相关与非线性相关|线性相关与非线性相关]]",
+      "mathmap_file": "Mathmap/知识点/知识点-线性相关与非线性相关.md",
+      "color": "2",
+      "x": 22924,
+      "y": 8940,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K1cafa10016dd41"
+    },
+    {
+      "id": "6597bb3a9b631c13",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-成对数据中心化与象限特征|成对数据中心化]]",
+      "mathmap_file": "Mathmap/知识点/知识点-成对数据中心化与象限特征.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9032,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K52a60f25cba97b"
+    },
+    {
+      "id": "4d65468d70f26d17",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用离差乘积的均值表示相关方向|用离差乘积的均值表示相关方向]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用离差乘积的均值表示相关方向.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9124,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kdd26a9171789ed"
+    },
+    {
+      "id": "989fb711a12bedcb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-标准化与样本相关系数|标准化与样本相关系数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-标准化与样本相关系数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9230,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "Kd66a2b21ac8449"
+    },
+    {
+      "id": "eb5e33d52e0df53a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用向量夹角推导样本相关系数的范围|用向量夹角推导样本相关系数的范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用向量夹角推导样本相关系数的范围.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9322,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K678b478b1b27c3"
+    },
+    {
+      "id": "4342ae53777b9fd5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-样本相关系数绝对值与线性相关程度|样本相关系数绝对值与线性相关程度]]",
+      "mathmap_file": "Mathmap/知识点/知识点-样本相关系数绝对值与线性相关程度.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9428,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K9709e8181b536c"
+    },
+    {
+      "id": "d0e68d3a2a192395",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用样本相关系数估计总体相关系数|用样本相关系数估计总体相关系数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用样本相关系数估计总体相关系数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9534,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K675d3a78fdfed2"
+    },
+    {
+      "id": "f31523d0555c1224",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由父子身高关系建立一元线性回归模型|由父子身高关系建]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由父子身高关系建立一元线性回归模型.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9640,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Keb9386389d8a6a"
+    },
+    {
+      "id": "2a630f348401e5a2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元线性回归模型的变量和参数|一元线性回归模型的变量和参数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元线性回归模型的变量和参数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9732,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K0c1d4ab5c731a8"
+    },
+    {
+      "id": "cc46a205314c77b0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元线性回归模型的随机误差来源|一元线性回归模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元线性回归模型的随机误差来源.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9838,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K467ed87b871b91"
+    },
+    {
+      "id": "e72ce1da5ec48f97",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-拟合百米短跑纪录的一元线性模型|拟合百米短跑纪录的一元线性模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-拟合百米短跑纪录的一元线性模型.md",
+      "color": "2",
+      "x": 22924,
+      "y": 9930,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K643ebd15867d19"
+    },
+    {
+      "id": "255cffb02815bc63",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-对百米纪录的线性回归残差模式|对百米纪录的线性回归残差模式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-对百米纪录的线性回归残差模式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10036,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K43e76b8f7ced1b"
+    },
+    {
+      "id": "83ae23855238c0f1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用对数变换建立非线性回归方程|用对数变换建立非线性回归方程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用对数变换建立非线性回归方程.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10142,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K9932a01db35f14"
+    },
+    {
+      "id": "46f8229ada65357b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用残差平方和比较回归模型|用残差平方和比较回归模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用残差平方和比较回归模型.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10248,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K8d092e766b3678"
+    },
+    {
+      "id": "40be12f7f1708a7c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-决定系数评价回归模型的拟合效果|决定系数评价回归模型的拟合效果]]",
+      "mathmap_file": "Mathmap/知识点/知识点-决定系数评价回归模型的拟合效果.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10340,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kfe79f1bcfec306"
+    },
+    {
+      "id": "4c84af816c49ce94",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用新观测数据检验回归模型|用新观测数据检验回归模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用新观测数据检验回归模型.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10446,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kfa794a9e8cc820"
+    },
+    {
+      "id": "af5bdb57d28239b5",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-经验回归预测的适用范围|经验回归预测的适用范围]]",
+      "mathmap_file": "Mathmap/知识点/知识点-经验回归预测的适用范围.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10538,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ka787d8f9d39d52"
+    },
+    {
+      "id": "972a29950c0ddc81",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-拟合直线的三种直观思路|拟合直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-拟合直线的三种直观思路.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10630,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K3af95fae29614e"
+    },
+    {
+      "id": "7f410c35d90b76bf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以竖直距离的平方和度量拟合误差|以竖直距离]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以竖直距离的平方和度量拟合误差.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10722,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kf2ac2767893fae"
+    },
+    {
+      "id": "d16f3fa7a4bd3cf6",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-一元线性回归模型参数的最小二乘估计|一元线性回归模型参数的最小二乘估计]]",
+      "mathmap_file": "Mathmap/知识点/知识点-一元线性回归模型参数的最小二乘估计.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10814,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kadf7394afd15a6"
+    },
+    {
+      "id": "d579c154a8461727",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-父子身高数据的经验回归直线|父子身高数据的经验回归直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-父子身高数据的经验回归直线.md",
+      "color": "2",
+      "x": 22924,
+      "y": 10920,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K63b32ecb4a572a"
+    },
+    {
+      "id": "8456e2ad63c53ad7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-经验回归方程的平均意义与斜率解释|经验回归方程的平均意义与斜率解释]]",
+      "mathmap_file": "Mathmap/知识点/知识点-经验回归方程的平均意义与斜率解释.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11012,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K754712ecc24fd0"
+    },
+    {
+      "id": "c2ee06802f81a22b",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由观测值、预测值和残差诊断模型|由观测值、预测值和残差诊断模型]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由观测值、预测值和残差诊断模型.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11118,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K5867311e315644"
+    },
+    {
+      "id": "6b0bb3173f84eee4",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从残差结构识别模型改进方向|从残差结构识别模型改进方向]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从残差结构识别模型改进方向.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11224,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K74954cdcd3bd72"
+    },
+    {
+      "id": "b27733be1d942378",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分类变量的含义|分类变量的含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分类变量的含义.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11316,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Kf0ebeb15fcc98e"
+    },
+    {
+      "id": "67d79baf5f3a0700",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用普查分组频率比较学生体育锻炼比例|用普查分组频率比]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用普查分组频率比较学生体育锻炼比例.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11408,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K7057b3865975e7"
+    },
+    {
+      "id": "951d4753a8950960",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用条件概率表达分类变量的关联|用条件概率表达分]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用条件概率表达分类变量的关联.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11500,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kc112a685478d93"
+    },
+    {
+      "id": "c20424e80e853265",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二乘二列联表的结构|二乘二列联表的结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二乘二列联表的结构.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11592,
+      "width": 208,
+      "height": 54,
+      "mathmap_atom_id": "K722e19107208b1"
+    },
+    {
+      "id": "8c6194fdfca78caf",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-从普查的精确比率到抽样推断|从普查的精确比率到抽样推断]]",
+      "mathmap_file": "Mathmap/知识点/知识点-从普查的精确比率到抽样推断.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11684,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kb2b6653dcf6d49"
+    },
+    {
+      "id": "77df5177262e275c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抽样的随机性与两校优秀率的推断风险|抽样的随机性与两校优秀率的推断风险]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抽样的随机性与两校优秀率的推断风险.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11776,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K21e2a7920a97e2"
+    },
+    {
+      "id": "017ae8b62c4df499",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-零假设与两个二值分类变量独立|零假设]]",
+      "mathmap_file": "Mathmap/知识点/知识点-零假设与两个二值分类变量独立.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11882,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K2271c0cb40f6a0"
+    },
+    {
+      "id": "9af472f1c8bb56e8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-抽样列联表中的频数及随机性|抽样列联表中的频数及随机性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-抽样列联表中的频数及随机性.md",
+      "color": "2",
+      "x": 22924,
+      "y": 11974,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K06f775ebd30648"
+    },
+    {
+      "id": "b3de36c86ed4913f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-卡方统计量的构造与计算|卡方统计量的构造与计算]]",
+      "mathmap_file": "Mathmap/知识点/知识点-卡方统计量的构造与计算.md",
+      "color": "2",
+      "x": 22924,
+      "y": 12066,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ka832a141c49a88"
+    },
+    {
+      "id": "dc0bd61da67cd0dc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-卡方独立性检验和小概率临界值|卡方独立性检验和小概率临界值]]",
+      "mathmap_file": "Mathmap/知识点/知识点-卡方独立性检验和小概率临界值.md",
+      "color": "2",
+      "x": 22924,
+      "y": 12158,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K76ec3d41a8115a"
+    },
+    {
+      "id": "4cc11d5654a9ad72",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-卡方检验与直接比较样本频率的区别|卡方检验与直接比较样本频率的区别]]",
+      "mathmap_file": "Mathmap/知识点/知识点-卡方检验与直接比较样本频率的区别.md",
+      "color": "2",
+      "x": 22924,
+      "y": 12264,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K6c40ce257f5dcc"
+    },
+    {
+      "id": "ce757abf00ba2080",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-独立性检验解决实际问题的步骤|独立性检验解决实际问题的步骤]]",
+      "mathmap_file": "Mathmap/知识点/知识点-独立性检验解决实际问题的步骤.md",
+      "color": "2",
+      "x": 22924,
+      "y": 12370,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kf9235a520bde86"
+    },
+    {
+      "id": "db7ed114b8df9e21",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-独立性检验的推断性质|独立性检验的推断性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-独立性检验的推断性质.md",
+      "color": "2",
+      "x": 22924,
+      "y": 12476,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "Ke11f597ea23354"
+    },
+    {
+      "id": "05734c0c35692bb8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-根据城市监测数据建立统计模型的流程|根据城市监测数据建立统计模型的流程]]",
+      "mathmap_file": "Mathmap/知识点/知识点-根据城市监测数据建立统计模型的流程.md",
+      "color": "5",
+      "x": 22924,
+      "y": 12568,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K2247faa07a1ee6"
+    },
+    {
+      "id": "ab84ea5f9fc76a54",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用散点图辨别流量和浓度的变化趋势|用散点图辨别流量和浓度的变化趋势]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用散点图辨别流量和浓度的变化趋势.md",
+      "color": "5",
+      "x": 22924,
+      "y": 12674,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K20cec47b99de86"
+    },
+    {
+      "id": "2ee86c3cccf262d7",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-拟合并绘制流量和浓度的经验回归直线|拟合并绘制流量和浓度的经验回归直线]]",
+      "mathmap_file": "Mathmap/知识点/知识点-拟合并绘制流量和浓度的经验回归直线.md",
+      "color": "5",
+      "x": 22924,
+      "y": 12780,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kaec62dcb3a80c3"
+    },
+    {
+      "id": "7d6e6bd3fdbee069",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-读取回归系数估计和显著性检验输出|读取回归系数估计和显著性检验输出]]",
+      "mathmap_file": "Mathmap/知识点/知识点-读取回归系数估计和显著性检验输出.md",
+      "color": "5",
+      "x": 22924,
+      "y": 12886,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K42b7efa1c81c79"
+    },
+    {
+      "id": "8c6f8b36cadcbd4c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-读取线性关系的整体显著性检验输出|读取线性关系的整体显著性检验输出]]",
+      "mathmap_file": "Mathmap/知识点/知识点-读取线性关系的整体显著性检验输出.md",
+      "color": "5",
+      "x": 22924,
+      "y": 12992,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb6f87ce19abf5c"
+    },
+    {
+      "id": "a54916d225859bed",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-解释决定系数和调整决定系数|解释决定系数和调整决定系数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-解释决定系数和调整决定系数.md",
+      "color": "5",
+      "x": 22924,
+      "y": 13098,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ke3e3cb812525b5"
+    },
+    {
+      "id": "8e834a6ae28cca20",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用回归方程预测颗粒物水平和反推流量区间|用回归方程预测颗粒物水平和反推流量区间]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用回归方程预测颗粒物水平和反推流量区间.md",
+      "color": "5",
+      "x": 22924,
+      "y": 13190,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kd7760908c2aa65"
+    },
+    {
+      "id": "ea588e8954d862bd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-开展建模活动的分工、研究和交流|开展建模活动的分工、研究和交流]]",
+      "mathmap_file": "Mathmap/知识点/知识点-开展建模活动的分工、研究和交流.md",
+      "color": "5",
+      "x": 22924,
+      "y": 13296,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Ka7a26e465c1530"
+    },
+    {
+      "id": "a97828781dc5c275",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数学建模研究报告模板|数学建模研究报告模板]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数学建模研究报告模板.md",
+      "color": "5",
+      "x": 22924,
+      "y": 13402,
+      "width": 224,
+      "height": 54,
+      "mathmap_atom_id": "K99993135ffc177"
+    },
+    {
+      "id": "f97ee4aa71877d67",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-成对数据统计分析的知识结构|成对数据统计分析的知识结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-成对数据统计分析的知识结构.md",
+      "color": "4",
+      "x": 22924,
+      "y": 13494,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K529d83acea5144"
+    },
+    {
+      "id": "876e9933fef04e66",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-成对数据统计推断的共同思想|成对数据统计推断的共同思想]]",
+      "mathmap_file": "Mathmap/知识点/知识点-成对数据统计推断的共同思想.md",
+      "color": "4",
+      "x": 22924,
+      "y": 13586,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kaa71861c4e9ce4"
+    },
+    {
+      "id": "799ac7bad7197974",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-先明确计数任务再选分类或分步|先明确计数任务再选分类或分步]]",
+      "mathmap_file": "Mathmap/知识点/知识点-先明确计数任务再选分类或分步.md",
+      "color": "2",
+      "x": 22924,
+      "y": 13678,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K71cc5d7a9c55c4"
+    },
+    {
+      "id": "7373ba4d2ec2e93c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-分步乘法计数原理及其使用条件|分步乘法计数原理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-分步乘法计数原理及其使用条件.md",
+      "color": "2",
+      "x": 22924,
+      "y": 13784,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kb3c64f4610aebe"
+    },
+    {
+      "id": "009d91640b8b5107",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-以完成任务的条件区分分类和分步|以完成任务的条件区分分类和分步]]",
+      "mathmap_file": "Mathmap/知识点/知识点-以完成任务的条件区分分类和分步.md",
+      "color": "2",
+      "x": 22924,
+      "y": 13876,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K887a7e7ea038fc"
+    },
+    {
+      "id": "19e2bab304dc2d60",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-按编号形式区分座位方案|按编号形式区分座]]",
+      "mathmap_file": "Mathmap/知识点/知识点-按编号形式区分座位方案.md",
+      "color": "2",
+      "x": 22924,
+      "y": 13982,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K5fec47321d153f"
+    },
+    {
+      "id": "6dedb817b40266eb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-排列的定义与同一排列的判准|排列的定义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-排列的定义与同一排列的判准.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14074,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K817b7fb4a46404"
+    },
+    {
+      "id": "63fe861f44eeb9b9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-排列数的定义、记号和实例|排列数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-排列数的定义、记号和实例.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14166,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kef9c6aa4a37329"
+    },
+    {
+      "id": "1e487099d073088d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-全排列的阶乘公式与零阶乘约定|全排列的阶乘公式与零阶乘约定]]",
+      "mathmap_file": "Mathmap/知识点/知识点-全排列的阶乘公式与零阶乘约定.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14258,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb8212a61b97019"
+    },
+    {
+      "id": "62e16204553f0f09",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用零阶乘约定统一排列数的阶乘商式|用零阶乘约定统一排列数的阶乘商式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用零阶乘约定统一排列数的阶乘商式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14364,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K2c9597541e0f47"
+    },
+    {
+      "id": "fb7f2e1cfe2cd90f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用特定条件选择排列计数策略|用特定条件选择排列计数策略]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用特定条件选择排列计数策略.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14470,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ked61c7f1f18bb2"
+    },
+    {
+      "id": "3d310756919eab62",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-建立同元素组合与不同排列的对应|建立同元素组合与不同排列的对应]]",
+      "mathmap_file": "Mathmap/知识点/知识点-建立同元素组合与不同排列的对应.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14562,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K82629e5a762b54"
+    },
+    {
+      "id": "9380e227a347ccb1",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-组合数的定义和符号记法|组合数的定义和符号记法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-组合数的定义和符号记法.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14668,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K37a9dd3610cbe1"
+    },
+    {
+      "id": "2f00cdbb785a527f",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-先组合再排列推导组合数公式|先组合再排列推导组合数公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-先组合再排列推导组合数公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14760,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K07a72f0cb1120f"
+    },
+    {
+      "id": "9617f13e5d4461fb",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-借助运算工具计算排列数和组合数|借助运算工具计算排列数和组合数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-借助运算工具计算排列数和组合数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14852,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K3527343879eedb"
+    },
+    {
+      "id": "c9246be213a18c40",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用乘法法则与同类项计数解释平方展开|用乘法法则]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用乘法法则与同类项计数解释平方展开.md",
+      "color": "2",
+      "x": 22924,
+      "y": 14958,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K06309f500edfe0"
+    },
+    {
+      "id": "3bdb55d46e824949",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-二项式定理的证明、系数、通项及特例|二项式定理]]",
+      "mathmap_file": "Mathmap/知识点/知识点-二项式定理的证明、系数、通项及特例.md",
+      "color": "2",
+      "x": 22924,
+      "y": 15050,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K30a49132da90ae"
+    },
+    {
+      "id": "70fb05c7396c5789",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用杨辉三角排列二项式系数|用杨辉三角排列二]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用杨辉三角排列二项式系数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 15142,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K31a847af2e7d19"
+    },
+    {
+      "id": "d925037e81df6c89",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-固定幂次后把系数视为离散函数|固定幂次后把系数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-固定幂次后把系数视为离散函数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 15234,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K016101d17ed3bc"
+    },
+    {
+      "id": "e7fd675d5d412b78",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用互补组合数表示二项式系数对称性|用互补组合数表示二项式系数对称性]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用互补组合数表示二项式系数对称性.md",
+      "color": "2",
+      "x": 22924,
+      "y": 15326,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K2a241e163ab0a7"
+    },
+    {
+      "id": "5f313bebd655f33c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用邻项比证明系数单调性和最大项位置|用邻项比证明系数单调性和最大项位置]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用邻项比证明系数单调性和最大项位置.md",
+      "color": "2",
+      "x": 22924,
+      "y": 15432,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K8395a9fc7eb114"
+    },
+    {
+      "id": "0966f62f249e592c",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用赋值法求二项式系数的和|用赋值法求二项式系数的和]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用赋值法求二项式系数的和.md",
+      "color": "2",
+      "x": 22924,
+      "y": 15538,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K4bfd01db1230b5"
+    },
+    {
+      "id": "3e8e6e983097b5e0",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用小规模枚举检验子集计数|用小规模枚举检验子集计数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用小规模枚举检验子集计数.md",
+      "color": "5",
+      "x": 22924,
+      "y": 15630,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K4630454c54efe9"
+    },
+    {
+      "id": "9ca85b93c7e2cb83",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用三个二选一代替逐项列举|用三个二选一代替逐项列举]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用三个二选一代替逐项列举.md",
+      "color": "5",
+      "x": 22924,
+      "y": 15722,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K42c49019c730a5"
+    },
+    {
+      "id": "f9716e91fb2cb600",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用分步乘法推出有限集合的子集总数|用分步乘法推出有限集合的子集总数]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用分步乘法推出有限集合的子集总数.md",
+      "color": "5",
+      "x": 22924,
+      "y": 15814,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K8027346ebf4d45"
+    },
+    {
+      "id": "ec461a993bec097d",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用补集证明组合数对称性质|用补集证明组合数对称性质]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用补集证明组合数对称性质.md",
+      "color": "5",
+      "x": 22924,
+      "y": 15920,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K4c06f5dc8b600f"
+    },
+    {
+      "id": "c0405e8ae5f430ff",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-杨辉三角的历史记录与图示|杨辉三角的历史记录与图示]]",
+      "mathmap_file": "Mathmap/知识点/知识点-杨辉三角的历史记录与图示.md",
+      "color": "5",
+      "x": 22924,
+      "y": 16012,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K135614cd196646"
+    },
+    {
+      "id": "dacbdd258802b087",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用图示观察杨辉三角的两个规律|用图示观察杨辉三角的两个规律]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用图示观察杨辉三角的两个规律.md",
+      "color": "5",
+      "x": 22924,
+      "y": 16104,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K93dc9796ab64f2"
+    },
+    {
+      "id": "66989f7c1ed67ee9",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-用组合数的递推关系说明杨辉三角的构造|用组合数的递推关系说明杨辉三角的构造]]",
+      "mathmap_file": "Mathmap/知识点/知识点-用组合数的递推关系说明杨辉三角的构造.md",
+      "color": "5",
+      "x": 22924,
+      "y": 16210,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kb6ec457948720d"
+    },
+    {
+      "id": "66f4900719f295e2",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-计数原理、排列组合与二项式定理的全章结构|计数原理、排列组合与二项式定理的全章结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-计数原理、排列组合与二项式定理的全章结构.md",
+      "color": "4",
+      "x": 22924,
+      "y": 16316,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K24379847ccac8d"
+    },
+    {
+      "id": "e6f2e31122de2590",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数列、项及数列的函数意义|数列、项及数列]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数列、项及数列的函数意义.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16422,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K8d3729a36d961c"
+    },
+    {
+      "id": "4e33dc12bd65ff84",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数列的表格与图象表示|数列的表格]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数列的表格与图象表示.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16514,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kdfac8639ef3049"
+    },
+    {
+      "id": "f1f2322d591a5058",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-递增、递减与常数数列|递增、递减]]",
+      "mathmap_file": "Mathmap/知识点/知识点-递增、递减与常数数列.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16606,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "K3ce59663835658"
+    },
+    {
+      "id": "0265e9d2852b54dc",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-通项公式的含义|通项公式的含义]]",
+      "mathmap_file": "Mathmap/知识点/知识点-通项公式的含义.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16698,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "Ka59534ed0c8ca4"
+    },
+    {
+      "id": "0339e2fdc5585801",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-递推公式与初始项|递推公式与初始项]]",
+      "mathmap_file": "Mathmap/知识点/知识点-递推公式与初始项.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16790,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Kaced4724110ea8"
+    },
+    {
+      "id": "6121f7463f3c28b8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-高斯首尾配对子法|高斯首尾配对子法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-高斯首尾配对子法.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16882,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "Ke602847117cff4"
+    },
+    {
+      "id": "26a14074cf576e68",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-前 n 个正整数求和的倒序相加法|前 n 个正整数求和的倒序相加法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-前 n 个正整数求和的倒序相加法.md",
+      "color": "2",
+      "x": 22924,
+      "y": 16974,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "K747998f63ad8c0"
+    },
+    {
+      "id": "2ac9bfa455db3a64",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等差数列的前 n 项和公式|等差数列的前 n 项和公式]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等差数列的前 n 项和公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17080,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "K1f623639d50a19"
+    },
+    {
+      "id": "3ce3df33ca575e97",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-两个独立条件确定等差数列|两个独立条件确定等差数列]]",
+      "mathmap_file": "Mathmap/知识点/知识点-两个独立条件确定等差数列.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17172,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Ke99b99a4009cb2"
+    },
+    {
+      "id": "5113bdd6325b0692",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等差数列与公差|等差数列与公差]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等差数列与公差.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17264,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K9b06b4137807d9"
+    },
+    {
+      "id": "d4465ddc12ccf8ee",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等差中项|等差中项]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等差中项.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17356,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kaf8691aedbde2a"
+    },
+    {
+      "id": "9881df721be4c57e",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等差数列的通项公式|等差数列]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等差数列的通项公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17448,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K2f6a2b484fa3be"
+    },
+    {
+      "id": "cd86f801d1eaedb8",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等差数列与一次函数|等差数列]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等差数列与一次函数.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17540,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K97596009fe0695"
+    },
+    {
+      "id": "ecb001f80454c388",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-由部分和估算棋盘麦粒总量|由部分和估算棋盘麦粒总量]]",
+      "mathmap_file": "Mathmap/知识点/知识点-由部分和估算棋盘麦粒总量.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17632,
+      "width": 248,
+      "height": 54,
+      "mathmap_atom_id": "Kfff08970e27387"
+    },
+    {
+      "id": "2b3c07438f71fe56",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等比数列与公比|等比数列与公比]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等比数列与公比.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17724,
+      "width": 176,
+      "height": 54,
+      "mathmap_atom_id": "K794597b75bec2b"
+    },
+    {
+      "id": "7f5b82d414139d4a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等比中项|等比中项]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等比中项.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17816,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "Kab3defcb1377ae"
+    },
+    {
+      "id": "43ce2cc4c218515a",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-等比数列的通项公式|等比数列]]",
+      "mathmap_file": "Mathmap/知识点/知识点-等比数列的通项公式.md",
+      "color": "2",
+      "x": 22924,
+      "y": 17908,
+      "width": 128,
+      "height": 54,
+      "mathmap_atom_id": "K126e04ff0cc5bd"
+    },
+    {
+      "id": "d2278d73c6a47dbd",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数学归纳法的奠基与递推|数学归纳法的奠基]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数学归纳法的奠基与递推.md",
+      "color": "2",
+      "x": 22924,
+      "y": 18000,
+      "width": 192,
+      "height": 54,
+      "mathmap_atom_id": "K632ead833e55b3"
+    },
+    {
+      "id": "0dc65a58449e5740",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数学归纳法的命题表达|数学归纳法]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数学归纳法的命题表达.md",
+      "color": "2",
+      "x": 22924,
+      "y": 18092,
+      "width": 136,
+      "height": 54,
+      "mathmap_atom_id": "Kacfd5dcca14a5a"
+    },
+    {
+      "id": "5a2eb7b214f64465",
+      "type": "text",
+      "text": "[[Mathmap/知识点/知识点-数列的函数观点、求和方法和推理结构|数列的函数观点、求和方法和推理结构]]",
+      "mathmap_file": "Mathmap/知识点/知识点-数列的函数观点、求和方法和推理结构.md",
+      "color": "4",
+      "x": 22924,
+      "y": 18184,
+      "width": 248,
+      "height": 68,
+      "mathmap_atom_id": "Kf0c379f153c467"
     }
   ],
   "edges": [
@@ -18914,6 +21170,1103 @@
       "toNode": "4a29024870b091c1",
       "toSide": "bottom",
       "color": "2"
+    },
+    {
+      "id": "31695384a1260348",
+      "fromNode": "d16f3fa7a4bd3cf6",
+      "fromSide": "bottom",
+      "toNode": "d579c154a8461727",
+      "toSide": "top"
+    },
+    {
+      "id": "bef0d383a88d5a40",
+      "fromNode": "c20424e80e853265",
+      "fromSide": "bottom",
+      "toNode": "9af472f1c8bb56e8",
+      "toSide": "top"
+    },
+    {
+      "id": "135e1699efd82a8a",
+      "fromNode": "7f410c35d90b76bf",
+      "fromSide": "bottom",
+      "toNode": "d16f3fa7a4bd3cf6",
+      "toSide": "top"
+    },
+    {
+      "id": "3bc3ed1b4bdb9fb3",
+      "fromNode": "b27733be1d942378",
+      "fromSide": "bottom",
+      "toNode": "c20424e80e853265",
+      "toSide": "top"
+    },
+    {
+      "id": "79c061e3065efe8a",
+      "fromNode": "dc0bd61da67cd0dc",
+      "fromSide": "bottom",
+      "toNode": "ce757abf00ba2080",
+      "toSide": "top"
+    },
+    {
+      "id": "e30e9c260548b352",
+      "fromNode": "b3de36c86ed4913f",
+      "fromSide": "bottom",
+      "toNode": "dc0bd61da67cd0dc",
+      "toSide": "top"
+    },
+    {
+      "id": "470132c58b7796fa",
+      "fromNode": "255cffb02815bc63",
+      "fromSide": "bottom",
+      "toNode": "83ae23855238c0f1",
+      "toSide": "top"
+    },
+    {
+      "id": "0e6873453b4f3fad",
+      "fromNode": "6597bb3a9b631c13",
+      "fromSide": "bottom",
+      "toNode": "4d65468d70f26d17",
+      "toSide": "top"
+    },
+    {
+      "id": "802f716a06969b20",
+      "fromNode": "9af472f1c8bb56e8",
+      "fromSide": "bottom",
+      "toNode": "b3de36c86ed4913f",
+      "toSide": "top"
+    },
+    {
+      "id": "1c5e8400c1bf627a",
+      "fromNode": "e72ce1da5ec48f97",
+      "fromSide": "bottom",
+      "toNode": "255cffb02815bc63",
+      "toSide": "top"
+    },
+    {
+      "id": "376ec88499a0e1a6",
+      "fromNode": "989fb711a12bedcb",
+      "fromSide": "bottom",
+      "toNode": "eb5e33d52e0df53a",
+      "toSide": "top"
+    },
+    {
+      "id": "8179cc8832e6cabf",
+      "fromNode": "989fb711a12bedcb",
+      "fromSide": "bottom",
+      "toNode": "d0e68d3a2a192395",
+      "toSide": "top"
+    },
+    {
+      "id": "b1a20093cd61f372",
+      "fromNode": "d579c154a8461727",
+      "fromSide": "bottom",
+      "toNode": "c2ee06802f81a22b",
+      "toSide": "top"
+    },
+    {
+      "id": "4a1a6106e351856f",
+      "fromNode": "eb5e33d52e0df53a",
+      "fromSide": "bottom",
+      "toNode": "4342ae53777b9fd5",
+      "toSide": "top"
+    },
+    {
+      "id": "328381adbb57a1fa",
+      "fromNode": "46f8229ada65357b",
+      "fromSide": "bottom",
+      "toNode": "40be12f7f1708a7c",
+      "toSide": "top"
+    },
+    {
+      "id": "ec6e93ee04d0ca5d",
+      "fromNode": "4d65468d70f26d17",
+      "fromSide": "bottom",
+      "toNode": "989fb711a12bedcb",
+      "toSide": "top"
+    },
+    {
+      "id": "76dcf3ad2e830267",
+      "fromNode": "f31523d0555c1224",
+      "fromSide": "bottom",
+      "toNode": "2a630f348401e5a2",
+      "toSide": "top"
+    },
+    {
+      "id": "28c22d46cec55ff0",
+      "fromNode": "c2ee06802f81a22b",
+      "fromSide": "bottom",
+      "toNode": "6b0bb3173f84eee4",
+      "toSide": "top"
+    },
+    {
+      "id": "8331aa17eaa1211c",
+      "fromNode": "017ae8b62c4df499",
+      "fromSide": "bottom",
+      "toNode": "b3de36c86ed4913f",
+      "toSide": "top"
+    },
+    {
+      "id": "0f40be28908807a4",
+      "fromNode": "2a630f348401e5a2",
+      "fromSide": "bottom",
+      "toNode": "cc46a205314c77b0",
+      "toSide": "top"
+    },
+    {
+      "id": "a5412f807d51095e",
+      "fromNode": "f6e519384b210b96",
+      "fromSide": "bottom",
+      "toNode": "d62dc8fc72a58e2b",
+      "toSide": "top"
+    },
+    {
+      "id": "bc306f6cd2c62c82",
+      "fromNode": "c20424e80e853265",
+      "fromSide": "bottom",
+      "toNode": "8c6194fdfca78caf",
+      "toSide": "top"
+    },
+    {
+      "id": "8bd073c34a8f9a0f",
+      "fromNode": "8c6194fdfca78caf",
+      "fromSide": "bottom",
+      "toNode": "77df5177262e275c",
+      "toSide": "top"
+    },
+    {
+      "id": "20365e889cbe0738",
+      "fromNode": "5f7b95fbea8dd7a1",
+      "fromSide": "bottom",
+      "toNode": "0a6d23251c5850f7",
+      "toSide": "top"
+    },
+    {
+      "id": "8d2091d3b68597f4",
+      "fromNode": "21ea71f3b59b7745",
+      "fromSide": "bottom",
+      "toNode": "ad51457ba0bebb9a",
+      "toSide": "top"
+    },
+    {
+      "id": "c97d95f9bc315c5f",
+      "fromNode": "8e8871fea4aa7a63",
+      "fromSide": "bottom",
+      "toNode": "7609f74631486a58",
+      "toSide": "top"
+    },
+    {
+      "id": "9b0a88faa2e98acd",
+      "fromNode": "4bcac86db88b34c7",
+      "fromSide": "bottom",
+      "toNode": "ea5c8eece06afdfd",
+      "toSide": "top"
+    },
+    {
+      "id": "e7538eadf6e119af",
+      "fromNode": "fefbb5d797d29851",
+      "fromSide": "bottom",
+      "toNode": "f6bef109822a871e",
+      "toSide": "top"
+    },
+    {
+      "id": "b3326be20016dbf6",
+      "fromNode": "23f8123436fb6f53",
+      "fromSide": "bottom",
+      "toNode": "35d255ee7059730b",
+      "toSide": "top"
+    },
+    {
+      "id": "57437d2d7dc21108",
+      "fromNode": "35d255ee7059730b",
+      "fromSide": "bottom",
+      "toNode": "e56cc182388c5257",
+      "toSide": "top"
+    },
+    {
+      "id": "35d1c63589296051",
+      "fromNode": "9eb03f313f3422cc",
+      "fromSide": "bottom",
+      "toNode": "f6e519384b210b96",
+      "toSide": "top"
+    },
+    {
+      "id": "d54275e1e86a0862",
+      "fromNode": "2f00cdbb785a527f",
+      "fromSide": "bottom",
+      "toNode": "9617f13e5d4461fb",
+      "toSide": "top"
+    },
+    {
+      "id": "02e301f67cf56ff9",
+      "fromNode": "1e487099d073088d",
+      "fromSide": "bottom",
+      "toNode": "62e16204553f0f09",
+      "toSide": "top"
+    },
+    {
+      "id": "dfc3a9fb4689e8d8",
+      "fromNode": "40be12f7f1708a7c",
+      "fromSide": "bottom",
+      "toNode": "4c84af816c49ce94",
+      "toSide": "top"
+    },
+    {
+      "id": "5834a6260360f398",
+      "fromNode": "968648a7a9666963",
+      "fromSide": "bottom",
+      "toNode": "d33a7ae73d84682b",
+      "toSide": "top"
+    },
+    {
+      "id": "98bd20730f131148",
+      "fromNode": "e372231a58e70433",
+      "fromSide": "bottom",
+      "toNode": "c39dcd9dfd0a8cc8",
+      "toSide": "top"
+    },
+    {
+      "id": "08f189726f0462cc",
+      "fromNode": "d33a7ae73d84682b",
+      "fromSide": "bottom",
+      "toNode": "05b98b64a45adcfe",
+      "toSide": "top"
+    },
+    {
+      "id": "0d34f1a11e28c04d",
+      "fromNode": "a56a531540b88d17",
+      "fromSide": "bottom",
+      "toNode": "e372231a58e70433",
+      "toSide": "top"
+    },
+    {
+      "id": "02dbfa38a02eb741",
+      "fromNode": "7373ba4d2ec2e93c",
+      "fromSide": "bottom",
+      "toNode": "009d91640b8b5107",
+      "toSide": "top"
+    },
+    {
+      "id": "bf3b1498165ad479",
+      "fromNode": "b27733be1d942378",
+      "fromSide": "bottom",
+      "toNode": "67d79baf5f3a0700",
+      "toSide": "top"
+    },
+    {
+      "id": "c7c65b135db81534",
+      "fromNode": "b5fc64d302193da7",
+      "fromSide": "bottom",
+      "toNode": "611ec6a8d2b6a46f",
+      "toSide": "top"
+    },
+    {
+      "id": "6dc83131bfde7ad8",
+      "fromNode": "b7a0e0397e06d03d",
+      "fromSide": "bottom",
+      "toNode": "e91d6bb958e26b14",
+      "toSide": "top"
+    },
+    {
+      "id": "99abc73bc94fabc6",
+      "fromNode": "8f94878ace51c6ae",
+      "fromSide": "bottom",
+      "toNode": "e3477d63fb2e83a0",
+      "toSide": "top"
+    },
+    {
+      "id": "f7c5534103d580f4",
+      "fromNode": "3cce05cd1f22c756",
+      "fromSide": "bottom",
+      "toNode": "e7465775630b56e8",
+      "toSide": "top"
+    },
+    {
+      "id": "3965fbb94407c320",
+      "fromNode": "26a14074cf576e68",
+      "fromSide": "bottom",
+      "toNode": "2ac9bfa455db3a64",
+      "toSide": "top"
+    },
+    {
+      "id": "837f1c478038aed8",
+      "fromNode": "c39dcd9dfd0a8cc8",
+      "fromSide": "bottom",
+      "toNode": "84d8e062dd348caa",
+      "toSide": "top"
+    },
+    {
+      "id": "b89c3346c9766698",
+      "fromNode": "d62dc8fc72a58e2b",
+      "fromSide": "bottom",
+      "toNode": "03ce3af9d37fd148",
+      "toSide": "top"
+    },
+    {
+      "id": "e36c9c9f38b72bf5",
+      "fromNode": "6442ff571307add4",
+      "fromSide": "bottom",
+      "toNode": "42a69f1519becc08",
+      "toSide": "top"
+    },
+    {
+      "id": "80c36747f6b8a9fc",
+      "fromNode": "dc0bd61da67cd0dc",
+      "fromSide": "bottom",
+      "toNode": "4cc11d5654a9ad72",
+      "toSide": "top"
+    },
+    {
+      "id": "cee663012f19efd1",
+      "fromNode": "d925037e81df6c89",
+      "fromSide": "bottom",
+      "toNode": "e7fd675d5d412b78",
+      "toSide": "top"
+    },
+    {
+      "id": "66fc1aaff187747e",
+      "fromNode": "f39eeb877e15aef2",
+      "fromSide": "bottom",
+      "toNode": "a0e5f8a8a79052c7",
+      "toSide": "top"
+    },
+    {
+      "id": "4622aa895eff80f7",
+      "fromNode": "0768ffd7d744759f",
+      "fromSide": "bottom",
+      "toNode": "eaf6c972158b9ef0",
+      "toSide": "top"
+    },
+    {
+      "id": "69a059c30d4a7548",
+      "fromNode": "84d8e062dd348caa",
+      "fromSide": "bottom",
+      "toNode": "fa46e6d2533fb920",
+      "toSide": "top"
+    },
+    {
+      "id": "23970225c067fdd0",
+      "fromNode": "8a8e4cf6bd3e209d",
+      "fromSide": "bottom",
+      "toNode": "df36402f4d372194",
+      "toSide": "top"
+    },
+    {
+      "id": "71d2e190e8003d6e",
+      "fromNode": "e3477d63fb2e83a0",
+      "fromSide": "bottom",
+      "toNode": "6c270f93956c693e",
+      "toSide": "top"
+    },
+    {
+      "id": "7e1bbf5287c5b8c9",
+      "fromNode": "0e278b903d155887",
+      "fromSide": "bottom",
+      "toNode": "8c8a272a1bb988a9",
+      "toSide": "top"
+    },
+    {
+      "id": "b6595437e2e96703",
+      "fromNode": "df36402f4d372194",
+      "fromSide": "bottom",
+      "toNode": "fefbb5d797d29851",
+      "toSide": "top"
+    },
+    {
+      "id": "d97bfd0e9604ddd6",
+      "fromNode": "f6bef109822a871e",
+      "fromSide": "bottom",
+      "toNode": "fefc92a96741af61",
+      "toSide": "top"
+    },
+    {
+      "id": "f385b27215917690",
+      "fromNode": "3b65aeb7402eef4c",
+      "fromSide": "bottom",
+      "toNode": "e0e6cb81a89f7d0c",
+      "toSide": "top"
+    },
+    {
+      "id": "43b4dad836c62adb",
+      "fromNode": "ea588e8954d862bd",
+      "fromSide": "bottom",
+      "toNode": "a97828781dc5c275",
+      "toSide": "top"
+    },
+    {
+      "id": "6e1def4e6f6ec728",
+      "fromNode": "5c2e65126610fcc5",
+      "fromSide": "bottom",
+      "toNode": "bb2ce9bc4a5a7b33",
+      "toSide": "top"
+    },
+    {
+      "id": "7c6fd1f04da1c102",
+      "fromNode": "f97ee4aa71877d67",
+      "fromSide": "bottom",
+      "toNode": "876e9933fef04e66",
+      "toSide": "top"
+    },
+    {
+      "id": "3913ca96e768a46e",
+      "fromNode": "ea5c8eece06afdfd",
+      "fromSide": "bottom",
+      "toNode": "174b167f48d9ac78",
+      "toSide": "top"
+    },
+    {
+      "id": "83dc316beb7b83fc",
+      "fromNode": "49a2b32358c47b68",
+      "fromSide": "bottom",
+      "toNode": "4c111f8aa155d1ec",
+      "toSide": "top"
+    },
+    {
+      "id": "c9852f3f3f8f63f9",
+      "fromNode": "2ee86c3cccf262d7",
+      "fromSide": "bottom",
+      "toNode": "7d6e6bd3fdbee069",
+      "toSide": "top"
+    },
+    {
+      "id": "2a7bad94f3bdbf35",
+      "fromNode": "972a29950c0ddc81",
+      "fromSide": "bottom",
+      "toNode": "7f410c35d90b76bf",
+      "toSide": "top"
+    },
+    {
+      "id": "25b654d776c3bbe1",
+      "fromNode": "de07de9ae7739ad5",
+      "fromSide": "bottom",
+      "toNode": "c034f953c79a5dcf",
+      "toSide": "top"
+    },
+    {
+      "id": "b4a77362598237fe",
+      "fromNode": "174b167f48d9ac78",
+      "fromSide": "bottom",
+      "toNode": "2796ccd62263a0aa",
+      "toSide": "top"
+    },
+    {
+      "id": "fa70b316c9f786e6",
+      "fromNode": "63fe861f44eeb9b9",
+      "fromSide": "bottom",
+      "toNode": "1e487099d073088d",
+      "toSide": "top"
+    },
+    {
+      "id": "5928dcb66c62a5f0",
+      "fromNode": "4e33dc12bd65ff84",
+      "fromSide": "bottom",
+      "toNode": "f1f2322d591a5058",
+      "toSide": "top"
+    },
+    {
+      "id": "72b4e8b9cb176501",
+      "fromNode": "d2278d73c6a47dbd",
+      "fromSide": "bottom",
+      "toNode": "0dc65a58449e5740",
+      "toSide": "top"
+    },
+    {
+      "id": "6274376700351807",
+      "fromNode": "a0e5f8a8a79052c7",
+      "fromSide": "bottom",
+      "toNode": "b5fc64d302193da7",
+      "toSide": "top"
+    },
+    {
+      "id": "b82a3994af1d18b0",
+      "fromNode": "89e6af808d439024",
+      "fromSide": "bottom",
+      "toNode": "af737c26799f5a5a",
+      "toSide": "top"
+    },
+    {
+      "id": "7d4a67ddd48c6cd6",
+      "fromNode": "b93e7fb6d6a24069",
+      "fromSide": "bottom",
+      "toNode": "b9ee7ff8652ec9da",
+      "toSide": "top"
+    },
+    {
+      "id": "a001271213879ca4",
+      "fromNode": "919003664943e3f4",
+      "fromSide": "bottom",
+      "toNode": "f6aefb6918ac1e18",
+      "toSide": "top"
+    },
+    {
+      "id": "4e48d35d00593508",
+      "fromNode": "c0405e8ae5f430ff",
+      "fromSide": "bottom",
+      "toNode": "dacbdd258802b087",
+      "toSide": "top"
+    },
+    {
+      "id": "59cb1528fc25db81",
+      "fromNode": "b9ee7ff8652ec9da",
+      "fromSide": "bottom",
+      "toNode": "7900a26a9e963ef4",
+      "toSide": "top"
+    },
+    {
+      "id": "e47c8ef5a8ef6075",
+      "fromNode": "05734c0c35692bb8",
+      "fromSide": "bottom",
+      "toNode": "ab84ea5f9fc76a54",
+      "toSide": "top"
+    },
+    {
+      "id": "87dd97f80e29ffb1",
+      "fromNode": "e323468a8f77d73d",
+      "fromSide": "bottom",
+      "toNode": "2b24f3ecffccc724",
+      "toSide": "top"
+    },
+    {
+      "id": "048b058d2f6f8e3c",
+      "fromNode": "ad51457ba0bebb9a",
+      "fromSide": "bottom",
+      "toNode": "e323468a8f77d73d",
+      "toSide": "top"
+    },
+    {
+      "id": "ed2b80216a951e39",
+      "fromNode": "2ea358008651e64c",
+      "fromSide": "bottom",
+      "toNode": "51ba43ac13ec1f2f",
+      "toSide": "top"
+    },
+    {
+      "id": "df388e94e3da221b",
+      "fromNode": "51ba43ac13ec1f2f",
+      "fromSide": "bottom",
+      "toNode": "1e31c5401d5dcb6d",
+      "toSide": "top"
+    },
+    {
+      "id": "7b5a1d3293567166",
+      "fromNode": "bb2ce9bc4a5a7b33",
+      "fromSide": "bottom",
+      "toNode": "3c7703c5be37c72a",
+      "toSide": "top"
+    },
+    {
+      "id": "89fed1f96d737c82",
+      "fromNode": "b4bd5f59372f7a20",
+      "fromSide": "bottom",
+      "toNode": "6d5b592db43adf42",
+      "toSide": "top"
+    },
+    {
+      "id": "7d4f1029dfe44b48",
+      "fromNode": "9bd16d14380e4209",
+      "fromSide": "bottom",
+      "toNode": "5f7b95fbea8dd7a1",
+      "toSide": "top"
+    },
+    {
+      "id": "0614207a22cd9445",
+      "fromNode": "f30b782fed7b58a8",
+      "fromSide": "bottom",
+      "toNode": "c3801962318ed0d2",
+      "toSide": "top"
+    },
+    {
+      "id": "564eb6453910c8d1",
+      "fromNode": "d579c154a8461727",
+      "fromSide": "bottom",
+      "toNode": "8456e2ad63c53ad7",
+      "toSide": "top"
+    },
+    {
+      "id": "92038e3e4f744552",
+      "fromNode": "ce757abf00ba2080",
+      "fromSide": "bottom",
+      "toNode": "db7ed114b8df9e21",
+      "toSide": "top"
+    },
+    {
+      "id": "2c6764f1676452df",
+      "fromNode": "9ca85b93c7e2cb83",
+      "fromSide": "bottom",
+      "toNode": "f9716e91fb2cb600",
+      "toSide": "top"
+    },
+    {
+      "id": "549eeb8a57e26028",
+      "fromNode": "c9246be213a18c40",
+      "fromSide": "bottom",
+      "toNode": "3bdb55d46e824949",
+      "toSide": "top"
+    },
+    {
+      "id": "fd1a0edc5af87bd6",
+      "fromNode": "611ec6a8d2b6a46f",
+      "fromSide": "bottom",
+      "toNode": "89e6af808d439024",
+      "toSide": "top"
+    },
+    {
+      "id": "f4768956c80918c1",
+      "fromNode": "e7fd675d5d412b78",
+      "fromSide": "bottom",
+      "toNode": "5f313bebd655f33c",
+      "toSide": "top"
+    },
+    {
+      "id": "56278ffa15913975",
+      "fromNode": "fa46e6d2533fb920",
+      "fromSide": "bottom",
+      "toNode": "070cb66907031c94",
+      "toSide": "top"
+    },
+    {
+      "id": "e6b0e229eaf3d77d",
+      "fromNode": "4c111f8aa155d1ec",
+      "fromSide": "bottom",
+      "toNode": "e6c7b930e502c6ef",
+      "toSide": "top"
+    },
+    {
+      "id": "cc3bf89ce33f79c5",
+      "fromNode": "76a84fe17dfa542e",
+      "fromSide": "bottom",
+      "toNode": "6442ff571307add4",
+      "toSide": "top"
+    },
+    {
+      "id": "fe803d9c417ab60a",
+      "fromNode": "8e834a6ae28cca20",
+      "fromSide": "bottom",
+      "toNode": "ea588e8954d862bd",
+      "toSide": "top"
+    },
+    {
+      "id": "3e9872a493222774",
+      "fromNode": "dacbdd258802b087",
+      "fromSide": "bottom",
+      "toNode": "66989f7c1ed67ee9",
+      "toSide": "top"
+    },
+    {
+      "id": "0eb6ed0efc548daa",
+      "fromNode": "8e7985e5c15811f3",
+      "fromSide": "bottom",
+      "toNode": "b7a0e0397e06d03d",
+      "toSide": "top"
+    },
+    {
+      "id": "6326694d48ea4782",
+      "fromNode": "3e8e6e983097b5e0",
+      "fromSide": "bottom",
+      "toNode": "9ca85b93c7e2cb83",
+      "toSide": "top"
+    },
+    {
+      "id": "bf633bab050e3b6b",
+      "fromNode": "ab84ea5f9fc76a54",
+      "fromSide": "bottom",
+      "toNode": "2ee86c3cccf262d7",
+      "toSide": "top"
+    },
+    {
+      "id": "bb56904e21e683c8",
+      "fromNode": "4c84af816c49ce94",
+      "fromSide": "bottom",
+      "toNode": "af5bdb57d28239b5",
+      "toSide": "top"
+    },
+    {
+      "id": "6fe8a19847df3d1e",
+      "fromNode": "67d79baf5f3a0700",
+      "fromSide": "bottom",
+      "toNode": "951d4753a8950960",
+      "toSide": "top"
+    },
+    {
+      "id": "0b341e16eb2baba5",
+      "fromNode": "4d8d44c39bdf568e",
+      "fromSide": "bottom",
+      "toNode": "9bd16d14380e4209",
+      "toSide": "top"
+    },
+    {
+      "id": "8672fb05ac2eb205",
+      "fromNode": "70fb05c7396c5789",
+      "fromSide": "bottom",
+      "toNode": "d925037e81df6c89",
+      "toSide": "top"
+    },
+    {
+      "id": "4b30afe19e6ebad9",
+      "fromNode": "6c270f93956c693e",
+      "fromSide": "bottom",
+      "toNode": "0e278b903d155887",
+      "toSide": "top"
+    },
+    {
+      "id": "57566a980a708afe",
+      "fromNode": "afdc2e4fa9e524d1",
+      "fromSide": "bottom",
+      "toNode": "23f8123436fb6f53",
+      "toSide": "top"
+    },
+    {
+      "id": "15f2b8f6199d8edf",
+      "fromNode": "8c8a272a1bb988a9",
+      "fromSide": "bottom",
+      "toNode": "49a2b32358c47b68",
+      "toSide": "top"
+    },
+    {
+      "id": "3a2f6468f5d8dfcc",
+      "fromNode": "5f313bebd655f33c",
+      "fromSide": "bottom",
+      "toNode": "0966f62f249e592c",
+      "toSide": "top"
+    },
+    {
+      "id": "a8f5411281f63617",
+      "fromNode": "62e16204553f0f09",
+      "fromSide": "bottom",
+      "toNode": "fb7f2e1cfe2cd90f",
+      "toSide": "top"
+    },
+    {
+      "id": "7aefeba90326cafd",
+      "fromNode": "93142d5a175f8c93",
+      "fromSide": "bottom",
+      "toNode": "5e120521689fba70",
+      "toSide": "top"
+    },
+    {
+      "id": "94142d29817f24ef",
+      "fromNode": "af07bdfe837f93fe",
+      "fromSide": "bottom",
+      "toNode": "9671c6b53ecce590",
+      "toSide": "top"
+    },
+    {
+      "id": "d3f86172a150bb5c",
+      "fromNode": "b5eaf14791a94589",
+      "fromSide": "bottom",
+      "toNode": "a2c521c829ae152c",
+      "toSide": "top"
+    },
+    {
+      "id": "944679d7d0716bfd",
+      "fromNode": "269309c842ea99ea",
+      "fromSide": "bottom",
+      "toNode": "5c2e65126610fcc5",
+      "toSide": "top"
+    },
+    {
+      "id": "58fdc22350a3a00d",
+      "fromNode": "2796ccd62263a0aa",
+      "fromSide": "bottom",
+      "toNode": "af07bdfe837f93fe",
+      "toSide": "top"
+    },
+    {
+      "id": "d08c9bd5791d197c",
+      "fromNode": "7609f74631486a58",
+      "fromSide": "bottom",
+      "toNode": "de07de9ae7739ad5",
+      "toSide": "top"
+    },
+    {
+      "id": "5d1ee1718e1b9c25",
+      "fromNode": "a2c521c829ae152c",
+      "fromSide": "bottom",
+      "toNode": "76a84fe17dfa542e",
+      "toSide": "top"
+    },
+    {
+      "id": "d528386b99fc2594",
+      "fromNode": "d4465ddc12ccf8ee",
+      "fromSide": "bottom",
+      "toNode": "9881df721be4c57e",
+      "toSide": "top"
+    },
+    {
+      "id": "e1a0aba5c5d9fe43",
+      "fromNode": "5113bdd6325b0692",
+      "fromSide": "bottom",
+      "toNode": "d4465ddc12ccf8ee",
+      "toSide": "top"
+    },
+    {
+      "id": "c0765fcc4dbbfb82",
+      "fromNode": "2ac9bfa455db3a64",
+      "fromSide": "bottom",
+      "toNode": "3ce3df33ca575e97",
+      "toSide": "top"
+    },
+    {
+      "id": "77c47421af5123a4",
+      "fromNode": "9881df721be4c57e",
+      "fromSide": "bottom",
+      "toNode": "cd86f801d1eaedb8",
+      "toSide": "top"
+    },
+    {
+      "id": "96c570b45d6a3623",
+      "fromNode": "7f5b82d414139d4a",
+      "fromSide": "bottom",
+      "toNode": "43ce2cc4c218515a",
+      "toSide": "top"
+    },
+    {
+      "id": "92f1892f91bdeb8c",
+      "fromNode": "2b3c07438f71fe56",
+      "fromSide": "bottom",
+      "toNode": "7f5b82d414139d4a",
+      "toSide": "top"
+    },
+    {
+      "id": "5c8d7ad7c5224d73",
+      "fromNode": "9380e227a347ccb1",
+      "fromSide": "bottom",
+      "toNode": "2f00cdbb785a527f",
+      "toSide": "top"
+    },
+    {
+      "id": "0572d9e8f6964016",
+      "fromNode": "a54916d225859bed",
+      "fromSide": "bottom",
+      "toNode": "8e834a6ae28cca20",
+      "toSide": "top"
+    },
+    {
+      "id": "48d7f81ddcf5383e",
+      "fromNode": "0a6d23251c5850f7",
+      "fromSide": "bottom",
+      "toNode": "93142d5a175f8c93",
+      "toSide": "top"
+    },
+    {
+      "id": "e9cc907005d04fcc",
+      "fromNode": "7d6e6bd3fdbee069",
+      "fromSide": "bottom",
+      "toNode": "8c6f8b36cadcbd4c",
+      "toSide": "top"
+    },
+    {
+      "id": "dbd770e157ef99e7",
+      "fromNode": "8c6f8b36cadcbd4c",
+      "fromSide": "bottom",
+      "toNode": "a54916d225859bed",
+      "toSide": "top"
+    },
+    {
+      "id": "4a251cb05869ef14",
+      "fromNode": "0e1ac96e010947d1",
+      "fromSide": "bottom",
+      "toNode": "3cce05cd1f22c756",
+      "toSide": "top"
+    },
+    {
+      "id": "30a52f8cfb63377d",
+      "fromNode": "5e120521689fba70",
+      "fromSide": "bottom",
+      "toNode": "919003664943e3f4",
+      "toSide": "top"
+    },
+    {
+      "id": "d930548582efc265",
+      "fromNode": "c7df753da74bd774",
+      "fromSide": "bottom",
+      "toNode": "f30b782fed7b58a8",
+      "toSide": "top"
+    },
+    {
+      "id": "7baacf3d79270d02",
+      "fromNode": "5af31889e21ea075",
+      "fromSide": "bottom",
+      "toNode": "21ea71f3b59b7745",
+      "toSide": "top"
+    },
+    {
+      "id": "e70b0e327089d325",
+      "fromNode": "f1f2322d591a5058",
+      "fromSide": "bottom",
+      "toNode": "0265e9d2852b54dc",
+      "toSide": "top"
+    },
+    {
+      "id": "baf40e088f308f5e",
+      "fromNode": "0265e9d2852b54dc",
+      "fromSide": "bottom",
+      "toNode": "0339e2fdc5585801",
+      "toSide": "top"
+    },
+    {
+      "id": "1a038173207cc5f7",
+      "fromNode": "6121f7463f3c28b8",
+      "fromSide": "bottom",
+      "toNode": "26a14074cf576e68",
+      "toSide": "top"
+    },
+    {
+      "id": "e36cf8e279f380f5",
+      "fromNode": "493a72b1924f48bd",
+      "fromSide": "right",
+      "toNode": "ea70d2f2818cbf9f",
+      "toSide": "left"
+    },
+    {
+      "id": "fd5bb070af357ef3",
+      "fromNode": "8e8871fea4aa7a63",
+      "fromSide": "bottom",
+      "toNode": "710dd741096b4981",
+      "toSide": "top"
+    },
+    {
+      "id": "d931f1050a621622",
+      "fromNode": "3e0a5976210580ec",
+      "fromSide": "right",
+      "toNode": "8ec56d32e063559e",
+      "toSide": "left"
+    },
+    {
+      "id": "729e26b921d34c59",
+      "fromNode": "799ac7bad7197974",
+      "fromSide": "bottom",
+      "toNode": "19e2bab304dc2d60",
+      "toSide": "top"
+    },
+    {
+      "id": "b7c77446898f640e",
+      "fromNode": "7373ba4d2ec2e93c",
+      "fromSide": "top",
+      "toNode": "799ac7bad7197974",
+      "toSide": "bottom"
+    },
+    {
+      "id": "a10def67a71d2929",
+      "fromNode": "63fe861f44eeb9b9",
+      "fromSide": "top",
+      "toNode": "6dedb817b40266eb",
+      "toSide": "bottom"
+    },
+    {
+      "id": "73596349419b7e0f",
+      "fromNode": "6dedb817b40266eb",
+      "fromSide": "bottom",
+      "toNode": "3d310756919eab62",
+      "toSide": "top"
+    },
+    {
+      "id": "aa057c90323cb463",
+      "fromNode": "4e33dc12bd65ff84",
+      "fromSide": "top",
+      "toNode": "e6f2e31122de2590",
+      "toSide": "bottom"
+    },
+    {
+      "id": "49efc5fa0fab46a6",
+      "fromNode": "2b3c07438f71fe56",
+      "fromSide": "top",
+      "toNode": "ecb001f80454c388",
+      "toSide": "bottom"
+    },
+    {
+      "id": "828a58dabe5e05e1",
+      "fromNode": "066e1156df781288",
+      "fromSide": "bottom",
+      "toNode": "22227e7331b697a6",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "799ac221a2a8c125",
+      "fromNode": "066e1156df781288",
+      "fromSide": "right",
+      "toNode": "acc522473418f992",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "2bd00d3becd82993",
+      "fromNode": "066e1156df781288",
+      "fromSide": "right",
+      "toNode": "290ca701f3d81130",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "79c89db8dd8c2a17",
+      "fromNode": "066e1156df781288",
+      "fromSide": "left",
+      "toNode": "b290a815569b22a1",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "74a95de6f86810a5",
+      "fromNode": "8e8871fea4aa7a63",
+      "fromSide": "bottom",
+      "toNode": "ea1394b0f4eb3242",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "9b9ee6a5b2e16cac",
+      "fromNode": "799ac7bad7197974",
+      "fromSide": "bottom",
+      "toNode": "ec461a993bec097d",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "da3f81b28c5e1511",
+      "fromNode": "799ac7bad7197974",
+      "fromSide": "bottom",
+      "toNode": "66f4900719f295e2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "defd5d9745638082",
+      "fromNode": "8f94878ace51c6ae",
+      "fromSide": "bottom",
+      "toNode": "dea80e9c95133997",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "a9fafebaabac1bbd",
+      "fromNode": "8f94878ace51c6ae",
+      "fromSide": "bottom",
+      "toNode": "ed2f9f823b0b5e4c",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "ad4d3a110030ca96",
+      "fromNode": "ce5ded31ec46ffbc",
+      "fromSide": "top",
+      "toNode": "066e1156df781288",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "1ea1dd728f5904ac",
+      "fromNode": "e6f2e31122de2590",
+      "fromSide": "bottom",
+      "toNode": "5a2eb7b214f64465",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "abf622d2ec1acd55",
+      "fromNode": "d96d9491829fa782",
+      "fromSide": "right",
+      "toNode": "aa2323a850715b8b",
+      "toSide": "left",
+      "color": "4"
     }
   ],
   "mathmap": {
@@ -18926,6 +22279,8 @@
       "人教A-必修第一册",
       "人教A-必修第二册",
       "人教A-选择性必修第一册",
+      "人教A-选择性必修第三册",
+      "人教A-选择性必修第二册",
       "北师大-小学一年级上册",
       "北师大-小学三年级上册",
       "北师大-小学三年级下册",
@@ -18939,6 +22294,6 @@
       "北师大-小学四年级下册"
     ],
     "discipline_count": 5,
-    "kp_count": 944
+    "kp_count": 1132
   }
 }

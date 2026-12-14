@@ -1,0 +1,228 @@
+{
+	"nodes": [
+		{
+			"id": "34cd76048183f009",
+			"type": "text",
+			"text": "# 5.2 导数的运算\n[课时详图：基本初等函数的导数](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%9F%BA%E6%9C%AC%E5%88%9D%E7%AD%89%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0.canvas)\n[课时详图：导数的四则运算法则](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E5%9B%9B%E5%88%99%E8%BF%90%E7%AE%97%E6%B3%95%E5%88%99.canvas)\n[课时详图：简单复合函数的导数](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AE%80%E5%8D%95%E5%A4%8D%E5%90%88%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0.canvas)",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 152
+		},
+		{
+			"id": "e6352e8e18448dbd",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "2342aa8a50420d0a",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/习题5.2|习题5.2]]",
+			"x": 1220,
+			"y": -235,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "fb0206931d4c01ad",
+			"type": "text",
+			"text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%BB%A5%E5%AF%BC%E6%95%B0%E5%AE%9A%E4%B9%89%E6%B1%82%E5%B8%B8%E7%94%A8%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0.md)",
+			"x": -220,
+			"y": 1582,
+			"width": 320,
+			"height": 120
+		},
+		{
+			"id": "3e4fd565dd0759d7",
+			"type": "text",
+			"text": "[[知识点/知识点-常数函数和恒等函数的导数|知识点-常数函数和恒等函数的导数]]\n![[概念或公式/重点/重点-常数函数和恒等函数的导数|重点-常数函数和恒等函数的导数]]\n![[概念或公式/公式/公式-常数函数的导数|公式-常数函数的导数]]",
+			"mathmap_file": "知识点/知识点-常数函数和恒等函数的导数.md",
+			"x": 350,
+			"y": 80,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_constant_identity"
+		},
+		{
+			"id": "36f1eac74e564aeb",
+			"type": "text",
+			"text": "[[知识点/知识点-平方函数和立方函数的导数|知识点-平方函数和立方函数的导数]]\n![[概念或公式/重点/重点-平方函数和立方函数的导数|重点-平方函数和立方函数的导数]]\n![[概念或公式/公式/公式-平方函数的导数|公式-平方函数的导数]]",
+			"mathmap_file": "知识点/知识点-平方函数和立方函数的导数.md",
+			"x": 350,
+			"y": 405,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_powers"
+		},
+		{
+			"id": "e0f9e39d3bb50145",
+			"type": "text",
+			"text": "[[知识点/知识点-倒数函数的导数|知识点-倒数函数的导数]]\n![[概念或公式/重点/重点-倒数函数的导数|重点-倒数函数的导数]]\n![[概念或公式/公式/公式-倒数函数的导数|公式-倒数函数的导数]]",
+			"mathmap_file": "知识点/知识点-倒数函数的导数.md",
+			"x": 350,
+			"y": 730,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_reciprocal"
+		},
+		{
+			"id": "0234a5a85de47d44",
+			"type": "text",
+			"text": "[[知识点/知识点-平方根函数的导数|知识点-平方根函数的导数]]\n![[概念或公式/重点/重点-平方根函数的导数|重点-平方根函数的导数]]\n![[概念或公式/公式/公式-平方根函数的导数|公式-平方根函数的导数]]",
+			"mathmap_file": "知识点/知识点-平方根函数的导数.md",
+			"x": 350,
+			"y": 1055,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_square_root"
+		},
+		{
+			"id": "11ba29fde1d3272a",
+			"type": "text",
+			"text": "[[知识点/知识点-基本初等函数的导数公式表|知识点-基本初等函数的导数公式表]]\n![[概念或公式/重点/重点-基本初等函数的导数公式表|重点-基本初等函数的导数公式表]]",
+			"mathmap_file": "知识点/知识点-基本初等函数的导数公式表.md",
+			"x": 350,
+			"y": 1380,
+			"width": 330,
+			"height": 200,
+			"mathmap_atom_id": "LK5_elementary_derivative_table"
+		},
+		{
+			"id": "20237ecd45551ae1",
+			"type": "text",
+			"text": "[[知识点/知识点-函数和与差的求导法则|知识点-函数和与差的求导法则]]\n![[概念或公式/重点/重点-函数和与差的求导法则|重点-函数和与差的求导法则]]\n![[概念或公式/公式/公式-函数和差的求导法则|公式-函数和差的求导法则]]",
+			"mathmap_file": "知识点/知识点-函数和与差的求导法则.md",
+			"x": 350,
+			"y": 1640,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_sum_difference"
+		},
+		{
+			"id": "d06ffe3219858147",
+			"type": "text",
+			"text": "[[知识点/知识点-函数的乘积与商的求导法则|知识点-函数的乘积与商的求导法则]]\n![[概念或公式/重点/重点-函数的乘积与商的求导法则|重点-函数的乘积与商的求导法则]]\n![[概念或公式/公式/公式-函数乘积的求导法则|公式-函数乘积的求导法则]]",
+			"mathmap_file": "知识点/知识点-函数的乘积与商的求导法则.md",
+			"x": 350,
+			"y": 1965,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_product_quotient"
+		},
+		{
+			"id": "f732fe0ae59dc7b8",
+			"type": "text",
+			"text": "[[知识点/知识点-常数与函数乘积的求导法则|知识点-常数与函数乘积的求导法则]]\n![[概念或公式/重点/重点-常数与函数乘积的求导法则|重点-常数与函数乘积的求导法则]]\n![[概念或公式/公式/公式-常数倍函数的求导法则|公式-常数倍函数的求导法则]]",
+			"mathmap_file": "知识点/知识点-常数与函数乘积的求导法则.md",
+			"x": 350,
+			"y": 2290,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_constant_multiple"
+		},
+		{
+			"id": "ee890e12aa2a6775",
+			"type": "text",
+			"text": "[[知识点/知识点-复合函数与中间变量|知识点-复合函数与中间变量]]\n![[概念或公式/重点/重点-复合函数与中间变量|重点-复合函数与中间变量]]\n![[概念或公式/公式/公式-复合函数的表示|公式-复合函数的表示]]",
+			"mathmap_file": "知识点/知识点-复合函数与中间变量.md",
+			"x": 350,
+			"y": 2615,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_compound_function"
+		},
+		{
+			"id": "79c9568205d2bd60",
+			"type": "text",
+			"text": "[[知识点/知识点-复合函数的求导法则|知识点-复合函数的求导法则]]\n![[概念或公式/重点/重点-复合函数的求导法则|重点-复合函数的求导法则]]\n![[概念或公式/公式/公式-复合函数的求导法则|公式-复合函数的求导法则]]",
+			"mathmap_file": "知识点/知识点-复合函数的求导法则.md",
+			"x": 350,
+			"y": 2940,
+			"width": 330,
+			"height": 265,
+			"mathmap_atom_id": "LK5_chain_rule"
+		}
+	],
+	"edges": [
+		{
+			"id": "143be527e457f9e9",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "3e4fd565dd0759d7",
+			"toSide": "left"
+		},
+		{
+			"id": "70cbcaf06c530ada",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "36f1eac74e564aeb",
+			"toSide": "left"
+		},
+		{
+			"id": "a9177e3a3718ae92",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "e0f9e39d3bb50145",
+			"toSide": "left"
+		},
+		{
+			"id": "7d0e4630522350e7",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "0234a5a85de47d44",
+			"toSide": "left"
+		},
+		{
+			"id": "72691655024b7360",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "11ba29fde1d3272a",
+			"toSide": "left"
+		},
+		{
+			"id": "a3b4e14f8e051009",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "20237ecd45551ae1",
+			"toSide": "left"
+		},
+		{
+			"id": "24ab4fd1f6121b0f",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "d06ffe3219858147",
+			"toSide": "left"
+		},
+		{
+			"id": "a65c18271c6f2f4e",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "f732fe0ae59dc7b8",
+			"toSide": "left"
+		},
+		{
+			"id": "d9f4eb0c4b75b66c",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "ee890e12aa2a6775",
+			"toSide": "left"
+		},
+		{
+			"id": "c0cf9170c01bb800",
+			"fromNode": "fb0206931d4c01ad",
+			"fromSide": "right",
+			"toNode": "79c9568205d2bd60",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "三层",
+		"scope_key": "section:5.2 导数的运算",
+		"source_id": "rja-selective-2"
+	}
+}
