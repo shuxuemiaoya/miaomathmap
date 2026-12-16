@@ -4,12 +4,12 @@
 - **体系名称**: `人教A-选择性必修第一册`
 - **契约版本**: `mathmap-chunks/v2` / 命名策略 `prefixed-bound-v2`
 - **正文零篡改声明**: `strict-verbatim`（`mathmap-linker-agent` 仅允许全局 ID/路径映射，严禁改写切分正文）
-- **Canvas 状态**: `canvas_included: true`（包含 46 张单源 L1–L4 Canvas，由 `mathmap-linker-agent` 迁移至 `Mathmap/canvas/` 并融合进 `miaomathmap.canvas`）
+- **Canvas 状态**: `canvas_included: true`（包含 47 张单源 L1–L4 Canvas，由 `mathmap-linker-agent` 迁移至 `Mathmap/canvas/` 并融合进 `miaomathmap.canvas`）
 - **质量门禁状态**: `passed`
 - **完整通读全书入口**: `普通高中教科书 数学 选择性必修 第一册.md`
-- **库存校验和 (`inventory_sha256`)**: `e69849931918ad543b3747f07172b9938644bce6e94de5aadcbdc765ce104fb6`
+- **库存校验和 (`inventory_sha256`)**: `18a7708650ec9dd65c1da35c60bb0db7fe5f3dba307fd3f8f2ac8a9937d5270d`
 
-## 一、Mathmap 十一目录产物统计
+## 一、Mathmap 十二目录产物统计
 
 | 目录 | 文件数 |
 | :--- | ---: |
@@ -20,10 +20,11 @@
 | `问题袋` | 165 |
 | `约定与规定` | 5 |
 | `小提示` | 14 |
+| `趣味知识` | 1 |
 | `习题` | 396 |
 | `习题/解析` | 69 |
-| `知识串联` | 101 |
-| `题型/按章节分类` | 45 |
+| `知识串联` | 102 |
+| `题型/按章节分类` | 46 |
 | `公式总结` | 0 |
 | `问题归类` | 0 |
 | `组织层` | 4 |
@@ -248,9 +249,15 @@
 
 ### 抛物线的简单几何性质 (`知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线的简单几何性质.md`)
 - 章节：`第三章 圆锥曲线的方程` / `3.3 抛物线`
-- 知识点数：3（`LK3_parabola_geometry, LK3_parabola_eccentricity, LK3_parabolic_arch`）
+- 知识点数：2（`LK3_parabola_geometry, LK3_parabola_eccentricity`）
 - 课时专属练习页：`题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线的简单几何性质练习.md`
-- 教学流顺序：leading-problem:LP3_parabola_properties → knowledge-excerpt:LX3_parabola_geometry_1 → knowledge:LK3_parabola_eccentricity → worked-example:LQ070000000356 → post-problem:LP3_parabola_variants → worked-example:LQ070000000357 → post-problem:LP3_parabola_chord → worked-example:LQ070000000362 → post-problem:LP3_parabola_proof_method → knowledge:LK3_parabolic_arch
+- 教学流顺序：leading-problem:LP3_parabola_properties → knowledge-excerpt:LX3_parabola_geometry_1 → knowledge:LK3_parabola_eccentricity → worked-example:LQ070000000356 → post-problem:LP3_parabola_variants → worked-example:LQ070000000357 → post-problem:LP3_parabola_chord
+
+### 抛物线方程的应用 (`知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线方程的应用.md`)
+- 章节：`第三章 圆锥曲线的方程` / `3.3 抛物线`
+- 知识点数：1（`LK3_parabolic_arch`）
+- 课时专属练习页：`题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线方程的应用练习.md`
+- 教学流顺序：worked-example:LQ070000000362 → post-problem:LP3_parabola_proof_method → knowledge:LK3_parabolic_arch → fun-knowledge:LFun3_parabolic_arch
 
 ### 章引入 圆锥曲线的来源与研究任务 (`知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/章引入 圆锥曲线的来源与研究任务（学习单元）.md`)
 - 章节：`第三章 圆锥曲线的方程` / `拓展单元`
@@ -305,3 +312,15 @@
 - `motivates`: 114 条
 - `prerequisite`: 27 条
 - `uses_convention`: 2 条
+
+## 用户审核的扩展知识分离
+
+例 6 推导保留于原知识点；抛物拱生活应用及图 3.3-7、图 3.3-8 已独立为 `趣味知识/趣味知识-生活中的抛物拱.md`，课时原位置嵌入。该变更按用户明确分类执行，具体边界和哈希记录于 JSON 的 `reviewed_extractions`。
+
+## 已审核的练习后课时边界
+
+例 5 前的练习 1—4 题收束几何性质；例 5 起至抛物拱拓展构成“抛物线方程的应用”，随后练习 1—5 题单独归属新课时。新课时无情境引入，直接从例 5 开始。审核证据见 JSON 的 `reviewed_lesson_boundaries`。
+
+## 课时画布同步修复
+
+“抛物线的简单几何性质”与“抛物线方程的应用”已各自绑定独立四层Canvas。例5、后置思考与例6节点按组平移保留相对排版；上层三层入口、课时练习与被画布引用均已同步。两份源/入库图的迁移和边替代证据记录于 `reviewed_canvas_splits`。

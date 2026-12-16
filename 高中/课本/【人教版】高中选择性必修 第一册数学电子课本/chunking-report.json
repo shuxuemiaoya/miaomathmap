@@ -13,8 +13,8 @@
     "canvas/三层/人教A-选择性必修第一册/canvas-直线的交点坐标与距离公式.canvas",
     "canvas/三层/人教A-选择性必修第一册/canvas-直线的倾斜角与斜率.canvas",
     "canvas/三层/人教A-选择性必修第一册/canvas-直线的方程.canvas",
-    "canvas/三层/人教A-选择性必修第一册/canvas-空间向量及其运算的坐标表示.canvas",
     "canvas/三层/人教A-选择性必修第一册/canvas-空间向量及其运算.canvas",
+    "canvas/三层/人教A-选择性必修第一册/canvas-空间向量及其运算的坐标表示.canvas",
     "canvas/三层/人教A-选择性必修第一册/canvas-空间向量基本定理.canvas",
     "canvas/三层/人教A-选择性必修第一册/canvas-空间向量的应用.canvas",
     "canvas/二层/人教A-选择性必修第一册/canvas-圆锥曲线的方程.canvas",
@@ -30,6 +30,7 @@
     "canvas/四层/人教A-选择性必修第一册/canvas-圆的一般方程.canvas",
     "canvas/四层/人教A-选择性必修第一册/canvas-圆的标准方程.canvas",
     "canvas/四层/人教A-选择性必修第一册/canvas-抛物线及其标准方程.canvas",
+    "canvas/四层/人教A-选择性必修第一册/canvas-抛物线方程的应用.canvas",
     "canvas/四层/人教A-选择性必修第一册/canvas-抛物线的简单几何性质.canvas",
     "canvas/四层/人教A-选择性必修第一册/canvas-椭圆及其标准方程.canvas",
     "canvas/四层/人教A-选择性必修第一册/canvas-椭圆的简单几何性质.canvas",
@@ -62,7 +63,7 @@
     "source_file": "/Volumes/Whw/数学妙呀资料/高中/课本/【人教版】高中选择性必修 第一册数学电子课本.pdf",
     "source_sha256": "25af52161bf054a45b6fea90c3677594a7fc3524630d465b6ea58bbaef587e96",
     "raw_markdown_sha256": "181cca4167aef22c8014e81c2c73e02cd08837dedba56cf134a28434f9cdba72",
-    "inventory_sha256": "e69849931918ad543b3747f07172b9938644bce6e94de5aadcbdc765ce104fb6"
+    "inventory_sha256": "18a7708650ec9dd65c1da35c60bb0db7fe5f3dba307fd3f8f2ac8a9937d5270d"
   },
   "directory_summary": {
     "知识点": 111,
@@ -74,11 +75,12 @@
     "小提示": 14,
     "习题": 396,
     "习题/解析": 69,
-    "知识串联": 101,
-    "题型/按章节分类": 45,
+    "知识串联": 102,
+    "题型/按章节分类": 46,
     "公式总结": 0,
     "问题归类": 0,
-    "组织层": 4
+    "组织层": 4,
+    "趣味知识": 1
   },
   "atoms": [
     {
@@ -24476,12 +24478,12 @@
       "path": "知识点/知识点-抛物拱轨迹方程的建立.md",
       "source_range": [
         6192,
-        6241
+        6227
       ],
       "source_ranges": [
         [
           6192,
-          6241
+          6227
         ]
       ],
       "source_primary_lines": [
@@ -24507,7 +24509,37 @@
         6223,
         6224,
         6225,
-        6227,
+        6227
+      ],
+      "context_source_ranges": [],
+      "learning_objective": "能由参数化动点构造推导轨迹方程，并确定横坐标范围。",
+      "activity_prefix": null,
+      "question_local_id": null,
+      "answer_local_ids": null,
+      "knowledge_local_ids": null,
+      "file_sha256": "0f8fa886a87133b4e8edf995ded09846125ca579c40d293c60ccfc142d060b1b",
+      "body_sha256": "7bc8d560571a4fd2d60f512b2cc2a5f037ef6fbca13b60f357a1dc5eaf106410",
+      "attachments": [
+        "知识点/attachments/46/46b540d21c2891d7fc607f723124f5e79f33f84d0e3a9a691b5fa5e3b69c910f.jpg"
+      ]
+    },
+    {
+      "local_id": "LFun3_parabolic_arch",
+      "kind": "fun_knowledge",
+      "subtype": "数学应用与拓展",
+      "title": "生活中的抛物拱",
+      "path": "趣味知识/趣味知识-生活中的抛物拱.md",
+      "source_range": [
+        6229,
+        6241
+      ],
+      "source_ranges": [
+        [
+          6229,
+          6241
+        ]
+      ],
+      "source_primary_lines": [
         6229,
         6231,
         6232,
@@ -24518,18 +24550,22 @@
         6240,
         6241
       ],
-      "context_source_ranges": [],
-      "learning_objective": "能由参数化动点构造推导抛物拱方程，确定横坐标范围并联系实际应用。",
-      "activity_prefix": null,
-      "question_local_id": null,
-      "answer_local_ids": null,
-      "knowledge_local_ids": null,
-      "file_sha256": "c21a1d4d161e708031e5fb93872f15fece255aa018290a7c5c2a4e00ec68c140",
-      "body_sha256": "ed8554eb6d02d93055c663e833c29d9dd494fce56f30f824a632483b837beac1",
+      "context_source_ranges": [
+        [
+          6192,
+          6193
+        ]
+      ],
+      "source_knowledge_ids": [
+        "LK3_parabolic_arch"
+      ],
+      "lesson_key": "l3.3.3",
+      "insert_after_local_id": "LK3_parabolic_arch",
+      "file_sha256": "55211ffc912166bc193fa03cd41d2ae50040a5dfd4e607a9089c59c08a664ac2",
+      "body_sha256": "dc2076a5148e8f60b3ee3392706785f7b32b6030d1de555330b7562544e5692c",
       "attachments": [
-        "知识点/attachments/46/46b540d21c2891d7fc607f723124f5e79f33f84d0e3a9a691b5fa5e3b69c910f.jpg",
-        "知识点/attachments/fd/fdc7b363ac77280c94bca974b2e93b8a5c8ae0cad7a67749a6b846e03b69c020.jpg",
-        "知识点/attachments/8c/8c5be985dd24702df153473b0b2d924ef77a623229c2f63b37f70ce680fd453a.jpg"
+        "趣味知识/attachments/fd/fdc7b363ac77280c94bca974b2e93b8a5c8ae0cad7a67749a6b846e03b69c020.jpg",
+        "趣味知识/attachments/8c/8c5be985dd24702df153473b0b2d924ef77a623229c2f63b37f70ce680fd453a.jpg"
       ]
     },
     {
@@ -30191,8 +30227,8 @@
       "path": "概念或公式/重点/重点-抛物拱轨迹方程的建立.md",
       "knowledge_local_id": "LK3_parabolic_arch",
       "excerpt": "常见的抛物拱",
-      "file_sha256": "abbe016433a6cadb20ae3a321528e047954e5c8cd773bf407e4c5b2f0ca222ed",
-      "body_sha256": "11db719d035f7df72143a2a93bb64a8ad16455265e7c6494a8e62a93dddc2fe8",
+      "file_sha256": "81ffbded5ca48db3dfb625aa23439772a2a8c7aef789d79d0cba327ff50c4793",
+      "body_sha256": "961fbae61a704fd611d9db7914e3a3cae569fc1b1c24a800bc2f3124e6d8f130",
       "attachments": []
     },
     {
@@ -32889,7 +32925,28 @@
         {
           "role": "post-problem",
           "local_id": "LP3_parabola_chord"
-        },
+        }
+      ],
+      "knowledge_local_ids": [
+        "LK3_parabola_geometry",
+        "LK3_parabola_eccentricity"
+      ],
+      "practice_page_path": "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线的简单几何性质练习.md",
+      "scope_exercise_paths": [
+        "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/习题3.3.md"
+      ],
+      "file_sha256": "67b6caef62692822eb7021755b925126decee907b8a72aa248e1760ccd9baccf",
+      "body_sha256": "f535e17938605a61ff4324eee03478cd298aa4df42ff8fdec70f844f7a7d0bea"
+    },
+    {
+      "lesson_key": "l3.3.3",
+      "title": "抛物线方程的应用",
+      "path": "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线方程的应用.md",
+      "chapter": "第三章 圆锥曲线的方程",
+      "section": "3.3 抛物线",
+      "section_intro_id": null,
+      "leading_problem_ids": [],
+      "teaching_sequence": [
         {
           "role": "worked-example",
           "local_id": "LQ070000000362"
@@ -32901,19 +32958,21 @@
         {
           "role": "knowledge",
           "local_id": "LK3_parabolic_arch"
+        },
+        {
+          "role": "fun-knowledge",
+          "local_id": "LFun3_parabolic_arch"
         }
       ],
       "knowledge_local_ids": [
-        "LK3_parabola_geometry",
-        "LK3_parabola_eccentricity",
         "LK3_parabolic_arch"
       ],
-      "practice_page_path": "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线的简单几何性质练习.md",
+      "practice_page_path": "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线方程的应用练习.md",
       "scope_exercise_paths": [
         "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/习题3.3.md"
       ],
-      "file_sha256": "7718b7bfdcf437f685e6a68790d9eec41938f3e5c024c1c2d5e0035e5a6111f0",
-      "body_sha256": "d3549717c18ff132c70d0065654239ba0c6b698d472425f564aac070477fba9d"
+      "file_sha256": "36d4cc2fd8751851856c3830e3e985bf8bd595a3b58516a366750bbbfde805d8",
+      "body_sha256": "8779fba94aeeaa0a9ce7830427b88408c4d31c230c82f738cf04d23e2ff7f1c8"
     },
     {
       "lesson_key": "ext3-intro",
@@ -33991,15 +34050,28 @@
         "LQ070000000358",
         "LQ070000000359",
         "LQ070000000360",
-        "LQ070000000361",
+        "LQ070000000361"
+      ],
+      "file_sha256": "f23a3f9cf02467ccb01d49af6d3910aa4d9f2dec44fc18ff214e7d155deff937",
+      "body_sha256": "d071b7a56a5290f27a5d2b2a12461f14491565933c18b7d89d6941d23aa631a9"
+    },
+    {
+      "page_key": "l3.3.3:practice",
+      "role": "lesson-practice",
+      "title": "抛物线方程的应用练习",
+      "path": "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线方程的应用练习.md",
+      "chapter": "第三章 圆锥曲线的方程",
+      "section": "3.3 抛物线",
+      "related_lesson_key": "l3.3.3",
+      "question_local_ids": [
         "LQ070000000363",
         "LQ070000000364",
         "LQ070000000365",
         "LQ070000000366",
         "LQ070000000367"
       ],
-      "file_sha256": "7222d42c9de3d833cc4dc067899ab0984c983eaeb59e49babbb52d2f7dd9c711",
-      "body_sha256": "756cffacf64c8c517f0a5dbb08071c366103c7f478a03e69fe442dd6c046a0ed"
+      "file_sha256": "4f75b2c9ce8fd17d2b1bfb18f67bdd0886cc9ba89e54a28592069aac66dd0872",
+      "body_sha256": "070b0c2d7c8af7b5edd44d77b5d9fbdc521ec090001f08242196b2193d473a91"
     },
     {
       "page_key": "cex3",
@@ -39163,8 +39235,8 @@
   ],
   "organization_page": {
     "path": "组织层/人教A-选择性必修第一册.md",
-    "file_sha256": "73776356e027c5d3dfc791ec40d17b3390f1ebb482e8e841d69d6e581b26f428",
-    "body_sha256": "446945a6b43098a243e2ffcd304b482cb1e1c67173be733c11593d743273ca4a"
+    "file_sha256": "509a62365f1d440d46b19209b235bb71b0370bd30ad15a696b25dacac2a157b2",
+    "body_sha256": "718581b0814479992d5e3e24db559a5b8898e4eaeafdaebd6946ca11992134b5"
   },
   "full_book_reader": {
     "title": "普通高中教科书 数学 选择性必修 第一册",
@@ -39174,7 +39246,7 @@
       "组织层/普通高中教科书 数学 选择性必修 第一册/第二章 直线和圆的方程.md",
       "组织层/普通高中教科书 数学 选择性必修 第一册/第三章 圆锥曲线的方程.md"
     ],
-    "file_sha256": "24892d6924658ef040df1688187e595de3acf9676df8c410db6ff7a48fdeb8a9"
+    "file_sha256": "2d9d6d0f642772ad2f96415bf3f1e1912112ada96198e3e932607d40d7ddb4b4"
   },
   "concept_ownership": {
     "LK1_vector": {
@@ -40116,10 +40188,12 @@
       "knowledge_local_id": "LK3_parabolic_arch",
       "focus_local_id": "LH3_parabolic_arch",
       "concept_local_ids": [
-        "LC3_parabolic_arch",
         "LF3_parabolic_arch"
       ],
-      "article_body_sha256": "a84e17af5925ff96bb6244091cb1adc85b5a7d9882a5a4e07d44df245c73afa7"
+      "article_body_sha256": "7bc8d560571a4fd2d60f512b2cc2a5f037ef6fbca13b60f357a1dc5eaf106410",
+      "fun_knowledge_local_ids": [
+        "LFun3_parabolic_arch"
+      ]
     },
     "LK3_parabola_optics": {
       "knowledge_local_id": "LK3_parabola_optics",
@@ -43059,22 +43133,15 @@
     "LK3_parabolic_arch": {
       "knowledge_local_id": "LK3_parabolic_arch",
       "kp_path": "知识点/知识点-抛物拱轨迹方程的建立.md",
-      "article_sha256": "ed8554eb6d02d93055c663e833c29d9dd494fce56f30f824a632483b837beac1",
+      "article_sha256": "7bc8d560571a4fd2d60f512b2cc2a5f037ef6fbca13b60f357a1dc5eaf106410",
       "focus": {
         "local_id": "LH3_parabolic_arch",
         "title": "抛物拱轨迹方程的建立",
         "path": "概念或公式/重点/重点-抛物拱轨迹方程的建立.md",
-        "excerpt": "常见的抛物拱",
-        "body_sha256": "11db719d035f7df72143a2a93bb64a8ad16455265e7c6494a8e62a93dddc2fe8"
+        "excerpt": "即点 P 的轨迹方程",
+        "body_sha256": "961fbae61a704fd611d9db7914e3a3cae569fc1b1c24a800bc2f3124e6d8f130"
       },
       "concepts": [
-        {
-          "local_id": "LC3_parabolic_arch",
-          "title": "抛物拱",
-          "category": "概念",
-          "path": "概念或公式/概念/概念-抛物拱.md",
-          "excerpt": "常见的抛物拱"
-        },
         {
           "local_id": "LF3_parabolic_arch",
           "title": "抛物拱方程与横坐标范围",
@@ -43082,6 +43149,10 @@
           "path": "概念或公式/公式/公式-抛物拱方程与横坐标范围.md",
           "excerpt": "轨迹方程"
         }
+      ],
+      "review_method": "llm",
+      "fun_knowledge_local_ids": [
+        "LFun3_parabolic_arch"
       ]
     },
     "LK3_parabola_optics": {
@@ -44719,6 +44790,14 @@
         ],
         "rationale": "完整探究明确u为单位方向向量、A在线上、P在线外，直接引出投影与勾股定理求距离。"
       }
+    },
+    {
+      "type": "references",
+      "from_local_id": "LFun3_parabolic_arch",
+      "to_local_id": "LK3_parabolic_arch",
+      "evidence": {
+        "rationale": "抛物拱生活应用承接例6轨迹方程，用户明确指定独立为趣味知识。"
+      }
     }
   ],
   "gleaning_audit": {
@@ -45656,11 +45735,11 @@
   "quality_audit": {
     "status": "passed",
     "coverage_ratio": 1.0,
-    "canvas_files_found": 46,
+    "canvas_files_found": 47,
     "canvas_included": true,
     "canvas_audit": {
       "gate_passed": true,
-      "total_canvases": 46,
+      "total_canvases": 47,
       "issue_summary": {}
     },
     "defect_counts": {
@@ -45682,7 +45761,7 @@
     "canvas/一层/canvas-人教A-选择性必修第一册.canvas": "dea9a87354b5cae74e1167f998d925004823d14e385ee83bf86fe7406c437627",
     "canvas/三层/人教A-选择性必修第一册/canvas-双曲线.canvas": "165ec5f3f598aebe547fc0ebcfc429f6f7c528e0901734e1c7d18839f968bb88",
     "canvas/三层/人教A-选择性必修第一册/canvas-圆的方程.canvas": "0ece63fd904c6dc1c8a51c86650dbb8dae0b2dec00ac456fea5d2938de565f13",
-    "canvas/三层/人教A-选择性必修第一册/canvas-抛物线.canvas": "f265b0a052b61036c6594a30e7f1d807f503ba739f978a46ef28e61abdb68ae7",
+    "canvas/三层/人教A-选择性必修第一册/canvas-抛物线.canvas": "305bed4f584bdf692d682ce9e11d57bca646c62855dd01a0e46f446162a17d9c",
     "canvas/三层/人教A-选择性必修第一册/canvas-椭圆.canvas": "1755195df82b7adeb3fcd33ef5b755f7ce58ae1c030297c58fdc07e4d5d70dd8",
     "canvas/三层/人教A-选择性必修第一册/canvas-直线与圆、圆与圆的位置关系.canvas": "c92b25e203c1f55a29e4860cb8611a2447adffff263df139da7b4953b593b872",
     "canvas/三层/人教A-选择性必修第一册/canvas-直线的交点坐标与距离公式.canvas": "6140f1f033952bc6453e9cc3ffcb441efe6512b3480c4ab358d271f4739ee83e",
@@ -45705,7 +45784,7 @@
     "canvas/四层/人教A-选择性必修第一册/canvas-圆的一般方程.canvas": "32b405e84e2e085b0649705556ee31b52b43fd590e65bf054d0e9a3a596286b8",
     "canvas/四层/人教A-选择性必修第一册/canvas-圆的标准方程.canvas": "ad72099cae2d08f27a2606221d1a260026f0bc4313faf047bb7c0d9f307c74ac",
     "canvas/四层/人教A-选择性必修第一册/canvas-抛物线及其标准方程.canvas": "cae9b20aebcf4174b82ae28fee9aefea57b54124fdc5c2cef1a28698651411ea",
-    "canvas/四层/人教A-选择性必修第一册/canvas-抛物线的简单几何性质.canvas": "e338114e9d8025800ebc7977ce22abe7e1eb36f2d4c4395930cdf030d5d98b34",
+    "canvas/四层/人教A-选择性必修第一册/canvas-抛物线的简单几何性质.canvas": "ef4a3e36dfe8a901bcb8e663bb4fb12b2f674cdab8e35564d365899e8d52b20a",
     "canvas/四层/人教A-选择性必修第一册/canvas-椭圆及其标准方程.canvas": "e56b3ee35e7541412476011018c73a1a77a6a076b552e4a6043be56568f58450",
     "canvas/四层/人教A-选择性必修第一册/canvas-椭圆的简单几何性质.canvas": "6e18dcfdf6dc0ca0a25037d8ec1c9e21c8cd3aecf83fd1f8064925c5d54f74bb",
     "canvas/四层/人教A-选择性必修第一册/canvas-点到直线的距离公式.canvas": "e7ae455160c7a37da0101ea0630291375463ab0863cef2f51a0362dfebc36f4b",
@@ -46400,7 +46479,7 @@
     "小提示/小提示-用斜率证明三点共线.md": "fadbbb22ed18873a43e48bd94bae977686a0ca270cc39d7fe783162d2449ba83",
     "小提示/小提示-用方程确定曲线的坐标范围.md": "a59aa92740072d9d8b9677f76f1c22df49cade8e9e5a50d205a80bd008326681",
     "小提示/小提示-直线分类须考虑斜率不存在的情形.md": "3af7887a89fef0d496b567a30d7c55a9788be0c1d4858e23a12f2f57a7c5dcf7",
-    "普通高中教科书 数学 选择性必修 第一册.md": "24892d6924658ef040df1688187e595de3acf9676df8c410db6ff7a48fdeb8a9",
+    "普通高中教科书 数学 选择性必修 第一册.md": "2d9d6d0f642772ad2f96415bf3f1e1912112ada96198e3e932607d40d7ddb4b4",
     "概念或公式/公式/公式-一般式直线的单位法向量.md": "a4d356e7aa5c261a6389437ebabda02402f219ec499482d5d261f3083fa6bddf",
     "概念或公式/公式/公式-两个焦点距离的坐标表达式.md": "7ca583c35e911b2447ec501d7064328f8bed0ca50d8483cbb1fea5e701af1abe",
     "概念或公式/公式/公式-两条平行直线间的距离公式.md": "692f1e4a956952b176fb0950e1d2c75a362db0f7287a1653171024bb7d23fbf1",
@@ -46637,7 +46716,7 @@
     "概念或公式/重点/重点-平面的法向量及法向量表示.md": "525f034f1313748135a317fbe1e8671ed0a8679a55bfd6af5b05f35999698285",
     "概念或公式/重点/重点-异面直线所成角的向量公式.md": "0001941d4efe30ae194905326dd9d6dbd3a356ca491e307cfa85e27e37aab9e5",
     "概念或公式/重点/重点-待定系数法求圆的方程.md": "a20373f584251915eba2796cc30c716fd633790aff939fa77a0eb47f95e7e085",
-    "概念或公式/重点/重点-抛物拱轨迹方程的建立.md": "abbe016433a6cadb20ae3a321528e047954e5c8cd773bf407e4c5b2f0ca222ed",
+    "概念或公式/重点/重点-抛物拱轨迹方程的建立.md": "81ffbded5ca48db3dfb625aa23439772a2a8c7aef789d79d0cba327ff50c4793",
     "概念或公式/重点/重点-抛物线、焦点与准线.md": "4a3c555a1cf485dd254b05b2b4938d5547c59d3887fbcb2824ecd72dd48b0d34",
     "概念或公式/重点/重点-抛物线标准方程的建立.md": "5e32f669e2aa5303569ec08b30f6c9d039e8038c5d2f1456a970561e06f8cb0e",
     "概念或公式/重点/重点-抛物线的光学性质与应用.md": "55f1736e48ba3bb9719f59bce52e2b5d22c1b5769c13d731d580d37e4aada5db",
@@ -46793,7 +46872,7 @@
     "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.2 双曲线/讲解片段/讲解-双曲线的离心率与张口大小-02.md": "4e8c9319d3a60e4e1e95d2c46a85547668cc3506d3b7ff0cc45c6de0167b6d78",
     "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.2 双曲线/讲解片段/讲解-双曲线的范围-01.md": "8a34d5ee98413ff3f1171433c85b813c9c5d18935f4e758b0c8c0a11807bfb08",
     "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线及其标准方程.md": "8f37bfa3b229c66794e9ea184db355d9c62b954d7922d67d8ac364f329863ee2",
-    "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线的简单几何性质.md": "7718b7bfdcf437f685e6a68790d9eec41938f3e5c024c1c2d5e0035e5a6111f0",
+    "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线的简单几何性质.md": "67b6caef62692822eb7021755b925126decee907b8a72aa248e1760ccd9baccf",
     "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/讲解片段/讲解-抛物线的范围、对称轴与顶点-01.md": "78b45918fa0009dabcfbdbc0e4725d7a43e9f0c6a2db3b69d1f25b57c267edd8",
     "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/信息技术应用 用信息技术探究点的轨迹：椭圆（学习单元）.md": "98ac6c15fa9d8813359359f16ef9abb500259525c260a87c189884c528d3ea4f",
     "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/探究与发现 二次函数的图象是抛物线（学习单元）.md": "fe873f3b23ef55d1a7be0d28d4caeda7661fc9d8aab3e85ae880b3197209d0d1",
@@ -46954,7 +47033,7 @@
     "知识点/知识点-平面的法向量及法向量表示.md": "d651876320c21ecc4bf1661ad8adce2830602c415940f41eef2a98463d265f5b",
     "知识点/知识点-异面直线所成角的向量公式.md": "b4511c6eeee2dd53863c01f3595444427e99ef3cd0b33f70b2baf6c7e77443d0",
     "知识点/知识点-待定系数法求圆的方程.md": "5d8ec371121fbbd9dccac9d2ea02a6403e2d0f078ac65c486a79be7116194326",
-    "知识点/知识点-抛物拱轨迹方程的建立.md": "c21a1d4d161e708031e5fb93872f15fece255aa018290a7c5c2a4e00ec68c140",
+    "知识点/知识点-抛物拱轨迹方程的建立.md": "0f8fa886a87133b4e8edf995ded09846125ca579c40d293c60ccfc142d060b1b",
     "知识点/知识点-抛物线、焦点与准线.md": "9a6420e9c35cc3377690162819a9d9414e170533afe99ba0bd12bcea436879cd",
     "知识点/知识点-抛物线标准方程的建立.md": "c62a9f3a351c0682fc2f2b2eb67d78ca13ee9544eb90115d9348178265ff0e5c",
     "知识点/知识点-抛物线的光学性质与应用.md": "16f9405062795b25881685df722b402093b6399bf2f77f081599284d54b10b78",
@@ -47035,7 +47114,7 @@
     "约定与规定/约定-本书采用右手空间直角坐标系.md": "29b027e9e34260069dc1e0762aa2db7026fdea4aeff13a43cb5a7f024b0d83d2",
     "约定与规定/约定-空间向量的印刷与书写记号.md": "31513581322288e3188f6d9191245186e6acc43945da7b5a700a825b9979cb90",
     "约定与规定/约定-零向量平行于任意向量.md": "a15812bce414b53635355b6a75c98698fdcc4cf2fab6e1fb5219a56f33405177",
-    "组织层/人教A-选择性必修第一册.md": "73776356e027c5d3dfc791ec40d17b3390f1ebb482e8e841d69d6e581b26f428",
+    "组织层/人教A-选择性必修第一册.md": "509a62365f1d440d46b19209b235bb71b0370bd30ad15a696b25dacac2a157b2",
     "组织层/普通高中教科书 数学 选择性必修 第一册/第一章 空间向量与立体几何.md": "9a7473197767dc558d880159c3c063a5e56786770eab904a2bf60c5add9823d1",
     "组织层/普通高中教科书 数学 选择性必修 第一册/第三章 圆锥曲线的方程.md": "17684ef8c0f67301f7247f155b4c3a5d118404cc8922834b847a8a5005f4bff0",
     "组织层/普通高中教科书 数学 选择性必修 第一册/第二章 直线和圆的方程.md": "c578fedca402dfaad22dd43d866a1f5969d06efa85da3d96886c7b71da3369e1",
@@ -47246,7 +47325,7 @@
     "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/双曲线的简单几何性质练习.md": "ecfbba897a471879ca6eda31e03f4d0ce7373200c4b01e8da2ba378e813f5b0f",
     "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/复习参考题3.md": "ca2b219570894229b26842eb840d9ceeb719f12c9c977631cdd89fa731adcb4f",
     "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线及其标准方程练习.md": "60d1966bbea45fdee0cb0a79e1529c379df2c9881bbe2cbd23c83e7c1800cc07",
-    "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线的简单几何性质练习.md": "7222d42c9de3d833cc4dc067899ab0984c983eaeb59e49babbb52d2f7dd9c711",
+    "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线的简单几何性质练习.md": "f23a3f9cf02467ccb01d49af6d3910aa4d9f2dec44fc18ff214e7d155deff937",
     "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/椭圆及其标准方程练习.md": "db72452bc45084bdb7de1e0ef4327881362ccc7a1ad0b47d48235c2f84853946",
     "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/椭圆的简单几何性质练习.md": "cb7772eba4d95a93aabb527e966bcf2c9a5c1ca282e05652a702361e9f602f51",
     "题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/两条平行直线间的距离练习.md": "fb5108712b777f16bc1748d408b279f5f7abf81814a35882433ce23c9a894849",
@@ -47268,7 +47347,13 @@
     "题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线的一般式方程练习.md": "7dc5f5b4134792b3c5cdebea3679282d9b9f43d609f84b81560d11b81d44ab3e",
     "题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线的两点式与截距式方程练习.md": "0ed5a4ba3883a69484f2da584b85163f34482cafee793a5f323399f3ee3ab240",
     "题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线的倾斜角与斜率练习.md": "7777f2acdf255949a8b7c4f265cf8c3957c71d220c70fa990b94c3dd1e315aa7",
-    "题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线的点斜式与斜截式方程练习.md": "2014837301eb9627fae9b697018341818e8dd55d69445bf37962d8b8438e22dd"
+    "题型/按章节分类/人教A-选择性必修第一册/第二章 直线和圆的方程/直线的点斜式与斜截式方程练习.md": "2014837301eb9627fae9b697018341818e8dd55d69445bf37962d8b8438e22dd",
+    "趣味知识/趣味知识-生活中的抛物拱.md": "55211ffc912166bc193fa03cd41d2ae50040a5dfd4e607a9089c59c08a664ac2",
+    "趣味知识/attachments/fd/fdc7b363ac77280c94bca974b2e93b8a5c8ae0cad7a67749a6b846e03b69c020.jpg": "fdc7b363ac77280c94bca974b2e93b8a5c8ae0cad7a67749a6b846e03b69c020",
+    "趣味知识/attachments/8c/8c5be985dd24702df153473b0b2d924ef77a623229c2f63b37f70ce680fd453a.jpg": "8c5be985dd24702df153473b0b2d924ef77a623229c2f63b37f70ce680fd453a",
+    "知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.3 抛物线/抛物线方程的应用.md": "36d4cc2fd8751851856c3830e3e985bf8bd595a3b58516a366750bbbfde805d8",
+    "题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线方程的应用练习.md": "4f75b2c9ce8fd17d2b1bfb18f67bdd0886cc9ba89e54a28592069aac66dd0872",
+    "canvas/四层/人教A-选择性必修第一册/canvas-抛物线方程的应用.canvas": "88168aa1ea5a6f0586ef91dd182e093e05320c5459d0e0d2e289aa141a63d0c9"
   },
   "linker_handoff_instructions": {
     "mode": "book-chunks-v2",
@@ -47277,5 +47362,212 @@
     "canvas_fusion_owner": "mathmap-linker-agent",
     "note": "Consume chunking-report.json directly. Allocate global Mathmap IDs and rewrite relative paths without altering any Markdown body prose. Migrate any single-source canvas/ bundle into Mathmap/canvas/ and fuse all 知识串联 knowledge points into Mathmap/canvas/miaomathmap.canvas."
   },
-  "artifact_sha256": "78585a673398b2190ba814beed0e7156d0f953741fd24edafddd486c8819366a"
+  "artifact_sha256": "f95165224e9c6620245f6946c7878fb17fc209277df2574010b4f3ea11c4340a",
+  "fun_knowledge_ownership": {
+    "LFun3_parabolic_arch": {
+      "concept_local_ids": [
+        "LC3_parabolic_arch"
+      ],
+      "source_knowledge_local_ids": [
+        "LK3_parabolic_arch"
+      ],
+      "review_method": "llm"
+    }
+  },
+  "reviewed_extractions": [
+    {
+      "review_method": "llm",
+      "reason": "用户明确要求将例6后的抛物拱扩展内容放入新增趣味知识原子层。",
+      "source_knowledge_local_id": "LK3_parabolic_arch",
+      "fun_knowledge_local_id": "LFun3_parabolic_arch",
+      "original_source_range": [
+        6192,
+        6241
+      ],
+      "retained_source_range": [
+        6192,
+        6227
+      ],
+      "extracted_source_range": [
+        6229,
+        6241
+      ],
+      "evidence": [
+        {
+          "path": "高中/课本/【人教版】高中选择性必修 第一册数学电子课本/知识点/知识点-抛物拱轨迹方程的建立.md",
+          "before_body_sha256": "ed8554eb6d02d93055c663e833c29d9dd494fce56f30f824a632483b837beac1",
+          "extracted_sha256": "95b6ef20f2cd307be6a1c0f43cd15b50c10f34a7b08a3ff86e868a24f1a2a480"
+        },
+        {
+          "path": "Mathmap/知识点/知识点-抛物拱轨迹方程的建立.md",
+          "before_body_sha256": "ed8554eb6d02d93055c663e833c29d9dd494fce56f30f824a632483b837beac1",
+          "extracted_sha256": "95b6ef20f2cd307be6a1c0f43cd15b50c10f34a7b08a3ff86e868a24f1a2a480"
+        }
+      ],
+      "standalone_adjustment": "展开 a、h、O、A、B，消除对例6的悬空指代，其他正文与配图原样保留。"
+    }
+  ],
+  "reviewed_lesson_boundaries": [
+    {
+      "review_method": "llm",
+      "review_reason": "用户明确指出同一组织吞并了练习之后的新课时；对照原书确认例5开始由几何性质转入方程应用。",
+      "old_lesson_key": "l3.3.2",
+      "new_lesson_key": "l3.3.3",
+      "preceding_practice_source_range": [
+        6128,
+        6144
+      ],
+      "new_teaching_source_range": [
+        6146,
+        6241
+      ],
+      "following_practice_source_range": [
+        6243,
+        6260
+      ],
+      "old_practice_question_local_ids": [
+        "LQ070000000358",
+        "LQ070000000359",
+        "LQ070000000360",
+        "LQ070000000361"
+      ],
+      "new_practice_question_local_ids": [
+        "LQ070000000363",
+        "LQ070000000364",
+        "LQ070000000365",
+        "LQ070000000366",
+        "LQ070000000367"
+      ],
+      "no_new_intro_required": true,
+      "canvas_policy": "两个独立四层图：几何性质保留原节点排版；方程应用节点整体迁移并保留相对排版，跨界边经语义审核替代。",
+      "previous_canvas_policy": "保留全部手工节点坐标和连线；原详图声明为两个课时共用的性质与方程应用画布。"
+    }
+  ],
+  "reviewed_canvas_splits": [
+    {
+      "base": "高中/课本/【人教版】高中选择性必修 第一册数学电子课本",
+      "old_canvas": "高中/课本/【人教版】高中选择性必修 第一册数学电子课本/canvas/四层/人教A-选择性必修第一册/canvas-抛物线的简单几何性质.canvas",
+      "new_canvas": "高中/课本/【人教版】高中选择性必修 第一册数学电子课本/canvas/四层/人教A-选择性必修第一册/canvas-抛物线方程的应用.canvas",
+      "review_method": "llm",
+      "migrated_ids": [
+        "27c807ed4bcee6f3",
+        "3fb209b44c9c260e",
+        "bb556c6a07d7c1fd"
+      ],
+      "translation": {
+        "dx": 0,
+        "dy": -608
+      },
+      "retained_node_geometry_unchanged": true,
+      "migrated_relative_geometry_unchanged": true,
+      "removed_cross_lesson_edges": [
+        {
+          "id": "49b14eb93eadd97b",
+          "fromNode": "30115284cd2dbfb3",
+          "fromSide": "right",
+          "toNode": "27c807ed4bcee6f3",
+          "toSide": "left"
+        },
+        {
+          "id": "113dcc7a25c4a601",
+          "fromNode": "30115284cd2dbfb3",
+          "fromSide": "right",
+          "toNode": "3fb209b44c9c260e",
+          "toSide": "left"
+        }
+      ],
+      "new_edges": [
+        {
+          "id": "49b14eb93eadd97b",
+          "fromNode": "169f31f56ef789e3",
+          "fromSide": "right",
+          "toNode": "27c807ed4bcee6f3",
+          "toSide": "left",
+          "color": "2",
+          "label": "坐标法"
+        },
+        {
+          "id": "113dcc7a25c4a601",
+          "fromNode": "27c807ed4bcee6f3",
+          "fromSide": "bottom",
+          "toNode": "3fb209b44c9c260e",
+          "toSide": "top"
+        },
+        {
+          "id": "69bbf157a9db4a8d",
+          "fromNode": "169f31f56ef789e3",
+          "fromSide": "bottom",
+          "toNode": "bb556c6a07d7c1fd",
+          "toSide": "top"
+        },
+        {
+          "id": "023f3e1e0f1ed03f",
+          "fromNode": "bb556c6a07d7c1fd",
+          "fromSide": "right",
+          "toNode": "29ff6062e73dfcfd",
+          "toSide": "left"
+        }
+      ],
+      "rationale": "例5及其后思考、例6与趣味知识属于方程应用；标准方程是应用的先修，离心率不是例5证明的直接依据。"
+    },
+    {
+      "base": "Mathmap",
+      "old_canvas": "Mathmap/canvas/四层/人教A-选择性必修第一册/canvas-抛物线的简单几何性质.canvas",
+      "new_canvas": "Mathmap/canvas/四层/人教A-选择性必修第一册/canvas-抛物线方程的应用.canvas",
+      "review_method": "llm",
+      "migrated_ids": [
+        "27c807ed4bcee6f3",
+        "3fb209b44c9c260e",
+        "bb556c6a07d7c1fd"
+      ],
+      "translation": {
+        "dx": 0,
+        "dy": -980
+      },
+      "retained_node_geometry_unchanged": true,
+      "migrated_relative_geometry_unchanged": true,
+      "removed_cross_lesson_edges": [
+        {
+          "id": "49b14eb93eadd97b",
+          "fromNode": "30115284cd2dbfb3",
+          "fromSide": "right",
+          "toNode": "27c807ed4bcee6f3",
+          "toSide": "left"
+        }
+      ],
+      "new_edges": [
+        {
+          "id": "49b14eb93eadd97b",
+          "fromNode": "169f31f56ef789e3",
+          "fromSide": "right",
+          "toNode": "27c807ed4bcee6f3",
+          "toSide": "left",
+          "color": "2",
+          "label": "坐标法"
+        },
+        {
+          "id": "113dcc7a25c4a601",
+          "fromNode": "27c807ed4bcee6f3",
+          "fromSide": "right",
+          "toNode": "3fb209b44c9c260e",
+          "toSide": "left"
+        },
+        {
+          "id": "69bbf157a9db4a8d",
+          "fromNode": "169f31f56ef789e3",
+          "fromSide": "bottom",
+          "toNode": "bb556c6a07d7c1fd",
+          "toSide": "top"
+        },
+        {
+          "id": "023f3e1e0f1ed03f",
+          "fromNode": "bb556c6a07d7c1fd",
+          "fromSide": "right",
+          "toNode": "29ff6062e73dfcfd",
+          "toSide": "left"
+        }
+      ],
+      "rationale": "例5及其后思考、例6与趣味知识属于方程应用；标准方程是应用的先修，离心率不是例5证明的直接依据。"
+    }
+  ]
 }
