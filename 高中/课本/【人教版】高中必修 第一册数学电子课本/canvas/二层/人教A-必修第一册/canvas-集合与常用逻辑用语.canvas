@@ -1,471 +1,484 @@
 {
-  "nodes": [
-    {
-      "id": "c908a02cca8bd92c",
-      "type": "text",
-      "text": "[[知识点/知识点-补集的概念与表示|补集]]",
-      "mathmap_file": "知识点/知识点-补集的概念与表示.md",
-      "mathmap_atom_id": "LK_ch1_complement_set",
-      "x": 1168,
-      "y": 534,
-      "width": 52,
-      "height": 81
-    },
-    {
-      "id": "b349ffc7acefdab6",
-      "type": "text",
-      "text": "[[知识点/知识点-充分条件的不唯一性与判定定理|判定定理]]",
-      "mathmap_file": "知识点/知识点-充分条件的不唯一性与判定定理.md",
-      "mathmap_atom_id": "LK_ch1_judgment_theorem_suff",
-      "x": 1265,
-      "y": 664,
-      "width": 124,
-      "height": 56
-    },
-    {
-      "id": "d46e72d179f06b9d",
-      "type": "text",
-      "text": "[[知识点/知识点-充分条件与必要条件的定义|充分条件]]",
-      "mathmap_file": "知识点/知识点-充分条件与必要条件的定义.md",
-      "mathmap_atom_id": "LK_ch1_suff_nec_def",
-      "x": 1270,
-      "y": 534,
-      "width": 114,
-      "height": 56
-    },
-    {
-      "id": "110fe9e58d26a9cc",
-      "type": "text",
-      "text": "[[知识点/知识点-充分条件与必要条件的定义|必要条件]]",
-      "mathmap_file": "知识点/知识点-充分条件与必要条件的定义.md",
-      "mathmap_atom_id": "LK_ch1_suff_nec_def",
-      "x": 1434,
-      "y": 534,
-      "width": 124,
-      "height": 56
-    },
-    {
-      "id": "1de55cc7342e0ca6",
-      "type": "text",
-      "text": "[[知识点/知识点-必要条件的不唯一性与性质定理|性质定理]]",
-      "mathmap_file": "知识点/知识点-必要条件的不唯一性与性质定理.md",
-      "mathmap_atom_id": "LK_ch1_property_theorem_nec",
-      "x": 1434,
-      "y": 664,
-      "width": 124,
-      "height": 56
-    },
-    {
-      "id": "7b343ef6cda15f8c",
-      "type": "text",
-      "text": "[[知识点/知识点-逆命题与充要条件的定义|充要条件]]",
-      "mathmap_file": "知识点/知识点-逆命题与充要条件的定义.md",
-      "mathmap_atom_id": "LK_ch1_iff_def",
-      "x": 1608,
-      "y": 534,
-      "width": 124,
-      "height": 56
-    },
-    {
-      "id": "9dcdf51740bd7e74",
-      "type": "text",
-      "text": "[[知识点/知识点-充要条件与概念的等价定义|数学定义]]",
-      "mathmap_file": "知识点/知识点-充要条件与概念的等价定义.md",
-      "mathmap_atom_id": "LK_ch1_iff_equiv_def",
-      "x": 1608,
-      "y": 664,
-      "width": 124,
-      "height": 56
-    },
-    {
-      "id": "e1e2c830068ee890",
-      "type": "text",
-      "text": "[[知识点/知识点-全称量词与全称量词命题|全称量词]]",
-      "mathmap_file": "知识点/知识点-全称量词与全称量词命题.md",
-      "mathmap_atom_id": "LK_ch1_universal_quantifier",
-      "x": 1782,
-      "y": 534,
-      "width": 50,
-      "height": 130
-    },
-    {
-      "id": "b184b785df2beb07",
-      "type": "text",
-      "text": "[[知识点/知识点-存在量词与存在量词命题|存在量词]]",
-      "mathmap_file": "知识点/知识点-存在量词与存在量词命题.md",
-      "mathmap_atom_id": "LK_ch1_existential_quantifier",
-      "x": 1884,
-      "y": 534,
-      "width": 50,
-      "height": 130
-    },
-    {
-      "id": "b8c86de791de4841",
-      "type": "text",
-      "text": "[[知识点/知识点-全称量词命题的否定|全称量词命题的否定]]\n[[知识点/知识点-存在量词命题的否定|存在量词命题的否定]]",
-      "x": 1984,
-      "y": 534,
-      "width": 206,
-      "height": 65
-    },
-    {
-      "id": "52a5151cc6dfc9bc",
-      "type": "text",
-      "text": "[1.5 全称量词与存在量词](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)",
-      "x": 1774,
-      "y": 380,
-      "width": 270,
-      "height": 64
-    },
-    {
-      "id": "311b108a854716c7",
-      "type": "text",
-      "text": "[1.4 充分条件与必要条件](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
-      "x": 1361,
-      "y": 380,
-      "width": 270,
-      "height": 64
-    },
-    {
-      "id": "ecb49b6f0979b7c2",
-      "type": "text",
-      "text": "[[知识点/知识点-子集|包含]]",
-      "mathmap_file": "知识点/知识点-子集.md",
-      "mathmap_atom_id": "LK_ch1_subset",
-      "x": 763,
-      "y": 534,
-      "width": 50,
-      "height": 81
-    },
-    {
-      "id": "a1b545d34614c704",
-      "type": "text",
-      "text": "[[知识点/知识点-集合相等及其双向包含判定|相等]]",
-      "mathmap_file": "知识点/知识点-集合相等及其双向包含判定.md",
-      "mathmap_atom_id": "LK_ch1_set_equality",
-      "x": 863,
-      "y": 534,
-      "width": 50,
-      "height": 81
-    },
-    {
-      "id": "e36df1f5b1af5fb5",
-      "type": "text",
-      "text": "[[知识点/知识点-交集的概念与基本运算性质|交集]]",
-      "mathmap_file": "知识点/知识点-交集的概念与基本运算性质.md",
-      "mathmap_atom_id": "LK_ch1_intersection",
-      "x": 963,
-      "y": 534,
-      "width": 50,
-      "height": 81
-    },
-    {
-      "id": "0a71337f4cc88f1e",
-      "type": "text",
-      "text": "[[知识点/知识点-并集的概念与基本运算性质|并集]]",
-      "mathmap_file": "知识点/知识点-并集的概念与基本运算性质.md",
-      "mathmap_atom_id": "LK_ch1_union",
-      "x": 1063,
-      "y": 534,
-      "width": 55,
-      "height": 81
-    },
-    {
-      "id": "8576f0288a230ffd",
-      "type": "text",
-      "text": "[1.1 集合的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
-      "x": 510,
-      "y": 380,
-      "width": 156,
-      "height": 64
-    },
-    {
-      "id": "da45b00214f31b17",
-      "type": "text",
-      "text": "[1.2 集合间的基本关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
-      "x": 733,
-      "y": 380,
-      "width": 210,
-      "height": 64
-    },
-    {
-      "id": "903b935c21070e61",
-      "type": "text",
-      "text": "[1.3 集合的基本运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.canvas)",
-      "x": 990,
-      "y": 380,
-      "width": 202,
-      "height": 64
-    },
-    {
-      "id": "19cf6ee59c09ed27",
-      "type": "text",
-      "text": "[[知识点/知识点-元素与集合的含义及元素特征|集合的含义]]",
-      "mathmap_file": "知识点/知识点-元素与集合的含义及元素特征.md",
-      "mathmap_atom_id": "LK_ch1_set_meaning_features",
-      "x": 463,
-      "y": 534,
-      "width": 50,
-      "height": 186
-    },
-    {
-      "id": "e73726201f86391d",
-      "type": "text",
-      "text": "[[知识点/知识点-集合的列举法表示|列举法]]",
-      "mathmap_file": "知识点/知识点-集合的列举法表示.md",
-      "mathmap_atom_id": "LK_ch1_roster_method",
-      "x": 563,
-      "y": 534,
-      "width": 50,
-      "height": 130
-    },
-    {
-      "id": "d2ca3e4aba6f27b5",
-      "type": "text",
-      "text": "[[知识点/知识点-集合的描述法表示|描述法]]",
-      "mathmap_file": "知识点/知识点-集合的描述法表示.md",
-      "mathmap_atom_id": "LK_ch1_set_builder_method",
-      "x": 663,
-      "y": 534,
-      "width": 50,
-      "height": 130
-    },
-    {
-      "id": "55899dcb38c3e415",
-      "type": "text",
-      "text": "### 集合",
-      "x": 748,
-      "y": 210,
-      "width": 180,
-      "height": 64
-    },
-    {
-      "id": "0242231157dd951d",
-      "type": "text",
-      "text": "### 常用逻辑用语",
-      "x": 1567,
-      "y": 210,
-      "width": 240,
-      "height": 64
-    },
-    {
-      "id": "5148e76838ce10c4",
-      "type": "text",
-      "text": "# 第一章 集合与常用逻辑用语\n[1.1 集合的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[1.2 集合间的基本关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)\n[1.3 集合的基本运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.canvas)\n[阅读与思考 集合中元素的个数](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E9%9B%86%E5%90%88%E4%B8%AD%E5%85%83%E7%B4%A0%E7%9A%84%E4%B8%AA%E6%95%B0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[1.4 充分条件与必要条件](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)\n[阅读与思考 几何命题与充分条件、必要条件](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%87%A0%E4%BD%95%E5%91%BD%E9%A2%98%E4%B8%8E%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E3%80%81%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[1.5 全称量词与存在量词](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)\n[集合与常用逻辑用语 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
-      "x": -467,
-      "y": -280,
-      "width": 606,
-      "height": 300
-    },
-    {
-      "id": "0283080c4de2250b",
-      "type": "text",
-      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
-      "x": 258,
-      "y": -280,
-      "width": 380,
-      "height": 100
-    },
-    {
-      "id": "20e42c4808900eec",
-      "type": "text",
-      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/复习参考题1|复习参考题1]]",
-      "x": 763,
-      "y": -260,
-      "width": 330,
-      "height": 60
-    }
-  ],
-  "edges": [
-    {
-      "id": "7e3fc0048664e05b",
-      "fromNode": "55899dcb38c3e415",
-      "fromSide": "right",
-      "toNode": "0242231157dd951d",
-      "toSide": "left",
-      "toEnd": "none"
-    },
-    {
-      "id": "353f1d385c18b15c",
-      "fromNode": "55899dcb38c3e415",
-      "fromSide": "bottom",
-      "toNode": "8576f0288a230ffd",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "1316c784116688e2",
-      "fromNode": "55899dcb38c3e415",
-      "fromSide": "bottom",
-      "toNode": "da45b00214f31b17",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "dc9c042130ee3c3a",
-      "fromNode": "55899dcb38c3e415",
-      "fromSide": "bottom",
-      "toNode": "903b935c21070e61",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "945719589da1b68b",
-      "fromNode": "0242231157dd951d",
-      "fromSide": "bottom",
-      "toNode": "311b108a854716c7",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "57583bf0c715a03c",
-      "fromNode": "0242231157dd951d",
-      "fromSide": "bottom",
-      "toNode": "52a5151cc6dfc9bc",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "2255b0e857a5f3af",
-      "fromNode": "8576f0288a230ffd",
-      "fromSide": "bottom",
-      "toNode": "19cf6ee59c09ed27",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "788b5d097d67adf8",
-      "fromNode": "8576f0288a230ffd",
-      "fromSide": "bottom",
-      "toNode": "e73726201f86391d",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "dcf18db08fb73052",
-      "fromNode": "8576f0288a230ffd",
-      "fromSide": "bottom",
-      "toNode": "d2ca3e4aba6f27b5",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "a0d256077ddc2cf9",
-      "fromNode": "da45b00214f31b17",
-      "fromSide": "bottom",
-      "toNode": "ecb49b6f0979b7c2",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "cd41c878b28cdba4",
-      "fromNode": "da45b00214f31b17",
-      "fromSide": "bottom",
-      "toNode": "a1b545d34614c704",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "ab1dee790a4255f8",
-      "fromNode": "903b935c21070e61",
-      "fromSide": "bottom",
-      "toNode": "e36df1f5b1af5fb5",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "b1d5cc83ec75930c",
-      "fromNode": "903b935c21070e61",
-      "fromSide": "bottom",
-      "toNode": "0a71337f4cc88f1e",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "299ecdf6c9e95179",
-      "fromNode": "903b935c21070e61",
-      "fromSide": "bottom",
-      "toNode": "c908a02cca8bd92c",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "482f4fbfdb1e4527",
-      "fromNode": "311b108a854716c7",
-      "fromSide": "bottom",
-      "toNode": "d46e72d179f06b9d",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "60e064b88f94e748",
-      "fromNode": "311b108a854716c7",
-      "fromSide": "bottom",
-      "toNode": "110fe9e58d26a9cc",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "e7d86ca87ef7e1c4",
-      "fromNode": "311b108a854716c7",
-      "fromSide": "bottom",
-      "toNode": "7b343ef6cda15f8c",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "88dbb7deaedd2685",
-      "fromNode": "d46e72d179f06b9d",
-      "fromSide": "bottom",
-      "toNode": "b349ffc7acefdab6",
-      "toSide": "top",
-      "fromEnd": "arrow"
-    },
-    {
-      "id": "3742cde5ee3e2509",
-      "fromNode": "110fe9e58d26a9cc",
-      "fromSide": "bottom",
-      "toNode": "1de55cc7342e0ca6",
-      "toSide": "top",
-      "fromEnd": "arrow"
-    },
-    {
-      "id": "3d3bf8ab1da46121",
-      "fromNode": "7b343ef6cda15f8c",
-      "fromSide": "bottom",
-      "toNode": "9dcdf51740bd7e74",
-      "toSide": "top",
-      "fromEnd": "arrow"
-    },
-    {
-      "id": "27df84aaba9411cc",
-      "fromNode": "52a5151cc6dfc9bc",
-      "fromSide": "bottom",
-      "toNode": "e1e2c830068ee890",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "1c7c9ad490ac2258",
-      "fromNode": "52a5151cc6dfc9bc",
-      "fromSide": "bottom",
-      "toNode": "b184b785df2beb07",
-      "toSide": "top",
-      "toEnd": "none"
-    },
-    {
-      "id": "e844f910309d0e58",
-      "fromNode": "52a5151cc6dfc9bc",
-      "fromSide": "bottom",
-      "toNode": "b8c86de791de4841",
-      "toSide": "top",
-      "toEnd": "none"
-    }
-  ],
-  "mathmap": {
-    "contract": "knowledge-canvas/v1",
-    "level": "二层",
-    "scope_key": "二层:第一章 集合与常用逻辑用语",
-    "source_id": "rja-required-1"
-  }
+	"nodes": [
+		{
+			"id": "ce006ed926b9abc6",
+			"type": "text",
+			"text": "# 第一章 集合与常用逻辑用语\n[1.1 集合的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)\n[1.2 集合间的基本关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)\n[1.3 集合的基本运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.canvas)\n[1.4 充分条件与必要条件](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)\n[1.5 全称量词与存在量词](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)\n[阅读与思考 集合中元素的个数](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E9%9B%86%E5%90%88%E4%B8%AD%E5%85%83%E7%B4%A0%E7%9A%84%E4%B8%AA%E6%95%B0%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[阅读与思考 几何命题与充分条件、必要条件](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD/%E9%98%85%E8%AF%BB%E4%B8%8E%E6%80%9D%E8%80%83%20%E5%87%A0%E4%BD%95%E5%91%BD%E9%A2%98%E4%B8%8E%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E3%80%81%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[集合与常用逻辑用语 小结](../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/%E7%AC%AC%E4%B8%80%E7%AB%A0%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%B8%B8%E7%94%A8%E9%80%BB%E8%BE%91%E7%94%A8%E8%AF%AD/%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+			"x": 0,
+			"y": -220,
+			"width": 700,
+			"height": 280
+		},
+		{
+			"id": "63deff85d5932c9f",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas)",
+			"x": 780,
+			"y": -220,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "38aba93bacfe3f95",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/复习参考题1|复习参考题1]]",
+			"x": 1220,
+			"y": -220,
+			"width": 330,
+			"height": 60
+		},
+		{
+			"id": "8b1e363d34499b7a",
+			"type": "text",
+			"text": "[1.1 集合的概念](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E6%A6%82%E5%BF%B5.canvas)",
+			"x": 225,
+			"y": 130,
+			"width": 240,
+			"height": 64
+		},
+		{
+			"id": "ac0a84c5cde94a2e",
+			"type": "text",
+			"text": "[[知识点/知识点-元素与集合的含义及元素特征|元素]]",
+			"mathmap_file": "知识点/知识点-元素与集合的含义及元素特征.md",
+			"x": 0,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_set_meaning_features"
+		},
+		{
+			"id": "d47ae96b90c33cca",
+			"type": "text",
+			"text": "[[知识点/知识点-元素与集合的属于关系|元素]]",
+			"mathmap_file": "知识点/知识点-元素与集合的属于关系.md",
+			"x": 160,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_membership"
+		},
+		{
+			"id": "55f7a4e4de1e5c93",
+			"type": "text",
+			"text": "[[知识点/知识点-集合的列举法表示|集合的列举法表示]]",
+			"mathmap_file": "知识点/知识点-集合的列举法表示.md",
+			"x": 320,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_roster_method"
+		},
+		{
+			"id": "eea3259ed0bdf6c4",
+			"type": "text",
+			"text": "[[知识点/知识点-常用数集及其记法|常用数集及其记法]]",
+			"mathmap_file": "知识点/知识点-常用数集及其记法.md",
+			"x": 530,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_common_number_sets"
+		},
+		{
+			"id": "e76f912701c489d2",
+			"type": "text",
+			"text": "[1.2 集合间的基本关系](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E9%97%B4%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%85%B3%E7%B3%BB.canvas)",
+			"x": 872,
+			"y": 130,
+			"width": 264,
+			"height": 64
+		},
+		{
+			"id": "aa71ddeedc6edf63",
+			"type": "text",
+			"text": "[[知识点/知识点-子集|子集]]",
+			"mathmap_file": "知识点/知识点-子集.md",
+			"x": 690,
+			"y": 358,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_subset"
+		},
+		{
+			"id": "35a8ea308972c13d",
+			"type": "text",
+			"text": "[[知识点/知识点-Venn图|Venn图]]",
+			"mathmap_file": "知识点/知识点-Venn图.md",
+			"x": 850,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_venn"
+		},
+		{
+			"id": "cba58166c7681000",
+			"type": "text",
+			"text": "[[知识点/知识点-集合相等及其双向包含判定|集合相等]]",
+			"mathmap_file": "知识点/知识点-集合相等及其双向包含判定.md",
+			"x": 1038,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_set_equality"
+		},
+		{
+			"id": "328ebea77c4a5a61",
+			"type": "text",
+			"text": "[[知识点/知识点-真子集|真子集]]",
+			"mathmap_file": "知识点/知识点-真子集.md",
+			"x": 1208,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_proper_subset"
+		},
+		{
+			"id": "61f6828b09168078",
+			"type": "text",
+			"text": "[1.3 集合的基本运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E9%9B%86%E5%90%88%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%BF%90%E7%AE%97.canvas)",
+			"x": 1557,
+			"y": 130,
+			"width": 246,
+			"height": 64
+		},
+		{
+			"id": "5656c5c539dd4181",
+			"type": "text",
+			"text": "[[知识点/知识点-并集的概念与基本运算性质|并集的概念]]",
+			"mathmap_file": "知识点/知识点-并集的概念与基本运算性质.md",
+			"x": 1318,
+			"y": 358,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_union"
+		},
+		{
+			"id": "54d4961b8207cd9b",
+			"type": "text",
+			"text": "[[知识点/知识点-全集的概念与研究范围|全集的概念]]",
+			"mathmap_file": "知识点/知识点-全集的概念与研究范围.md",
+			"x": 1506,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_universal_set"
+		},
+		{
+			"id": "a28064f3b2e1b4ea",
+			"type": "text",
+			"text": "[[知识点/知识点-交集的概念与基本运算性质|交集的概念]]",
+			"mathmap_file": "知识点/知识点-交集的概念与基本运算性质.md",
+			"x": 1694,
+			"y": 284,
+			"width": 138,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_intersection"
+		},
+		{
+			"id": "181104f4cc1d6c3d",
+			"type": "text",
+			"text": "[[知识点/知识点-补集的概念与表示|补集的概念与表示]]",
+			"mathmap_file": "知识点/知识点-补集的概念与表示.md",
+			"x": 1882,
+			"y": 284,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_complement_set"
+		},
+		{
+			"id": "06617abea50a4828",
+			"type": "text",
+			"text": "[1.4 充分条件与必要条件](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+			"x": 2230,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "60db58fdceabaaf4",
+			"type": "text",
+			"text": "[[知识点/知识点-命题及其条件与结论|命题及其条件]]",
+			"mathmap_file": "知识点/知识点-命题及其条件与结论.md",
+			"x": 2042,
+			"y": 358,
+			"width": 156,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_proposition_review"
+		},
+		{
+			"id": "ebab39bb752e1378",
+			"type": "text",
+			"text": "[[知识点/知识点-充分条件与必要条件的定义|充分条件]]",
+			"mathmap_file": "知识点/知识点-充分条件与必要条件的定义.md",
+			"x": 2248,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_suff_nec_def"
+		},
+		{
+			"id": "bf00fecb4098a620",
+			"type": "text",
+			"text": "[[知识点/知识点-逆命题与充要条件的定义|逆命题]]",
+			"mathmap_file": "知识点/知识点-逆命题与充要条件的定义.md",
+			"x": 2418,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_iff_def"
+		},
+		{
+			"id": "1d0f3afece6ad91c",
+			"type": "text",
+			"text": "[[知识点/知识点-充分条件的不唯一性与判定定理|充分条件]]",
+			"mathmap_file": "知识点/知识点-充分条件的不唯一性与判定定理.md",
+			"x": 2578,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_judgment_theorem_suff"
+		},
+		{
+			"id": "8210a17c4937e18e",
+			"type": "text",
+			"text": "[1.5 全称量词与存在量词](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%A8%E7%A7%B0%E9%87%8F%E8%AF%8D%E4%B8%8E%E5%AD%98%E5%9C%A8%E9%87%8F%E8%AF%8D.canvas)",
+			"x": 2888,
+			"y": 130,
+			"width": 280,
+			"height": 64
+		},
+		{
+			"id": "aafd3d0ba4b366a5",
+			"type": "text",
+			"text": "[[知识点/知识点-量词的概念与作用|量词的概念与作用]]",
+			"mathmap_file": "知识点/知识点-量词的概念与作用.md",
+			"x": 2698,
+			"y": 358,
+			"width": 160,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_quantifier_intro"
+		},
+		{
+			"id": "c4d668af9d1f1777",
+			"type": "text",
+			"text": "[[知识点/知识点-命题的否定及其真假关系|命题]]",
+			"mathmap_file": "知识点/知识点-命题的否定及其真假关系.md",
+			"x": 2908,
+			"y": 284,
+			"width": 110,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_prop_negation"
+		},
+		{
+			"id": "69159ba261fc368b",
+			"type": "text",
+			"text": "[[知识点/知识点-全称量词与全称量词命题|全称量词]]",
+			"mathmap_file": "知识点/知识点-全称量词与全称量词命题.md",
+			"x": 3068,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_universal_quantifier"
+		},
+		{
+			"id": "2bf08da9ade73392",
+			"type": "text",
+			"text": "[[知识点/知识点-存在量词与存在量词命题|存在量词]]",
+			"mathmap_file": "知识点/知识点-存在量词与存在量词命题.md",
+			"x": 3238,
+			"y": 284,
+			"width": 120,
+			"height": 56,
+			"mathmap_atom_id": "LK_ch1_existential_quantifier"
+		}
+	],
+	"edges": [
+		{
+			"id": "eca1836a44c8c3cd",
+			"fromNode": "8b1e363d34499b7a",
+			"fromSide": "bottom",
+			"toNode": "ac0a84c5cde94a2e",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "5b6a7a1a176938f9",
+			"fromNode": "8b1e363d34499b7a",
+			"fromSide": "bottom",
+			"toNode": "d47ae96b90c33cca",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "de1a1d30c1ed3cbe",
+			"fromNode": "8b1e363d34499b7a",
+			"fromSide": "bottom",
+			"toNode": "55f7a4e4de1e5c93",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "2a72e3386740d3ad",
+			"fromNode": "8b1e363d34499b7a",
+			"fromSide": "bottom",
+			"toNode": "eea3259ed0bdf6c4",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "6a7f505a4161bd45",
+			"fromNode": "e76f912701c489d2",
+			"fromSide": "bottom",
+			"toNode": "aa71ddeedc6edf63",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1ba8cb2c902d5354",
+			"fromNode": "e76f912701c489d2",
+			"fromSide": "bottom",
+			"toNode": "35a8ea308972c13d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "666786eb8884c66b",
+			"fromNode": "e76f912701c489d2",
+			"fromSide": "bottom",
+			"toNode": "cba58166c7681000",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "7ca900410fc63b37",
+			"fromNode": "e76f912701c489d2",
+			"fromSide": "bottom",
+			"toNode": "328ebea77c4a5a61",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1ea295abb30cd195",
+			"fromNode": "61f6828b09168078",
+			"fromSide": "bottom",
+			"toNode": "5656c5c539dd4181",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "307001ac3dd31cdf",
+			"fromNode": "61f6828b09168078",
+			"fromSide": "bottom",
+			"toNode": "54d4961b8207cd9b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "d54bb9c6bf3990ce",
+			"fromNode": "61f6828b09168078",
+			"fromSide": "bottom",
+			"toNode": "a28064f3b2e1b4ea",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "0e4264d317d23f49",
+			"fromNode": "61f6828b09168078",
+			"fromSide": "bottom",
+			"toNode": "181104f4cc1d6c3d",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "173f1947c5fdf5b6",
+			"fromNode": "06617abea50a4828",
+			"fromSide": "bottom",
+			"toNode": "60db58fdceabaaf4",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "1a1b862a90885731",
+			"fromNode": "06617abea50a4828",
+			"fromSide": "bottom",
+			"toNode": "ebab39bb752e1378",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8e206222272b4a0b",
+			"fromNode": "06617abea50a4828",
+			"fromSide": "bottom",
+			"toNode": "bf00fecb4098a620",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "dbdfad6d2b0bfaa4",
+			"fromNode": "06617abea50a4828",
+			"fromSide": "bottom",
+			"toNode": "1d0f3afece6ad91c",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "8a454a5f50534c28",
+			"fromNode": "8210a17c4937e18e",
+			"fromSide": "bottom",
+			"toNode": "aafd3d0ba4b366a5",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "67ddf48958fd038f",
+			"fromNode": "8210a17c4937e18e",
+			"fromSide": "bottom",
+			"toNode": "c4d668af9d1f1777",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "aa12864da65d7c02",
+			"fromNode": "8210a17c4937e18e",
+			"fromSide": "bottom",
+			"toNode": "69159ba261fc368b",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		},
+		{
+			"id": "c5b603ff6e04e0d0",
+			"fromNode": "8210a17c4937e18e",
+			"fromSide": "bottom",
+			"toNode": "2bf08da9ade73392",
+			"toSide": "top",
+			"fromEnd": "none",
+			"toEnd": "none"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "二层",
+		"scope_key": "二层:第一章 集合与常用逻辑用语",
+		"source_id": "rja-required-1"
+	}
 }

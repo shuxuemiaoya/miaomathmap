@@ -8,11 +8,12 @@ system_name: "人教A-必修第一册"
 source: "人教A版高中数学·必修第一册"
 lesson_key: "ext-5-period"
 title: "探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期"
-learning_objective: ""
+learning_objective: "掌握利用换元法推导函数 y=Asin(ωx+φ) 及 y=Acos(ωx+φ)（A≠0,ω>0）的最小正周期公式 T=2π/ω。"
 knowledge_local_id: "LK_ch5b_ext_period_formula"
 knowledge_local_ids: ["LK_ch5b_ext_period_formula"]
 所属组织: ["[[组织层/人教A-必修第一册.md#第五章 三角函数]]"]
 ---
+
 # 探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期
 
 ## 知识讲解

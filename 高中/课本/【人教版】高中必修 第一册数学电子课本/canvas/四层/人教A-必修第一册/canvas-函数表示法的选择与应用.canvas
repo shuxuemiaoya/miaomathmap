@@ -1,0 +1,96 @@
+{
+	"nodes": [
+		{
+			"id": "0cf5489869506289",
+			"type": "text",
+			"text": "# 函数表示法的选择与应用",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "a1582975fea7a26d",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E8%A1%A8%E7%A4%BA.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "afde7086e1a4f727",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-必修第一册/第三章 函数的概念与性质/函数表示法的选择与应用练习|函数表示法的选择与应用练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "d6e6b71a59e9dd49",
+			"type": "text",
+			"text": "[[知识点/知识点-选择恰当的方法表示函数关系|知识点-选择恰当的方法表示函数关系]]\n![[概念或公式/重点/重点-选择恰当的方法表示函数关系|重点-选择恰当的方法表示函数关系]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "c046bfac63961a8c",
+			"type": "text",
+			"text": "[[习题/LQ070000000165|LQ070000000165]]",
+			"x": 1030,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ece2484dfd07035e",
+			"type": "text",
+			"text": "[[小提示/小提示-离散点函数图象用虚线辅助观察趋势|小提示-离散点函数图象用虚线辅助观察趋势]]",
+			"x": 1530,
+			"y": 150,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "94bbae9309ab536f",
+			"type": "text",
+			"text": "[[习题/LQ070000000166|LQ070000000166]]",
+			"x": 1030,
+			"y": 270,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "f2cb1bd1f5cd4278",
+			"fromNode": "d6e6b71a59e9dd49",
+			"fromSide": "right",
+			"toNode": "c046bfac63961a8c",
+			"toSide": "left"
+		},
+		{
+			"id": "3cfae549067f23fc",
+			"fromNode": "c046bfac63961a8c",
+			"fromSide": "right",
+			"toNode": "ece2484dfd07035e",
+			"toSide": "left"
+		},
+		{
+			"id": "56304018f4a112d9",
+			"fromNode": "d6e6b71a59e9dd49",
+			"fromSide": "right",
+			"toNode": "94bbae9309ab536f",
+			"toSide": "left"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "rja-required-1"
+	}
+}

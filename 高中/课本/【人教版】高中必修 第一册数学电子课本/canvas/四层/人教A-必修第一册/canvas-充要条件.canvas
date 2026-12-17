@@ -1,128 +1,144 @@
 {
-  "nodes": [
-    {
-      "id": "2c699648acb81add",
-      "type": "text",
-      "text": "# 充要条件",
-      "x": 0,
-      "y": -240,
-      "width": 700,
-      "height": 130
-    },
-    {
-      "id": "151f506696339777",
-      "type": "text",
-      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
-      "x": 780,
-      "y": -240,
-      "width": 380,
-      "height": 100
-    },
-    {
-      "id": "728aa8382b6e1cdd",
-      "type": "text",
-      "text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/充要条件练习|充要条件练习]]",
-      "x": 1360,
-      "y": -235,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "ce3b077cf56d7a37",
-      "type": "text",
-      "text": "[[知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]\n![[概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
-      "x": 1360,
-      "y": 60,
-      "width": 330,
-      "height": 200
-    },
-    {
-      "id": "9d47caaa68a0d6ec",
-      "type": "text",
-      "text": "[[习题/LQ070000000047|LQ070000000047]]",
-      "x": 1940,
-      "y": 130,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "516bdcf1322876f3",
-      "type": "text",
-      "text": "[[习题/LQ070000000046|LQ070000000046]]",
-      "x": 860,
-      "y": 10,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "6b70c8da77e93a20",
-      "type": "text",
-      "text": "[[问题袋/探究-探究平行四边形的充要条件|探究-探究平行四边形的充要条件]]",
-      "x": 860,
-      "y": 130,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "be952f7df3b6deec",
-      "type": "text",
-      "text": "[[问题袋/思考-比较原命题与逆命题真假引出充要条件|思考-比较原命题与逆命题真假引出充要条件]]",
-      "x": -206,
-      "y": 70,
-      "width": 250,
-      "height": 60
-    },
-    {
-      "id": "1e2d4941408695a1",
-      "type": "text",
-      "text": "[[知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]\n![[概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
-      "x": 280,
-      "y": 0,
-      "width": 330,
-      "height": 200
-    }
-  ],
-  "edges": [
-    {
-      "id": "e5247d1cc241ab2f",
-      "fromNode": "be952f7df3b6deec",
-      "fromSide": "right",
-      "toNode": "1e2d4941408695a1",
-      "toSide": "left"
-    },
-    {
-      "id": "7002344ecafc4ad2",
-      "fromNode": "1e2d4941408695a1",
-      "fromSide": "right",
-      "toNode": "516bdcf1322876f3",
-      "toSide": "left"
-    },
-    {
-      "id": "03bd973b466f8f75",
-      "fromNode": "6b70c8da77e93a20",
-      "fromSide": "right",
-      "toNode": "ce3b077cf56d7a37",
-      "toSide": "left"
-    },
-    {
-      "id": "c26426218d7a0523",
-      "fromNode": "ce3b077cf56d7a37",
-      "fromSide": "right",
-      "toNode": "9d47caaa68a0d6ec",
-      "toSide": "left"
-    },
-    {
-      "id": "d7c15ef9e99cb614",
-      "fromNode": "1e2d4941408695a1",
-      "fromSide": "right",
-      "toNode": "6b70c8da77e93a20",
-      "toSide": "left"
-    }
-  ],
-  "mathmap": {
-    "contract": "knowledge-canvas/v1",
-    "level": "四层",
-    "scope_key": "lesson-1.4.2",
-    "source_id": "rja-required-1"
-  }
+	"nodes": [
+		{
+			"id": "2c699648acb81add",
+			"type": "text",
+			"text": "# 充要条件",
+			"x": 0,
+			"y": -240,
+			"width": 700,
+			"height": 130
+		},
+		{
+			"id": "151f506696339777",
+			"type": "text",
+			"text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E5%85%85%E5%88%86%E6%9D%A1%E4%BB%B6%E4%B8%8E%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6.canvas)",
+			"x": 780,
+			"y": -240,
+			"width": 380,
+			"height": 100
+		},
+		{
+			"id": "728aa8382b6e1cdd",
+			"type": "text",
+			"text": "[[题型/按章节分类/人教A-必修第一册/第一章 集合与常用逻辑用语/充要条件练习|充要条件练习]]",
+			"x": 1360,
+			"y": -235,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1e2d4941408695a1",
+			"type": "text",
+			"text": "[[知识点/知识点-逆命题与充要条件的定义|知识点-逆命题与充要条件的定义]]\n![[概念或公式/重点/重点-逆命题与充要条件的定义|重点-逆命题与充要条件的定义]]",
+			"x": 450,
+			"y": 140,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "be952f7df3b6deec",
+			"type": "text",
+			"text": "[[问题袋/思考-比较原命题与逆命题真假引出充要条件|思考-比较原命题与逆命题真假引出充要条件]]",
+			"x": -50,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "5016ff99da92a310",
+			"type": "text",
+			"text": "[[习题/LQ070000000046|LQ070000000046]]",
+			"x": 1030,
+			"y": 210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ce3b077cf56d7a37",
+			"type": "text",
+			"text": "[[知识点/知识点-充要条件与概念的等价定义|知识点-充要条件与概念的等价定义]]\n![[概念或公式/重点/重点-充要条件与概念的等价定义|重点-充要条件与概念的等价定义]]",
+			"x": 450,
+			"y": 400,
+			"width": 330,
+			"height": 200
+		},
+		{
+			"id": "6b70c8da77e93a20",
+			"type": "text",
+			"text": "[[问题袋/探究-探究平行四边形的充要条件|探究-探究平行四边形的充要条件]]",
+			"x": -50,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "eaa0405a12bb7814",
+			"type": "text",
+			"text": "[[习题/LQ070000000047|LQ070000000047]]",
+			"x": 1030,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "977f1209e541af9d",
+			"type": "text",
+			"text": "[[小提示/小提示-证明充要条件需分充分性与必要性两步|小提示-证明充要条件需分充分性与必要性两步]]",
+			"x": 1530,
+			"y": 470,
+			"width": 250,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "e5247d1cc241ab2f",
+			"fromNode": "be952f7df3b6deec",
+			"fromSide": "right",
+			"toNode": "1e2d4941408695a1",
+			"toSide": "left"
+		},
+		{
+			"id": "f4e7f97ecb9c8244",
+			"fromNode": "1e2d4941408695a1",
+			"fromSide": "right",
+			"toNode": "5016ff99da92a310",
+			"toSide": "left"
+		},
+		{
+			"id": "03bd973b466f8f75",
+			"fromNode": "6b70c8da77e93a20",
+			"fromSide": "right",
+			"toNode": "ce3b077cf56d7a37",
+			"toSide": "left"
+		},
+		{
+			"id": "4ae0823a3713d24b",
+			"fromNode": "ce3b077cf56d7a37",
+			"fromSide": "right",
+			"toNode": "eaa0405a12bb7814",
+			"toSide": "left"
+		},
+		{
+			"id": "75d476dfb434baf5",
+			"fromNode": "eaa0405a12bb7814",
+			"fromSide": "right",
+			"toNode": "977f1209e541af9d",
+			"toSide": "left"
+		},
+		{
+			"id": "4e97d23f1c1bc586",
+			"fromNode": "1e2d4941408695a1",
+			"fromSide": "bottom",
+			"toNode": "ce3b077cf56d7a37",
+			"toSide": "top"
+		}
+	],
+	"mathmap": {
+		"contract": "knowledge-canvas/v1",
+		"level": "四层",
+		"scope_key": "",
+		"source_id": "rja-required-1"
+	}
 }
