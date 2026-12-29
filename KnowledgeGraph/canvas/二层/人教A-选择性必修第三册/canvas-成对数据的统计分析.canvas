@@ -156,8 +156,8 @@
     {
       "id": "3254bab7d1803b2b",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-零假设与两个二值分类变量独立|零假设]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-零假设与两个二值分类变量独立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-条件概率相等的零假设与事件独立等价推导|零假设]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-条件概率相等的零假设与事件独立等价推导.md",
       "x": 1688,
       "y": 284,
       "width": 110,
@@ -167,8 +167,8 @@
     {
       "id": "56bc90c0b926953e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用普查分组频率比较学生体育锻炼比例|用普查分组频率比]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用普查分组频率比较学生体育锻炼比例.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用组内频率比较两个类别的比率差异|用普查分组频率比]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用组内频率比较两个类别的比率差异.md",
       "x": 1848,
       "y": 284,
       "width": 160,

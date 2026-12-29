@@ -103,8 +103,8 @@
     {
       "id": "f8eebba30be93aea",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机变量和离散型随机变量的定义与区分|随机变量和离散型]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机变量和离散型随机变量的定义与区分.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机变量与离散型随机变量的定义及类比|随机变量和离散型]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机变量与离散型随机变量的定义及类比.md",
       "x": 974,
       "y": 308,
       "width": 160,
@@ -167,8 +167,8 @@
     {
       "id": "bf3693e3352291aa",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用取值0和1的分布列求两点分布的均值|用取值0和1]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用取值0和1的分布列求两点分布的均值.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-两点分布的均值公式|用取值0和1]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两点分布的均值公式.md",
       "x": 1970,
       "y": 308,
       "width": 156,

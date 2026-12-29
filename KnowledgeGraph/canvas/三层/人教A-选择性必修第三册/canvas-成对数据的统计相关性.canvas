@@ -105,8 +105,8 @@
     {
       "id": "bc8c624d29303b70",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-标准化与样本相关系数|知识点-标准化与样本相关系数]]\n![[KnowledgeGraph/概念或公式/重点/重点-标准化与样本相关系数|重点-标准化与样本相关系数]]\n![[KnowledgeGraph/概念或公式/公式/公式-成对样本两变量的标准差|公式-成对样本两变量的标准差]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-标准化与样本相关系数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-成对样本数据的标准化公式与去量纲意义|知识点-成对样本数据的标准化公式与去量纲意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-成对样本数据的标准化公式与去量纲意义|重点-成对样本数据的标准化公式与去量纲意义]]\n![[KnowledgeGraph/概念或公式/公式/公式-成对样本两变量的标准差|公式-成对样本两变量的标准差]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-成对样本数据的标准化公式与去量纲意义.md",
       "x": 1510,
       "y": 753,
       "width": 330,
@@ -145,6 +145,15 @@
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK8_4216"
+    },
+    {
+      "id": "055e1ecbc0abacb2",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-样本相关系数计算公式及其符号含义|知识点-样本相关系数计算公式及其符号含义]]\n![[KnowledgeGraph/概念或公式/重点/重点-样本相关系数计算公式及其符号含义|重点-样本相关系数计算公式及其符号含义]]\n![[KnowledgeGraph/概念或公式/公式/公式-样本相关系数计算式|公式-样本相关系数计算式]]\n![[KnowledgeGraph/概念或公式/概念/概念-样本相关系数|概念-样本相关系数]]",
+      "x": 1510,
+      "y": 1063,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -217,6 +226,13 @@
       "fromSide": "right",
       "toNode": "d4ac2ba67847171c",
       "toSide": "left"
+    },
+    {
+      "id": "ce333f238dd33026",
+      "fromNode": "bc8c624d29303b70",
+      "toNode": "055e1ecbc0abacb2",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

@@ -57,7 +57,7 @@
     {
       "id": "00205db654d7ab37",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的证明、系数、通项及特例|知识点-二项式定理的证明、系数、通项及特例]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的证明、系数、通项及特例|重点-二项式定理的证明、系数、通项及特例]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的猜想与组合证明|知识点-二项式定理的猜想与组合证明]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的猜想与组合证明|重点-二项式定理的猜想与组合证明]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
       "x": 450,
       "y": 400,
       "width": 330,
@@ -66,7 +66,7 @@
     {
       "id": "9d092987999966b3",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003846|LQ070000000072]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003846|例 1]]",
       "x": 1030,
       "y": 442,
       "width": 250,
@@ -75,7 +75,7 @@
     {
       "id": "3f1815726844efa9",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003847|LQ070000000073]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003847|例 2]]",
       "x": 1030,
       "y": 562,
       "width": 250,
@@ -89,6 +89,24 @@
       "y": 562,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "4785e5449d5be526",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项展开式、二项式系数与通项公式|知识点-二项展开式、二项式系数与通项公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项展开式、二项式系数与通项公式|重点-二项展开式、二项式系数与通项公式]]\n![[KnowledgeGraph/概念或公式/概念/概念-二项式定理|概念-二项式定理]]\n![[KnowledgeGraph/概念或公式/概念/概念-二项式系数|概念-二项式系数]]\n![[KnowledgeGraph/概念或公式/概念/概念-二项展开式的通项|概念-二项展开式的通项]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项展开式的通项公式|公式-二项展开式的通项公式]]",
+      "x": 450,
+      "y": 710,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "f77149a3a3e2fe69",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的特例(1+x)^n展开式|知识点-二项式定理的特例(1+x)^n展开式]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的特例(1+x)^n展开式|重点-二项式定理的特例(1+x)^n展开式]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
+      "x": 450,
+      "y": 1020,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -126,6 +144,20 @@
       "fromSide": "right",
       "toNode": "882a207444de5d9e",
       "toSide": "left"
+    },
+    {
+      "id": "496ce2ad60c58bec",
+      "fromNode": "00205db654d7ab37",
+      "toNode": "4785e5449d5be526",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "bc41d53f70a29a5e",
+      "fromNode": "00205db654d7ab37",
+      "toNode": "f77149a3a3e2fe69",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

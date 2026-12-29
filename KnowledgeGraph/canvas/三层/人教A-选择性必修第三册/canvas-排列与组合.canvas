@@ -39,8 +39,8 @@
     {
       "id": "71f87828c18c5027",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-把座位式分配抽象成有序排列|知识点-把座位式分配抽象成有序排列]]\n![[KnowledgeGraph/概念或公式/重点/重点-把座位式分配抽象成有序排列|重点-把座位式分配抽象成有序排列]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-把座位式分配抽象成有序排列.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有序选取与排列实例（3选2）|知识点-有序选取与排列实例（3选2）]]\n![[KnowledgeGraph/概念或公式/重点/重点-有序选取与排列实例（3选2）|重点-有序选取与排列实例（3选2）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有序选取与排列实例（3选2）.md",
       "x": 350,
       "y": 80,
       "width": 330,
@@ -50,8 +50,8 @@
     {
       "id": "383a7e252ca7839b",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用顺序描述从四个元素中取三的结果|知识点-用顺序描述从四个元素中取三的结果]]\n![[KnowledgeGraph/概念或公式/重点/重点-用顺序描述从四个元素中取三的结果|重点-用顺序描述从四个元素中取三的结果]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用顺序描述从四个元素中取三的结果.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有序排列枚举实例（4选3）|知识点-有序排列枚举实例（4选3）]]\n![[KnowledgeGraph/概念或公式/重点/重点-有序排列枚举实例（4选3）|重点-有序排列枚举实例（4选3）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有序排列枚举实例（4选3）.md",
       "x": 350,
       "y": 340,
       "width": 330,
@@ -61,8 +61,8 @@
     {
       "id": "76f555f4f467b7e9",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列的定义与同一排列的判准|知识点-排列的定义与同一排列的判准]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列的定义与同一排列的判准|重点-排列的定义与同一排列的判准]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列的定义与同一排列的判准.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列的定义与两排列相同的充要条件|知识点-排列的定义与两排列相同的充要条件]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列的定义与两排列相同的充要条件|重点-排列的定义与两排列相同的充要条件]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列的定义与两排列相同的充要条件.md",
       "x": 350,
       "y": 600,
       "width": 330,
@@ -83,8 +83,8 @@
     {
       "id": "ff442a94c5db9727",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-逐空位推导排列数连乘公式|知识点-逐空位推导排列数连乘公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-逐空位推导排列数连乘公式|重点-逐空位推导排列数连乘公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-排列数连乘公式|公式-排列数连乘公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-逐空位推导排列数连乘公式.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列数连乘公式的推导与计算|知识点-排列数连乘公式的推导与计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列数连乘公式的推导与计算|重点-排列数连乘公式的推导与计算]]\n![[KnowledgeGraph/概念或公式/公式/公式-排列数连乘公式|公式-排列数连乘公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列数连乘公式的推导与计算.md",
       "x": 350,
       "y": 1120,
       "width": 330,
@@ -105,8 +105,8 @@
     {
       "id": "f35ee5ca6402adf4",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用零阶乘约定统一排列数的阶乘商式|知识点-用零阶乘约定统一排列数的阶乘商式]]\n![[KnowledgeGraph/概念或公式/重点/重点-用零阶乘约定统一排列数的阶乘商式|重点-用零阶乘约定统一排列数的阶乘商式]]\n![[KnowledgeGraph/概念或公式/公式/公式-排列数阶乘公式|公式-排列数阶乘公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用零阶乘约定统一排列数的阶乘商式.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列数的阶乘商式公式|知识点-排列数的阶乘商式公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列数的阶乘商式公式|重点-排列数的阶乘商式公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-排列数阶乘公式|公式-排列数阶乘公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列数的阶乘商式公式.md",
       "x": 350,
       "y": 1770,
       "width": 330,
@@ -116,8 +116,8 @@
     {
       "id": "807411d98edbaf77",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用特定条件选择排列计数策略|知识点-用特定条件选择排列计数策略]]\n![[KnowledgeGraph/概念或公式/重点/重点-用特定条件选择排列计数策略|重点-用特定条件选择排列计数策略]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用特定条件选择排列计数策略.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列与排列数公式的适用特征|知识点-排列与排列数公式的适用特征]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列与排列数公式的适用特征|重点-排列与排列数公式的适用特征]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列与排列数公式的适用特征.md",
       "x": 350,
       "y": 2095,
       "width": 330,
@@ -127,8 +127,8 @@
     {
       "id": "920a797e1ad7e265",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-把无序选取抽象为组合概念|知识点-把无序选取抽象为组合概念]]\n![[KnowledgeGraph/概念或公式/重点/重点-把无序选取抽象为组合概念|重点-把无序选取抽象为组合概念]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-把无序选取抽象为组合概念.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合的概念（无序选取）|知识点-组合的概念（无序选取）]]\n![[KnowledgeGraph/概念或公式/重点/重点-组合的概念（无序选取）|重点-组合的概念（无序选取）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合的概念（无序选取）.md",
       "x": 350,
       "y": 2355,
       "width": 330,
@@ -138,8 +138,8 @@
     {
       "id": "0c76f43322b47379",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-建立同元素组合与不同排列的对应|知识点-建立同元素组合与不同排列的对应]]\n![[KnowledgeGraph/概念或公式/重点/重点-建立同元素组合与不同排列的对应|重点-建立同元素组合与不同排列的对应]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-建立同元素组合与不同排列的对应.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列与组合的异同及对应关系|知识点-排列与组合的异同及对应关系]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列与组合的异同及对应关系|重点-排列与组合的异同及对应关系]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列与组合的异同及对应关系.md",
       "x": 350,
       "y": 2615,
       "width": 330,
@@ -149,8 +149,8 @@
     {
       "id": "ea897230f9d5cb4c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合数的定义和符号记法|知识点-组合数的定义和符号记法]]\n![[KnowledgeGraph/概念或公式/重点/重点-组合数的定义和符号记法|重点-组合数的定义和符号记法]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合数的定义和符号记法.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合数的定义与符号记法|知识点-组合数的定义与符号记法]]\n![[KnowledgeGraph/概念或公式/重点/重点-组合数的定义与符号记法|重点-组合数的定义与符号记法]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合数的定义与符号记法.md",
       "x": 350,
       "y": 2875,
       "width": 330,
@@ -160,8 +160,8 @@
     {
       "id": "5deeafcb401f5045",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-先组合再排列推导组合数公式|知识点-先组合再排列推导组合数公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-先组合再排列推导组合数公式|重点-先组合再排列推导组合数公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-排列数与组合数的关系|公式-排列数与组合数的关系]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-先组合再排列推导组合数公式.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合数连乘公式的推导（先组合再排列）|知识点-组合数连乘公式的推导（先组合再排列）]]\n![[KnowledgeGraph/概念或公式/重点/重点-组合数连乘公式的推导（先组合再排列）|重点-组合数连乘公式的推导（先组合再排列）]]\n![[KnowledgeGraph/概念或公式/公式/公式-排列数与组合数的关系|公式-排列数与组合数的关系]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合数连乘公式的推导（先组合再排列）.md",
       "x": 350,
       "y": 3135,
       "width": 330,
@@ -174,10 +174,19 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-借助运算工具计算排列数和组合数|知识点-借助运算工具计算排列数和组合数]]\n![[KnowledgeGraph/概念或公式/重点/重点-借助运算工具计算排列数和组合数|重点-借助运算工具计算排列数和组合数]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-借助运算工具计算排列数和组合数.md",
       "x": 350,
-      "y": 3460,
+      "y": 3770,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK6_1216"
+    },
+    {
+      "id": "29ebfdc653c4ca6e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合数的阶乘公式与零组合数约定|知识点-组合数的阶乘公式与零组合数约定]]\n![[KnowledgeGraph/概念或公式/重点/重点-组合数的阶乘公式与零组合数约定|重点-组合数的阶乘公式与零组合数约定]]",
+      "x": 350,
+      "y": 3445,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -271,6 +280,20 @@
       "fromSide": "right",
       "toNode": "b2b224decd067b08",
       "toSide": "left"
+    },
+    {
+      "id": "060c27ecf5c23417",
+      "fromNode": "5deeafcb401f5045",
+      "toNode": "29ebfdc653c4ca6e",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "4fb0e176b5b02a6d",
+      "fromNode": "f35ee5ca6402adf4",
+      "toNode": "29ebfdc653c4ca6e",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

@@ -57,7 +57,7 @@
     {
       "id": "b24ec83f9979eae2",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003901|LQ070000000127]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003901|例 1]]",
       "x": 1030,
       "y": 860,
       "width": 250,
@@ -75,7 +75,7 @@
     {
       "id": "b932e64eca1ca031",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003902|LQ070000000128]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003902|例 2]]",
       "x": 1030,
       "y": 1092,
       "width": 250,
@@ -84,7 +84,7 @@
     {
       "id": "9ad535d5967d95a1",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003903|LQ070000000129]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003903|例 3]]",
       "x": 1030,
       "y": 1212,
       "width": 250,

@@ -50,8 +50,8 @@
     {
       "id": "5b225bfe7debaec5",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的证明、系数、通项及特例|知识点-二项式定理的证明、系数、通项及特例]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的证明、系数、通项及特例|重点-二项式定理的证明、系数、通项及特例]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式定理的证明、系数、通项及特例.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的猜想与组合证明|知识点-二项式定理的猜想与组合证明]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的猜想与组合证明|重点-二项式定理的猜想与组合证明]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式定理的猜想与组合证明.md",
       "x": 350,
       "y": 340,
       "width": 330,
@@ -64,7 +64,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-用杨辉三角排列二项式系数|知识点-用杨辉三角排列二项式系数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用杨辉三角排列二项式系数|重点-用杨辉三角排列二项式系数]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用杨辉三角排列二项式系数.md",
       "x": 350,
-      "y": 665,
+      "y": 1285,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK6_1543"
@@ -75,7 +75,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-固定幂次后把系数视为离散函数|知识点-固定幂次后把系数视为离散函数]]\n![[KnowledgeGraph/概念或公式/重点/重点-固定幂次后把系数视为离散函数|重点-固定幂次后把系数视为离散函数]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式系数的离散函数表示|公式-二项式系数的离散函数表示]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-固定幂次后把系数视为离散函数.md",
       "x": 350,
-      "y": 925,
+      "y": 1545,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK6_1555"
@@ -83,10 +83,10 @@
     {
       "id": "9823417502d841e8",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用互补组合数表示二项式系数对称性|知识点-用互补组合数表示二项式系数对称性]]\n![[KnowledgeGraph/概念或公式/重点/重点-用互补组合数表示二项式系数对称性|重点-用互补组合数表示二项式系数对称性]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用互补组合数表示二项式系数对称性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式系数的对称性（互补组合数）|知识点-二项式系数的对称性（互补组合数）]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式系数的对称性（互补组合数）|重点-二项式系数的对称性（互补组合数）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式系数的对称性（互补组合数）.md",
       "x": 350,
-      "y": 1250,
+      "y": 1870,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK6_1584"
@@ -94,10 +94,10 @@
     {
       "id": "52b42622e59da4e5",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用邻项比证明系数单调性和最大项位置|知识点-用邻项比证明系数单调性和最大项位置]]\n![[KnowledgeGraph/概念或公式/重点/重点-用邻项比证明系数单调性和最大项位置|重点-用邻项比证明系数单调性和最大项位置]]\n![[KnowledgeGraph/概念或公式/公式/公式-相邻二项式系数的比|公式-相邻二项式系数的比]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用邻项比证明系数单调性和最大项位置.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式系数的增减性与最大值|知识点-二项式系数的增减性与最大值]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式系数的增减性与最大值|重点-二项式系数的增减性与最大值]]\n![[KnowledgeGraph/概念或公式/公式/公式-相邻二项式系数的比|公式-相邻二项式系数的比]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式系数的增减性与最大值.md",
       "x": 350,
-      "y": 1510,
+      "y": 2130,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK6_1594"
@@ -105,13 +105,31 @@
     {
       "id": "5e1f07b03e62cffd",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用赋值法求二项式系数的和|知识点-用赋值法求二项式系数的和]]\n![[KnowledgeGraph/概念或公式/重点/重点-用赋值法求二项式系数的和|重点-用赋值法求二项式系数的和]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式系数的总和|公式-二项式系数的总和]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用赋值法求二项式系数的和.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-各二项式系数的和（赋值法）|知识点-各二项式系数的和（赋值法）]]\n![[KnowledgeGraph/概念或公式/重点/重点-各二项式系数的和（赋值法）|重点-各二项式系数的和（赋值法）]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式系数的总和|公式-二项式系数的总和]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-各二项式系数的和（赋值法）.md",
       "x": 350,
-      "y": 1835,
+      "y": 2455,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK6_1610"
+    },
+    {
+      "id": "4785e5449d5be526",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项展开式、二项式系数与通项公式|知识点-二项展开式、二项式系数与通项公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项展开式、二项式系数与通项公式|重点-二项展开式、二项式系数与通项公式]]\n![[KnowledgeGraph/概念或公式/概念/概念-二项式定理|概念-二项式定理]]\n![[KnowledgeGraph/概念或公式/概念/概念-二项式系数|概念-二项式系数]]\n![[KnowledgeGraph/概念或公式/概念/概念-二项展开式的通项|概念-二项展开式的通项]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项展开式的通项公式|公式-二项展开式的通项公式]]",
+      "x": 350,
+      "y": 650,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "f77149a3a3e2fe69",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的特例(1+x)^n展开式|知识点-二项式定理的特例(1+x)^n展开式]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的特例(1+x)^n展开式|重点-二项式定理的特例(1+x)^n展开式]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
+      "x": 350,
+      "y": 960,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -163,6 +181,20 @@
       "fromSide": "right",
       "toNode": "5e1f07b03e62cffd",
       "toSide": "left"
+    },
+    {
+      "id": "3d4ca8b11e4b39b7",
+      "fromNode": "5b225bfe7debaec5",
+      "toNode": "4785e5449d5be526",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "1912b81b022549d6",
+      "fromNode": "5b225bfe7debaec5",
+      "toNode": "f77149a3a3e2fe69",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {
