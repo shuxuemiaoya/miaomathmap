@@ -25,7 +25,7 @@
       "x": 0,
       "y": 0,
       "width": 2960,
-      "height": 2688,
+      "height": 2856,
       "color": "5"
     },
     {
@@ -116,7 +116,7 @@
       "x": 88,
       "y": 1936,
       "width": 2208,
-      "height": 680
+      "height": 848
     },
     {
       "id": "4279026fff9e48ab",
@@ -125,7 +125,7 @@
       "x": 156,
       "y": 2012,
       "width": 1024,
-      "height": 268
+      "height": 352
     },
     {
       "id": "bcefbd4c523a3df2",
@@ -141,18 +141,18 @@
       "type": "group",
       "label": "三个二次与一元二次不等式",
       "x": 156,
-      "y": 2384,
+      "y": 2468,
       "width": 1528,
-      "height": 176
+      "height": 260
     },
     {
       "id": "8423bf8372eda18c",
       "type": "group",
       "label": "【学科二】代数与函数分析",
       "x": 0,
-      "y": 3048,
+      "y": 3216,
       "width": 3572,
-      "height": 6749,
+      "height": 7169,
       "color": "2"
     },
     {
@@ -160,25 +160,25 @@
       "type": "group",
       "label": "函数一般理论与幂函数",
       "x": 88,
-      "y": 3144,
+      "y": 3312,
       "width": 3208,
-      "height": 857
+      "height": 941
     },
     {
       "id": "bfb7de350413ea3e",
       "type": "group",
       "label": "函数的概念与表示",
       "x": 156,
-      "y": 3220,
+      "y": 3388,
       "width": 1276,
-      "height": 254
+      "height": 338
     },
     {
       "id": "3596e556eeb48af9",
       "type": "group",
       "label": "函数的基本性质",
       "x": 1568,
-      "y": 3220,
+      "y": 3388,
       "width": 912,
       "height": 268
     },
@@ -187,7 +187,7 @@
       "type": "group",
       "label": "幂函数与对勾函数探究",
       "x": 2616,
-      "y": 3220,
+      "y": 3388,
       "width": 612,
       "height": 254
     },
@@ -196,7 +196,7 @@
       "type": "group",
       "label": "函数史料、软件与总结",
       "x": 156,
-      "y": 3592,
+      "y": 3844,
       "width": 748,
       "height": 353
     },
@@ -205,16 +205,16 @@
       "type": "group",
       "label": "指数函数、对数函数与方程求解",
       "x": 88,
-      "y": 4181,
+      "y": 4433,
       "width": 3396,
-      "height": 1839
+      "height": 1923
     },
     {
       "id": "15d82cc31f823fa9",
       "type": "group",
       "label": "实数指数幂",
       "x": 156,
-      "y": 4257,
+      "y": 4509,
       "width": 1592,
       "height": 254
     },
@@ -223,7 +223,7 @@
       "type": "group",
       "label": "指数函数与衰减模型",
       "x": 156,
-      "y": 4615,
+      "y": 4867,
       "width": 1824,
       "height": 310
     },
@@ -232,16 +232,16 @@
       "type": "group",
       "label": "对数与对数运算",
       "x": 2116,
-      "y": 4615,
+      "y": 4867,
       "width": 1300,
-      "height": 275
+      "height": 359
     },
     {
       "id": "6a10ccb66af484bf",
       "type": "group",
       "label": "对数函数与反函数",
       "x": 156,
-      "y": 5029,
+      "y": 5365,
       "width": 1824,
       "height": 399
     },
@@ -250,7 +250,7 @@
       "type": "group",
       "label": "函数零点、二分法与数学建模",
       "x": 156,
-      "y": 5532,
+      "y": 5868,
       "width": 1856,
       "height": 432
     },
@@ -259,7 +259,7 @@
       "type": "group",
       "label": "数系扩充 · 复数",
       "x": 88,
-      "y": 6200,
+      "y": 6536,
       "width": 3196,
       "height": 1112
     },
@@ -268,7 +268,7 @@
       "type": "group",
       "label": "复数的概念与复平面",
       "x": 156,
-      "y": 6276,
+      "y": 6612,
       "width": 1512,
       "height": 334
     },
@@ -277,7 +277,7 @@
       "type": "group",
       "label": "复数的四则运算",
       "x": 1804,
-      "y": 6276,
+      "y": 6612,
       "width": 1412,
       "height": 508
     },
@@ -286,7 +286,7 @@
       "type": "group",
       "label": "复数的三角表示与单位根",
       "x": 156,
-      "y": 6888,
+      "y": 7224,
       "width": 1712,
       "height": 368
     },
@@ -295,7 +295,7 @@
       "type": "group",
       "label": "代数基本定理与复数回顾",
       "x": 2004,
-      "y": 6888,
+      "y": 7224,
       "width": 748,
       "height": 268
     },
@@ -304,16 +304,16 @@
       "type": "group",
       "label": "三角函数与三角恒等变换",
       "x": 88,
-      "y": 7492,
+      "y": 7828,
       "width": 2984,
-      "height": 2233
+      "height": 2485
     },
     {
       "id": "2e22b2ea7d74781e",
       "type": "group",
       "label": "任意角与弧度制",
       "x": 156,
-      "y": 7568,
+      "y": 7904,
       "width": 1624,
       "height": 346
     },
@@ -322,7 +322,7 @@
       "type": "group",
       "label": "三角函数定义与同角关系",
       "x": 1916,
-      "y": 7568,
+      "y": 7904,
       "width": 904,
       "height": 376
     },
@@ -331,7 +331,7 @@
       "type": "group",
       "label": "诱导公式体系",
       "x": 156,
-      "y": 8048,
+      "y": 8384,
       "width": 920,
       "height": 268
     },
@@ -340,16 +340,16 @@
       "type": "group",
       "label": "三角函数图象与性质",
       "x": 1212,
-      "y": 8048,
+      "y": 8384,
       "width": 1792,
-      "height": 576
+      "height": 744
     },
     {
       "id": "dad8d6d7fe014d83",
       "type": "group",
       "label": "三角恒等变换",
       "x": 156,
-      "y": 8728,
+      "y": 9232,
       "width": 1760,
       "height": 377
     },
@@ -358,9 +358,9 @@
       "type": "group",
       "label": "y=Asin(ωx+φ)与周期应用",
       "x": 156,
-      "y": 9209,
+      "y": 9713,
       "width": 1936,
-      "height": 460
+      "height": 544
     },
     {
       "id": "b77abe45a3a396fc",
@@ -748,8 +748,8 @@
     {
       "id": "b4948e339e96c829",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-集合包含关系的性质|集合包含关系的性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-集合包含关系的性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-集合包含关系的反身性与传递性|集合包含关系的反身性与传递性]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-集合包含关系的反身性与传递性.md",
       "color": "2",
       "x": 2244,
       "y": 558,
@@ -784,8 +784,8 @@
     {
       "id": "47d530a52a9ae9dc",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质|并集]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示|并集]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示.md",
       "color": "2",
       "x": 208,
       "y": 916,
@@ -808,8 +808,8 @@
     {
       "id": "45e359ab926544b0",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与基本运算性质|交集]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与基本运算性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示|交集]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示.md",
       "color": "2",
       "x": 580,
       "y": 916,
@@ -1036,8 +1036,8 @@
     {
       "id": "592e81ac87b03f44",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质|不等式的性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质（性质1至性质4）|不等式的性质]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质（性质1至性质4）.md",
       "color": "2",
       "x": 880,
       "y": 2182,
@@ -1100,7 +1100,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元二次不等式的概念与一般形式.md",
       "color": "2",
       "x": 208,
-      "y": 2455,
+      "y": 2539,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kd975b8b9d167ba"
@@ -1108,11 +1108,11 @@
     {
       "id": "3ad12867d809f33a",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数的零点与三个二次的对应关系|三个二次关系]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数的零点与三个二次的对应关系.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数的零点|三个二次关系]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数的零点.md",
       "color": "2",
       "x": 532,
-      "y": 2455,
+      "y": 2539,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K0db9371faf8b16"
@@ -1124,7 +1124,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元二次不等式的求解步骤与框图.md",
       "color": "2",
       "x": 832,
-      "y": 2455,
+      "y": 2539,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K1ba2f6e1ca5f04"
@@ -1136,7 +1136,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元二次不等式实际建模与定价问题回解.md",
       "color": "2",
       "x": 1108,
-      "y": 2455,
+      "y": 2539,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka2143bf822de22"
@@ -1148,7 +1148,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元二次函数、方程和不等式知识结构与思想方法.md",
       "color": "4",
       "x": 1384,
-      "y": 2448,
+      "y": 2532,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kbe3be26ec36718"
@@ -1160,7 +1160,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用集合语言刻画具体问题中的函数关系.md",
       "color": "2",
       "x": 208,
-      "y": 3323,
+      "y": 3491,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kc7d9ca02397028"
@@ -1168,11 +1168,11 @@
     {
       "id": "285d7608ac67a628",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的概念、定义域与值域|函数概念]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念、定义域与值域.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的概念与定义域、值域|函数概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念与定义域、值域.md",
       "color": "2",
       "x": 604,
-      "y": 3330,
+      "y": 3498,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kc0121f42dcd4b4"
@@ -1184,7 +1184,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的三种表示法.md",
       "color": "2",
       "x": 880,
-      "y": 3284,
+      "y": 3452,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K60e9a4965ea335"
@@ -1196,7 +1196,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-区间的概念与数轴表示.md",
       "color": "2",
       "x": 880,
-      "y": 3376,
+      "y": 3544,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K447bb92dc5313d"
@@ -1204,11 +1204,11 @@
     {
       "id": "acdc6c4f46d9fc21",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分段函数|分段函数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分段函数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分段函数的概念|分段函数的概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分段函数的概念.md",
       "color": "2",
       "x": 1252,
-      "y": 3284,
+      "y": 3452,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K452660a1cd6ce9"
@@ -1220,7 +1220,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的构成要素与同一函数.md",
       "color": "2",
       "x": 1252,
-      "y": 3376,
+      "y": 3544,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K458e7bbb6860fa"
@@ -1232,7 +1232,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数单调性的图象直观与符号刻画.md",
       "color": "2",
       "x": 1620,
-      "y": 3284,
+      "y": 3452,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kcbc63fe49b52ea"
@@ -1244,7 +1244,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-偶函数的概念.md",
       "color": "2",
       "x": 1620,
-      "y": 3390,
+      "y": 3558,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K25eef0e7c68a21"
@@ -1256,7 +1256,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数单调性与单调区间的定义.md",
       "color": "2",
       "x": 2016,
-      "y": 3293,
+      "y": 3461,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka4d9d8bdc66345"
@@ -1268,7 +1268,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-奇函数的概念与奇偶性判断前提.md",
       "color": "2",
       "x": 2016,
-      "y": 3390,
+      "y": 3558,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K7403fbaf67bb39"
@@ -1276,11 +1276,11 @@
     {
       "id": "33bac57a82472b4b",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的最大值与最小值|最大(小)值]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的最大值与最小值.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数最大值与最小值的定义|最大(小)值]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数最大值与最小值的定义.md",
       "color": "2",
       "x": 2292,
-      "y": 3293,
+      "y": 3461,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kd75b5121390b52"
@@ -1292,7 +1292,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-幂函数的概念.md",
       "color": "2",
       "x": 2668,
-      "y": 3284,
+      "y": 3452,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K9b8eab317df7f1"
@@ -1304,7 +1304,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对勾函数的图象与性质.md",
       "color": "5",
       "x": 2668,
-      "y": 3376,
+      "y": 3544,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kffa7da670be8fb"
@@ -1316,7 +1316,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-五个典型幂函数的图象与性质.md",
       "color": "2",
       "x": 3040,
-      "y": 3284,
+      "y": 3452,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K17b3590f9eee62"
@@ -1328,7 +1328,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数概念的发展历程.md",
       "color": "5",
       "x": 208,
-      "y": 3663,
+      "y": 3915,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Kba66092d8e082f"
@@ -1340,7 +1340,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用计算机软件绘制函数图象.md",
       "color": "5",
       "x": 208,
-      "y": 3755,
+      "y": 4007,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K0a4d95ecac05f7"
@@ -1352,7 +1352,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念与性质本章回顾.md",
       "color": "4",
       "x": 208,
-      "y": 3847,
+      "y": 4099,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ke6881de3976c6d"
@@ -1364,7 +1364,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的形成与发展文献阅读指导.md",
       "color": "5",
       "x": 604,
-      "y": 3656,
+      "y": 3908,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6c233c0ae9b461"
@@ -1376,7 +1376,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-n次方根与根式的概念.md",
       "color": "2",
       "x": 208,
-      "y": 4379,
+      "y": 4631,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kad5162c876a3d3"
@@ -1388,7 +1388,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分数指数幂的意义.md",
       "color": "2",
       "x": 484,
-      "y": 4321,
+      "y": 4573,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K4a2211b94f5bda"
@@ -1400,7 +1400,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-根式的化简性质.md",
       "color": "2",
       "x": 484,
-      "y": 4413,
+      "y": 4665,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K92281a2f06dde1"
@@ -1412,7 +1412,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有理数指数幂的运算性质.md",
       "color": "2",
       "x": 808,
-      "y": 4333,
+      "y": 4585,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K2404b886ff38ef"
@@ -1424,7 +1424,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-无理数指数幂的意义.md",
       "color": "2",
       "x": 1204,
-      "y": 4333,
+      "y": 4585,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K160a4588437dcd"
@@ -1436,7 +1436,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-实数指数幂的运算性质.md",
       "color": "2",
       "x": 1560,
-      "y": 4333,
+      "y": 4585,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K139bfa036fe210"
@@ -1448,7 +1448,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数增长现象与函数模型.md",
       "color": "2",
       "x": 208,
-      "y": 4727,
+      "y": 4979,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K5a4d9dda420da7"
@@ -1460,7 +1460,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数衰减现象与函数模型.md",
       "color": "2",
       "x": 208,
-      "y": 4819,
+      "y": 5071,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K2f37919a4d699a"
@@ -1472,7 +1472,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数函数的概念.md",
       "color": "2",
       "x": 604,
-      "y": 4735,
+      "y": 4987,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2c5a7ba090005c"
@@ -1484,7 +1484,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-放射性物质的衰减与半衰期.md",
       "color": "5",
       "x": 604,
-      "y": 4827,
+      "y": 5079,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K83604c6e86dfc1"
@@ -1496,7 +1496,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-底数互为倒数的指数函数图象对称性.md",
       "color": "2",
       "x": 1000,
-      "y": 4679,
+      "y": 4931,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6f7fbb29de869e"
@@ -1508,7 +1508,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数增长模型与指数型函数.md",
       "color": "2",
       "x": 1000,
-      "y": 4785,
+      "y": 5037,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K732c640efaa550"
@@ -1520,7 +1520,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数函数的图象和性质.md",
       "color": "2",
       "x": 1396,
-      "y": 4703,
+      "y": 4955,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kb85a0080dad142"
@@ -1532,7 +1532,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-信息技术动态探究指数函数性质.md",
       "color": "5",
       "x": 1680,
-      "y": 4696,
+      "y": 4948,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf1a9015f86ddae"
@@ -1540,11 +1540,11 @@
     {
       "id": "503a9796efbab704",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数|对数概念]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）|对数概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）.md",
       "color": "2",
       "x": 2168,
-      "y": 4735,
+      "y": 4987,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K88904de2a9cb01"
@@ -1556,7 +1556,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数与对数的互化及对数基本性质.md",
       "color": "2",
       "x": 2444,
-      "y": 4679,
+      "y": 4931,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kdc5a2e23bc3bae"
@@ -1568,7 +1568,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的发明史与思想方法.md",
       "color": "5",
       "x": 2444,
-      "y": 4785,
+      "y": 5037,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ka5fc93d8469d64"
@@ -1580,7 +1580,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的运算性质.md",
       "color": "2",
       "x": 2840,
-      "y": 4686,
+      "y": 4938,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K5686249951d7bf"
@@ -1592,7 +1592,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数概念的形成与发展文献阅读与写作.md",
       "color": "5",
       "x": 2840,
-      "y": 4778,
+      "y": 5030,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K96c008980713d3"
@@ -1604,7 +1604,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数换底公式.md",
       "color": "2",
       "x": 3236,
-      "y": 4686,
+      "y": 4938,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ke928b8d523c4f6"
@@ -1616,7 +1616,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用描点法画对数函数的图象.md",
       "color": "2",
       "x": 208,
-      "y": 5146,
+      "y": 5482,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K350fee739b1241"
@@ -1628,7 +1628,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数函数与一次函数的增长差异.md",
       "color": "2",
       "x": 208,
-      "y": 5238,
+      "y": 5574,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kd77e3e044f6fb8"
@@ -1640,7 +1640,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数函数的概念.md",
       "color": "2",
       "x": 208,
-      "y": 5330,
+      "y": 5666,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K1dd990a1c37238"
@@ -1652,7 +1652,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-底数互为倒数的对数函数图象对称性.md",
       "color": "2",
       "x": 604,
-      "y": 5159,
+      "y": 5495,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Keba25b635c8fc1"
@@ -1664,7 +1664,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数函数的图象和性质.md",
       "color": "2",
       "x": 1000,
-      "y": 5166,
+      "y": 5502,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K05aa8003719b01"
@@ -1676,7 +1676,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-反函数的概念与指对数互为反函数.md",
       "color": "2",
       "x": 1284,
-      "y": 5093,
+      "y": 5429,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ke351fee17989c9"
@@ -1688,7 +1688,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数函数与一次函数的增长差异.md",
       "color": "2",
       "x": 1284,
-      "y": 5199,
+      "y": 5535,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ka4270ed2f8b2ba"
@@ -1700,7 +1700,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-互为反函数的两个函数图象间的关系.md",
       "color": "5",
       "x": 1680,
-      "y": 5093,
+      "y": 5429,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K7d3bd5d483bb92"
@@ -1712,7 +1712,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的零点与方程解的关系.md",
       "color": "2",
       "x": 208,
-      "y": 5653,
+      "y": 5989,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kb61475614b6109"
@@ -1724,7 +1724,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-应用已知函数模型与模型的适用条件.md",
       "color": "2",
       "x": 208,
-      "y": 5788,
+      "y": 6124,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K14f08f0399013e"
@@ -1736,7 +1736,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数零点存在定理.md",
       "color": "2",
       "x": 604,
-      "y": 5596,
+      "y": 5932,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kc78f4f499ebd07"
@@ -1748,7 +1748,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-中外历史上的方程求解.md",
       "color": "5",
       "x": 604,
-      "y": 5688,
+      "y": 6024,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kb1d05658735cc0"
@@ -1760,7 +1760,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用函数建立数学模型解决实际问题的基本过程.md",
       "color": "2",
       "x": 604,
-      "y": 5788,
+      "y": 6124,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K0d026cbb9985d6"
@@ -1772,7 +1772,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二分法的思想与概念.md",
       "color": "2",
       "x": 976,
-      "y": 5598,
+      "y": 5934,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K1c23041b430720"
@@ -1784,7 +1784,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-指数函数与对数函数全章小结.md",
       "color": "4",
       "x": 976,
-      "y": 5774,
+      "y": 6110,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K963a6af13b42b6"
@@ -1796,7 +1796,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-茶水冷却数据的收集与函数类型选择.md",
       "color": "5",
       "x": 976,
-      "y": 5866,
+      "y": 6202,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "Kc5b989857ea0ad"
@@ -1808,7 +1808,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用二分法求方程近似解的一般步骤与精确度.md",
       "color": "2",
       "x": 1372,
-      "y": 5627,
+      "y": 5963,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K003ee740535f66"
@@ -1820,7 +1820,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-茶水冷却函数模型的建立、检验与求解.md",
       "color": "5",
       "x": 1372,
-      "y": 5726,
+      "y": 6062,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kd2d02aa68d2ef6"
@@ -1832,7 +1832,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二分法求方程近似解的程序框图与算法实现.md",
       "color": "2",
       "x": 1712,
-      "y": 5620,
+      "y": 5956,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K0a1fd794bfec07"
@@ -1844,7 +1844,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数学建模活动的选题、实施要求与研究报告规范.md",
       "color": "5",
       "x": 1712,
-      "y": 5726,
+      "y": 6062,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "Kd5e26f0d916667"
@@ -1856,7 +1856,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的概念、复数集与实部虚部.md",
       "color": "2",
       "x": 208,
-      "y": 6420,
+      "y": 6756,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kd7b5170b6f7d33"
@@ -1868,7 +1868,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数系的扩充与虚数单位.md",
       "color": "2",
       "x": 208,
-      "y": 6512,
+      "y": 6848,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kd81722dffad84e"
@@ -1880,7 +1880,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数相等与复数的分类条件.md",
       "color": "2",
       "x": 492,
-      "y": 6441,
+      "y": 6777,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kf9d9fabc6d254e"
@@ -1892,7 +1892,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复平面与复数和点的一一对应.md",
       "color": "2",
       "x": 768,
-      "y": 6380,
+      "y": 6716,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K1940f195a66389"
@@ -1904,7 +1904,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的分类体系与数集包含关系.md",
       "color": "2",
       "x": 768,
-      "y": 6472,
+      "y": 6808,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K5fff3d1b23d006"
@@ -1916,7 +1916,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的向量表示.md",
       "color": "2",
       "x": 1164,
-      "y": 6340,
+      "y": 6676,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K7ba53e3006b760"
@@ -1928,7 +1928,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-共轭复数.md",
       "color": "2",
       "x": 1164,
-      "y": 6432,
+      "y": 6768,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka0121765be6c9b"
@@ -1940,7 +1940,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的模.md",
       "color": "2",
       "x": 1488,
-      "y": 6340,
+      "y": 6676,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka98a143c1173d7"
@@ -1952,7 +1952,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的加法法则.md",
       "color": "2",
       "x": 1856,
-      "y": 6537,
+      "y": 6873,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kb1b0d61102c774"
@@ -1964,7 +1964,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的乘法法则.md",
       "color": "2",
       "x": 2180,
-      "y": 6364,
+      "y": 6700,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K74d0d0a1118abd"
@@ -1976,7 +1976,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数加法的运算律.md",
       "color": "2",
       "x": 2180,
-      "y": 6502,
+      "y": 6838,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K086b2da955d497"
@@ -1988,7 +1988,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数加法的几何意义.md",
       "color": "2",
       "x": 2180,
-      "y": 6594,
+      "y": 6930,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K31e771d4bdda5b"
@@ -2000,7 +2000,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的减法法则.md",
       "color": "2",
       "x": 2180,
-      "y": 6686,
+      "y": 7022,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K860bf50fd891c9"
@@ -2012,7 +2012,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的除法法则与分母实数化.md",
       "color": "2",
       "x": 2520,
-      "y": 6347,
+      "y": 6683,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K4fc0ae4897ccc0"
@@ -2024,7 +2024,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数乘法的运算律.md",
       "color": "2",
       "x": 2520,
-      "y": 6439,
+      "y": 6775,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K90f69e047c2cdc"
@@ -2036,7 +2036,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数范围内实系数一元二次方程的求根公式.md",
       "color": "2",
       "x": 2916,
-      "y": 6340,
+      "y": 6676,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kbdee225d4e0b2a"
@@ -2048,7 +2048,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的三角表示式、辐角与辐角主值.md",
       "color": "2",
       "x": 208,
-      "y": 7066,
+      "y": 7402,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K75b80be66ba757"
@@ -2060,7 +2060,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量的模与方向角表示复数.md",
       "color": "2",
       "x": 208,
-      "y": 7158,
+      "y": 7494,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K7171603ceae2a7"
@@ -2072,7 +2072,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数乘法的三角表示法则.md",
       "color": "2",
       "x": 492,
-      "y": 7031,
+      "y": 7367,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K9a649efeaa3651"
@@ -2084,7 +2084,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数三角形式相等的充要条件.md",
       "color": "2",
       "x": 492,
-      "y": 7123,
+      "y": 7459,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K8e8ad8066bbe2a"
@@ -2096,7 +2096,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的乘方与棣莫弗定理.md",
       "color": "5",
       "x": 832,
-      "y": 6952,
+      "y": 7288,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K7e1e2ce690b0ae"
@@ -2108,7 +2108,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数乘法的几何意义.md",
       "color": "2",
       "x": 832,
-      "y": 7044,
+      "y": 7380,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Ke18652610f1352"
@@ -2120,7 +2120,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数除法的三角表示法则.md",
       "color": "2",
       "x": 832,
-      "y": 7136,
+      "y": 7472,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K1b095d41487888"
@@ -2132,7 +2132,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-1的3次方根的求解.md",
       "color": "5",
       "x": 1228,
-      "y": 6984,
+      "y": 7320,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kb8b1c133557aae"
@@ -2144,7 +2144,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-1的3次方根的几何意义与性质.md",
       "color": "5",
       "x": 1568,
-      "y": 6977,
+      "y": 7313,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6e534f2067e9e2"
@@ -2156,7 +2156,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数全章知识结构.md",
       "color": "4",
       "x": 2056,
-      "y": 6952,
+      "y": 7288,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K91bbacc9375e1c"
@@ -2168,7 +2168,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-代数基本定理与一元n次方程的根.md",
       "color": "5",
       "x": 2056,
-      "y": 7044,
+      "y": 7380,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K015c04c16430c0"
@@ -2180,7 +2180,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数全章核心思想与联系回顾.md",
       "color": "4",
       "x": 2452,
-      "y": 6952,
+      "y": 7288,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K594ad452d8222c"
@@ -2192,7 +2192,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元多项式方程的根与系数关系.md",
       "color": "5",
       "x": 2452,
-      "y": 7044,
+      "y": 7380,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K21e9f48215cb7e"
@@ -2204,7 +2204,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-任意角的概念.md",
       "color": "2",
       "x": 208,
-      "y": 7724,
+      "y": 8060,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2a660e54adddd9"
@@ -2216,7 +2216,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-角度制与弧长半径比值.md",
       "color": "2",
       "x": 484,
-      "y": 7632,
+      "y": 7968,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kf174f4e129bd47"
@@ -2228,7 +2228,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-任意角的加法与减法.md",
       "color": "2",
       "x": 484,
-      "y": 7724,
+      "y": 8060,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K9067de25960148"
@@ -2240,7 +2240,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-象限角与轴线角.md",
       "color": "2",
       "x": 484,
-      "y": 7816,
+      "y": 8152,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K35210e9f1fa13c"
@@ -2252,7 +2252,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弧度制与1弧度的角.md",
       "color": "2",
       "x": 856,
-      "y": 7648,
+      "y": 7984,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kf01c50e8a42f05"
@@ -2264,7 +2264,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-终边相同的角.md",
       "color": "2",
       "x": 856,
-      "y": 7816,
+      "y": 8152,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kde8c851e26c583"
@@ -2276,7 +2276,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-角度与弧度的换算.md",
       "color": "2",
       "x": 1140,
-      "y": 7650,
+      "y": 7986,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kce9a700d643cc1"
@@ -2288,7 +2288,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弧度制下角与实数的一一对应及扇形公式.md",
       "color": "2",
       "x": 1480,
-      "y": 7643,
+      "y": 7979,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8511cdbe6669b4"
@@ -2300,7 +2300,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角函数的定义.md",
       "color": "2",
       "x": 1968,
-      "y": 7751,
+      "y": 8087,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K4fef0976bab5be"
@@ -2312,7 +2312,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式一.md",
       "color": "2",
       "x": 2244,
-      "y": 7632,
+      "y": 7968,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K36023b4ca68112"
@@ -2324,7 +2324,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角函数的定义域与各象限值的符号.md",
       "color": "2",
       "x": 2244,
-      "y": 7726,
+      "y": 8062,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf12678a8995145"
@@ -2336,7 +2336,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-终边上任意一点的三角函数坐标公式.md",
       "color": "2",
       "x": 2244,
-      "y": 7832,
+      "y": 8168,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K52d166a2c3dfd4"
@@ -2348,7 +2348,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-同角三角函数的基本关系.md",
       "color": "2",
       "x": 2640,
-      "y": 7632,
+      "y": 7968,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kcb7258df295d92"
@@ -2360,7 +2360,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式二至公式四.md",
       "color": "2",
       "x": 208,
-      "y": 8174,
+      "y": 8510,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kbe30b283c2f5f4"
@@ -2372,7 +2372,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式五.md",
       "color": "2",
       "x": 492,
-      "y": 8112,
+      "y": 8448,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K95094414ec1bdf"
@@ -2384,7 +2384,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用公式一至四将任意角化为锐角的步骤.md",
       "color": "2",
       "x": 492,
-      "y": 8204,
+      "y": 8540,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kfe02714d460578"
@@ -2396,7 +2396,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式六与诱导公式体系.md",
       "color": "2",
       "x": 888,
-      "y": 8112,
+      "y": 8448,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K0e6daf8d1094af"
@@ -2408,7 +2408,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦曲线的形成与特征.md",
       "color": "2",
       "x": 1264,
-      "y": 8293,
+      "y": 8629,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kb13a6052e04fc5"
@@ -2420,7 +2420,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象.md",
       "color": "2",
       "x": 1264,
-      "y": 8385,
+      "y": 8721,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K6d60e790f1cac6"
@@ -2432,7 +2432,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用单位圆的性质研究正弦函数、余弦函数的性质.md",
       "color": "5",
       "x": 1264,
-      "y": 8477,
+      "y": 8813,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K266573919f1f1d"
@@ -2440,11 +2440,11 @@
     {
       "id": "bc664bfb274352ed",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-周期函数及正弦函数、余弦函数的周期性|周期与奇偶]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义|周期与奇偶]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义.md",
       "color": "2",
       "x": 1660,
-      "y": 8251,
+      "y": 8587,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K43713c67f6b8df"
@@ -2456,7 +2456,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数的五点画图法.md",
       "color": "2",
       "x": 1660,
-      "y": 8343,
+      "y": 8679,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K8e64e1fde6c669"
@@ -2468,7 +2468,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦函数的图象与余弦曲线.md",
       "color": "2",
       "x": 1660,
-      "y": 8495,
+      "y": 8831,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K114729697ab3d2"
@@ -2480,7 +2480,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象.md",
       "color": "2",
       "x": 2056,
-      "y": 8112,
+      "y": 8448,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6a1a8abfa5a765"
@@ -2492,7 +2492,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切函数的周期性与奇偶性.md",
       "color": "2",
       "x": 2056,
-      "y": 8236,
+      "y": 8572,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K8bbaacbaba883a"
@@ -2500,11 +2500,11 @@
     {
       "id": "c5f24da3ae0b6d6a",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的单调性|单调与最值]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的单调性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间|单调与最值]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间.md",
       "color": "2",
       "x": 2056,
-      "y": 8328,
+      "y": 8664,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K1601fff7cf4fc6"
@@ -2516,7 +2516,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的最大值与最小值.md",
       "color": "2",
       "x": 2056,
-      "y": 8420,
+      "y": 8756,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ke947befcf3abd0"
@@ -2528,7 +2528,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的奇偶性.md",
       "color": "2",
       "x": 2056,
-      "y": 8526,
+      "y": 8862,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kda4f58b6857b76"
@@ -2540,7 +2540,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切曲线及其图象特征.md",
       "color": "2",
       "x": 2452,
-      "y": 8134,
+      "y": 8470,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kf5f6beb9c4d21b"
@@ -2552,7 +2552,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切函数的单调性与值域.md",
       "color": "2",
       "x": 2824,
-      "y": 8134,
+      "y": 8470,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka69454566700e5"
@@ -2564,7 +2564,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角和的余弦公式.md",
       "color": "2",
       "x": 208,
-      "y": 8915,
+      "y": 9419,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K0fc4b734742ba8"
@@ -2576,7 +2576,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角差的余弦公式.md",
       "color": "2",
       "x": 208,
-      "y": 9007,
+      "y": 9511,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K520663986f1dca"
@@ -2588,7 +2588,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角和与差的正弦公式.md",
       "color": "2",
       "x": 548,
-      "y": 8877,
+      "y": 9381,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kb57c2917e78301"
@@ -2600,7 +2600,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用和角公式与信息技术制作三角函数表.md",
       "color": "5",
       "x": 548,
-      "y": 8969,
+      "y": 9473,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K33c9e5d7433ada"
@@ -2612,7 +2612,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角和与差的正切公式与和差角公式体系.md",
       "color": "2",
       "x": 944,
-      "y": 8792,
+      "y": 9296,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K5a3cd172caccae"
@@ -2624,7 +2624,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-积化和差、和差化积中的换元与化归思想.md",
       "color": "2",
       "x": 944,
-      "y": 8884,
+      "y": 9388,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K39bc466751c8f9"
@@ -2636,7 +2636,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-辅助角变换与三角恒等变换的化归应用.md",
       "color": "2",
       "x": 944,
-      "y": 8990,
+      "y": 9494,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K7e34994c93c770"
@@ -2648,7 +2648,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二倍角的正弦、余弦和正切公式.md",
       "color": "2",
       "x": 1340,
-      "y": 8826,
+      "y": 9330,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2c827233ff324a"
@@ -2660,7 +2660,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-半角公式与三角恒等变换的角分析特点.md",
       "color": "2",
       "x": 1616,
-      "y": 8819,
+      "y": 9323,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kcbd11a6c544ae3"
@@ -2672,7 +2672,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-匀速圆周运动的三角函数模型.md",
       "color": "2",
       "x": 208,
-      "y": 9279,
+      "y": 9783,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kd070253b7032d2"
@@ -2684,7 +2684,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角学与天文学的发展历史.md",
       "color": "5",
       "x": 208,
-      "y": 9371,
+      "y": 9875,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3ed6f2e67d1a99"
@@ -2696,7 +2696,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
       "color": "2",
       "x": 208,
-      "y": 9463,
+      "y": 9967,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K5e2e696d35ba10"
@@ -2708,7 +2708,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
       "color": "2",
       "x": 604,
-      "y": 9276,
+      "y": 9780,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K3820a3c96c90da"
@@ -2720,7 +2720,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
       "color": "2",
       "x": 604,
-      "y": 9463,
+      "y": 9967,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kda078bd5cb3329"
@@ -2732,7 +2732,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
       "color": "2",
       "x": 1000,
-      "y": 9283,
+      "y": 9787,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kcbc992d5d4cd24"
@@ -2744,7 +2744,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md",
       "color": "5",
       "x": 1000,
-      "y": 9375,
+      "y": 9879,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb0ca5822d42fec"
@@ -2752,11 +2752,11 @@
     {
       "id": "a0e0dd6342b15f80",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简谐运动的三角函数模型与物理量|简谐与电流]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简谐运动的三角函数模型与物理量.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立|简谐与电流]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立.md",
       "color": "2",
       "x": 1000,
-      "y": 9481,
+      "y": 9985,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K5c7a8b389d52f1"
@@ -2768,7 +2768,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用三角函数模型解决实际周期问题的一般步骤.md",
       "color": "2",
       "x": 1396,
-      "y": 9280,
+      "y": 9784,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K908c28eeb89b0e"
@@ -2780,7 +2780,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交变电流的三角函数模型.md",
       "color": "2",
       "x": 1396,
-      "y": 9465,
+      "y": 9969,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kbcb54d5fe55a02"
@@ -2792,7 +2792,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-人体周期运动与声音中的正弦函数模型.md",
       "color": "5",
       "x": 1396,
-      "y": 9557,
+      "y": 10061,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K35ae54360857a3"
@@ -2804,7 +2804,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角函数全章知识结构与核心思想回顾.md",
       "color": "4",
       "x": 1792,
-      "y": 9273,
+      "y": 9777,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K4681722ec15af9"
@@ -15019,6 +15019,90 @@
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf0c379f153c467"
+    },
+    {
+      "id": "e8eda9a33048fef3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的推导性质（性质5至性质7）|不等式的推导性质（性质5至性质7）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的推导性质（性质5至性质7）.md",
+      "mathmap_atom_id": "Kc0eaa74145819f",
+      "color": "2",
+      "x": 880,
+      "y": 2292,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "145e270aa75592c8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数与一元二次方程、不等式解的对应关系|二次函数与一元二次方程、不等式解的对应关系]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数与一元二次方程、不等式解的对应关系.md",
+      "mathmap_atom_id": "Kc13f32b0b96037",
+      "color": "2",
+      "x": 532,
+      "y": 2656,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "e92fc10e91f471cc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-一次函数与二次函数的定义域和值域|一次函数与二次函数的定义域和值域]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一次函数与二次函数的定义域和值域.md",
+      "mathmap_atom_id": "K9adea248ada7c3",
+      "color": "2",
+      "x": 604,
+      "y": 3654,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "c834b17e21dc3401",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-常用对数与自然对数|常用对数与自然对数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常用对数与自然对数.md",
+      "mathmap_atom_id": "Kc268067b2f6df5",
+      "color": "2",
+      "x": 2168,
+      "y": 5154,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "f4fcbd8311932865",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数与余弦函数的周期性|正弦函数与余弦函数的周期性]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数与余弦函数的周期性.md",
+      "mathmap_atom_id": "K74122b41b2a38e",
+      "color": "2",
+      "x": 1660,
+      "y": 8972,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "b94b6a6d957ab42c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-余弦函数的单调性与单调区间|余弦函数的单调性与单调区间]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦函数的单调性与单调区间.md",
+      "mathmap_atom_id": "K6ce35f9dba2f45",
+      "color": "2",
+      "x": 2056,
+      "y": 9056,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "ba7d69986c5fe719",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简谐运动的定义与物理量（振幅、周期、频率、相位、初相）|简谐运动的定义与物理量（振幅、周期、频率、相位、初相）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简谐运动的定义与物理量（振幅、周期、频率、相位、初相）.md",
+      "mathmap_atom_id": "K8dcfa2fa771ecf",
+      "color": "2",
+      "x": 1000,
+      "y": 10185,
+      "width": 248,
+      "height": 54
     }
   ],
   "edges": [
@@ -22267,6 +22351,55 @@
       "toNode": "aa2323a850715b8b",
       "toSide": "left",
       "color": "4"
+    },
+    {
+      "id": "71acb8ea7d500a2a",
+      "fromNode": "592e81ac87b03f44",
+      "toNode": "e8eda9a33048fef3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "1dbc51ee4ab866c1",
+      "fromNode": "3ad12867d809f33a",
+      "toNode": "145e270aa75592c8",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "bb1c035a6bd70d8d",
+      "fromNode": "285d7608ac67a628",
+      "toNode": "e92fc10e91f471cc",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "cb4707cd9969fa82",
+      "fromNode": "503a9796efbab704",
+      "toNode": "c834b17e21dc3401",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "4fb4d0e0a9e95ef6",
+      "fromNode": "bc664bfb274352ed",
+      "toNode": "f4fcbd8311932865",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "664a440a02f8bdff",
+      "fromNode": "c5f24da3ae0b6d6a",
+      "toNode": "b94b6a6d957ab42c",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "59d3febfdd9bb4e3",
+      "fromNode": "a0e0dd6342b15f80",
+      "toNode": "ba7d69986c5fe719",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

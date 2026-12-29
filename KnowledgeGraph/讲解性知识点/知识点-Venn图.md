@@ -5,7 +5,7 @@ title: "Venn图"
 knowledge_number: 156
 learning_objective: "理解Venn图的概念，会用平面上封闭曲线的内部直观表示集合及其包含关系。"
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-子集.md]]"]
-被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第一章 集合与常用逻辑用语/1.2 集合间的基本关系/集合间的基本关系.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-Venn图.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第一章 集合与常用逻辑用语/1.2 集合间的基本关系/集合间的基本关系.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-Venn图.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-集合间的基本关系.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-集合间的基本关系.canvas]]"]
 ---
 

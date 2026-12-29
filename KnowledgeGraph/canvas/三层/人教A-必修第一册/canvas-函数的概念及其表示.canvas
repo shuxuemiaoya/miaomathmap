@@ -50,8 +50,8 @@
     {
       "id": "3533fdb740b7bd91",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的概念、定义域与值域|知识点-函数的概念、定义域与值域]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数的概念、定义域与值域|重点-函数的概念、定义域与值域]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数符号表示与值域表达式|公式-函数符号表示与值域表达式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念、定义域与值域.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的概念与定义域、值域|知识点-函数的概念与定义域、值域]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数的概念与定义域、值域|重点-函数的概念与定义域、值域]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数符号表示与值域表达式|公式-函数符号表示与值域表达式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念与定义域、值域.md",
       "x": 930,
       "y": 178,
       "width": 330,
@@ -94,13 +94,22 @@
     {
       "id": "43b9f89e0fdfb582",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分段函数|知识点-分段函数]]\n![[KnowledgeGraph/概念或公式/重点/重点-分段函数|重点-分段函数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分段函数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分段函数的概念|知识点-分段函数的概念]]\n![[KnowledgeGraph/概念或公式/重点/重点-分段函数的概念|重点-分段函数的概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分段函数的概念.md",
       "x": 2090,
       "y": 340,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K452660a1cd6ce9"
+    },
+    {
+      "id": "ad230e1292689f80",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-一次函数与二次函数的定义域和值域|知识点-一次函数与二次函数的定义域和值域]]\n![[KnowledgeGraph/概念或公式/重点/重点-一次函数与二次函数的定义域和值域|重点-一次函数与二次函数的定义域和值域]]\n![[KnowledgeGraph/概念或公式/公式/公式-一次函数与二次函数的定义域和值域公式|公式-一次函数与二次函数的定义域和值域公式]]",
+      "x": 930,
+      "y": 488,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -150,6 +159,13 @@
       "toNode": "43b9f89e0fdfb582",
       "toSide": "left",
       "label": "分段刻画"
+    },
+    {
+      "id": "70b3961cb557b744",
+      "fromNode": "3533fdb740b7bd91",
+      "toNode": "ad230e1292689f80",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

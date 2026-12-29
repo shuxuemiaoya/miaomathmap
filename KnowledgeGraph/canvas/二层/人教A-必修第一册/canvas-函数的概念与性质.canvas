@@ -39,8 +39,8 @@
     {
       "id": "f563fe3ca76af8be",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的概念、定义域与值域|函数概念]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念、定义域与值域.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的概念与定义域、值域|函数概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的概念与定义域、值域.md",
       "x": 0,
       "y": 478,
       "width": 120,
@@ -72,8 +72,8 @@
     {
       "id": "d253e048fcb29ae0",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分段函数|分段函数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分段函数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分段函数的概念|分段函数的概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分段函数的概念.md",
       "x": 500,
       "y": 478,
       "width": 120,
@@ -103,8 +103,8 @@
     {
       "id": "d191301907f18a22",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的最大值与最小值|最大(小)值]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的最大值与最小值.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数最大值与最小值的定义|最大(小)值]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数最大值与最小值的定义.md",
       "x": 840,
       "y": 478,
       "width": 156,

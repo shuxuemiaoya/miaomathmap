@@ -83,8 +83,8 @@
     {
       "id": "6782c49884f92ee3",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-周期函数及正弦函数、余弦函数的周期性|知识点-周期函数及正弦函数、余弦函数的周期性]]\n![[KnowledgeGraph/概念或公式/重点/重点-周期函数及正弦函数、余弦函数的周期性|重点-周期函数及正弦函数、余弦函数的周期性]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义|知识点-周期函数、周期与最小正周期的定义]]\n![[KnowledgeGraph/概念或公式/重点/重点-周期函数、周期与最小正周期的定义|重点-周期函数、周期与最小正周期的定义]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义.md",
       "x": 1510,
       "y": 600,
       "width": 330,
@@ -105,8 +105,8 @@
     {
       "id": "d483731d85dc8f3f",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的单调性|知识点-正弦函数、余弦函数的单调性]]\n![[KnowledgeGraph/概念或公式/重点/重点-正弦函数、余弦函数的单调性|重点-正弦函数、余弦函数的单调性]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的单调性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间|知识点-正弦函数的单调性与单调区间]]\n![[KnowledgeGraph/概念或公式/重点/重点-正弦函数的单调性与单调区间|重点-正弦函数的单调性与单调区间]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间.md",
       "x": 2090,
       "y": 340,
       "width": 330,
@@ -119,7 +119,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-正切函数的周期性与奇偶性|知识点-正切函数的周期性与奇偶性]]\n![[KnowledgeGraph/概念或公式/重点/重点-正切函数的周期性与奇偶性|重点-正切函数的周期性与奇偶性]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切函数的周期性与奇偶性.md",
       "x": 2090,
-      "y": 600,
+      "y": 943,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K8bbaacbaba883a"
@@ -167,6 +167,24 @@
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ka69454566700e5"
+    },
+    {
+      "id": "3d8bcc3c97b6878f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数与余弦函数的周期性|知识点-正弦函数与余弦函数的周期性]]\n![[KnowledgeGraph/概念或公式/重点/重点-正弦函数与余弦函数的周期性|重点-正弦函数与余弦函数的周期性]]\n![[KnowledgeGraph/概念或公式/公式/公式-正弦函数与余弦函数的周期性公式|公式-正弦函数与余弦函数的周期性公式]]",
+      "x": 1510,
+      "y": 910,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "316b1b22329c7fc7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-余弦函数的单调性与单调区间|知识点-余弦函数的单调性与单调区间]]\n![[KnowledgeGraph/概念或公式/重点/重点-余弦函数的单调性与单调区间|重点-余弦函数的单调性与单调区间]]",
+      "x": 2090,
+      "y": 650,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -264,6 +282,20 @@
       "toNode": "eeade1b797a2e5fe",
       "toSide": "left",
       "label": "渐近线与值域"
+    },
+    {
+      "id": "356f6186a1cfd58e",
+      "fromNode": "6782c49884f92ee3",
+      "toNode": "3d8bcc3c97b6878f",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "4c2121fc0f3bc89b",
+      "fromNode": "d483731d85dc8f3f",
+      "toNode": "316b1b22329c7fc7",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

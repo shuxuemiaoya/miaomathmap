@@ -39,8 +39,8 @@
     {
       "id": "39afb32a7e73bec9",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]\n![[KnowledgeGraph/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）|知识点-对数的概念（底数与真数）]]\n![[KnowledgeGraph/概念或公式/重点/重点-对数的概念（底数与真数）|重点-对数的概念（底数与真数）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）.md",
       "x": 350,
       "y": 200,
       "width": 330,
@@ -79,6 +79,15 @@
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ke928b8d523c4f6"
+    },
+    {
+      "id": "959a7508ab8f7518",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-常用对数与自然对数|知识点-常用对数与自然对数]]\n![[KnowledgeGraph/概念或公式/重点/重点-常用对数与自然对数|重点-常用对数与自然对数]]\n![[KnowledgeGraph/概念或公式/概念/概念-常用对数|概念-常用对数]]\n![[KnowledgeGraph/概念或公式/概念/概念-自然对数|概念-自然对数]]\n![[KnowledgeGraph/概念或公式/公式/公式-常用对数与自然对数记法|公式-常用对数与自然对数记法]]",
+      "x": 350,
+      "y": 510,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -112,6 +121,13 @@
       "toNode": "e936a2acf947cf9b",
       "toSide": "left",
       "label": "跨底转化"
+    },
+    {
+      "id": "95ae89053ace45da",
+      "fromNode": "39afb32a7e73bec9",
+      "toNode": "959a7508ab8f7518",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

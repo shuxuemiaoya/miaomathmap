@@ -39,8 +39,8 @@
     {
       "id": "87c035599e8fe075",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简谐运动的三角函数模型与物理量|知识点-简谐运动的三角函数模型与物理量]]\n![[KnowledgeGraph/概念或公式/重点/重点-简谐运动的三角函数模型与物理量|重点-简谐运动的三角函数模型与物理量]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简谐运动的三角函数模型与物理量.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立|知识点-弹簧振子简谐运动模型的建立]]\n![[KnowledgeGraph/概念或公式/重点/重点-弹簧振子简谐运动模型的建立|重点-弹簧振子简谐运动模型的建立]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立.md",
       "x": 350,
       "y": 200,
       "width": 330,
@@ -68,6 +68,15 @@
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K908c28eeb89b0e"
+    },
+    {
+      "id": "cdede900fb706edb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简谐运动的定义与物理量（振幅、周期、频率、相位、初相）|知识点-简谐运动的定义与物理量（振幅、周期、频率、相位、初相）]]\n![[KnowledgeGraph/概念或公式/重点/重点-简谐运动的定义与物理量（振幅、周期、频率、相位、初相）|重点-简谐运动的定义与物理量（振幅、周期、频率、相位、初相）]]\n![[KnowledgeGraph/概念或公式/概念/概念-简谐运动|概念-简谐运动]]\n![[KnowledgeGraph/概念或公式/概念/概念-简谐运动的振幅、周期、频率、相位与初相|概念-简谐运动的振幅、周期、频率、相位与初相]]\n![[KnowledgeGraph/概念或公式/公式/公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式|公式-简谐运动模型及振幅、周期、频率、相位、初相对照公式]]",
+      "x": 350,
+      "y": 510,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -93,6 +102,13 @@
       "toNode": "dee3e0acda21830c",
       "toSide": "left",
       "label": "建模归纳"
+    },
+    {
+      "id": "4b72d0bbf2164ff1",
+      "fromNode": "87c035599e8fe075",
+      "toNode": "cdede900fb706edb",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

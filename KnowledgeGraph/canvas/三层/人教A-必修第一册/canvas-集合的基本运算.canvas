@@ -39,8 +39,8 @@
     {
       "id": "b52d1e0a55d683d6",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与基本运算性质|知识点-交集的概念与基本运算性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-交集的概念与基本运算性质|重点-交集的概念与基本运算性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与基本运算性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示|知识点-交集的概念与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-交集的概念与表示|重点-交集的概念与表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示.md",
       "mathmap_atom_id": "K48fb147bce6c81",
       "x": 830,
       "y": 260,
@@ -61,8 +61,8 @@
     {
       "id": "b3b92bd590945b3c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质|知识点-并集的概念与基本运算性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-并集的概念与基本运算性质|重点-并集的概念与基本运算性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示|知识点-并集的概念与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-并集的概念与表示|重点-并集的概念与表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示.md",
       "mathmap_atom_id": "K121b61a6d8689b",
       "x": 830,
       "y": 60,

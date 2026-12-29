@@ -30,7 +30,7 @@
     {
       "id": "2ddb32e485f2e5cf",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数|知识点-对数的概念与常用、自然对数]]\n![[KnowledgeGraph/概念或公式/重点/重点-对数的概念与常用、自然对数|重点-对数的概念与常用、自然对数]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）|知识点-对数的概念（底数与真数）]]\n![[KnowledgeGraph/概念或公式/重点/重点-对数的概念（底数与真数）|重点-对数的概念（底数与真数）]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -68,7 +68,7 @@
       "type": "text",
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-指数与对数的互化及对数基本性质|知识点-指数与对数的互化及对数基本性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-指数与对数的互化及对数基本性质|重点-指数与对数的互化及对数基本性质]]",
       "x": 450,
-      "y": 400,
+      "y": 743,
       "width": 330,
       "height": 200
     },
@@ -77,7 +77,7 @@
       "type": "text",
       "text": "[[KnowledgeGraph/问题袋/思考-利用指对互化证明对数基本性质|思考-利用指对互化证明对数基本性质]]",
       "x": 1030,
-      "y": 350,
+      "y": 660,
       "width": 250,
       "height": 60
     },
@@ -86,7 +86,7 @@
       "type": "text",
       "text": "[[KnowledgeGraph/习题/Q070000000286|Q070000000286]]",
       "x": 1030,
-      "y": 470,
+      "y": 780,
       "width": 250,
       "height": 60
     },
@@ -95,9 +95,18 @@
       "type": "text",
       "text": "[[KnowledgeGraph/习题/Q070000000287|Q070000000287]]",
       "x": 1030,
-      "y": 590,
+      "y": 900,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "2b0b50192bc908d4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-常用对数与自然对数|知识点-常用对数与自然对数]]\n![[KnowledgeGraph/概念或公式/重点/重点-常用对数与自然对数|重点-常用对数与自然对数]]\n![[KnowledgeGraph/概念或公式/概念/概念-常用对数|概念-常用对数]]\n![[KnowledgeGraph/概念或公式/概念/概念-自然对数|概念-自然对数]]\n![[KnowledgeGraph/概念或公式/公式/公式-常用对数与自然对数记法|公式-常用对数与自然对数记法]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -148,6 +157,13 @@
       "fromNode": "2ddb32e485f2e5cf",
       "fromSide": "bottom",
       "toNode": "e3a2ce0ec5a729f8",
+      "toSide": "top"
+    },
+    {
+      "id": "54225a031ff47e42",
+      "fromNode": "2ddb32e485f2e5cf",
+      "toNode": "2b0b50192bc908d4",
+      "fromSide": "bottom",
       "toSide": "top"
     }
   ],

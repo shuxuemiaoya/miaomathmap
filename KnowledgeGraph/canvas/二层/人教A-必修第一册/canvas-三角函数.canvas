@@ -165,8 +165,8 @@
     {
       "id": "268274284933bd6c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-周期函数及正弦函数、余弦函数的周期性|周期与奇偶]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数及正弦函数、余弦函数的周期性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义|周期与奇偶]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义.md",
       "x": 1509,
       "y": 494,
       "width": 55,
@@ -176,8 +176,8 @@
     {
       "id": "e5f586b133616c95",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的单调性|单调与最值]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的单调性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间|单调与最值]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间.md",
       "x": 1614,
       "y": 494,
       "width": 55,
@@ -291,8 +291,8 @@
     {
       "id": "39c8967b8e5a15ce",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简谐运动的三角函数模型与物理量|简谐与电流]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简谐运动的三角函数模型与物理量.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立|简谐与电流]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立.md",
       "x": 2654,
       "y": 494,
       "width": 138,

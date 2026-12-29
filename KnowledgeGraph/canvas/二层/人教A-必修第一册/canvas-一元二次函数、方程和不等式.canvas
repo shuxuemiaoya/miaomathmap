@@ -61,8 +61,8 @@
     {
       "id": "e9f257abe0a71cb2",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质|不等式的性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质（性质1至性质4）|不等式的性质]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质（性质1至性质4）.md",
       "x": 394,
       "y": 454,
       "width": 156,
@@ -134,8 +134,8 @@
     {
       "id": "a94e268bb130fd8a",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数的零点与三个二次的对应关系|三个二次关系]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数的零点与三个二次的对应关系.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数的零点|三个二次关系]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数的零点.md",
       "x": 1398,
       "y": 454,
       "width": 156,

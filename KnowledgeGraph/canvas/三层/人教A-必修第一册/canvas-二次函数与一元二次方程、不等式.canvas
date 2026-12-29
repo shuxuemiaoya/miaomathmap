@@ -50,8 +50,8 @@
     {
       "id": "6f853a3f471f2712",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数的零点与三个二次的对应关系|知识点-二次函数的零点与三个二次的对应关系]]\n![[KnowledgeGraph/概念或公式/重点/重点-二次函数的零点与三个二次的对应关系|重点-二次函数的零点与三个二次的对应关系]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数的零点与三个二次的对应关系.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数的零点|知识点-二次函数的零点]]\n![[KnowledgeGraph/概念或公式/重点/重点-二次函数的零点|重点-二次函数的零点]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数的零点.md",
       "x": 930,
       "y": 200,
       "width": 330,
@@ -79,6 +79,15 @@
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ka2143bf822de22"
+    },
+    {
+      "id": "34690ea51c5c26b9",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二次函数与一元二次方程、不等式解的对应关系|知识点-二次函数与一元二次方程、不等式解的对应关系]]\n![[KnowledgeGraph/概念或公式/重点/重点-二次函数与一元二次方程、不等式解的对应关系|重点-二次函数与一元二次方程、不等式解的对应关系]]\n![[KnowledgeGraph/概念或公式/公式/公式-二次函数与一元二次方程、不等式的解的对应关系|公式-二次函数与一元二次方程、不等式的解的对应关系]]",
+      "x": 930,
+      "y": 510,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -112,6 +121,13 @@
       "toNode": "f5a0c5bc50bbf2f2",
       "toSide": "left",
       "label": "建模回解"
+    },
+    {
+      "id": "4c74820ced665e4e",
+      "fromNode": "6f853a3f471f2712",
+      "toNode": "34690ea51c5c26b9",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

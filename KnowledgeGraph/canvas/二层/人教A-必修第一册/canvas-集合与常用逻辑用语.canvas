@@ -151,8 +151,8 @@
     {
       "id": "e36df1f5b1af5fb5",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与基本运算性质|交集]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与基本运算性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示|交集]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示.md",
       "mathmap_atom_id": "K48fb147bce6c81",
       "x": 963,
       "y": 534,
@@ -162,8 +162,8 @@
     {
       "id": "0a71337f4cc88f1e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质|并集]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与基本运算性质.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示|并集]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示.md",
       "mathmap_atom_id": "K121b61a6d8689b",
       "x": 1063,
       "y": 534,
@@ -256,15 +256,6 @@
       "y": -280,
       "width": 606,
       "height": 300
-    },
-    {
-      "id": "b6a2a9750e48ea2f",
-      "type": "text",
-      "text": "![[KnowledgeGraph/问题袋/情境引入-集合与常用逻辑用语导言|情境引入-集合与常用逻辑用语导言]]",
-      "x": -467,
-      "y": 80,
-      "width": 606,
-      "height": 980
     },
     {
       "id": "0283080c4de2250b",

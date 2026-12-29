@@ -27,7 +27,7 @@
 - **失败保留整批重试**：推送失败时保留同一本地提交中的成果和记录，不标记上传完成；重试不得重复追加本批次。
 
 <!-- mathmap-canvas-contract:start -->
-职责规范源：总控插件 `contracts/pipeline.json`（revision 1）。
+职责规范源：总控插件 `contracts/pipeline.json`（revision 3）。
 - 单源正式教材 L1–L4 创建：`book-llmwiki-chunks-agent`。
 - 单源 Canvas 无损迁移：`mathmap-linker-agent`。
 - 全库总图融合：`mathmap-linker-agent`。

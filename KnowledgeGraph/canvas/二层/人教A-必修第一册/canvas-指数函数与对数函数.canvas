@@ -112,8 +112,8 @@
     {
       "id": "52c1a9fad4018a19",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数|对数概念]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的概念与常用、自然对数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）|对数概念]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对数的概念（底数与真数）.md",
       "x": 972,
       "y": 494,
       "width": 120,
