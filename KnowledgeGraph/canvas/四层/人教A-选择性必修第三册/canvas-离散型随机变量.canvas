@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "73dc99e4fb9cb1c1",
+      "type": "text",
+      "text": "# 离散型随机变量",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5b0cb66cbcb8b2da",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E7%A6%BB%E6%95%A3%E5%9E%8B%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E5%8F%8A%E5%85%B6%E5%88%86%E5%B8%83%E5%88%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "1d97245f0ba33756",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-给随机试验结果直接取值或约定编码|知识点-给随机试验结果直接取值或约定编码]]\n![[KnowledgeGraph/概念或公式/重点/重点-给随机试验结果直接取值或约定编码|重点-给随机试验结果直接取值或约定编码]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7e178205607338cb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-怎样借助数值工具描述随机试验的结果|情境引入-怎样借助数值工具描述随机试验的结果]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "7fd0351a98b58f6c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机变量和离散型随机变量的定义与区分|知识点-随机变量和离散型随机变量的定义与区分]]\n![[KnowledgeGraph/概念或公式/重点/重点-随机变量和离散型随机变量的定义与区分|重点-随机变量和离散型随机变量的定义与区分]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "1465aea99c6b5551",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-从两个试验观察结果与实数的对应|探究-从两个试验观察结果与实数的对应]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "acff4379e7ae49d8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-寻找其他离散型随机变量的例子|思考-寻找其他离散型随机变量的例子]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3e00537c2aeb9e78",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-随机变量概念的历史|小提示-随机变量概念的历史]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "d3a613003521a89c",
+      "fromNode": "7e178205607338cb",
+      "fromSide": "right",
+      "toNode": "1d97245f0ba33756",
+      "toSide": "left"
+    },
+    {
+      "id": "be77c00ccba085ce",
+      "fromNode": "1465aea99c6b5551",
+      "fromSide": "right",
+      "toNode": "7fd0351a98b58f6c",
+      "toSide": "left"
+    },
+    {
+      "id": "e590e6d3c23095cf",
+      "fromNode": "7fd0351a98b58f6c",
+      "fromSide": "right",
+      "toNode": "acff4379e7ae49d8",
+      "toSide": "left"
+    },
+    {
+      "id": "32f362b3cfc0a46e",
+      "fromNode": "7fd0351a98b58f6c",
+      "fromSide": "right",
+      "toNode": "3e00537c2aeb9e78",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3"
+  }
+}

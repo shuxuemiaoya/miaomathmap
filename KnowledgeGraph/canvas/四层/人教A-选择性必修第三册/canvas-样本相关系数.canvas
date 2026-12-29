@@ -1,0 +1,288 @@
+{
+  "nodes": [
+    {
+      "id": "ecc8eb1c1bcce890",
+      "type": "text",
+      "text": "# 样本相关系数",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6858c58a39e52165",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E7%9B%B8%E5%85%B3%E6%80%A7.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "a3e4c15d1d252977",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第八章 成对数据的统计分析/样本相关系数练习|样本相关系数练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2bea5410ba1f076a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-成对数据中心化与象限特征|知识点-成对数据中心化与象限特征]]\n![[KnowledgeGraph/概念或公式/重点/重点-成对数据中心化与象限特征|重点-成对数据中心化与象限特征]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "accebaaa4e1441f4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-寻找量化相关程度的数字特征|情境引入-寻找量化相关程度的数字特征]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3bb3034760905645",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用离差乘积的均值表示相关方向|知识点-用离差乘积的均值表示相关方向]]\n![[KnowledgeGraph/概念或公式/重点/重点-用离差乘积的均值表示相关方向|重点-用离差乘积的均值表示相关方向]]\n![[KnowledgeGraph/概念或公式/公式/公式-成对样本离差乘积的均值|公式-成对样本离差乘积的均值]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "ce3e291dc9109695",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-由中心化散点构造相关方向的度量|思考-由中心化散点构造相关方向的度量]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "14b5a588976124f7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-标准化与样本相关系数|知识点-标准化与样本相关系数]]\n![[KnowledgeGraph/概念或公式/重点/重点-标准化与样本相关系数|重点-标准化与样本相关系数]]\n![[KnowledgeGraph/概念或公式/公式/公式-成对样本两变量的标准差|公式-成对样本两变量的标准差]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "2a8075bb78811c42",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-离差乘积均值能度量相关程度吗|思考-离差乘积均值能度量相关程度吗]]",
+      "x": -50,
+      "y": 828,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "951e8fbf5afb4c0c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用向量夹角推导样本相关系数的范围|知识点-用向量夹角推导样本相关系数的范围]]\n![[KnowledgeGraph/概念或公式/重点/重点-用向量夹角推导样本相关系数的范围|重点-用向量夹角推导样本相关系数的范围]]\n![[KnowledgeGraph/概念或公式/公式/公式-样本相关系数的取值范围|公式-样本相关系数的取值范围]]",
+      "x": 450,
+      "y": 1050,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "ed1d3c12ee7fc51b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-样本相关系数大小如何反映相关程度|问题-样本相关系数大小如何反映相关程度]]",
+      "x": -50,
+      "y": 1152,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3aeabac7eade3457",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-样本相关系数绝对值与线性相关程度|知识点-样本相关系数绝对值与线性相关程度]]\n![[KnowledgeGraph/概念或公式/重点/重点-样本相关系数绝对值与线性相关程度|重点-样本相关系数绝对值与线性相关程度]]\n![[KnowledgeGraph/概念或公式/公式/公式-样本相关系数绝对值为一的共线判定|公式-样本相关系数绝对值为一的共线判定]]",
+      "x": 450,
+      "y": 1375,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c3d534797ae4d256",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-样本相关系数绝对值为一的含义|思考-样本相关系数绝对值为一的含义]]",
+      "x": -50,
+      "y": 1478,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9309b798e897a335",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-样本相关系数为零的含义|小提示-样本相关系数为零的含义]]",
+      "x": 1030,
+      "y": 1478,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6e3ab710070d2ec0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用样本相关系数估计总体相关系数|知识点-用样本相关系数估计总体相关系数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用样本相关系数估计总体相关系数|重点-用样本相关系数估计总体相关系数]]",
+      "x": 450,
+      "y": 1700,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "4b3b8437650d6e80",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003978|LQ070000000204]]",
+      "x": 1030,
+      "y": 1650,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "34c005bd67cac182",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-用软件计算样本相关系数|小提示-用软件计算样本相关系数]]",
+      "x": 1530,
+      "y": 1650,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c29d5a8122650bb3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003979|LQ070000000205]]",
+      "x": 1030,
+      "y": 1770,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5576247771289045",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003980|LQ070000000206]]",
+      "x": 1030,
+      "y": 1890,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "5464af00509c7c44",
+      "fromNode": "accebaaa4e1441f4",
+      "fromSide": "right",
+      "toNode": "2bea5410ba1f076a",
+      "toSide": "left"
+    },
+    {
+      "id": "f55c2c9fc5161de4",
+      "fromNode": "ce3e291dc9109695",
+      "fromSide": "right",
+      "toNode": "3bb3034760905645",
+      "toSide": "left"
+    },
+    {
+      "id": "93cfdafbbca34eef",
+      "fromNode": "2a8075bb78811c42",
+      "fromSide": "right",
+      "toNode": "14b5a588976124f7",
+      "toSide": "left"
+    },
+    {
+      "id": "847bb5cf75c230da",
+      "fromNode": "ed1d3c12ee7fc51b",
+      "fromSide": "right",
+      "toNode": "951e8fbf5afb4c0c",
+      "toSide": "left"
+    },
+    {
+      "id": "a076ea809c244cd6",
+      "fromNode": "c3d534797ae4d256",
+      "fromSide": "right",
+      "toNode": "3aeabac7eade3457",
+      "toSide": "left"
+    },
+    {
+      "id": "2559f9c59f21c730",
+      "fromNode": "3aeabac7eade3457",
+      "fromSide": "right",
+      "toNode": "9309b798e897a335",
+      "toSide": "left"
+    },
+    {
+      "id": "82ca64a22e6c4560",
+      "fromNode": "6e3ab710070d2ec0",
+      "fromSide": "right",
+      "toNode": "4b3b8437650d6e80",
+      "toSide": "left"
+    },
+    {
+      "id": "2650bbc50242d8bf",
+      "fromNode": "4b3b8437650d6e80",
+      "fromSide": "right",
+      "toNode": "34c005bd67cac182",
+      "toSide": "left"
+    },
+    {
+      "id": "05b0624400c9aa84",
+      "fromNode": "6e3ab710070d2ec0",
+      "fromSide": "right",
+      "toNode": "c29d5a8122650bb3",
+      "toSide": "left"
+    },
+    {
+      "id": "93aca16ad3b3ccc4",
+      "fromNode": "6e3ab710070d2ec0",
+      "fromSide": "right",
+      "toNode": "5576247771289045",
+      "toSide": "left"
+    },
+    {
+      "id": "8ac4a446cbedf39f",
+      "fromNode": "2bea5410ba1f076a",
+      "fromSide": "bottom",
+      "toNode": "3bb3034760905645",
+      "toSide": "top"
+    },
+    {
+      "id": "570b22cbd5062eff",
+      "fromNode": "3bb3034760905645",
+      "fromSide": "bottom",
+      "toNode": "14b5a588976124f7",
+      "toSide": "top"
+    },
+    {
+      "id": "1204721cd12bc3ea",
+      "fromNode": "14b5a588976124f7",
+      "fromSide": "bottom",
+      "toNode": "951e8fbf5afb4c0c",
+      "toSide": "top"
+    },
+    {
+      "id": "746b328e8f1ff840",
+      "fromNode": "951e8fbf5afb4c0c",
+      "fromSide": "bottom",
+      "toNode": "3aeabac7eade3457",
+      "toSide": "top"
+    },
+    {
+      "id": "a19b19ac980c9197",
+      "fromNode": "14b5a588976124f7",
+      "fromSide": "bottom",
+      "toNode": "6e3ab710070d2ec0",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3"
+  }
+}

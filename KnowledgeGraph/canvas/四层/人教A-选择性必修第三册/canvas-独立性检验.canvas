@@ -1,0 +1,274 @@
+{
+  "nodes": [
+    {
+      "id": "d6813c3526d89a88",
+      "type": "text",
+      "text": "# 独立性检验",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8e5af7334f19e6b3",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%88%97%E8%81%94%E8%A1%A8%E4%B8%8E%E7%8B%AC%E7%AB%8B%E6%80%A7%E6%A3%80%E9%AA%8C.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2e9f671bf6e16cdb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第八章 成对数据的统计分析/独立性检验练习|独立性检验练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3ef6c90f3eae5815",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-零假设与两个二值分类变量独立|知识点-零假设与两个二值分类变量独立]]\n![[KnowledgeGraph/概念或公式/重点/重点-零假设与两个二值分类变量独立|重点-零假设与两个二值分类变量独立]]\n![[KnowledgeGraph/概念或公式/公式/公式-分类变量独立性检验的零假设式|公式-分类变量独立性检验的零假设式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c27d15b7d458f8b4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-如何减少根据随机样本推断关联时的风险|情境引入-如何减少根据随机样本推断关联时的风险]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0f0193037e0ea5fb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抽样列联表中的频数及随机性|知识点-抽样列联表中的频数及随机性]]\n![[KnowledgeGraph/概念或公式/重点/重点-抽样列联表中的频数及随机性|重点-抽样列联表中的频数及随机性]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "89b16be96a9e2f3b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-卡方统计量的构造与计算|知识点-卡方统计量的构造与计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-卡方统计量的构造与计算|重点-卡方统计量的构造与计算]]\n![[KnowledgeGraph/概念或公式/公式/公式-列联表独立时的期望频数|公式-列联表独立时的期望频数]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "287c3168340a8753",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-怎样构造统计量推断分类变量独立|思考-怎样构造统计量推断分类变量独立]]",
+      "x": -50,
+      "y": 828,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f10d6cad8bacf06d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-卡方独立性检验和小概率临界值|知识点-卡方独立性检验和小概率临界值]]\n![[KnowledgeGraph/概念或公式/重点/重点-卡方独立性检验和小概率临界值|重点-卡方独立性检验和小概率临界值]]\n![[KnowledgeGraph/概念或公式/公式/公式-卡方独立性检验的右尾临界值判定|公式-卡方独立性检验的右尾临界值判定]]",
+      "x": 450,
+      "y": 1050,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "fdd96a73081d75d2",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-多大的卡方取值能够拒绝零假设|问题-多大的卡方取值能够拒绝零假设]]",
+      "x": -50,
+      "y": 1152,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "599da6ab207267b5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000004011|LQ070000000237]]",
+      "x": 1030,
+      "y": 1152,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "97bf3753259760a3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-卡方检验与直接比较样本频率的区别|知识点-卡方检验与直接比较样本频率的区别]]\n![[KnowledgeGraph/概念或公式/重点/重点-卡方检验与直接比较样本频率的区别|重点-卡方检验与直接比较样本频率的区别]]",
+      "x": 450,
+      "y": 1375,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "0db2ae64699c016f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-为什么同一组数据会得到不同推断|思考-为什么同一组数据会得到不同推断]]",
+      "x": -50,
+      "y": 1445,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "615095e0eed500dd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000004012|LQ070000000238]]",
+      "x": 1030,
+      "y": 1325,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cac5af02583801d0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/观察-交换列联表的行列是否影响卡方统计量|观察-交换列联表的行列是否影响卡方统计量]]",
+      "x": 1030,
+      "y": 1445,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a44a7d90d44608c3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000004013|LQ070000000239]]",
+      "x": 1030,
+      "y": 1565,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8b87435d0d355764",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-独立性检验解决实际问题的步骤|知识点-独立性检验解决实际问题的步骤]]\n![[KnowledgeGraph/概念或公式/重点/重点-独立性检验解决实际问题的步骤|重点-独立性检验解决实际问题的步骤]]",
+      "x": 450,
+      "y": 1685,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "4e93e1d8a186a966",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-独立性检验的推断性质|知识点-独立性检验的推断性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-独立性检验的推断性质|重点-独立性检验的推断性质]]",
+      "x": 450,
+      "y": 1945,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "c077c9ecd782ad76",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-独立性检验和反证法有何相同与不同|思考-独立性检验和反证法有何相同与不同]]",
+      "x": -50,
+      "y": 2015,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "08cb09d9be82cc9b",
+      "fromNode": "c27d15b7d458f8b4",
+      "fromSide": "right",
+      "toNode": "3ef6c90f3eae5815",
+      "toSide": "left"
+    },
+    {
+      "id": "325c544662f7816a",
+      "fromNode": "287c3168340a8753",
+      "fromSide": "right",
+      "toNode": "89b16be96a9e2f3b",
+      "toSide": "left"
+    },
+    {
+      "id": "c281b31a1d61947e",
+      "fromNode": "fdd96a73081d75d2",
+      "fromSide": "right",
+      "toNode": "f10d6cad8bacf06d",
+      "toSide": "left"
+    },
+    {
+      "id": "ae4fc2fe7291ffda",
+      "fromNode": "f10d6cad8bacf06d",
+      "fromSide": "right",
+      "toNode": "599da6ab207267b5",
+      "toSide": "left"
+    },
+    {
+      "id": "e054288548d01528",
+      "fromNode": "0db2ae64699c016f",
+      "fromSide": "right",
+      "toNode": "97bf3753259760a3",
+      "toSide": "left"
+    },
+    {
+      "id": "75427e1f15dc81e5",
+      "fromNode": "97bf3753259760a3",
+      "fromSide": "right",
+      "toNode": "615095e0eed500dd",
+      "toSide": "left"
+    },
+    {
+      "id": "54ec847cb38756c4",
+      "fromNode": "97bf3753259760a3",
+      "fromSide": "right",
+      "toNode": "cac5af02583801d0",
+      "toSide": "left"
+    },
+    {
+      "id": "c37319effed66f68",
+      "fromNode": "97bf3753259760a3",
+      "fromSide": "right",
+      "toNode": "a44a7d90d44608c3",
+      "toSide": "left"
+    },
+    {
+      "id": "e7610ec43eb43b04",
+      "fromNode": "c077c9ecd782ad76",
+      "fromSide": "right",
+      "toNode": "4e93e1d8a186a966",
+      "toSide": "left"
+    },
+    {
+      "id": "a9819d087c825af1",
+      "fromNode": "3ef6c90f3eae5815",
+      "fromSide": "bottom",
+      "toNode": "89b16be96a9e2f3b",
+      "toSide": "top"
+    },
+    {
+      "id": "61b0be66dce0b7ca",
+      "fromNode": "0f0193037e0ea5fb",
+      "fromSide": "bottom",
+      "toNode": "89b16be96a9e2f3b",
+      "toSide": "top"
+    },
+    {
+      "id": "0f67badb68b180f4",
+      "fromNode": "89b16be96a9e2f3b",
+      "fromSide": "bottom",
+      "toNode": "f10d6cad8bacf06d",
+      "toSide": "top"
+    },
+    {
+      "id": "160bd24edfde51a4",
+      "fromNode": "f10d6cad8bacf06d",
+      "fromSide": "bottom",
+      "toNode": "8b87435d0d355764",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3"
+  }
+}

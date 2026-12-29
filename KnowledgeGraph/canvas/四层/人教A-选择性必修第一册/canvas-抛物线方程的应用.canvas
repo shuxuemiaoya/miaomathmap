@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "a3c4f564e7e8bd9e",
+      "type": "text",
+      "text": "# 抛物线方程的应用",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5d20fd3976202c9f",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%8A%9B%E7%89%A9%E7%BA%BF.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "ce951a086d194f6b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第一册/第三章 圆锥曲线的方程/抛物线方程的应用练习|方程应用练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "27c807ed4bcee6f3",
+      "type": "text",
+      "text": "![[KnowledgeGraph/习题/Q070000001555|LQ070000000362]]",
+      "x": 1030,
+      "y": 140,
+      "width": 630,
+      "height": 387
+    },
+    {
+      "id": "3fb209b44c9c260e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-焦弦与准线关系的其他证法|思考-焦弦与准线关系的其他证法]]",
+      "x": 2040,
+      "y": 304,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "169f31f56ef789e3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物线标准方程的建立|抛物线标准方程（先修）]]\n![[KnowledgeGraph/概念或公式/重点/重点-抛物线标准方程的建立|重点-抛物线标准方程的建立]]",
+      "x": 450,
+      "y": 244,
+      "width": 330,
+      "height": 180
+    },
+    {
+      "id": "bb556c6a07d7c1fd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物拱轨迹方程的建立|知识点-抛物拱轨迹方程的建立]]\n![[KnowledgeGraph/概念或公式/重点/重点-抛物拱轨迹方程的建立|重点-抛物拱轨迹方程的建立]]\n![[KnowledgeGraph/概念或公式/公式/公式-抛物拱方程与横坐标范围|公式-抛物拱方程与横坐标范围]]",
+      "x": 450,
+      "y": 667,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "29ff6062e73dfcfd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/趣味知识/趣味知识-生活中的抛物拱|趣味知识：生活中的抛物拱]]",
+      "x": 1035,
+      "y": 760,
+      "width": 250,
+      "height": 80
+    }
+  ],
+  "edges": [
+    {
+      "id": "49b14eb93eadd97b",
+      "fromNode": "169f31f56ef789e3",
+      "fromSide": "right",
+      "toNode": "27c807ed4bcee6f3",
+      "toSide": "left",
+      "color": "2",
+      "label": "坐标法"
+    },
+    {
+      "id": "113dcc7a25c4a601",
+      "fromNode": "27c807ed4bcee6f3",
+      "fromSide": "right",
+      "toNode": "3fb209b44c9c260e",
+      "toSide": "left"
+    },
+    {
+      "id": "69bbf157a9db4a8d",
+      "fromNode": "169f31f56ef789e3",
+      "fromSide": "bottom",
+      "toNode": "bb556c6a07d7c1fd",
+      "toSide": "top"
+    },
+    {
+      "id": "023f3e1e0f1ed03f",
+      "fromNode": "bb556c6a07d7c1fd",
+      "fromSide": "right",
+      "toNode": "29ff6062e73dfcfd",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l3.3.3",
+    "source_id": "rja-selective-1"
+  }
+}

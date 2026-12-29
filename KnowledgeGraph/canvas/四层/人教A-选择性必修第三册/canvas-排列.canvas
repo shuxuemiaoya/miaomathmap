@@ -1,0 +1,210 @@
+{
+  "nodes": [
+    {
+      "id": "ea16c803d7b4aee0",
+      "type": "text",
+      "text": "# 排列",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ce28ee3d9ad597be",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%8E%92%E5%88%97%E4%B8%8E%E7%BB%84%E5%90%88.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "6cde6f09e7609e5c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第六章 计数原理/排列练习|排列练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b62325aa8a79bb40",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-把座位式分配抽象成有序排列|知识点-把座位式分配抽象成有序排列]]\n![[KnowledgeGraph/概念或公式/重点/重点-把座位式分配抽象成有序排列|重点-把座位式分配抽象成有序排列]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "8dc19c401c157237",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-分配座位时怎样计入不同先后顺序|问题-分配座位时怎样计入不同先后顺序]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e93e8eae58ec3d7d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-从三个不同元素中取两个排列的数量|问题-从三个不同元素中取两个排列的数量]]",
+      "x": 1030,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f896906e362b28d3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-从图中比较不同摆放顺序|思考-从图中比较不同摆放顺序]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e1dd76adae6b3dd8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-从四个数字中取三个组成三位数|问题-从四个数字中取三个组成三位数]]",
+      "x": 1030,
+      "y": 330,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "b46545d07f669d7d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用顺序描述从四个元素中取三的结果|知识点-用顺序描述从四个元素中取三的结果]]\n![[KnowledgeGraph/概念或公式/重点/重点-用顺序描述从四个元素中取三的结果|重点-用顺序描述从四个元素中取三的结果]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "a474bd540464fe8a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-从四个不同元素中取三个排列的数量|问题-从四个不同元素中取三个排列的数量]]",
+      "x": 1030,
+      "y": 474,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "42ee0010830d0cd9",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-交换数字的顺序是否得到同一结果|思考-交换数字的顺序是否得到同一结果]]",
+      "x": 1030,
+      "y": 594,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "29dd463eff11426d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-提炼选取和排序的共同特征|思考-提炼选取和排序的共同特征]]",
+      "x": 1030,
+      "y": 714,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "665a4ece0a8bd72d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列的定义与同一排列的判准|知识点-排列的定义与同一排列的判准]]\n![[KnowledgeGraph/概念或公式/重点/重点-排列的定义与同一排列的判准|重点-排列的定义与同一排列的判准]]",
+      "x": 450,
+      "y": 834,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "cd462f198a6e9c36",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003808|LQ070000000034]]",
+      "x": 1030,
+      "y": 844,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c4597377cc1c5f4d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003809|LQ070000000035]]",
+      "x": 1030,
+      "y": 964,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "3699466c88515ad9",
+      "fromNode": "8dc19c401c157237",
+      "fromSide": "right",
+      "toNode": "b62325aa8a79bb40",
+      "toSide": "left"
+    },
+    {
+      "id": "6de1b23973b3e77e",
+      "fromNode": "b62325aa8a79bb40",
+      "fromSide": "right",
+      "toNode": "e93e8eae58ec3d7d",
+      "toSide": "left"
+    },
+    {
+      "id": "821ee06ffa47c281",
+      "fromNode": "b62325aa8a79bb40",
+      "fromSide": "right",
+      "toNode": "f896906e362b28d3",
+      "toSide": "left"
+    },
+    {
+      "id": "17badab5ee505f7a",
+      "fromNode": "b62325aa8a79bb40",
+      "fromSide": "right",
+      "toNode": "e1dd76adae6b3dd8",
+      "toSide": "left"
+    },
+    {
+      "id": "209636d4ba68199b",
+      "fromNode": "b46545d07f669d7d",
+      "fromSide": "right",
+      "toNode": "a474bd540464fe8a",
+      "toSide": "left"
+    },
+    {
+      "id": "8f782ed93cad48b6",
+      "fromNode": "b46545d07f669d7d",
+      "fromSide": "right",
+      "toNode": "42ee0010830d0cd9",
+      "toSide": "left"
+    },
+    {
+      "id": "aeb7a5ed1fb046d6",
+      "fromNode": "b46545d07f669d7d",
+      "fromSide": "right",
+      "toNode": "29dd463eff11426d",
+      "toSide": "left"
+    },
+    {
+      "id": "bf8c082261eac18f",
+      "fromNode": "665a4ece0a8bd72d",
+      "fromSide": "right",
+      "toNode": "cd462f198a6e9c36",
+      "toSide": "left"
+    },
+    {
+      "id": "8a60fd056908ad5d",
+      "fromNode": "665a4ece0a8bd72d",
+      "fromSide": "right",
+      "toNode": "c4597377cc1c5f4d",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3"
+  }
+}

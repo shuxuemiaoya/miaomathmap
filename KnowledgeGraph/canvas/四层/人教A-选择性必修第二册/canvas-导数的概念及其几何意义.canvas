@@ -1,0 +1,301 @@
+{
+  "nodes": [
+    {
+      "id": "bec6a49f19bc8def",
+      "type": "text",
+      "text": "# 导数的概念及其几何意义",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "4ce1251f4ddfd216",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E6%84%8F%E4%B9%89.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "eaacb389dffd0784",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/导数的概念及其几何意义练习|导数的概念及其几何意义练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5f8014cef649a6fd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的平均变化率|知识点-函数的平均变化率]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数的平均变化率|重点-函数的平均变化率]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数的平均变化率公式|公式-函数的平均变化率公式]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "837b456755eebeeb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-由两种变化率过渡到一般导数|情境引入-由两种变化率过渡到一般导数]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "29509c756eae0c5a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数在一点处的导数|知识点-函数在一点处的导数]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数在一点处的导数|重点-函数在一点处的导数]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数在一点处的导数公式|公式-函数在一点处的导数公式]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c5cab33e70867f63",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003668|LQ070000000146]]",
+      "x": 1030,
+      "y": 268,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "2b1ca46de15b0319",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003669|LQ070000000147]]",
+      "x": 1030,
+      "y": 388,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "360d31ed300bf2e3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-自行复算原油温度在第六小时的导数|小提示-自行复算原油温度在第六小时的导数]]",
+      "x": 1530,
+      "y": 388,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0614a8b6ad2d5d28",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003670|LQ070000000148]]",
+      "x": 1030,
+      "y": 508,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0b6215660c2b7d32",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-导数的几何意义是什么|思考-导数的几何意义是什么]]",
+      "x": 1030,
+      "y": 628,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1bcdfafb3bafc54b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-从曲线图观察割线和切线的意义|思考-从曲线图观察割线和切线的意义]]",
+      "x": 1030,
+      "y": 748,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "83841684909bd882",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-导数的物理与几何来源|小提示-导数的物理与几何来源]]",
+      "x": 1030,
+      "y": 868,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "067656a297f5f544",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-割线斜率与一般曲线的切线定义|知识点-割线斜率与一般曲线的切线定义]]\n![[KnowledgeGraph/概念或公式/重点/重点-割线斜率与一般曲线的切线定义|重点-割线斜率与一般曲线的切线定义]]",
+      "x": 450,
+      "y": 988,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "7bce346b5b46658a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-比较一般曲线和圆的切线定义|思考-比较一般曲线和圆的切线定义]]",
+      "x": 1030,
+      "y": 1058,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "52adf9ab9d4551d4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-导数的几何意义与切线斜率|知识点-导数的几何意义与切线斜率]]\n![[KnowledgeGraph/概念或公式/重点/重点-导数的几何意义与切线斜率|重点-导数的几何意义与切线斜率]]",
+      "x": 450,
+      "y": 1248,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "2696175a3a8760e2",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-用动态几何观察割线趋近切线|小提示-用动态几何观察割线趋近切线]]",
+      "x": 1030,
+      "y": 1318,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "4ae7d1bf92ec4eb8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用切线近似局部曲线|知识点-用切线近似局部曲线]]\n![[KnowledgeGraph/概念或公式/重点/重点-用切线近似局部曲线|重点-用切线近似局部曲线]]",
+      "x": 450,
+      "y": 1508,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "97b3327caa0401ae",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003675|LQ070000000153]]",
+      "x": 1030,
+      "y": 1458,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "54ec0903a03658e1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003676|LQ070000000154]]",
+      "x": 1030,
+      "y": 1578,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8d623610a2dc4ae3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-用简单对象近似复杂对象|小提示-用简单对象近似复杂对象]]",
+      "x": 1030,
+      "y": 1698,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6a92f001e53d84b6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的导函数|知识点-函数的导函数]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数的导函数|重点-函数的导函数]]\n![[KnowledgeGraph/概念或公式/公式/公式-导函数的差商极限|公式-导函数的差商极限]]",
+      "x": 450,
+      "y": 1818,
+      "width": 330,
+      "height": 265
+    }
+  ],
+  "edges": [
+    {
+      "id": "2d9feecdc5d3a21c",
+      "fromNode": "837b456755eebeeb",
+      "fromSide": "right",
+      "toNode": "5f8014cef649a6fd",
+      "toSide": "left"
+    },
+    {
+      "id": "f6d08d7f6aae2efd",
+      "fromNode": "29509c756eae0c5a",
+      "fromSide": "right",
+      "toNode": "c5cab33e70867f63",
+      "toSide": "left"
+    },
+    {
+      "id": "88be2ce0eb804f1a",
+      "fromNode": "29509c756eae0c5a",
+      "fromSide": "right",
+      "toNode": "2b1ca46de15b0319",
+      "toSide": "left"
+    },
+    {
+      "id": "03e8fbcd7f052961",
+      "fromNode": "2b1ca46de15b0319",
+      "fromSide": "right",
+      "toNode": "360d31ed300bf2e3",
+      "toSide": "left"
+    },
+    {
+      "id": "75db9f9c0eb6fe15",
+      "fromNode": "29509c756eae0c5a",
+      "fromSide": "right",
+      "toNode": "0614a8b6ad2d5d28",
+      "toSide": "left"
+    },
+    {
+      "id": "cf0d8366ce5cc693",
+      "fromNode": "29509c756eae0c5a",
+      "fromSide": "right",
+      "toNode": "0b6215660c2b7d32",
+      "toSide": "left"
+    },
+    {
+      "id": "30d1622a9f20f3fe",
+      "fromNode": "29509c756eae0c5a",
+      "fromSide": "right",
+      "toNode": "1bcdfafb3bafc54b",
+      "toSide": "left"
+    },
+    {
+      "id": "6845614384d5cc16",
+      "fromNode": "29509c756eae0c5a",
+      "fromSide": "right",
+      "toNode": "83841684909bd882",
+      "toSide": "left"
+    },
+    {
+      "id": "97c58137d5a321fc",
+      "fromNode": "067656a297f5f544",
+      "fromSide": "right",
+      "toNode": "7bce346b5b46658a",
+      "toSide": "left"
+    },
+    {
+      "id": "fbad5588b5905e18",
+      "fromNode": "52adf9ab9d4551d4",
+      "fromSide": "right",
+      "toNode": "2696175a3a8760e2",
+      "toSide": "left"
+    },
+    {
+      "id": "3b3fe9eafbadfeab",
+      "fromNode": "4ae7d1bf92ec4eb8",
+      "fromSide": "right",
+      "toNode": "97b3327caa0401ae",
+      "toSide": "left"
+    },
+    {
+      "id": "0588a3d72650da2f",
+      "fromNode": "4ae7d1bf92ec4eb8",
+      "fromSide": "right",
+      "toNode": "54ec0903a03658e1",
+      "toSide": "left"
+    },
+    {
+      "id": "57ed9b65aef540bb",
+      "fromNode": "4ae7d1bf92ec4eb8",
+      "fromSide": "right",
+      "toNode": "8d623610a2dc4ae3",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2"
+  }
+}

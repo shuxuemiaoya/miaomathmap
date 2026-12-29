@@ -1,0 +1,264 @@
+{
+  "nodes": [
+    {
+      "id": "ed8889b31b10a5c4",
+      "type": "text",
+      "text": "# 7.1 条件概率与全概率公式\n[课时详图：条件概率与乘法公式](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%9D%A1%E4%BB%B6%E6%A6%82%E7%8E%87%E4%B8%8E%E4%B9%98%E6%B3%95%E5%85%AC%E5%BC%8F.canvas)\n[课时详图：全概率公式](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%85%A8%E6%A6%82%E7%8E%87%E5%85%AC%E5%BC%8F.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "812bfb71dc5019d0",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E5%8F%8A%E5%85%B6%E5%88%86%E5%B8%83.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "dc7c84dd0205faf3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第七章 随机变量及其分布/习题7.1|习题7.1]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "c5d066e836fafa66",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E4%BB%8E%E6%9D%A1%E4%BB%B6%E6%A6%82%E7%8E%87%E5%9B%9E%E9%A1%BE%E6%80%8E%E6%A0%B7%E8%80%83%E5%AF%9F%E8%AF%95%E9%AA%8C%E7%9A%84%E5%90%8E%E7%BB%AD%E7%BB%93%E6%9E%9C.md)",
+      "x": -220,
+      "y": 1745,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "464422f193d21bd0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用条件样本空间确定相应的计数比例|知识点-用条件样本空间确定相应的计数比例]]\n![[KnowledgeGraph/概念或公式/重点/重点-用条件样本空间确定相应的计数比例|重点-用条件样本空间确定相应的计数比例]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用条件样本空间确定相应的计数比例.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK7_2027"
+    },
+    {
+      "id": "376628f67fe24791",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-比较家庭问题的无条件和条件样本空间|知识点-比较家庭问题的无条件和条件样本空间]]\n![[KnowledgeGraph/概念或公式/重点/重点-比较家庭问题的无条件和条件样本空间|重点-比较家庭问题的无条件和条件样本空间]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-比较家庭问题的无条件和条件样本空间.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK7_2047"
+    },
+    {
+      "id": "6e0fe60e6ca2d9c0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-从样本空间缩减一般化条件概率的定义|知识点-从样本空间缩减一般化条件概率的定义]]\n![[KnowledgeGraph/概念或公式/重点/重点-从样本空间缩减一般化条件概率的定义|重点-从样本空间缩减一般化条件概率的定义]]\n![[KnowledgeGraph/概念或公式/公式/公式-条件概率公式|公式-条件概率公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从样本空间缩减一般化条件概率的定义.md",
+      "x": 350,
+      "y": 600,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK7_2061"
+    },
+    {
+      "id": "c70122bbcc29f2ac",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-证明独立性的条件概率等价刻画|知识点-证明独立性的条件概率等价刻画]]\n![[KnowledgeGraph/概念或公式/重点/重点-证明独立性的条件概率等价刻画|重点-证明独立性的条件概率等价刻画]]\n![[KnowledgeGraph/概念或公式/公式/公式-事件独立性的条件概率判准|公式-事件独立性的条件概率判准]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-证明独立性的条件概率等价刻画.md",
+      "x": 350,
+      "y": 925,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK7_2098"
+    },
+    {
+      "id": "2873b70f5b6e247d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由条件概率的定义推出乘法公式|知识点-由条件概率的定义推出乘法公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-由条件概率的定义推出乘法公式|重点-由条件概率的定义推出乘法公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-概率乘法公式|公式-概率乘法公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由条件概率的定义推出乘法公式.md",
+      "x": 350,
+      "y": 1250,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK7_2120"
+    },
+    {
+      "id": "b0a7bed0c4ca97a5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-辨认条件计数和乘法公式两种计算路径|知识点-辨认条件计数和乘法公式两种计算路径]]\n![[KnowledgeGraph/概念或公式/重点/重点-辨认条件计数和乘法公式两种计算路径|重点-辨认条件计数和乘法公式两种计算路径]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-辨认条件计数和乘法公式两种计算路径.md",
+      "x": 350,
+      "y": 1575,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK7_2164"
+    },
+    {
+      "id": "2fc41d7619ca4974",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-条件概率的归一性、可加性与补事件性质|知识点-条件概率的归一性、可加性与补事件性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-条件概率的归一性、可加性与补事件性质|重点-条件概率的归一性、可加性与补事件性质]]\n![[KnowledgeGraph/概念或公式/公式/公式-条件概率的基本性质|公式-条件概率的基本性质]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-条件概率的归一性、可加性与补事件性质.md",
+      "x": 350,
+      "y": 1835,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK7_2168"
+    },
+    {
+      "id": "38fd64c87686138d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由三次抽取推广到同类顺序问题|知识点-由三次抽取推广到同类顺序问题]]\n![[KnowledgeGraph/概念或公式/重点/重点-由三次抽取推广到同类顺序问题|重点-由三次抽取推广到同类顺序问题]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由三次抽取推广到同类顺序问题.md",
+      "x": 350,
+      "y": 2160,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK7_2196"
+    },
+    {
+      "id": "d1eb3f459c4bc8aa",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-先分类第一次试验结果再求第二次概率|知识点-先分类第一次试验结果再求第二次概率]]\n![[KnowledgeGraph/概念或公式/重点/重点-先分类第一次试验结果再求第二次概率|重点-先分类第一次试验结果再求第二次概率]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-先分类第一次试验结果再求第二次概率.md",
+      "x": 350,
+      "y": 2420,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK7_2248"
+    },
+    {
+      "id": "872807680c48d6c6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-事件划分、条件概率与全概率公式|知识点-事件划分、条件概率与全概率公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-事件划分、条件概率与全概率公式|重点-事件划分、条件概率与全概率公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-全概率公式|公式-全概率公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-事件划分、条件概率与全概率公式.md",
+      "x": 350,
+      "y": 2680,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK7_2266"
+    },
+    {
+      "id": "1a0753f712289d6c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-区分已知观察条件前后的先验与后验|知识点-区分已知观察条件前后的先验与后验]]\n![[KnowledgeGraph/概念或公式/重点/重点-区分已知观察条件前后的先验与后验|重点-区分已知观察条件前后的先验与后验]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-区分已知观察条件前后的先验与后验.md",
+      "x": 350,
+      "y": 3005,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK7_2334"
+    },
+    {
+      "id": "583c1ff1f534d8c9",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用全概率公式与乘法公式推导贝叶斯公式|知识点-用全概率公式与乘法公式推导贝叶斯公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-用全概率公式与乘法公式推导贝叶斯公式|重点-用全概率公式与乘法公式推导贝叶斯公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-贝叶斯公式|公式-贝叶斯公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用全概率公式与乘法公式推导贝叶斯公式.md",
+      "x": 350,
+      "y": 3265,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK7_2340"
+    }
+  ],
+  "edges": [
+    {
+      "id": "d3d717f1be6898d9",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "464422f193d21bd0",
+      "toSide": "left"
+    },
+    {
+      "id": "c1cb52232c637aee",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "376628f67fe24791",
+      "toSide": "left"
+    },
+    {
+      "id": "588289bd05036c91",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "6e0fe60e6ca2d9c0",
+      "toSide": "left"
+    },
+    {
+      "id": "413dd20bedac7063",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "c70122bbcc29f2ac",
+      "toSide": "left"
+    },
+    {
+      "id": "a742d5748aff5223",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "2873b70f5b6e247d",
+      "toSide": "left"
+    },
+    {
+      "id": "ace54ea297ea7ee2",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "b0a7bed0c4ca97a5",
+      "toSide": "left"
+    },
+    {
+      "id": "bcc0f221c993d648",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "2fc41d7619ca4974",
+      "toSide": "left"
+    },
+    {
+      "id": "56e926b6c072c45c",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "38fd64c87686138d",
+      "toSide": "left"
+    },
+    {
+      "id": "74a93e0748ab0120",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "d1eb3f459c4bc8aa",
+      "toSide": "left"
+    },
+    {
+      "id": "66d1632c1a251049",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "872807680c48d6c6",
+      "toSide": "left"
+    },
+    {
+      "id": "b1394fcdf6f8f259",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "1a0753f712289d6c",
+      "toSide": "left"
+    },
+    {
+      "id": "58c4bf9233998c03",
+      "fromNode": "c5d066e836fafa66",
+      "fromSide": "right",
+      "toNode": "583c1ff1f534d8c9",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:7.1 条件概率与全概率公式",
+    "source_id": "rja-selective-3"
+  }
+}

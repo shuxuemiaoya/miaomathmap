@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "5eb9dd58b3103543",
+      "type": "text",
+      "text": "# 8.3 列联表与独立性检验\n[课时详图：分类变量与列联表](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E5%88%86%E7%B1%BB%E5%8F%98%E9%87%8F%E4%B8%8E%E5%88%97%E8%81%94%E8%A1%A8.canvas)\n[课时详图：独立性检验](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E7%8B%AC%E7%AB%8B%E6%80%A7%E6%A3%80%E9%AA%8C.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8570a8085d7f484a",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "0ea373aff89583ba",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第八章 成对数据的统计分析/习题8.3|习题8.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "b389eed946803a87",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%A6%82%E4%BD%95%E5%87%8F%E5%B0%91%E6%A0%B9%E6%8D%AE%E9%9A%8F%E6%9C%BA%E6%A0%B7%E6%9C%AC%E6%8E%A8%E6%96%AD%E5%85%B3%E8%81%94%E6%97%B6%E7%9A%84%E9%A3%8E%E9%99%A9.md)",
+      "x": -220,
+      "y": 1095,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "b185eff7f9a556d6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分类变量的含义|知识点-分类变量的含义]]\n![[KnowledgeGraph/概念或公式/重点/重点-分类变量的含义|重点-分类变量的含义]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分类变量的含义.md",
+      "x": 350,
+      "y": 671,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_4971"
+    },
+    {
+      "id": "7b70fa50e1b88c27",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-零假设与两个二值分类变量独立|知识点-零假设与两个二值分类变量独立]]\n![[KnowledgeGraph/概念或公式/重点/重点-零假设与两个二值分类变量独立|重点-零假设与两个二值分类变量独立]]\n![[KnowledgeGraph/概念或公式/公式/公式-分类变量独立性检验的零假设式|公式-分类变量独立性检验的零假设式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-零假设与两个二值分类变量独立.md",
+      "x": 350,
+      "y": 931,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK8_5118"
+    },
+    {
+      "id": "35a91214fa6b78b4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用普查分组频率比较学生体育锻炼比例|知识点-用普查分组频率比较学生体育锻炼比例]]\n![[KnowledgeGraph/概念或公式/重点/重点-用普查分组频率比较学生体育锻炼比例|重点-用普查分组频率比较学生体育锻炼比例]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用普查分组频率比较学生体育锻炼比例.md",
+      "x": 350,
+      "y": 1256,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_4979"
+    },
+    {
+      "id": "59e56f1007cc2001",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用条件概率表达分类变量的关联|知识点-用条件概率表达分类变量的关联]]\n![[KnowledgeGraph/概念或公式/重点/重点-用条件概率表达分类变量的关联|重点-用条件概率表达分类变量的关联]]\n![[KnowledgeGraph/概念或公式/公式/公式-比较条件概率判断两个二值变量的关联|公式-比较条件概率判断两个二值变量的关联]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用条件概率表达分类变量的关联.md",
+      "x": 350,
+      "y": 1516,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK8_5003"
+    },
+    {
+      "id": "63b80bec6de007ac",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-从普查的精确比率到抽样推断|知识点-从普查的精确比率到抽样推断]]\n![[KnowledgeGraph/概念或公式/重点/重点-从普查的精确比率到抽样推断|重点-从普查的精确比率到抽样推断]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从普查的精确比率到抽样推断.md",
+      "x": 350,
+      "y": 1841,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5046"
+    },
+    {
+      "id": "d400c48dd6c8b30a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抽样的随机性与两校优秀率的推断风险|知识点-抽样的随机性与两校优秀率的推断风险]]\n![[KnowledgeGraph/概念或公式/重点/重点-抽样的随机性与两校优秀率的推断风险|重点-抽样的随机性与两校优秀率的推断风险]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抽样的随机性与两校优秀率的推断风险.md",
+      "x": 350,
+      "y": 2101,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5090"
+    },
+    {
+      "id": "70162f2494a10750",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-卡方检验与直接比较样本频率的区别|知识点-卡方检验与直接比较样本频率的区别]]\n![[KnowledgeGraph/概念或公式/重点/重点-卡方检验与直接比较样本频率的区别|重点-卡方检验与直接比较样本频率的区别]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-卡方检验与直接比较样本频率的区别.md",
+      "x": 350,
+      "y": 2361,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5274"
+    },
+    {
+      "id": "08fd10a48cd32bb7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-独立性检验的推断性质|知识点-独立性检验的推断性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-独立性检验的推断性质|重点-独立性检验的推断性质]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-独立性检验的推断性质.md",
+      "x": 350,
+      "y": 2621,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5364"
+    },
+    {
+      "id": "3334f7f1e0f0dd36",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二乘二列联表的结构|知识点-二乘二列联表的结构]]\n![[KnowledgeGraph/概念或公式/重点/重点-二乘二列联表的结构|重点-二乘二列联表的结构]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二乘二列联表的结构.md",
+      "x": 930,
+      "y": 1055,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5042"
+    },
+    {
+      "id": "35d3f6bf0b01034f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抽样列联表中的频数及随机性|知识点-抽样列联表中的频数及随机性]]\n![[KnowledgeGraph/概念或公式/重点/重点-抽样列联表中的频数及随机性|重点-抽样列联表中的频数及随机性]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抽样列联表中的频数及随机性.md",
+      "x": 1510,
+      "y": 1055,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5176"
+    },
+    {
+      "id": "b37fc1f99112be92",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-卡方统计量的构造与计算|知识点-卡方统计量的构造与计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-卡方统计量的构造与计算|重点-卡方统计量的构造与计算]]\n![[KnowledgeGraph/概念或公式/公式/公式-列联表独立时的期望频数|公式-列联表独立时的期望频数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-卡方统计量的构造与计算.md",
+      "x": 2090,
+      "y": 1022,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK8_5190"
+    },
+    {
+      "id": "ac2d62311cc8a818",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-卡方独立性检验和小概率临界值|知识点-卡方独立性检验和小概率临界值]]\n![[KnowledgeGraph/概念或公式/重点/重点-卡方独立性检验和小概率临界值|重点-卡方独立性检验和小概率临界值]]\n![[KnowledgeGraph/概念或公式/公式/公式-卡方独立性检验的右尾临界值判定|公式-卡方独立性检验的右尾临界值判定]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-卡方独立性检验和小概率临界值.md",
+      "x": 2670,
+      "y": 1022,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK8_5226"
+    },
+    {
+      "id": "3909e0da5d56d98b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-独立性检验解决实际问题的步骤|知识点-独立性检验解决实际问题的步骤]]\n![[KnowledgeGraph/概念或公式/重点/重点-独立性检验解决实际问题的步骤|重点-独立性检验解决实际问题的步骤]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-独立性检验解决实际问题的步骤.md",
+      "x": 3250,
+      "y": 1055,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK8_5346"
+    }
+  ],
+  "edges": [
+    {
+      "id": "70100f17f25e82fc",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "b185eff7f9a556d6",
+      "toSide": "left"
+    },
+    {
+      "id": "fea72030950c9b26",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "7b70fa50e1b88c27",
+      "toSide": "left"
+    },
+    {
+      "id": "440d71355aa58ca7",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "35a91214fa6b78b4",
+      "toSide": "left"
+    },
+    {
+      "id": "756e9c8308627cbe",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "59e56f1007cc2001",
+      "toSide": "left"
+    },
+    {
+      "id": "0e92dd2292f78a5a",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "63b80bec6de007ac",
+      "toSide": "left"
+    },
+    {
+      "id": "0d7d751aeee8b741",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "d400c48dd6c8b30a",
+      "toSide": "left"
+    },
+    {
+      "id": "5fbaa315bea436d3",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "70162f2494a10750",
+      "toSide": "left"
+    },
+    {
+      "id": "f8fcb8038f81fb68",
+      "fromNode": "b389eed946803a87",
+      "fromSide": "right",
+      "toNode": "08fd10a48cd32bb7",
+      "toSide": "left"
+    },
+    {
+      "id": "7ecae35be89469f7",
+      "fromNode": "b185eff7f9a556d6",
+      "fromSide": "right",
+      "toNode": "3334f7f1e0f0dd36",
+      "toSide": "left"
+    },
+    {
+      "id": "e56b01ccf93bea38",
+      "fromNode": "3334f7f1e0f0dd36",
+      "fromSide": "right",
+      "toNode": "35d3f6bf0b01034f",
+      "toSide": "left"
+    },
+    {
+      "id": "fc477af359ae359a",
+      "fromNode": "7b70fa50e1b88c27",
+      "fromSide": "right",
+      "toNode": "b37fc1f99112be92",
+      "toSide": "left"
+    },
+    {
+      "id": "93ffdbf0dd442525",
+      "fromNode": "35d3f6bf0b01034f",
+      "fromSide": "right",
+      "toNode": "b37fc1f99112be92",
+      "toSide": "left"
+    },
+    {
+      "id": "3d30fb94c68fa1b0",
+      "fromNode": "b37fc1f99112be92",
+      "fromSide": "right",
+      "toNode": "ac2d62311cc8a818",
+      "toSide": "left"
+    },
+    {
+      "id": "b74a060d9b4a8997",
+      "fromNode": "ac2d62311cc8a818",
+      "fromSide": "right",
+      "toNode": "3909e0da5d56d98b",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:8.3 列联表与独立性检验",
+    "source_id": "rja-selective-3"
+  }
+}

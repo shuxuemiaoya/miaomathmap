@@ -1,0 +1,237 @@
+{
+  "nodes": [
+    {
+      "id": "3746ed027d81b802",
+      "type": "text",
+      "text": "# 离散型随机变量的方差",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ab41fc4ea25f7450",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E7%A6%BB%E6%95%A3%E5%9E%8B%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E7%9A%84%E6%95%B0%E5%AD%97%E7%89%B9%E5%BE%81.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "b0c26df1e4e5ad77",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第七章 随机变量及其分布/离散型随机变量的方差练习|离散型随机变量的方差练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9ddca6f63c59a21b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-在均值相同的条件下比较分布图的波动|知识点-在均值相同的条件下比较分布图的波动]]\n![[KnowledgeGraph/概念或公式/重点/重点-在均值相同的条件下比较分布图的波动|重点-在均值相同的条件下比较分布图的波动]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "3d1934a24c2010c4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-平均水平相同怎样比较成绩的稳定程度|情境引入-平均水平相同怎样比较成绩的稳定程度]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "eebdb24304f087ae",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-根据两份分布列比较集中程度|问题-根据两份分布列比较集中程度]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bd209b06b73a785c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-怎样给波动程度一个数量刻画|思考-怎样给波动程度一个数量刻画]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "66b0440ce81eea7c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-方差与标准差分别度量波动|知识点-方差与标准差分别度量波动]]\n![[KnowledgeGraph/概念或公式/重点/重点-方差与标准差分别度量波动|重点-方差与标准差分别度量波动]]\n![[KnowledgeGraph/概念或公式/公式/公式-离散型随机变量的方差公式|公式-离散型随机变量的方差公式]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "04665767134c3660",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-能否用加权偏差平方衡量总体波动|思考-能否用加权偏差平方衡量总体波动]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "92a58ebd2d401fc0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-利用分布列计算方差并比较稳定程度|知识点-利用分布列计算方差并比较稳定程度]]\n![[KnowledgeGraph/概念或公式/重点/重点-利用分布列计算方差并比较稳定程度|重点-利用分布列计算方差并比较稳定程度]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "015f7fdfa0b4b72c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用二阶矩与均值平方的差计算方差|知识点-用二阶矩与均值平方的差计算方差]]\n![[KnowledgeGraph/概念或公式/重点/重点-用二阶矩与均值平方的差计算方差|重点-用二阶矩与均值平方的差计算方差]]\n![[KnowledgeGraph/概念或公式/公式/公式-方差的二阶矩简式|公式-方差的二阶矩简式]]",
+      "x": 450,
+      "y": 985,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "cf36f437c2147e20",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-从计算转入方差的性质|情境引入-从计算转入方差的性质]]",
+      "x": 1030,
+      "y": 1088,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e014a3d9db4ed7b6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-方差的平移不变性及缩放平方性质|知识点-方差的平移不变性及缩放平方性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-方差的平移不变性及缩放平方性质|重点-方差的平移不变性及缩放平方性质]]\n![[KnowledgeGraph/概念或公式/公式/公式-方差的平移和缩放性质|公式-方差的平移和缩放性质]]",
+      "x": 450,
+      "y": 1310,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "a689f997972f912d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-平移和伸缩后方差会怎样变化|探究-平移和伸缩后方差会怎样变化]]",
+      "x": -50,
+      "y": 1412,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0669a37f7cd7313b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003921|LQ070000000147]]",
+      "x": 1030,
+      "y": 1292,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e1c14acb3851d74e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003922|LQ070000000148]]",
+      "x": 1030,
+      "y": 1412,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d023057310e5b916",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-还可怎样理解投资风险的差异|思考-还可怎样理解投资风险的差异]]",
+      "x": 1030,
+      "y": 1532,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8227d5b314e7c244",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用标准差说明随机变量取值的波动|知识点-用标准差说明随机变量取值的波动]]\n![[KnowledgeGraph/概念或公式/重点/重点-用标准差说明随机变量取值的波动|重点-用标准差说明随机变量取值的波动]]",
+      "x": 450,
+      "y": 1652,
+      "width": 330,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "0956e878b24d1a1a",
+      "fromNode": "3d1934a24c2010c4",
+      "fromSide": "right",
+      "toNode": "9ddca6f63c59a21b",
+      "toSide": "left"
+    },
+    {
+      "id": "f29398003363e701",
+      "fromNode": "eebdb24304f087ae",
+      "fromSide": "right",
+      "toNode": "9ddca6f63c59a21b",
+      "toSide": "left"
+    },
+    {
+      "id": "55f48edbbc7940b7",
+      "fromNode": "9ddca6f63c59a21b",
+      "fromSide": "right",
+      "toNode": "bd209b06b73a785c",
+      "toSide": "left"
+    },
+    {
+      "id": "a4e4df7bdad74d65",
+      "fromNode": "04665767134c3660",
+      "fromSide": "right",
+      "toNode": "66b0440ce81eea7c",
+      "toSide": "left"
+    },
+    {
+      "id": "1d273efcfba286ea",
+      "fromNode": "015f7fdfa0b4b72c",
+      "fromSide": "right",
+      "toNode": "cf36f437c2147e20",
+      "toSide": "left"
+    },
+    {
+      "id": "e72184d7c975b78f",
+      "fromNode": "a689f997972f912d",
+      "fromSide": "right",
+      "toNode": "e014a3d9db4ed7b6",
+      "toSide": "left"
+    },
+    {
+      "id": "7faac5e3ca082d2c",
+      "fromNode": "e014a3d9db4ed7b6",
+      "fromSide": "right",
+      "toNode": "0669a37f7cd7313b",
+      "toSide": "left"
+    },
+    {
+      "id": "d0130c6c4c33b9c8",
+      "fromNode": "e014a3d9db4ed7b6",
+      "fromSide": "right",
+      "toNode": "e1c14acb3851d74e",
+      "toSide": "left"
+    },
+    {
+      "id": "45690c1f2a67f549",
+      "fromNode": "e014a3d9db4ed7b6",
+      "fromSide": "right",
+      "toNode": "d023057310e5b916",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3"
+  }
+}

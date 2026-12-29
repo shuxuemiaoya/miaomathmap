@@ -1,0 +1,340 @@
+{
+  "nodes": [
+    {
+      "id": "11211ad65f08f121",
+      "type": "text",
+      "text": "# 等比数列的概念与通项公式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "2b22580cc702c902",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E6%AF%94%E6%95%B0%E5%88%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "c62db8e8e3d68a34",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/等比数列的概念与通项公式练习|等比数列的概念与通项公式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "429f4dac52f3a903",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用相邻项的比发现数列规律|知识点-用相邻项的比发现数列规律]]\n![[KnowledgeGraph/概念或公式/重点/重点-用相邻项的比发现数列规律|重点-用相邻项的比发现数列规律]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "55d3cfd9d49ca3a7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-从记数、折半、繁殖与复利观察数列|情境引入-从记数、折半、繁殖与复利观察数列]]",
+      "x": -50,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3bf49b230df5e9be",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-用运算寻找几组数列的共同规律|探究-用运算寻找几组数列的共同规律]]",
+      "x": -50,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ebd0b937721de0db",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-写出其余示例数列的取值规律|问题-写出其余示例数列的取值规律]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "78d5600bbee799aa",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列与公比|知识点-等比数列与公比]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列与公比|重点-等比数列与公比]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "e464d157574cbcbf",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-由共同特征抽象等比数列概念|思考-由共同特征抽象等比数列概念]]",
+      "x": -50,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "1b2d5771e14716b8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比中项|知识点-等比中项]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比中项|重点-等比中项]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比中项公式|公式-等比中项公式]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "96ae9605ad92bfdd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-由定义推导等比数列通项公式|探究-由定义推导等比数列通项公式]]",
+      "x": 1030,
+      "y": 762,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5642f14d4cda53a0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式|知识点-等比数列的通项公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的通项公式|重点-等比数列的通项公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的递推公式|公式-等比数列的递推公式]]",
+      "x": 450,
+      "y": 985,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "af72d34f7d3e8cbe",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-公比为正的等比数列与指数型函数|知识点-公比为正的等比数列与指数型函数]]\n![[KnowledgeGraph/概念或公式/重点/重点-公比为正的等比数列与指数型函数|重点-公比为正的等比数列与指数型函数]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的指数函数表示|公式-等比数列的指数函数表示]]",
+      "x": 450,
+      "y": 1310,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "d2608ea5ab310956",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-用指数函数性质分析公比为正时的单调性|问题-用指数函数性质分析公比为正时的单调性]]",
+      "x": 1030,
+      "y": 886,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "85e369966dcacf4d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-观察公比为正且不为1时的点图特征|问题-观察公比为正且不为1时的点图特征]]",
+      "x": 1030,
+      "y": 1006,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "07f5d32e696290e8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-由通项转入等比数列应用|情境引入-由通项转入等比数列应用]]",
+      "x": 1030,
+      "y": 1126,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3125c6aae42320dd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003584|LQ070000000062]]",
+      "x": 1030,
+      "y": 1246,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "129dc8ac62f47285",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003585|LQ070000000063]]",
+      "x": 1030,
+      "y": 1366,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e90d74a2bcc7d463",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003586|LQ070000000064]]",
+      "x": 1030,
+      "y": 1486,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "542c4a305530542d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003592|LQ070000000070]]",
+      "x": 1030,
+      "y": 1606,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a3b7077ca4d22c01",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003593|LQ070000000071]]",
+      "x": 1030,
+      "y": 1726,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "35b67411202374e0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-任意底数下指数与对数对数列类型的影响|思考-任意底数下指数与对数对数列类型的影响]]",
+      "x": 1030,
+      "y": 1846,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "821274d25d11bc1c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003594|LQ070000000072]]",
+      "x": 1030,
+      "y": 1966,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "87697a0ce4fb89b2",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/问题-解释不合格品模型的时间上界|问题-解释不合格品模型的时间上界]]",
+      "x": 1030,
+      "y": 2086,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "25cba7707ae43612",
+      "fromNode": "55d3cfd9d49ca3a7",
+      "fromSide": "right",
+      "toNode": "429f4dac52f3a903",
+      "toSide": "left"
+    },
+    {
+      "id": "b06523d425be8dd4",
+      "fromNode": "3bf49b230df5e9be",
+      "fromSide": "right",
+      "toNode": "429f4dac52f3a903",
+      "toSide": "left"
+    },
+    {
+      "id": "a872c5914b57509d",
+      "fromNode": "429f4dac52f3a903",
+      "fromSide": "right",
+      "toNode": "ebd0b937721de0db",
+      "toSide": "left"
+    },
+    {
+      "id": "a97ed9c4ac8ae800",
+      "fromNode": "e464d157574cbcbf",
+      "fromSide": "right",
+      "toNode": "78d5600bbee799aa",
+      "toSide": "left"
+    },
+    {
+      "id": "583e5f53cd3eae5a",
+      "fromNode": "1b2d5771e14716b8",
+      "fromSide": "right",
+      "toNode": "96ae9605ad92bfdd",
+      "toSide": "left"
+    },
+    {
+      "id": "82dc7a3fbd7db64d",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "d2608ea5ab310956",
+      "toSide": "left"
+    },
+    {
+      "id": "d815783c16596429",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "85e369966dcacf4d",
+      "toSide": "left"
+    },
+    {
+      "id": "41424f6bf544f26e",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "07f5d32e696290e8",
+      "toSide": "left"
+    },
+    {
+      "id": "b06363fc3fecf0be",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "3125c6aae42320dd",
+      "toSide": "left"
+    },
+    {
+      "id": "ded224778c537f44",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "129dc8ac62f47285",
+      "toSide": "left"
+    },
+    {
+      "id": "7e958862193627ee",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "e90d74a2bcc7d463",
+      "toSide": "left"
+    },
+    {
+      "id": "d7497f2756f8138f",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "542c4a305530542d",
+      "toSide": "left"
+    },
+    {
+      "id": "32430811165a95d8",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "a3b7077ca4d22c01",
+      "toSide": "left"
+    },
+    {
+      "id": "f9c78b790de9fabf",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "35b67411202374e0",
+      "toSide": "left"
+    },
+    {
+      "id": "e76d769dd8507666",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "821274d25d11bc1c",
+      "toSide": "left"
+    },
+    {
+      "id": "32a41bd24b8e07d1",
+      "fromNode": "af72d34f7d3e8cbe",
+      "fromSide": "right",
+      "toNode": "87697a0ce4fb89b2",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2"
+  }
+}

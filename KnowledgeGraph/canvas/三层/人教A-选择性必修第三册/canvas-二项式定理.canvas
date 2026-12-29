@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "dd1c2596d78971cf",
+      "type": "text",
+      "text": "# 6.3 二项式定理\n[课时详图：二项式定理](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E4%BA%8C%E9%A1%B9%E5%BC%8F%E5%AE%9A%E7%90%86.canvas)\n[课时详图：二项式系数的性质](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E4%BA%8C%E9%A1%B9%E5%BC%8F%E7%B3%BB%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "ac93b66fac633206",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E8%AE%A1%E6%95%B0%E5%8E%9F%E7%90%86.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "d789e407f82e75ee",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第六章 计数原理/习题6.3|习题6.3]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "f431b7d893e77253",
+      "type": "text",
+      "text": "![](../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E5%AF%B9%E4%BA%8C%E9%A1%B9%E5%BC%8F%E7%B3%BB%E6%95%B0%E8%A7%84%E5%BE%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E5%BC%95%E5%85%A5.md)",
+      "x": -220,
+      "y": 1030,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fc67df40074019ee",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用乘法法则与同类项计数解释平方展开|知识点-用乘法法则与同类项计数解释平方展开]]\n![[KnowledgeGraph/概念或公式/重点/重点-用乘法法则与同类项计数解释平方展开|重点-用乘法法则与同类项计数解释平方展开]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用乘法法则与同类项计数解释平方展开.md",
+      "x": 350,
+      "y": 80,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK6_1411"
+    },
+    {
+      "id": "5b225bfe7debaec5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的证明、系数、通项及特例|知识点-二项式定理的证明、系数、通项及特例]]\n![[KnowledgeGraph/概念或公式/重点/重点-二项式定理的证明、系数、通项及特例|重点-二项式定理的证明、系数、通项及特例]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式定理展开公式|公式-二项式定理展开公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式定理的证明、系数、通项及特例.md",
+      "x": 350,
+      "y": 340,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK6_1439"
+    },
+    {
+      "id": "edcc81c3decae062",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用杨辉三角排列二项式系数|知识点-用杨辉三角排列二项式系数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用杨辉三角排列二项式系数|重点-用杨辉三角排列二项式系数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用杨辉三角排列二项式系数.md",
+      "x": 350,
+      "y": 665,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK6_1543"
+    },
+    {
+      "id": "78037c73d85f9aff",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-固定幂次后把系数视为离散函数|知识点-固定幂次后把系数视为离散函数]]\n![[KnowledgeGraph/概念或公式/重点/重点-固定幂次后把系数视为离散函数|重点-固定幂次后把系数视为离散函数]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式系数的离散函数表示|公式-二项式系数的离散函数表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-固定幂次后把系数视为离散函数.md",
+      "x": 350,
+      "y": 925,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK6_1555"
+    },
+    {
+      "id": "9823417502d841e8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用互补组合数表示二项式系数对称性|知识点-用互补组合数表示二项式系数对称性]]\n![[KnowledgeGraph/概念或公式/重点/重点-用互补组合数表示二项式系数对称性|重点-用互补组合数表示二项式系数对称性]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用互补组合数表示二项式系数对称性.md",
+      "x": 350,
+      "y": 1250,
+      "width": 330,
+      "height": 200,
+      "mathmap_atom_id": "LK6_1584"
+    },
+    {
+      "id": "52b42622e59da4e5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用邻项比证明系数单调性和最大项位置|知识点-用邻项比证明系数单调性和最大项位置]]\n![[KnowledgeGraph/概念或公式/重点/重点-用邻项比证明系数单调性和最大项位置|重点-用邻项比证明系数单调性和最大项位置]]\n![[KnowledgeGraph/概念或公式/公式/公式-相邻二项式系数的比|公式-相邻二项式系数的比]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用邻项比证明系数单调性和最大项位置.md",
+      "x": 350,
+      "y": 1510,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK6_1594"
+    },
+    {
+      "id": "5e1f07b03e62cffd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用赋值法求二项式系数的和|知识点-用赋值法求二项式系数的和]]\n![[KnowledgeGraph/概念或公式/重点/重点-用赋值法求二项式系数的和|重点-用赋值法求二项式系数的和]]\n![[KnowledgeGraph/概念或公式/公式/公式-二项式系数的总和|公式-二项式系数的总和]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用赋值法求二项式系数的和.md",
+      "x": 350,
+      "y": 1835,
+      "width": 330,
+      "height": 265,
+      "mathmap_atom_id": "LK6_1610"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9d77c2747d97d50b",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "fc67df40074019ee",
+      "toSide": "left"
+    },
+    {
+      "id": "df69e0495cb1a6a0",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "5b225bfe7debaec5",
+      "toSide": "left"
+    },
+    {
+      "id": "ff80b9ae29138b41",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "edcc81c3decae062",
+      "toSide": "left"
+    },
+    {
+      "id": "07c6945c4672ecbf",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "78037c73d85f9aff",
+      "toSide": "left"
+    },
+    {
+      "id": "8f500bef7fb7b8db",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "9823417502d841e8",
+      "toSide": "left"
+    },
+    {
+      "id": "6e4c19752af860f9",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "52b42622e59da4e5",
+      "toSide": "left"
+    },
+    {
+      "id": "4541b0110221ad73",
+      "fromNode": "f431b7d893e77253",
+      "fromSide": "right",
+      "toNode": "5e1f07b03e62cffd",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "section:6.3 二项式定理",
+    "source_id": "rja-selective-3"
+  }
+}

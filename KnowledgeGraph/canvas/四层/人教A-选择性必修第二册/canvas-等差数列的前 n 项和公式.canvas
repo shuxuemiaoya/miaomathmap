@@ -1,0 +1,340 @@
+{
+  "nodes": [
+    {
+      "id": "044f4657b92a040d",
+      "type": "text",
+      "text": "# 等差数列的前 n 项和公式",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "b42557444c4bacb6",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E7%AD%89%E5%B7%AE%E6%95%B0%E5%88%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3187e4a50d1e2b27",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/等差数列的前 n 项和公式练习|等差数列的前 n 项和公式练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bf2c4d4164be1468",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-高斯首尾配对子法|知识点-高斯首尾配对子法]]\n![[KnowledgeGraph/概念或公式/重点/重点-高斯首尾配对子法|重点-高斯首尾配对子法]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "f54680939189fd2f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-引入高斯的连续正整数求和问题|情境引入-引入高斯的连续正整数求和问题]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "33e03cf2c2bb5920",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-从高斯算法寻找一般求和依据|思考-从高斯算法寻找一般求和依据]]",
+      "x": 1030,
+      "y": 150,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8afd4c1ba4371540",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-等差求和故事中的高斯|小提示-等差求和故事中的高斯]]",
+      "x": 1030,
+      "y": 270,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "af2bac64a426759d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数的和与奇偶分类|知识点-前 n 个正整数的和与奇偶分类]]\n![[KnowledgeGraph/概念或公式/重点/重点-前 n 个正整数的和与奇偶分类|重点-前 n 个正整数的和与奇偶分类]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "df4241a951ef496c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-仍用配对方法求前101个正整数的和|思考-仍用配对方法求前101个正整数的和]]",
+      "x": 1030,
+      "y": 410,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c388dc87e6f02ec6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-寻找不依赖项数奇偶的求和方法|思考-寻找不依赖项数奇偶的求和方法]]",
+      "x": 1030,
+      "y": 530,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "401da0faafdf1fb0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数求和的倒序相加法|知识点-前 n 个正整数求和的倒序相加法]]\n![[KnowledgeGraph/概念或公式/重点/重点-前 n 个正整数求和的倒序相加法|重点-前 n 个正整数求和的倒序相加法]]\n![[KnowledgeGraph/概念或公式/公式/公式-前若干个正整数的和|公式-前若干个正整数的和]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c21d4793aa5a68ed",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-将倒序相加法推广到等差数列|探究-将倒序相加法推广到等差数列]]",
+      "x": 1030,
+      "y": 762,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c30cb29936a044b7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等差数列的前 n 项和公式|知识点-等差数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-等差数列的前 n 项和公式|重点-等差数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-等差数列的项平均数|公式-等差数列的项平均数]]",
+      "x": 450,
+      "y": 985,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "bce4e3d146ff6a6e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-由首末项均值引出求和性质的应用|思考-由首末项均值引出求和性质的应用]]",
+      "x": 1030,
+      "y": 848,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3d0aa813084abdcc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-用其他方法推导含公差的求和公式|思考-用其他方法推导含公差的求和公式]]",
+      "x": 1030,
+      "y": 968,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8244be60509af28a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003558|LQ070000000036]]",
+      "x": 1030,
+      "y": 1088,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ab30d96890d0b528",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-确定等差数列五个量所需的已知量|思考-确定等差数列五个量所需的已知量]]",
+      "x": 1030,
+      "y": 1208,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d4c46fc8afc5c31f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003559|LQ070000000037]]",
+      "x": 1030,
+      "y": 1328,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ca1a63370a8cce2c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-两个独立条件确定等差数列|知识点-两个独立条件确定等差数列]]\n![[KnowledgeGraph/概念或公式/重点/重点-两个独立条件确定等差数列|重点-两个独立条件确定等差数列]]",
+      "x": 450,
+      "y": 1448,
+      "width": 330,
+      "height": 200
+    },
+    {
+      "id": "d00134922d02f79a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-探究部分和二次式的系数与等差数列关系|探究-探究部分和二次式的系数与等差数列关系]]",
+      "x": 1030,
+      "y": 1426,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e9b0a7edf6469daf",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003565|LQ070000000043]]",
+      "x": 1030,
+      "y": 1546,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bd11b2f478b3912e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003566|LQ070000000044]]",
+      "x": 1030,
+      "y": 1666,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ebb9bc4eb84e6a26",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-二次函数最大值为什么要比较相邻整数|思考-二次函数最大值为什么要比较相邻整数]]",
+      "x": 1030,
+      "y": 1786,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "76a8d2e0280c21fc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-探究一般等差数列前 n 项和的最大值|思考-探究一般等差数列前 n 项和的最大值]]",
+      "x": 1030,
+      "y": 1906,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "a64d450e6247def2",
+      "fromNode": "f54680939189fd2f",
+      "fromSide": "right",
+      "toNode": "bf2c4d4164be1468",
+      "toSide": "left"
+    },
+    {
+      "id": "c8f158df098d0c4b",
+      "fromNode": "bf2c4d4164be1468",
+      "fromSide": "right",
+      "toNode": "33e03cf2c2bb5920",
+      "toSide": "left"
+    },
+    {
+      "id": "b6779f0fdfc7ddd8",
+      "fromNode": "bf2c4d4164be1468",
+      "fromSide": "right",
+      "toNode": "8afd4c1ba4371540",
+      "toSide": "left"
+    },
+    {
+      "id": "c4361382f68fb4eb",
+      "fromNode": "af2bac64a426759d",
+      "fromSide": "right",
+      "toNode": "df4241a951ef496c",
+      "toSide": "left"
+    },
+    {
+      "id": "627afe4d1eb3e949",
+      "fromNode": "af2bac64a426759d",
+      "fromSide": "right",
+      "toNode": "c388dc87e6f02ec6",
+      "toSide": "left"
+    },
+    {
+      "id": "bf7a063e594c9126",
+      "fromNode": "401da0faafdf1fb0",
+      "fromSide": "right",
+      "toNode": "c21d4793aa5a68ed",
+      "toSide": "left"
+    },
+    {
+      "id": "da094084204d955a",
+      "fromNode": "c30cb29936a044b7",
+      "fromSide": "right",
+      "toNode": "bce4e3d146ff6a6e",
+      "toSide": "left"
+    },
+    {
+      "id": "ace4f2476166777e",
+      "fromNode": "c30cb29936a044b7",
+      "fromSide": "right",
+      "toNode": "3d0aa813084abdcc",
+      "toSide": "left"
+    },
+    {
+      "id": "7553ac53dcd32ad5",
+      "fromNode": "c30cb29936a044b7",
+      "fromSide": "right",
+      "toNode": "8244be60509af28a",
+      "toSide": "left"
+    },
+    {
+      "id": "2a66f80226765375",
+      "fromNode": "c30cb29936a044b7",
+      "fromSide": "right",
+      "toNode": "ab30d96890d0b528",
+      "toSide": "left"
+    },
+    {
+      "id": "2341c903f459df4a",
+      "fromNode": "c30cb29936a044b7",
+      "fromSide": "right",
+      "toNode": "d4c46fc8afc5c31f",
+      "toSide": "left"
+    },
+    {
+      "id": "0d583390d532f335",
+      "fromNode": "ca1a63370a8cce2c",
+      "fromSide": "right",
+      "toNode": "d00134922d02f79a",
+      "toSide": "left"
+    },
+    {
+      "id": "b2ef60aae768eaab",
+      "fromNode": "ca1a63370a8cce2c",
+      "fromSide": "right",
+      "toNode": "e9b0a7edf6469daf",
+      "toSide": "left"
+    },
+    {
+      "id": "037179d4dbc7e976",
+      "fromNode": "ca1a63370a8cce2c",
+      "fromSide": "right",
+      "toNode": "bd11b2f478b3912e",
+      "toSide": "left"
+    },
+    {
+      "id": "c979b3e6917c74b5",
+      "fromNode": "ca1a63370a8cce2c",
+      "fromSide": "right",
+      "toNode": "ebb9bc4eb84e6a26",
+      "toSide": "left"
+    },
+    {
+      "id": "8967bf813eeb5bb2",
+      "fromNode": "ca1a63370a8cce2c",
+      "fromSide": "right",
+      "toNode": "76a8d2e0280c21fc",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2"
+  }
+}
