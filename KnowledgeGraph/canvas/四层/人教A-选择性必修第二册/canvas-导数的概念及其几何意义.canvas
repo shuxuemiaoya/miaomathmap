@@ -57,7 +57,7 @@
     {
       "id": "c5cab33e70867f63",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003668|LQ070000000146]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003668|[[KnowledgeGraph/习题/Q070000003668|例1]]]]",
       "x": 1030,
       "y": 268,
       "width": 250,
@@ -66,7 +66,7 @@
     {
       "id": "2b1ca46de15b0319",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003669|LQ070000000147]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003669|[[KnowledgeGraph/习题/Q070000003669|例2]]]]",
       "x": 1030,
       "y": 388,
       "width": 250,
@@ -84,7 +84,7 @@
     {
       "id": "0614a8b6ad2d5d28",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003670|LQ070000000148]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003670|[[KnowledgeGraph/习题/Q070000003670|例3]]]]",
       "x": 1030,
       "y": 508,
       "width": 250,
@@ -156,7 +156,7 @@
     {
       "id": "4ae7d1bf92ec4eb8",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用切线近似局部曲线|知识点-用切线近似局部曲线]]\n![[KnowledgeGraph/概念或公式/重点/重点-用切线近似局部曲线|重点-用切线近似局部曲线]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用切线局部近似曲线（以直代曲）|知识点-用切线局部近似曲线（以直代曲）]]\n![[KnowledgeGraph/概念或公式/重点/重点-用切线局部近似曲线（以直代曲）|重点-用切线局部近似曲线（以直代曲）]]",
       "x": 450,
       "y": 1508,
       "width": 330,
@@ -165,7 +165,7 @@
     {
       "id": "97b3327caa0401ae",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003675|LQ070000000153]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003675|[[KnowledgeGraph/习题/Q070000003675|例4]]]]",
       "x": 1030,
       "y": 1458,
       "width": 250,
@@ -174,7 +174,7 @@
     {
       "id": "54ec0903a03658e1",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003676|LQ070000000154]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003676|[[KnowledgeGraph/习题/Q070000003676|例5]]]]",
       "x": 1030,
       "y": 1578,
       "width": 250,

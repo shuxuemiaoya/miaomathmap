@@ -147,7 +147,7 @@
     {
       "id": "3125c6aae42320dd",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003584|LQ070000000062]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003584|[[KnowledgeGraph/习题/Q070000003584|例1]]]]",
       "x": 1030,
       "y": 1246,
       "width": 250,
@@ -156,7 +156,7 @@
     {
       "id": "129dc8ac62f47285",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003585|LQ070000000063]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003585|[[KnowledgeGraph/习题/Q070000003585|例2]]]]",
       "x": 1030,
       "y": 1366,
       "width": 250,
@@ -165,7 +165,7 @@
     {
       "id": "e90d74a2bcc7d463",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003586|LQ070000000064]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003586|[[KnowledgeGraph/习题/Q070000003586|例3]]]]",
       "x": 1030,
       "y": 1486,
       "width": 250,
@@ -174,7 +174,7 @@
     {
       "id": "542c4a305530542d",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003592|LQ070000000070]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003592|[[KnowledgeGraph/习题/Q070000003592|例4]]]]",
       "x": 1030,
       "y": 1606,
       "width": 250,
@@ -183,7 +183,7 @@
     {
       "id": "a3b7077ca4d22c01",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003593|LQ070000000071]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003593|[[KnowledgeGraph/习题/Q070000003593|例5]]]]",
       "x": 1030,
       "y": 1726,
       "width": 250,
@@ -201,7 +201,7 @@
     {
       "id": "821274d25d11bc1c",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003594|LQ070000000072]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003594|[[KnowledgeGraph/习题/Q070000003594|例6]]]]",
       "x": 1030,
       "y": 1966,
       "width": 250,

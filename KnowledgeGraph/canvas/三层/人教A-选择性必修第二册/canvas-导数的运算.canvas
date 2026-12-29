@@ -50,8 +50,8 @@
     {
       "id": "36f1eac74e564aeb",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-平方函数和立方函数的导数|知识点-平方函数和立方函数的导数]]\n![[KnowledgeGraph/概念或公式/重点/重点-平方函数和立方函数的导数|重点-平方函数和立方函数的导数]]\n![[KnowledgeGraph/概念或公式/公式/公式-平方函数的导数|公式-平方函数的导数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平方函数和立方函数的导数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-平方函数的导数|知识点-平方函数的导数]]\n![[KnowledgeGraph/概念或公式/重点/重点-平方函数的导数|重点-平方函数的导数]]\n![[KnowledgeGraph/概念或公式/公式/公式-平方函数的导数|公式-平方函数的导数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平方函数的导数.md",
       "x": 350,
       "y": 405,
       "width": 330,
@@ -64,7 +64,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-倒数函数的导数|知识点-倒数函数的导数]]\n![[KnowledgeGraph/概念或公式/重点/重点-倒数函数的导数|重点-倒数函数的导数]]\n![[KnowledgeGraph/概念或公式/公式/公式-倒数函数的导数|公式-倒数函数的导数]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-倒数函数的导数.md",
       "x": 350,
-      "y": 730,
+      "y": 1040,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_reciprocal"
@@ -75,7 +75,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-平方根函数的导数|知识点-平方根函数的导数]]\n![[KnowledgeGraph/概念或公式/重点/重点-平方根函数的导数|重点-平方根函数的导数]]\n![[KnowledgeGraph/概念或公式/公式/公式-平方根函数的导数|公式-平方根函数的导数]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平方根函数的导数.md",
       "x": 350,
-      "y": 1055,
+      "y": 1365,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_square_root"
@@ -86,7 +86,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-基本初等函数的导数公式表|知识点-基本初等函数的导数公式表]]\n![[KnowledgeGraph/概念或公式/重点/重点-基本初等函数的导数公式表|重点-基本初等函数的导数公式表]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-基本初等函数的导数公式表.md",
       "x": 350,
-      "y": 1380,
+      "y": 1690,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK5_elementary_derivative_table"
@@ -97,7 +97,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数和与差的求导法则|知识点-函数和与差的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数和与差的求导法则|重点-函数和与差的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数和差的求导法则|公式-函数和差的求导法则]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数和与差的求导法则.md",
       "x": 350,
-      "y": 1640,
+      "y": 1950,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_sum_difference"
@@ -105,10 +105,10 @@
     {
       "id": "d06ffe3219858147",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的乘积与商的求导法则|知识点-函数的乘积与商的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数的乘积与商的求导法则|重点-函数的乘积与商的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数乘积的求导法则|公式-函数乘积的求导法则]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的乘积与商的求导法则.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数乘积的求导法则|知识点-函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数乘积的求导法则|重点-函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数乘积的求导法则|公式-函数乘积的求导法则]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数乘积的求导法则.md",
       "x": 350,
-      "y": 1965,
+      "y": 2275,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_product_quotient"
@@ -119,7 +119,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-常数与函数乘积的求导法则|知识点-常数与函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-常数与函数乘积的求导法则|重点-常数与函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-常数倍函数的求导法则|公式-常数倍函数的求导法则]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常数与函数乘积的求导法则.md",
       "x": 350,
-      "y": 2290,
+      "y": 2910,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_constant_multiple"
@@ -130,7 +130,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-复合函数与中间变量|知识点-复合函数与中间变量]]\n![[KnowledgeGraph/概念或公式/重点/重点-复合函数与中间变量|重点-复合函数与中间变量]]\n![[KnowledgeGraph/概念或公式/公式/公式-复合函数的表示|公式-复合函数的表示]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复合函数与中间变量.md",
       "x": 350,
-      "y": 2615,
+      "y": 3235,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_compound_function"
@@ -141,10 +141,28 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-复合函数的求导法则|知识点-复合函数的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-复合函数的求导法则|重点-复合函数的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-复合函数的求导法则|公式-复合函数的求导法则]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复合函数的求导法则.md",
       "x": 350,
-      "y": 2940,
+      "y": 3560,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK5_chain_rule"
+    },
+    {
+      "id": "c1c4311349e6a2ed",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-立方函数的导数|知识点-立方函数的导数]]\n![[KnowledgeGraph/概念或公式/重点/重点-立方函数的导数|重点-立方函数的导数]]\n![[KnowledgeGraph/概念或公式/公式/公式-立方函数的导数|公式-立方函数的导数]]",
+      "x": 350,
+      "y": 715,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "b8a929c3ccd0b7ef",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数商的求导法则|知识点-函数商的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数商的求导法则|重点-函数商的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数商的求导法则|公式-函数商的求导法则]]",
+      "x": 350,
+      "y": 2585,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -217,6 +235,20 @@
       "fromSide": "right",
       "toNode": "79c9568205d2bd60",
       "toSide": "left"
+    },
+    {
+      "id": "1eddcd9081f1c1bc",
+      "fromNode": "3e4fd565dd0759d7",
+      "toNode": "c1c4311349e6a2ed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e215403e0a52f8e9",
+      "fromNode": "20237ecd45551ae1",
+      "toNode": "b8a929c3ccd0b7ef",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

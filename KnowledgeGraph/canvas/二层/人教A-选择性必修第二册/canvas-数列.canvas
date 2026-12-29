@@ -39,8 +39,8 @@
     {
       "id": "956c7be738506885",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列、项及数列的函数意义|数列、项及数列]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列、项及数列的函数意义.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类|数列、项及数列]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类.md",
       "x": 0,
       "y": 284,
       "width": 160,
@@ -198,8 +198,8 @@
     {
       "id": "57da4f54c66a5fc7",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-从骨牌递推推导数列恒等的证明|从骨牌递推推导数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从骨牌递推推导数列恒等的证明.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多米诺骨牌类比与数列的归纳递推证明|从骨牌递推推导数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-多米诺骨牌类比与数列的归纳递推证明.md",
       "x": 2086,
       "y": 358,
       "width": 160,

@@ -30,7 +30,7 @@
     {
       "id": "8cad26261b55ad96",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和与错位相减|知识点-等比数列的前 n 项和与错位相减]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和与错位相减|重点-等比数列的前 n 项和与错位相减]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的前若干项和公式|公式-等比数列的前若干项和公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式|知识点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和公式|重点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的前若干项和公式|公式-等比数列的前若干项和公式]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -75,7 +75,7 @@
     {
       "id": "4cf91afd6f940078",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003600|LQ070000000078]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003600|[[KnowledgeGraph/习题/Q070000003600|例7]]]]",
       "x": 1030,
       "y": 55,
       "width": 250,
@@ -93,7 +93,7 @@
     {
       "id": "aeae7ac95c4fc6fa",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003601|LQ070000000079]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003601|[[KnowledgeGraph/习题/Q070000003601|例8]]]]",
       "x": 1030,
       "y": 443,
       "width": 250,
@@ -102,7 +102,7 @@
     {
       "id": "cdd6fd893e08dcb2",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003602|LQ070000000080]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003602|[[KnowledgeGraph/习题/Q070000003602|例9]]]]",
       "x": 1030,
       "y": 563,
       "width": 250,
@@ -120,7 +120,7 @@
     {
       "id": "4256bcb623938d89",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003608|LQ070000000086]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003608|[[KnowledgeGraph/习题/Q070000003608|例10]]]]",
       "x": 1030,
       "y": 803,
       "width": 250,
@@ -138,7 +138,7 @@
     {
       "id": "0c52fc7916a36019",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003609|LQ070000000087]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003609|[[KnowledgeGraph/习题/Q070000003609|例11]]]]",
       "x": 1030,
       "y": 1043,
       "width": 250,
@@ -147,7 +147,7 @@
     {
       "id": "5bc32c3fbe1b25ef",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003610|LQ070000000088]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003610|[[KnowledgeGraph/习题/Q070000003610|例12]]]]",
       "x": 1030,
       "y": 1163,
       "width": 250,

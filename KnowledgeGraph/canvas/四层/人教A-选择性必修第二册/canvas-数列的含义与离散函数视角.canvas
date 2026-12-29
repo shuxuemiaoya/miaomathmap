@@ -21,7 +21,7 @@
     {
       "id": "cd53b42774ad8bb7",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列、项及数列的函数意义|知识点-数列、项及数列的函数意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列、项及数列的函数意义|重点-数列、项及数列的函数意义]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类|知识点-数列的概念、项与分类]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的概念、项与分类|重点-数列的概念、项与分类]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -50,9 +50,18 @@
       "type": "text",
       "text": "[[KnowledgeGraph/问题袋/思考-归纳三个例子的共同结构|思考-归纳三个例子的共同结构]]",
       "x": -50,
-      "y": 330,
+      "y": 640,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "92d6662db1ba86ee",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列作为离散函数的意义|知识点-数列作为离散函数的意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列作为离散函数的意义|重点-数列作为离散函数的意义]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -76,6 +85,13 @@
       "fromSide": "right",
       "toNode": "cd53b42774ad8bb7",
       "toSide": "left"
+    },
+    {
+      "id": "ccb8018490ef4a86",
+      "fromNode": "cd53b42774ad8bb7",
+      "toNode": "92d6662db1ba86ee",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

@@ -171,8 +171,8 @@
     {
       "id": "921aba312333f568",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用切线近似局部曲线|知识点-用切线近似局部曲线]]\n![[KnowledgeGraph/概念或公式/重点/重点-用切线近似局部曲线|重点-用切线近似局部曲线]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用切线近似局部曲线.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用切线局部近似曲线（以直代曲）|知识点-用切线局部近似曲线（以直代曲）]]\n![[KnowledgeGraph/概念或公式/重点/重点-用切线局部近似曲线（以直代曲）|重点-用切线局部近似曲线（以直代曲）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用切线局部近似曲线（以直代曲）.md",
       "x": 350,
       "y": 3525,
       "width": 330,

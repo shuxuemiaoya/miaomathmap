@@ -8,7 +8,7 @@ source_id: "rja-selective-2"
 source: "【人教版】高中选择性必修 第二册数学电子课本"
 source_organizer_key: "lesson-4.1.3"
 knowledge_id: "Kaf5898aec9d772"
-knowledge_ids: ["Kaf5898aec9d772"]
+knowledge_ids: ["Kaf5898aec9d772", "K09fad8d6d19776"]
 title: "数列的前 n 项和与通项的关系"
 learning_objective: "解释前 n 项和，并由相邻部分和还原通项。"
 所属组织: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md#4.1 数列的概念]]"]

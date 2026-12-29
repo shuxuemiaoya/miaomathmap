@@ -39,8 +39,8 @@
     {
       "id": "d38f35d2c4bfb6a9",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列、项及数列的函数意义|知识点-数列、项及数列的函数意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列、项及数列的函数意义|重点-数列、项及数列的函数意义]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列、项及数列的函数意义.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类|知识点-数列的概念、项与分类]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的概念、项与分类|重点-数列的概念、项与分类]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类.md",
       "x": 350,
       "y": 80,
       "width": 330,
@@ -53,7 +53,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的表格与图象表示|知识点-数列的表格与图象表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的表格与图象表示|重点-数列的表格与图象表示]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的表格与图象表示.md",
       "x": 350,
-      "y": 340,
+      "y": 683,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK2_seq_represent"
@@ -64,7 +64,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-递增、递减与常数数列|知识点-递增、递减与常数数列]]\n![[KnowledgeGraph/概念或公式/重点/重点-递增、递减与常数数列|重点-递增、递减与常数数列]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-递增、递减与常数数列.md",
       "x": 350,
-      "y": 600,
+      "y": 910,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK2_seq_mono"
@@ -75,7 +75,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-通项公式的含义|知识点-通项公式的含义]]\n![[KnowledgeGraph/概念或公式/重点/重点-通项公式的含义|重点-通项公式的含义]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-通项公式的含义.md",
       "x": 350,
-      "y": 860,
+      "y": 1170,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK2_seq_general"
@@ -86,7 +86,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-递推公式与初始项|知识点-递推公式与初始项]]\n![[KnowledgeGraph/概念或公式/重点/重点-递推公式与初始项|重点-递推公式与初始项]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-递推公式与初始项.md",
       "x": 350,
-      "y": 1120,
+      "y": 1430,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "LK2_seq_recursive"
@@ -94,13 +94,31 @@
     {
       "id": "bf566247bc580124",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和与通项的关系|知识点-数列的前 n 项和与通项的关系]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的前 n 项和与通项的关系|重点-数列的前 n 项和与通项的关系]]\n![[KnowledgeGraph/概念或公式/公式/公式-数列前若干项和的定义式|公式-数列前若干项和的定义式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和与通项的关系.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式|知识点-数列的前 n 项和及其公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的前 n 项和及其公式|重点-数列的前 n 项和及其公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-数列前若干项和的定义式|公式-数列前若干项和的定义式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式.md",
       "x": 350,
-      "y": 1380,
+      "y": 1690,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK2_seq_partial"
+    },
+    {
+      "id": "9443fe1dd24adb39",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列作为离散函数的意义|知识点-数列作为离散函数的意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列作为离散函数的意义|重点-数列作为离散函数的意义]]",
+      "x": 350,
+      "y": 390,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "95b9b66d7addeb06",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由前 n 项和求通项公式|知识点-由前 n 项和求通项公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-由前 n 项和求通项公式|重点-由前 n 项和求通项公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-由前若干项和求通项|公式-由前若干项和求通项]]",
+      "x": 350,
+      "y": 2000,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -145,6 +163,20 @@
       "fromSide": "right",
       "toNode": "bf566247bc580124",
       "toSide": "left"
+    },
+    {
+      "id": "f42e4b2133ae359f",
+      "fromNode": "d38f35d2c4bfb6a9",
+      "toNode": "9443fe1dd24adb39",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "144971503f1c5b90",
+      "fromNode": "bf566247bc580124",
+      "toNode": "95b9b66d7addeb06",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

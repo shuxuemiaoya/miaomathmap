@@ -30,7 +30,7 @@
     {
       "id": "0231389d1e90df15",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-从骨牌递推推导数列恒等的证明|知识点-从骨牌递推推导数列恒等的证明]]\n![[KnowledgeGraph/概念或公式/重点/重点-从骨牌递推推导数列恒等的证明|重点-从骨牌递推推导数列恒等的证明]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多米诺骨牌类比与数列的归纳递推证明|知识点-多米诺骨牌类比与数列的归纳递推证明]]\n![[KnowledgeGraph/概念或公式/重点/重点-多米诺骨牌类比与数列的归纳递推证明|重点-多米诺骨牌类比与数列的归纳递推证明]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -111,7 +111,7 @@
     {
       "id": "bdad897776669f22",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003626|LQ070000000104]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003626|[[KnowledgeGraph/习题/Q070000003626|例1]]]]",
       "x": 1030,
       "y": 600,
       "width": 250,
@@ -129,7 +129,7 @@
     {
       "id": "8de88338bfc5b4b1",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003629|LQ070000000107]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003629|[[KnowledgeGraph/习题/Q070000003629|例2]]]]",
       "x": 1030,
       "y": 720,
       "width": 250,
@@ -138,7 +138,7 @@
     {
       "id": "baae89a7c4c39f28",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003630|LQ070000000108]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003630|[[KnowledgeGraph/习题/Q070000003630|例3]]]]",
       "x": 1030,
       "y": 840,
       "width": 250,
@@ -147,7 +147,7 @@
     {
       "id": "2eeda73347e709d2",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003631|LQ070000000109]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003631|[[KnowledgeGraph/习题/Q070000003631|例4]]]]",
       "x": 1030,
       "y": 960,
       "width": 250,

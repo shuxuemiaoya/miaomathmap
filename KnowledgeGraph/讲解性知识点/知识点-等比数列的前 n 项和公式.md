@@ -1,11 +1,12 @@
 ---
 id: "K69036f93a948bd"
 kind: "knowledge"
-title: "等比数列的前 n 项和与错位相减"
+title: "等比数列的前 n 项和公式"
 knowledge_number: 972
-learning_objective: "掌握借助公比移位消项的推导，并区分 q=1 和 q≠1。"
-被引用: ["[[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和与错位相减.md]]"]
+learning_objective: "掌握用错位相减法推导等比数列前 n 项和公式，并严格区分 q=1 与 q≠1 两种情形。"
+被引用: ["[[KnowledgeGraph/讲解性知识点/知识点-中国古代数列求和与垛积方法.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的函数观点、求和方法和推理结构.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-由部分和估算棋盘麦粒总量.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和公式.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等比数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等比数列的前 n 项和公式.canvas]]"]
+先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式.md]]"]
 ---
 
 设等比数列 $\{a_{n}\}$ 的首项为 $a_1$ ，公比为 $q$ ，则 $\{a_{n}\}$ 的前 $n$ 项和是

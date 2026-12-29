@@ -30,7 +30,7 @@
     {
       "id": "bf2c4d4164be1468",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-高斯首尾配对子法|知识点-高斯首尾配对子法]]\n![[KnowledgeGraph/概念或公式/重点/重点-高斯首尾配对子法|重点-高斯首尾配对子法]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-高斯首尾配对求和法|知识点-高斯首尾配对求和法]]\n![[KnowledgeGraph/概念或公式/重点/重点-高斯首尾配对求和法|重点-高斯首尾配对求和法]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -138,7 +138,7 @@
     {
       "id": "8244be60509af28a",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003558|LQ070000000036]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003558|[[KnowledgeGraph/习题/Q070000003558|例6]]]]",
       "x": 1030,
       "y": 1088,
       "width": 250,
@@ -156,7 +156,7 @@
     {
       "id": "d4c46fc8afc5c31f",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003559|LQ070000000037]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003559|[[KnowledgeGraph/习题/Q070000003559|例7]]]]",
       "x": 1030,
       "y": 1328,
       "width": 250,
@@ -183,7 +183,7 @@
     {
       "id": "e9b0a7edf6469daf",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003565|LQ070000000043]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003565|[[KnowledgeGraph/习题/Q070000003565|例8]]]]",
       "x": 1030,
       "y": 1546,
       "width": 250,
@@ -192,7 +192,7 @@
     {
       "id": "bd11b2f478b3912e",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003566|LQ070000000044]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003566|[[KnowledgeGraph/习题/Q070000003566|例9]]]]",
       "x": 1030,
       "y": 1666,
       "width": 250,

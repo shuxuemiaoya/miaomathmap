@@ -57,7 +57,7 @@
     {
       "id": "63b34f4c873f121e",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003699|LQ070000000177]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003699|[[KnowledgeGraph/习题/Q070000003699|例3]]]]",
       "x": 1030,
       "y": 182,
       "width": 250,
@@ -75,7 +75,7 @@
     {
       "id": "45e0151cf7642cb2",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数的乘积与商的求导法则|知识点-函数的乘积与商的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数的乘积与商的求导法则|重点-函数的乘积与商的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数乘积的求导法则|公式-函数乘积的求导法则]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数乘积的求导法则|知识点-函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数乘积的求导法则|重点-函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数乘积的求导法则|公式-函数乘积的求导法则]]",
       "x": 450,
       "y": 465,
       "width": 330,
@@ -86,27 +86,36 @@
       "type": "text",
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-常数与函数乘积的求导法则|知识点-常数与函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-常数与函数乘积的求导法则|重点-常数与函数乘积的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-常数倍函数的求导法则|公式-常数倍函数的求导法则]]",
       "x": 450,
-      "y": 790,
+      "y": 1100,
       "width": 330,
       "height": 265
     },
     {
       "id": "2fd5e5ef9f71460c",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003700|LQ070000000178]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003700|[[KnowledgeGraph/习题/Q070000003700|例4]]]]",
       "x": 1030,
-      "y": 832,
+      "y": 1142,
       "width": 250,
       "height": 60
     },
     {
       "id": "e9abfcd2acf63e95",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000003701|LQ070000000179]]",
+      "text": "[[KnowledgeGraph/习题/Q070000003701|[[KnowledgeGraph/习题/Q070000003701|例5]]]]",
       "x": 1030,
-      "y": 952,
+      "y": 1262,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "cc778957f9ded35d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数商的求导法则|知识点-函数商的求导法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-函数商的求导法则|重点-函数商的求导法则]]\n![[KnowledgeGraph/概念或公式/公式/公式-函数商的求导法则|公式-函数商的求导法则]]",
+      "x": 450,
+      "y": 775,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -151,6 +160,13 @@
       "fromSide": "right",
       "toNode": "e9abfcd2acf63e95",
       "toSide": "left"
+    },
+    {
+      "id": "105200d012aa8d1e",
+      "fromNode": "37e44fe14559e990",
+      "toNode": "cc778957f9ded35d",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

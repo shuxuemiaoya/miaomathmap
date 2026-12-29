@@ -30,7 +30,7 @@
     {
       "id": "a15ce02328a4787e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和与通项的关系|知识点-数列的前 n 项和与通项的关系]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的前 n 项和与通项的关系|重点-数列的前 n 项和与通项的关系]]\n![[KnowledgeGraph/概念或公式/公式/公式-数列前若干项和的定义式|公式-数列前若干项和的定义式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式|知识点-数列的前 n 项和及其公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-数列的前 n 项和及其公式|重点-数列的前 n 项和及其公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-数列前若干项和的定义式|公式-数列前若干项和的定义式]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -44,6 +44,15 @@
       "y": 242,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "a02418701a66fc9c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由前 n 项和求通项公式|知识点-由前 n 项和求通项公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-由前 n 项和求通项公式|重点-由前 n 项和求通项公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-由前若干项和求通项|公式-由前若干项和求通项]]",
+      "x": 450,
+      "y": 450,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -53,6 +62,13 @@
       "fromSide": "right",
       "toNode": "2539ae33dc320501",
       "toSide": "left"
+    },
+    {
+      "id": "be701574c0331765",
+      "fromNode": "a15ce02328a4787e",
+      "toNode": "a02418701a66fc9c",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

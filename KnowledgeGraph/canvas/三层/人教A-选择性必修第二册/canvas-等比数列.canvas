@@ -94,8 +94,8 @@
     {
       "id": "1c5b2cf72ae68f7c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和与错位相减|知识点-等比数列的前 n 项和与错位相减]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和与错位相减|重点-等比数列的前 n 项和与错位相减]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的前若干项和公式|公式-等比数列的前若干项和公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和与错位相减.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式|知识点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和公式|重点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的前若干项和公式|公式-等比数列的前若干项和公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式.md",
       "x": 350,
       "y": 1575,
       "width": 330,
