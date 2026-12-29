@@ -5,9 +5,10 @@ title: "参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换"
 knowledge_number: 147
 learning_objective: "理解转速 ω 变化引起到达同一点时间按 1/ω 倍缩放的机制，掌握将 y=sin(x+φ) 横坐标变为原来的 1/ω 倍（纵坐标不变）得到 y=sin(ωx+φ) 图象及其周期公式 T=2π/ω。"
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md]]"]
+来源总结: ["[[KnowledgeGraph/总结性知识点/总结-ω(ω 0) 对函数 y = sin(ωx + φ) 图象的影响（横向伸缩变换）（2026高中知识清单·数学）.md]]"]
 约定与规定: ["[[KnowledgeGraph/约定与规定/约定-函数 y=Asin(ωx+φ) 中参数 A 与 ω 的正值约定.md]]"]
 小提示: ["[[KnowledgeGraph/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
-被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md]]", "[[KnowledgeGraph/问题袋/思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路.md]]", "[[KnowledgeGraph/问题袋/探究-参数 ω 对函数 y=sin(ωx+φ) 图象影响的实验探究.md]]", "[[KnowledgeGraph/约定与规定/约定-函数 y=Asin(ωx+φ) 中参数 A 与 ω 的正值约定.md]]", "[[KnowledgeGraph/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/总结性知识点/总结-ω(ω 0) 对函数 y = sin(ωx + φ) 图象的影响（横向伸缩变换）（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md]]", "[[KnowledgeGraph/问题袋/思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路.md]]", "[[KnowledgeGraph/问题袋/探究-参数 ω 对函数 y=sin(ωx+φ) 图象影响的实验探究.md]]", "[[KnowledgeGraph/约定与规定/约定-函数 y=Asin(ωx+φ) 中参数 A 与 ω 的正值约定.md]]", "[[KnowledgeGraph/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 取 $\omega = 2$ 时，得到函数 $y = \sin \left(2x + \frac{\pi}{6}\right)$ 的图象.

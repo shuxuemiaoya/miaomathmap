@@ -86,7 +86,7 @@
       "type": "text",
       "text": "[[KnowledgeGraph/习题/Q070000001238|例 2]]",
       "x": 1030,
-      "y": 1392,
+      "y": 850,
       "width": 250,
       "height": 60
     },
@@ -104,14 +104,14 @@
       "type": "text",
       "text": "[[KnowledgeGraph/习题/Q070000001239|例 3]]",
       "x": 1030,
-      "y": 1632,
+      "y": 1170,
       "width": 250,
       "height": 60
     },
     {
       "id": "685383ed26451892",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定|知识点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量平行与垂直的坐标判定|重点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量平行的坐标判定|公式-空间向量平行的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量垂直的坐标判定|公式-空间向量垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量模的坐标公式|公式-空间向量模的坐标公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定|知识点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量平行与垂直的坐标判定|重点-空间向量平行与垂直的坐标判定]]\n[[KnowledgeGraph/概念或公式/公式/公式-空间向量平行的坐标判定|平行判定]]　[[KnowledgeGraph/概念或公式/公式/公式-空间向量垂直的坐标判定|垂直判定]]",
       "x": 450,
       "y": 775,
       "width": 330,
@@ -120,7 +120,7 @@
     {
       "id": "85922cccf028fc8f",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算|知识点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量模与夹角余弦的坐标计算|重点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量夹角的坐标公式|公式-空间向量夹角的坐标公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算|知识点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量模与夹角余弦的坐标计算|重点-空间向量模与夹角余弦的坐标计算]]\n[[KnowledgeGraph/概念或公式/公式/公式-空间向量模的坐标公式|模的公式]]　[[KnowledgeGraph/概念或公式/公式/公式-空间向量夹角的坐标公式|夹角公式]]",
       "x": 450,
       "y": 1085,
       "width": 330,
@@ -150,13 +150,6 @@
       "toSide": "left"
     },
     {
-      "id": "0eab4d25cd1bd277",
-      "fromNode": "3a03e2134df6800b",
-      "fromSide": "right",
-      "toNode": "4c66f0a292c56a58",
-      "toSide": "left"
-    },
-    {
       "id": "4a278d1bb6601fd9",
       "fromNode": "3a03e2134df6800b",
       "fromSide": "right",
@@ -183,6 +176,46 @@
       "toNode": "85922cccf028fc8f",
       "fromSide": "bottom",
       "toSide": "top"
+    },
+    {
+      "id": "ed782dd85b994380",
+      "fromNode": "2c24f086c89a136b",
+      "fromSide": "bottom",
+      "toNode": "b9d32745dc2bff1d",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "d83eecc730f634e1",
+      "fromNode": "b9d32745dc2bff1d",
+      "fromSide": "left",
+      "toNode": "3a03e2134df6800b",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "9af9ab92a23780cb",
+      "fromNode": "85922cccf028fc8f",
+      "fromSide": "bottom",
+      "toNode": "3a03e2134df6800b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "375625bb55751fae",
+      "fromNode": "685383ed26451892",
+      "fromSide": "right",
+      "toNode": "4c66f0a292c56a58",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "44fb722578e2c509",
+      "fromNode": "85922cccf028fc8f",
+      "fromSide": "right",
+      "toNode": "de672aa38fdd4a7a",
+      "toSide": "left",
+      "color": "2"
     }
   ],
   "mathmap": {

@@ -4,9 +4,11 @@ kind: "knowledge"
 title: "等差数列的前 n 项和公式"
 knowledge_number: 965
 learning_objective: "由倒序相加推导含首末项和含公差的两种求和公式。"
-被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.2 等差数列/等差数列的前 n 项和公式.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-两个独立条件确定等差数列.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-中国古代数列求和与垛积方法.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的函数观点、求和方法和推理结构.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-等差数列的前 n 项和公式.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等差数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数求和的倒序相加法.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-等差数列的通项公式.md]]"]
+来源总结: ["[[KnowledgeGraph/总结性知识点/总结-等差数列的前 n 项和公式（2026高中知识清单·数学）.md]]"]
+来源总结（拓展）: ["[[KnowledgeGraph/总结性知识点/总结-等差数列前 n 项和的常用性质（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/总结性知识点/总结-等差数列的前 n 项和公式与二次函数的关系（2026高中知识清单·数学）.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.2 等差数列/等差数列的前 n 项和公式.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-两个独立条件确定等差数列.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-中国古代数列求和与垛积方法.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的函数观点、求和方法和推理结构.md]]", "[[KnowledgeGraph/总结性知识点/总结-等差数列前 n 项和的常用性质（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/总结性知识点/总结-等差数列的前 n 项和公式与二次函数的关系（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/总结性知识点/总结-等差数列的前 n 项和公式（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-等差数列的前 n 项和公式.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等差数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
 ---
 
 可以发现，上述方法的妙处在于将 $1+2+3+\cdots+n$ “倒序”为 $n+(n-1)+(n-2)+\cdots+1$ ，再将两式相加，得到 n 个相同的数（即 $n+1$ ）相加，从而把不同数的求和转化为 n 个相同的数求和.

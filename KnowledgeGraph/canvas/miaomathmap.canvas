@@ -1,6 +1,156 @@
 {
   "nodes": [
     {
+      "id": "55ec01cf4114c959",
+      "type": "group",
+      "label": "二项式定理与计数拓展",
+      "x": 22900,
+      "y": 15870,
+      "width": 640,
+      "height": 1626,
+      "color": "5"
+    },
+    {
+      "id": "5f6ce9eda5b080ed",
+      "type": "group",
+      "label": "计数原理与排列组合",
+      "x": 22900,
+      "y": 14498,
+      "width": 640,
+      "height": 1350,
+      "color": "5"
+    },
+    {
+      "id": "2d98426ac4272cc2",
+      "type": "group",
+      "label": "独立性检验与统计建模",
+      "x": 22900,
+      "y": 11860,
+      "width": 640,
+      "height": 2616,
+      "color": "5"
+    },
+    {
+      "id": "ffc17cebc172956f",
+      "type": "group",
+      "label": "相关性与线性回归",
+      "x": 22900,
+      "y": 8932,
+      "width": 640,
+      "height": 2906,
+      "color": "5"
+    },
+    {
+      "id": "96e28cfcbf7567a2",
+      "type": "group",
+      "label": "导数的运算与应用",
+      "x": 22900,
+      "y": 6562,
+      "width": 640,
+      "height": 2348,
+      "color": "5"
+    },
+    {
+      "id": "d84ef473731916d3",
+      "type": "group",
+      "label": "导数的概念",
+      "x": 22900,
+      "y": 5260,
+      "width": 640,
+      "height": 1280,
+      "color": "5"
+    },
+    {
+      "id": "ef5b515e55fc15b7",
+      "type": "group",
+      "label": "正态分布与拓展",
+      "x": 22900,
+      "y": 3768,
+      "width": 640,
+      "height": 1470,
+      "color": "5"
+    },
+    {
+      "id": "43889dc9d445d347",
+      "type": "group",
+      "label": "数字特征与抽样分布",
+      "x": 22900,
+      "y": 1682,
+      "width": 640,
+      "height": 2064,
+      "color": "5"
+    },
+    {
+      "id": "0819d417116a76c5",
+      "type": "group",
+      "label": "条件概率与离散分布",
+      "x": 22900,
+      "y": -8,
+      "width": 640,
+      "height": 1668,
+      "color": "5"
+    },
+    {
+      "id": "6a7a2abc03181bbc",
+      "type": "group",
+      "label": "第四章 数列",
+      "x": 22875,
+      "y": 17510,
+      "width": 700,
+      "height": 2046,
+      "color": "5"
+    },
+    {
+      "id": "946a5f7211022025",
+      "type": "group",
+      "label": "第六章 计数原理",
+      "x": 22875,
+      "y": 14490,
+      "width": 700,
+      "height": 3014,
+      "color": "5"
+    },
+    {
+      "id": "66a7e2e3405e7ad6",
+      "type": "group",
+      "label": "第八章 成对数据的统计分析",
+      "x": 22875,
+      "y": 8924,
+      "width": 700,
+      "height": 5560,
+      "color": "5"
+    },
+    {
+      "id": "fdc757ee8406cfac",
+      "type": "group",
+      "label": "第五章 一元函数的导数及其应用",
+      "x": 22875,
+      "y": 5252,
+      "width": 700,
+      "height": 3666,
+      "color": "5"
+    },
+    {
+      "id": "3455dbc6985af933",
+      "type": "group",
+      "label": "第七章 随机变量及其分布",
+      "x": 22875,
+      "y": -16,
+      "width": 700,
+      "height": 5262,
+      "color": "5"
+    },
+    {
+      "id": "d6a8aed2fc63f24f",
+      "type": "group",
+      "label": "多维向量与数据分析",
+      "x": 9460,
+      "y": 14864,
+      "width": 344,
+      "height": 344,
+      "color": "5"
+    },
+    {
       "id": "25218a7cdf009eca",
       "type": "text",
       "text": "# MiaoMathmap · 数学学科知识图谱总图\n**4** 大数学学科 · 严格取自 `知识串联/` 全量 **352** 个知识点（人教A-必修第一册, 人教A-必修第二册）\n单源全书入口：[人教A-必修第一册](%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C.canvas) · [人教A-必修第二册](%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
@@ -1036,8 +1186,8 @@
     {
       "id": "592e81ac87b03f44",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质（性质1至性质4）|不等式的性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的基本性质（性质1至性质4）.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的对称性、传递性与加乘法则|不等式的对称性、传递性与加乘法则]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的对称性、传递性与加乘法则.md",
       "color": "2",
       "x": 880,
       "y": 2182,
@@ -13451,8 +13601,8 @@
     {
       "id": "49a2b32358c47b68",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物线在一点处的切线|抛物线在一点处的切线]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线在一点处的切线.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由割线的极限位置理解抛物线的切线|由割线的极限位置理解抛物线的切线]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由割线的极限位置理解抛物线的切线.md",
       "color": "2",
       "x": 22924,
       "y": 5728,
@@ -15023,8 +15173,8 @@
     {
       "id": "e8eda9a33048fef3",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-不等式的推导性质（性质5至性质7）|不等式的推导性质（性质5至性质7）]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-不等式的推导性质（性质5至性质7）.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-同向不等式相加、正数同向不等式相乘与正数乘方|同向不等式相加、正数同向不等式相乘与正数乘方]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-同向不等式相加、正数同向不等式相乘与正数乘方.md",
       "mathmap_atom_id": "Kc0eaa74145819f",
       "color": "2",
       "x": 880,
@@ -15463,6 +15613,354 @@
       "y": 12986,
       "width": 248,
       "height": 54
+    },
+    {
+      "id": "b5c55c0616d51398",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-量词的概念与作用|量词的概念与作用]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-量词的概念与作用.md",
+      "mathmap_atom_id": "K4c50894dcfcfe1",
+      "color": "2",
+      "x": 1790,
+      "y": 1408,
+      "width": 165,
+      "height": 54
+    },
+    {
+      "id": "5d4739ca399613fa",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-从几何向量推广到多维向量|从几何向量推广到多维向量]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从几何向量推广到多维向量.md",
+      "mathmap_atom_id": "Kee360bfbd0d5b0",
+      "color": "2",
+      "x": 9508,
+      "y": 14920,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "8d0d5ff95e042381",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多维向量运算与欧氏距离|多维向量运算与欧氏距离]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-多维向量运算与欧氏距离.md",
+      "mathmap_atom_id": "Kb9f4dcb7bd5d89",
+      "color": "2",
+      "x": 9508,
+      "y": 15011,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "25ce7cff7b18d64d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多维向量在数据分析中的应用|多维向量在数据分析中的应用]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-多维向量在数据分析中的应用.md",
+      "mathmap_atom_id": "K3b4a336b7b9536",
+      "color": "2",
+      "x": 9508,
+      "y": 15102,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "4e36b0898e45238f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式|数列的前 n 项和及其公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式.md",
+      "mathmap_atom_id": "Kaf5898aec9d772",
+      "color": "2",
+      "x": 23270,
+      "y": 17986,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "28b40751a20c3c56",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-斐波那契数列与递推模型|斐波那契数列与递推模型]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-斐波那契数列与递推模型.md",
+      "mathmap_atom_id": "K08ea1ec69605a2",
+      "color": "2",
+      "x": 23270,
+      "y": 18096,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "c648b647770937b5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数的和与奇偶分类|前 n 个正整数的和与奇偶分类]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数的和与奇偶分类.md",
+      "mathmap_atom_id": "Kc09b7d2a5afcf8",
+      "color": "2",
+      "x": 23270,
+      "y": 18206,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "a900bbee8fbdef3f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用相邻项的比发现数列规律|用相邻项的比发现数列规律]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用相邻项的比发现数列规律.md",
+      "mathmap_atom_id": "K4ed5273cc15fea",
+      "color": "2",
+      "x": 23270,
+      "y": 17536,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "302cbc600b53826e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-公比为正的等比数列与指数型函数|公比为正的等比数列与指数型函数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-公比为正的等比数列与指数型函数.md",
+      "mathmap_atom_id": "Kb1bdff7c58da49",
+      "color": "2",
+      "x": 23270,
+      "y": 19196,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "2a428b5a7d81fc71",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式|等比数列的前 n 项和公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式.md",
+      "mathmap_atom_id": "K69036f93a948bd",
+      "color": "2",
+      "x": 23270,
+      "y": 19086,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "4aed18d2473976ef",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-中国古代数列求和与垛积方法|中国古代数列求和与垛积方法]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-中国古代数列求和与垛积方法.md",
+      "mathmap_atom_id": "K22d9444dbb0969",
+      "color": "2",
+      "x": 23270,
+      "y": 18366,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "ac5d1b462f449798",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多米诺骨牌类比与数列的归纳递推证明|多米诺骨牌类比与数列的归纳递推证明]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-多米诺骨牌类比与数列的归纳递推证明.md",
+      "mathmap_atom_id": "K048f4168d19806",
+      "color": "2",
+      "x": 23270,
+      "y": 17876,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "d2b3dbafb0696cbd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-跳水高度的增减与速度的正负|跳水高度的增减与速度的正负]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-跳水高度的增减与速度的正负.md",
+      "mathmap_atom_id": "K9cfcfab12e2563",
+      "color": "2",
+      "x": 23270,
+      "y": 7670,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "a5ddae7d4cb7aa11",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-在闭区间图像上识别多个局部极值|在闭区间图像上识别多个局部极值]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-在闭区间图像上识别多个局部极值.md",
+      "mathmap_atom_id": "Kb8cfca4de01dcb",
+      "color": "2",
+      "x": 23270,
+      "y": 8360,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "54f1df4fd1851c08",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-在闭区间图像中区别最值与极值|在闭区间图像中区别最值与极值]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-在闭区间图像中区别最值与极值.md",
+      "mathmap_atom_id": "Ka9b879312b87ae",
+      "color": "2",
+      "x": 23270,
+      "y": 8250,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "4f4a2d001aed95ae",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分类加法计数原理及其基本环节|分类加法计数原理及其基本环节]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分类加法计数原理及其基本环节.md",
+      "mathmap_atom_id": "Kb4871f7242728a",
+      "color": "2",
+      "x": 23270,
+      "y": 14806,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "46da2ea4bff19a37",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分步计数实例与树状图列举|分步计数实例与树状图列举]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分步计数实例与树状图列举.md",
+      "mathmap_atom_id": "K3e32dcfb1c7e71",
+      "color": "2",
+      "x": 23270,
+      "y": 14916,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "e2bf09a3ed87c25e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有序选取与排列实例（3选2）|有序选取与排列实例（3选2）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有序选取与排列实例（3选2）.md",
+      "mathmap_atom_id": "K3316882d4ae4a3",
+      "color": "2",
+      "x": 23270,
+      "y": 14616,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "f548621856cc638b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有序排列枚举实例（4选3）|有序排列枚举实例（4选3）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有序排列枚举实例（4选3）.md",
+      "mathmap_atom_id": "Ka2720cd5d6073f",
+      "color": "2",
+      "x": 23270,
+      "y": 15026,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "f1cbd7869b581570",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-排列数连乘公式的推导与计算|排列数连乘公式的推导与计算]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列数连乘公式的推导与计算.md",
+      "mathmap_atom_id": "Kce85958f80b63a",
+      "color": "2",
+      "x": 23270,
+      "y": 15136,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "7b92c2cf53684fd1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合的概念（无序选取）|组合的概念（无序选取）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合的概念（无序选取）.md",
+      "mathmap_atom_id": "K26241c2d904a32",
+      "color": "2",
+      "x": 23270,
+      "y": 15246,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "017489e396b2fb02",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-贝叶斯方法的原理及其研究背景|贝叶斯方法的原理及其研究背景]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-贝叶斯方法的原理及其研究背景.md",
+      "mathmap_atom_id": "Kc11715ee87bf56",
+      "color": "2",
+      "x": 23270,
+      "y": 320,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "0a489dc374916eb5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用新增信息不断修正概率决策|用新增信息不断修正概率决策]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用新增信息不断修正概率决策.md",
+      "mathmap_atom_id": "K90e640499068f9",
+      "color": "2",
+      "x": 23270,
+      "y": 210,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "b0f098a43a8fc33f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-自我博弈训练与学习型人工智能的例子|自我博弈训练与学习型人工智能的例子]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-自我博弈训练与学习型人工智能的例子.md",
+      "mathmap_atom_id": "K13e2ca21d3f31b",
+      "color": "2",
+      "x": 23270,
+      "y": 100,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "a997e5d2623b7967",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机变量与离散型随机变量的定义及类比|随机变量与离散型随机变量的定义及类比]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机变量与离散型随机变量的定义及类比.md",
+      "mathmap_atom_id": "Kf8858d669f4d36",
+      "color": "2",
+      "x": 23270,
+      "y": 1580,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "79cbbf39f9f8b49d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-均值的仿射性质与计算|均值的仿射性质与计算]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-均值的仿射性质与计算.md",
+      "mathmap_atom_id": "K34caf601e691ef",
+      "color": "2",
+      "x": 23270,
+      "y": 1780,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "e95c2dc53409600b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项分布的定义、概率公式和归一性|二项分布的定义、概率公式和归一性]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项分布的定义、概率公式和归一性.md",
+      "mathmap_atom_id": "K75a327f7c33c40",
+      "color": "2",
+      "x": 23270,
+      "y": 2970,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "c3d19b82968fe023",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用组合计数计算不放回抽样成功次数分布|用组合计数计算不放回抽样成功次数分布]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用组合计数计算不放回抽样成功次数分布.md",
+      "mathmap_atom_id": "K74d99f47693906",
+      "color": "2",
+      "x": 23270,
+      "y": 2790,
+      "width": 248,
+      "height": 68
+    },
+    {
+      "id": "6b97705a761eb82d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-回归分析与相关分析的起源和发展|回归分析与相关分析的起源和发展]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-回归分析与相关分析的起源和发展.md",
+      "mathmap_atom_id": "K72c8b3c0a68bbd",
+      "color": "2",
+      "x": 23270,
+      "y": 11200,
+      "width": 248,
+      "height": 68
     }
   ],
   "edges": [
@@ -18234,14 +18732,6 @@
       "color": "2"
     },
     {
-      "id": "850c5b106dac5ee6",
-      "fromNode": "69bb55d2208eee50",
-      "fromSide": "right",
-      "toNode": "6087285583da190c",
-      "toSide": "left",
-      "color": "2"
-    },
-    {
       "id": "5e71f870b462bc4c",
       "fromNode": "6087285583da190c",
       "fromSide": "right",
@@ -18561,14 +19051,6 @@
       "toSide": "top",
       "color": "2",
       "label": "特殊向量"
-    },
-    {
-      "id": "492fa9fbee4344b8",
-      "fromNode": "6087285583da190c",
-      "fromSide": "left",
-      "toNode": "4c29479a4fc4d2ec",
-      "toSide": "right",
-      "color": "2"
     },
     {
       "id": "cff01812e9177bd0",
@@ -22881,27 +23363,6 @@
       "toSide": "top"
     },
     {
-      "id": "06da076503b9b3df",
-      "fromNode": "e6f2e31122de2590",
-      "toNode": "ddcd623e7348b8c6",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "609e00e0c7e8ea20",
-      "fromNode": "df36402f4d372194",
-      "toNode": "75423d0f8cf23205",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "f948300401c74f81",
-      "fromNode": "d33a7ae73d84682b",
-      "toNode": "ec9d56ff8fa4574c",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
       "id": "231ef0f3716256ad",
       "fromNode": "2f00cdbb785a527f",
       "toNode": "ef3686c8d01a9e01",
@@ -22970,6 +23431,366 @@
       "toNode": "a2c07157b9a3acaf",
       "fromSide": "bottom",
       "toSide": "top"
+    },
+    {
+      "id": "9b870895bca3c354",
+      "fromNode": "69bb55d2208eee50",
+      "fromSide": "right",
+      "toNode": "5d4739ca399613fa",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "5c0bd4956ef26ee3",
+      "fromNode": "5d4739ca399613fa",
+      "fromSide": "bottom",
+      "toNode": "8d0d5ff95e042381",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "f3a5793b95c5085d",
+      "fromNode": "8d0d5ff95e042381",
+      "fromSide": "bottom",
+      "toNode": "25ce7cff7b18d64d",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "5fb5fca96391191e",
+      "fromNode": "0265e9d2852b54dc",
+      "fromSide": "right",
+      "toNode": "4e36b0898e45238f",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "66f6e19658d17002",
+      "fromNode": "0339e2fdc5585801",
+      "fromSide": "right",
+      "toNode": "28b40751a20c3c56",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "fae9c6e4a9e366df",
+      "fromNode": "6121f7463f3c28b8",
+      "fromSide": "right",
+      "toNode": "c648b647770937b5",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "a8868526dcea023e",
+      "fromNode": "e6f2e31122de2590",
+      "fromSide": "right",
+      "toNode": "a900bbee8fbdef3f",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "a81e4839179a7d5c",
+      "fromNode": "43ce2cc4c218515a",
+      "fromSide": "right",
+      "toNode": "302cbc600b53826e",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "0b5b7a197b6feab6",
+      "fromNode": "43ce2cc4c218515a",
+      "fromSide": "right",
+      "toNode": "2a428b5a7d81fc71",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "69ee9dda23a3dc76",
+      "fromNode": "2ac9bfa455db3a64",
+      "fromSide": "right",
+      "toNode": "4aed18d2473976ef",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "d47640c1b4fc7b2f",
+      "fromNode": "0339e2fdc5585801",
+      "fromSide": "right",
+      "toNode": "ac5d1b462f449798",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "960ac060278706b6",
+      "fromNode": "0e278b903d155887",
+      "fromSide": "right",
+      "toNode": "d2b3dbafb0696cbd",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "b82005d80267b9da",
+      "fromNode": "b9ee7ff8652ec9da",
+      "fromSide": "right",
+      "toNode": "a5ddae7d4cb7aa11",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "84de7b5fedcd6000",
+      "fromNode": "a5ddae7d4cb7aa11",
+      "fromSide": "top",
+      "toNode": "54f1df4fd1851c08",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "2f7c580b0093587c",
+      "fromNode": "19e2bab304dc2d60",
+      "fromSide": "right",
+      "toNode": "4f4a2d001aed95ae",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "88290d360de89050",
+      "fromNode": "19e2bab304dc2d60",
+      "fromSide": "right",
+      "toNode": "46da2ea4bff19a37",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "1957fb7a86957c73",
+      "fromNode": "7373ba4d2ec2e93c",
+      "fromSide": "right",
+      "toNode": "e2bf09a3ed87c25e",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "53c5803ab70130de",
+      "fromNode": "e2bf09a3ed87c25e",
+      "fromSide": "bottom",
+      "toNode": "f548621856cc638b",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "cfe9bc14dc5574a8",
+      "fromNode": "63fe861f44eeb9b9",
+      "fromSide": "right",
+      "toNode": "f1cbd7869b581570",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "b45a0c7f3576b4b9",
+      "fromNode": "6dedb817b40266eb",
+      "fromSide": "right",
+      "toNode": "7b92c2cf53684fd1",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "98afe53bffdb6513",
+      "fromNode": "03ce3af9d37fd148",
+      "fromSide": "right",
+      "toNode": "017489e396b2fb02",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "1ff150733222ead8",
+      "fromNode": "017489e396b2fb02",
+      "fromSide": "top",
+      "toNode": "0a489dc374916eb5",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "dfae78da87b47b70",
+      "fromNode": "0a489dc374916eb5",
+      "fromSide": "top",
+      "toNode": "b0f098a43a8fc33f",
+      "toSide": "bottom",
+      "color": "2"
+    },
+    {
+      "id": "d2b112909e148465",
+      "fromNode": "710dd741096b4981",
+      "fromSide": "right",
+      "toNode": "a997e5d2623b7967",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "1390ed8a0f53c370",
+      "fromNode": "a2c521c829ae152c",
+      "fromSide": "right",
+      "toNode": "79cbbf39f9f8b49d",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "03d23322257a8628",
+      "fromNode": "174b167f48d9ac78",
+      "fromSide": "right",
+      "toNode": "e95c2dc53409600b",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "5e26cfa06eda9123",
+      "fromNode": "2f00cdbb785a527f",
+      "fromSide": "right",
+      "toNode": "c3d19b82968fe023",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "152032b14b25efc8",
+      "fromNode": "d0e68d3a2a192395",
+      "fromSide": "right",
+      "toNode": "6b97705a761eb82d",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "748fca17696a92e0",
+      "fromNode": "0b65870352c707c4",
+      "fromSide": "right",
+      "toNode": "f1a993b58dabc94f",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "6ff2157154d94994",
+      "fromNode": "8db24c585c59d402",
+      "fromSide": "right",
+      "toNode": "f95f45258437b714",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "5813646b8ed6ff23",
+      "fromNode": "4e36b0898e45238f",
+      "fromSide": "left",
+      "toNode": "ddcd623e7348b8c6",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "583d24e4e5023f70",
+      "fromNode": "070cb66907031c94",
+      "fromSide": "bottom",
+      "toNode": "75423d0f8cf23205",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "7963b19338fc45a2",
+      "fromNode": "968648a7a9666963",
+      "fromSide": "bottom",
+      "toNode": "ec9d56ff8fa4574c",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "55937270a3eb67ed",
+      "fromNode": "b5c55c0616d51398",
+      "fromSide": "left",
+      "toNode": "b8a8af60516fa958",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "f4d52154c7dd4d07",
+      "fromNode": "25b2b8b1bb094d59",
+      "fromSide": "right",
+      "toNode": "6087285583da190c",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "defc64a4b8f845e3",
+      "fromNode": "7886034def44f5b5",
+      "fromSide": "right",
+      "toNode": "b6422084a5d75232",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "ab52f9f3b99b715d",
+      "fromNode": "7886034def44f5b5",
+      "fromSide": "left",
+      "toNode": "4c29479a4fc4d2ec",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "a09baf8a000bb298",
+      "fromNode": "b6422084a5d75232",
+      "fromSide": "right",
+      "toNode": "8d0d5ff95e042381",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "f6e703aa9bc5c842",
+      "fromNode": "54f1df4fd1851c08",
+      "fromSide": "left",
+      "toNode": "c7df753da74bd774",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "71a4da7461032549",
+      "fromNode": "e95c2dc53409600b",
+      "fromSide": "left",
+      "toNode": "af07bdfe837f93fe",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "f90ecf7812f733cc",
+      "fromNode": "4f4a2d001aed95ae",
+      "fromSide": "left",
+      "toNode": "009d91640b8b5107",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "7283d862e9039c49",
+      "fromNode": "f1cbd7869b581570",
+      "fromSide": "left",
+      "toNode": "1e487099d073088d",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "51c00ee613e1d756",
+      "fromNode": "7b92c2cf53684fd1",
+      "fromSide": "left",
+      "toNode": "2f00cdbb785a527f",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "d9d842bd8921afa6",
+      "fromNode": "a997e5d2623b7967",
+      "fromSide": "left",
+      "toNode": "8e8871fea4aa7a63",
+      "toSide": "right",
+      "color": "2"
+    },
+    {
+      "id": "216ff6926556a6aa",
+      "fromNode": "2a428b5a7d81fc71",
+      "fromSide": "top",
+      "toNode": "4aed18d2473976ef",
+      "toSide": "bottom",
+      "color": "2"
     }
   ],
   "mathmap": {

@@ -116,7 +116,7 @@
     {
       "id": "ee309f425b13d9a4",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定|知识点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量平行与垂直的坐标判定|重点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量平行的坐标判定|公式-空间向量平行的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量垂直的坐标判定|公式-空间向量垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量模的坐标公式|公式-空间向量模的坐标公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定|知识点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量平行与垂直的坐标判定|重点-空间向量平行与垂直的坐标判定]]\n[[KnowledgeGraph/概念或公式/公式/公式-空间向量平行的坐标判定|平行判定]]　[[KnowledgeGraph/概念或公式/公式/公式-空间向量垂直的坐标判定|垂直判定]]",
       "x": 2090,
       "y": 390,
       "width": 330,
@@ -125,7 +125,7 @@
     {
       "id": "c5187010450515f9",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算|知识点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量模与夹角余弦的坐标计算|重点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量夹角的坐标公式|公式-空间向量夹角的坐标公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算|知识点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量模与夹角余弦的坐标计算|重点-空间向量模与夹角余弦的坐标计算]]\n[[KnowledgeGraph/概念或公式/公式/公式-空间向量模的坐标公式|模的公式]]　[[KnowledgeGraph/概念或公式/公式/公式-空间向量夹角的坐标公式|夹角公式]]",
       "x": 2090,
       "y": 700,
       "width": 330,
@@ -181,14 +181,6 @@
       "label": "几何关系"
     },
     {
-      "id": "52a39823209fef5c",
-      "fromNode": "e0787602664100a3",
-      "fromSide": "right",
-      "toNode": "553e13b17840beb1",
-      "toSide": "left",
-      "label": "计算模长"
-    },
-    {
       "id": "3c8143f60bcfd576",
       "fromNode": "e0787602664100a3",
       "toNode": "ee309f425b13d9a4",
@@ -201,6 +193,22 @@
       "toNode": "c5187010450515f9",
       "fromSide": "right",
       "toSide": "left"
+    },
+    {
+      "id": "71fa526e48d0ecab",
+      "fromNode": "77dcca17cf522aa9",
+      "fromSide": "right",
+      "toNode": "553e13b17840beb1",
+      "toSide": "left",
+      "color": "2"
+    },
+    {
+      "id": "4f6c44461993ec80",
+      "fromNode": "c5187010450515f9",
+      "fromSide": "right",
+      "toNode": "553e13b17840beb1",
+      "toSide": "left",
+      "color": "2"
     }
   ],
   "mathmap": {

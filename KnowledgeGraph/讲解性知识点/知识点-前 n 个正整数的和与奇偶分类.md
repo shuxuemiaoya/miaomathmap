@@ -5,7 +5,7 @@ title: "前 n 个正整数的和与奇偶分类"
 knowledge_number: 963
 learning_objective: "分别在项数为奇数或偶数时配对，得出相同的求和公式。"
 被引用: ["[[KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数求和的倒序相加法.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-前 n 个正整数的和与奇偶分类.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等差数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等差数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-高斯首尾配对求和法.md]]"]
 ---
 
