@@ -94,8 +94,8 @@
     {
       "id": "d37759ca8c6df084",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-互斥事件、对立事件与多事件运算|知识点-互斥事件、对立事件与多事件运算]]\n![[KnowledgeGraph/概念或公式/重点/重点-互斥事件、对立事件与多事件运算|重点-互斥事件、对立事件与多事件运算]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-互斥事件、对立事件与多事件运算.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-互斥事件（互不相容）|知识点-互斥事件（互不相容）]]\n![[KnowledgeGraph/概念或公式/重点/重点-互斥事件（互不相容）|重点-互斥事件（互不相容）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-互斥事件（互不相容）.md",
       "x": 350,
       "y": 1380,
       "width": 330,
@@ -108,7 +108,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机事件的概率|知识点-随机事件的概率]]\n![[KnowledgeGraph/概念或公式/重点/重点-随机事件的概率|重点-随机事件的概率]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机事件的概率.md",
       "x": 350,
-      "y": 1640,
+      "y": 1983,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Kebb8c38c1f9a3e"
@@ -119,7 +119,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-古典概型的特征与定义|知识点-古典概型的特征与定义]]\n![[KnowledgeGraph/概念或公式/重点/重点-古典概型的特征与定义|重点-古典概型的特征与定义]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-古典概型的特征与定义.md",
       "x": 350,
-      "y": 1900,
+      "y": 2210,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ka2deeab0968f0d"
@@ -130,7 +130,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-古典概型的概率计算公式|知识点-古典概型的概率计算公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-古典概型的概率计算公式|重点-古典概型的概率计算公式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-古典概型的概率计算公式.md",
       "x": 350,
-      "y": 2160,
+      "y": 2470,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K6078361b85d63c"
@@ -141,7 +141,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-古典概型等可能性检验与求解一般思路|知识点-古典概型等可能性检验与求解一般思路]]\n![[KnowledgeGraph/概念或公式/重点/重点-古典概型等可能性检验与求解一般思路|重点-古典概型等可能性检验与求解一般思路]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-古典概型等可能性检验与求解一般思路.md",
       "x": 350,
-      "y": 2420,
+      "y": 2730,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K8b005ece9d2024"
@@ -152,7 +152,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响|知识点-抽样方法对样本空间、事件概率与样本代表性的影响]]\n![[KnowledgeGraph/概念或公式/重点/重点-抽样方法对样本空间、事件概率与样本代表性的影响|重点-抽样方法对样本空间、事件概率与样本代表性的影响]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抽样方法对样本空间、事件概率与样本代表性的影响.md",
       "x": 350,
-      "y": 2680,
+      "y": 2990,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K51c312eb143633"
@@ -163,7 +163,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-概率的非负性与特殊事件的概率|知识点-概率的非负性与特殊事件的概率]]\n![[KnowledgeGraph/概念或公式/重点/重点-概率的非负性与特殊事件的概率|重点-概率的非负性与特殊事件的概率]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-概率的非负性与特殊事件的概率.md",
       "x": 350,
-      "y": 2940,
+      "y": 3250,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K4fa10d2e724a3b"
@@ -174,7 +174,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-互斥事件的概率加法公式|知识点-互斥事件的概率加法公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-互斥事件的概率加法公式|重点-互斥事件的概率加法公式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-互斥事件的概率加法公式.md",
       "x": 350,
-      "y": 3200,
+      "y": 3510,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K735f05c98757b6"
@@ -182,10 +182,10 @@
     {
       "id": "fe3eaf0bf039ac55",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对立事件的概率与概率的单调性|知识点-对立事件的概率与概率的单调性]]\n![[KnowledgeGraph/概念或公式/重点/重点-对立事件的概率与概率的单调性|重点-对立事件的概率与概率的单调性]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对立事件的概率与概率的单调性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对立事件的概率公式（性质4）|知识点-对立事件的概率公式（性质4）]]\n![[KnowledgeGraph/概念或公式/重点/重点-对立事件的概率公式（性质4）|重点-对立事件的概率公式（性质4）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对立事件的概率公式（性质4）.md",
       "x": 350,
-      "y": 3460,
+      "y": 3770,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K75a20a754c4138"
@@ -196,10 +196,28 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-概率的一般加法公式|知识点-概率的一般加法公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-概率的一般加法公式|重点-概率的一般加法公式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-概率的一般加法公式.md",
       "x": 350,
-      "y": 3720,
+      "y": 4373,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Kb70344a3fceada"
+    },
+    {
+      "id": "8bc36e089f490e8e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对立事件与多事件的和与积|知识点-对立事件与多事件的和与积]]\n![[KnowledgeGraph/概念或公式/重点/重点-对立事件与多事件的和与积|重点-对立事件与多事件的和与积]]\n![[KnowledgeGraph/概念或公式/概念/概念-对立事件|概念-对立事件]]\n![[KnowledgeGraph/概念或公式/公式/公式-事件的关系与运算符号表|公式-事件的关系与运算符号表]]\n![[KnowledgeGraph/概念或公式/公式/公式-多事件的和事件与积事件|公式-多事件的和事件与积事件]]",
+      "x": 350,
+      "y": 1690,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "34670f231e74fd1a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-概率的单调性（性质5）与取值范围|知识点-概率的单调性（性质5）与取值范围]]\n![[KnowledgeGraph/概念或公式/重点/重点-概率的单调性（性质5）与取值范围|重点-概率的单调性（性质5）与取值范围]]\n![[KnowledgeGraph/概念或公式/公式/公式-概率的单调性（性质5）|公式-概率的单调性（性质5）]]\n![[KnowledgeGraph/概念或公式/公式/公式-任意事件概率的取值范围|公式-任意事件概率的取值范围]]",
+      "x": 350,
+      "y": 4080,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -307,6 +325,27 @@
       "fromSide": "right",
       "toNode": "df1a99e033309be5",
       "toSide": "left"
+    },
+    {
+      "id": "bb4de5723eceb205",
+      "fromNode": "c235f6f7ec0ba3ad",
+      "toNode": "8bc36e089f490e8e",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "4768cc2bcdb8abd5",
+      "fromNode": "65b3922f28d6ca60",
+      "toNode": "34670f231e74fd1a",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "71f89217eb27ae52",
+      "fromNode": "24399694a190a717",
+      "toNode": "34670f231e74fd1a",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ],
   "mathmap": {

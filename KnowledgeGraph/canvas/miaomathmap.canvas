@@ -152,7 +152,7 @@
       "x": 0,
       "y": 3216,
       "width": 3572,
-      "height": 7169,
+      "height": 7253,
       "color": "2"
     },
     {
@@ -261,7 +261,7 @@
       "x": 88,
       "y": 6536,
       "width": 3196,
-      "height": 1112
+      "height": 1196
     },
     {
       "id": "0c6c79d24d3d7cb1",
@@ -270,7 +270,7 @@
       "x": 156,
       "y": 6612,
       "width": 1512,
-      "height": 334
+      "height": 418
     },
     {
       "id": "8e058a396b809b12",
@@ -286,7 +286,7 @@
       "type": "group",
       "label": "复数的三角表示与单位根",
       "x": 156,
-      "y": 7224,
+      "y": 7308,
       "width": 1712,
       "height": 368
     },
@@ -304,7 +304,7 @@
       "type": "group",
       "label": "三角函数与三角恒等变换",
       "x": 88,
-      "y": 7828,
+      "y": 7912,
       "width": 2984,
       "height": 2485
     },
@@ -313,7 +313,7 @@
       "type": "group",
       "label": "任意角与弧度制",
       "x": 156,
-      "y": 7904,
+      "y": 7988,
       "width": 1624,
       "height": 346
     },
@@ -322,7 +322,7 @@
       "type": "group",
       "label": "三角函数定义与同角关系",
       "x": 1916,
-      "y": 7904,
+      "y": 7988,
       "width": 904,
       "height": 376
     },
@@ -331,7 +331,7 @@
       "type": "group",
       "label": "诱导公式体系",
       "x": 156,
-      "y": 8384,
+      "y": 8468,
       "width": 920,
       "height": 268
     },
@@ -340,7 +340,7 @@
       "type": "group",
       "label": "三角函数图象与性质",
       "x": 1212,
-      "y": 8384,
+      "y": 8468,
       "width": 1792,
       "height": 744
     },
@@ -349,7 +349,7 @@
       "type": "group",
       "label": "三角恒等变换",
       "x": 156,
-      "y": 9232,
+      "y": 9316,
       "width": 1760,
       "height": 377
     },
@@ -358,7 +358,7 @@
       "type": "group",
       "label": "y=Asin(ωx+φ)与周期应用",
       "x": 156,
-      "y": 9713,
+      "y": 9797,
       "width": 1936,
       "height": 544
     },
@@ -367,9 +367,9 @@
       "type": "group",
       "label": "【学科三】几何与向量",
       "x": 4092,
-      "y": 3530,
+      "y": 3950,
       "width": 3104,
-      "height": 6506,
+      "height": 6758,
       "color": "4"
     },
     {
@@ -377,16 +377,16 @@
       "type": "group",
       "label": "平面向量几何与坐标体系",
       "x": 4180,
-      "y": 3626,
+      "y": 4046,
       "width": 2000,
-      "height": 1902
+      "height": 1986
     },
     {
       "id": "bd4610ccc1860b3e",
       "type": "group",
       "label": "向量的概念与平行共线",
       "x": 4248,
-      "y": 3702,
+      "y": 4122,
       "width": 1584,
       "height": 346
     },
@@ -395,7 +395,7 @@
       "type": "group",
       "label": "向量的线性运算",
       "x": 4248,
-      "y": 4152,
+      "y": 4572,
       "width": 1704,
       "height": 392
     },
@@ -404,7 +404,7 @@
       "type": "group",
       "label": "向量的数量积与投影",
       "x": 4248,
-      "y": 4648,
+      "y": 5068,
       "width": 1864,
       "height": 162
     },
@@ -413,16 +413,16 @@
       "type": "group",
       "label": "基本定理与平面向量坐标表示",
       "x": 4248,
-      "y": 4914,
+      "y": 5334,
       "width": 1760,
-      "height": 558
+      "height": 642
     },
     {
       "id": "aaa475e8a6327733",
       "type": "group",
       "label": "平面向量应用与解三角形",
       "x": 4180,
-      "y": 5708,
+      "y": 6212,
       "width": 2304,
       "height": 926
     },
@@ -431,7 +431,7 @@
       "type": "group",
       "label": "向量法解平面几何与物理",
       "x": 4248,
-      "y": 5784,
+      "y": 6288,
       "width": 636,
       "height": 346
     },
@@ -440,7 +440,7 @@
       "type": "group",
       "label": "余弦定理与正弦定理",
       "x": 5020,
-      "y": 5784,
+      "y": 6288,
       "width": 1396,
       "height": 514
     },
@@ -449,7 +449,7 @@
       "type": "group",
       "label": "实际测量建模与向量回顾",
       "x": 4248,
-      "y": 6402,
+      "y": 6906,
       "width": 1144,
       "height": 176
     },
@@ -458,7 +458,7 @@
       "type": "group",
       "label": "6.4 平面向量的应用",
       "x": 5528,
-      "y": 6402,
+      "y": 6906,
       "width": 748,
       "height": 176
     },
@@ -467,16 +467,16 @@
       "type": "group",
       "label": "立体几何 · 基本立体图形与度量",
       "x": 4180,
-      "y": 6814,
+      "y": 7318,
       "width": 2928,
-      "height": 1057
+      "height": 1225
     },
     {
       "id": "5c838b9b90516232",
       "type": "group",
       "label": "多面体与旋转体结构特征",
       "x": 4248,
-      "y": 6890,
+      "y": 7394,
       "width": 1816,
       "height": 369
     },
@@ -485,7 +485,7 @@
       "type": "group",
       "label": "斜二测直观图与画法几何",
       "x": 6200,
-      "y": 6890,
+      "y": 7394,
       "width": 840,
       "height": 288
     },
@@ -494,16 +494,16 @@
       "type": "group",
       "label": "柱锥台球表面积、体积与祖暅原理",
       "x": 4248,
-      "y": 7363,
+      "y": 7867,
       "width": 1484,
-      "height": 452
+      "height": 620
     },
     {
       "id": "a791c84a6ca8e4fc",
       "type": "group",
       "label": "立体几何 · 空间点线面位置关系",
       "x": 4180,
-      "y": 8051,
+      "y": 8723,
       "width": 2072,
       "height": 1913
     },
@@ -512,7 +512,7 @@
       "type": "group",
       "label": "平面基本事实与位置关系",
       "x": 4248,
-      "y": 8127,
+      "y": 8799,
       "width": 1880,
       "height": 587
     },
@@ -521,7 +521,7 @@
       "type": "group",
       "label": "空间平行判定、性质与转化",
       "x": 4248,
-      "y": 8818,
+      "y": 9490,
       "width": 1624,
       "height": 283
     },
@@ -530,7 +530,7 @@
       "type": "group",
       "label": "空间垂直判定、性质与二面角",
       "x": 4248,
-      "y": 9205,
+      "y": 9877,
       "width": 1936,
       "height": 703
     },
@@ -541,7 +541,7 @@
       "x": 4092,
       "y": 0,
       "width": 3644,
-      "height": 3170,
+      "height": 3590,
       "color": "6"
     },
     {
@@ -551,7 +551,7 @@
       "x": 4180,
       "y": 96,
       "width": 3468,
-      "height": 1179
+      "height": 1347
     },
     {
       "id": "335160bd9bbea925",
@@ -560,7 +560,7 @@
       "x": 4248,
       "y": 172,
       "width": 1728,
-      "height": 259
+      "height": 343
     },
     {
       "id": "ae41aa3264a496b8",
@@ -569,14 +569,14 @@
       "x": 6112,
       "y": 172,
       "width": 1468,
-      "height": 572
+      "height": 656
     },
     {
       "id": "279dbafdc2584a8e",
       "type": "group",
       "label": "独立性、频率稳定性与随机模拟",
       "x": 4248,
-      "y": 848,
+      "y": 932,
       "width": 1016,
       "height": 371
     },
@@ -585,16 +585,16 @@
       "type": "group",
       "label": "数理统计 · 抽样与用样本估计总体",
       "x": 4180,
-      "y": 1455,
+      "y": 1623,
       "width": 3296,
-      "height": 1643
+      "height": 1895
     },
     {
       "id": "23a819689dc7fcc1",
       "type": "group",
       "label": "获取数据与随机抽样",
       "x": 4248,
-      "y": 1531,
+      "y": 1699,
       "width": 2236,
       "height": 661
     },
@@ -603,25 +603,25 @@
       "type": "group",
       "label": "频率分布表、直方图与图表",
       "x": 4248,
-      "y": 2296,
+      "y": 2464,
       "width": 1484,
-      "height": 374
+      "height": 542
     },
     {
       "id": "0b04755b1a32069c",
       "type": "group",
       "label": "百分位数、集中趋势与离散程度",
       "x": 5868,
-      "y": 2296,
+      "y": 2464,
       "width": 1540,
-      "height": 388
+      "height": 472
     },
     {
       "id": "cca8215bf738b5de",
       "type": "group",
       "label": "统计案例、软件与大数据",
       "x": 4248,
-      "y": 2788,
+      "y": 3124,
       "width": 1112,
       "height": 254
     },
@@ -1876,8 +1876,8 @@
     {
       "id": "54e48fbfc54979cf",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数相等与复数的分类条件|复数相等]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数相等与复数的分类条件.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数相等的充要条件|复数相等]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数相等的充要条件.md",
       "color": "2",
       "x": 492,
       "y": 6777,
@@ -2048,7 +2048,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的三角表示式、辐角与辐角主值.md",
       "color": "2",
       "x": 208,
-      "y": 7402,
+      "y": 7486,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K75b80be66ba757"
@@ -2060,7 +2060,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量的模与方向角表示复数.md",
       "color": "2",
       "x": 208,
-      "y": 7494,
+      "y": 7578,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K7171603ceae2a7"
@@ -2072,7 +2072,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数乘法的三角表示法则.md",
       "color": "2",
       "x": 492,
-      "y": 7367,
+      "y": 7451,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K9a649efeaa3651"
@@ -2084,7 +2084,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数三角形式相等的充要条件.md",
       "color": "2",
       "x": 492,
-      "y": 7459,
+      "y": 7543,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K8e8ad8066bbe2a"
@@ -2096,7 +2096,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的乘方与棣莫弗定理.md",
       "color": "5",
       "x": 832,
-      "y": 7288,
+      "y": 7372,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K7e1e2ce690b0ae"
@@ -2108,7 +2108,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数乘法的几何意义.md",
       "color": "2",
       "x": 832,
-      "y": 7380,
+      "y": 7464,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Ke18652610f1352"
@@ -2120,7 +2120,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数除法的三角表示法则.md",
       "color": "2",
       "x": 832,
-      "y": 7472,
+      "y": 7556,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K1b095d41487888"
@@ -2132,7 +2132,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-1的3次方根的求解.md",
       "color": "5",
       "x": 1228,
-      "y": 7320,
+      "y": 7404,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kb8b1c133557aae"
@@ -2144,7 +2144,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-1的3次方根的几何意义与性质.md",
       "color": "5",
       "x": 1568,
-      "y": 7313,
+      "y": 7397,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6e534f2067e9e2"
@@ -2188,8 +2188,8 @@
     {
       "id": "de1bae2a7d630cb2",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-一元多项式方程的根与系数关系|一元多项式方程的根与系数关系]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元多项式方程的根与系数关系.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-实系数一元二次与一元三次方程的根与系数关系|一元多项式方程的根与系数关系]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-实系数一元二次与一元三次方程的根与系数关系.md",
       "color": "5",
       "x": 2452,
       "y": 7380,
@@ -2204,7 +2204,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-任意角的概念.md",
       "color": "2",
       "x": 208,
-      "y": 8060,
+      "y": 8144,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2a660e54adddd9"
@@ -2216,7 +2216,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-角度制与弧长半径比值.md",
       "color": "2",
       "x": 484,
-      "y": 7968,
+      "y": 8052,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kf174f4e129bd47"
@@ -2228,7 +2228,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-任意角的加法与减法.md",
       "color": "2",
       "x": 484,
-      "y": 8060,
+      "y": 8144,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K9067de25960148"
@@ -2240,7 +2240,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-象限角与轴线角.md",
       "color": "2",
       "x": 484,
-      "y": 8152,
+      "y": 8236,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K35210e9f1fa13c"
@@ -2252,7 +2252,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弧度制与1弧度的角.md",
       "color": "2",
       "x": 856,
-      "y": 7984,
+      "y": 8068,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kf01c50e8a42f05"
@@ -2264,7 +2264,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-终边相同的角.md",
       "color": "2",
       "x": 856,
-      "y": 8152,
+      "y": 8236,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kde8c851e26c583"
@@ -2276,7 +2276,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-角度与弧度的换算.md",
       "color": "2",
       "x": 1140,
-      "y": 7986,
+      "y": 8070,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kce9a700d643cc1"
@@ -2288,7 +2288,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弧度制下角与实数的一一对应及扇形公式.md",
       "color": "2",
       "x": 1480,
-      "y": 7979,
+      "y": 8063,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8511cdbe6669b4"
@@ -2300,7 +2300,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角函数的定义.md",
       "color": "2",
       "x": 1968,
-      "y": 8087,
+      "y": 8171,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K4fef0976bab5be"
@@ -2312,7 +2312,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式一.md",
       "color": "2",
       "x": 2244,
-      "y": 7968,
+      "y": 8052,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K36023b4ca68112"
@@ -2324,7 +2324,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角函数的定义域与各象限值的符号.md",
       "color": "2",
       "x": 2244,
-      "y": 8062,
+      "y": 8146,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf12678a8995145"
@@ -2336,7 +2336,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-终边上任意一点的三角函数坐标公式.md",
       "color": "2",
       "x": 2244,
-      "y": 8168,
+      "y": 8252,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K52d166a2c3dfd4"
@@ -2348,7 +2348,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-同角三角函数的基本关系.md",
       "color": "2",
       "x": 2640,
-      "y": 7968,
+      "y": 8052,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kcb7258df295d92"
@@ -2360,7 +2360,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式二至公式四.md",
       "color": "2",
       "x": 208,
-      "y": 8510,
+      "y": 8594,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kbe30b283c2f5f4"
@@ -2372,7 +2372,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式五.md",
       "color": "2",
       "x": 492,
-      "y": 8448,
+      "y": 8532,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K95094414ec1bdf"
@@ -2384,7 +2384,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用公式一至四将任意角化为锐角的步骤.md",
       "color": "2",
       "x": 492,
-      "y": 8540,
+      "y": 8624,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kfe02714d460578"
@@ -2396,7 +2396,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-诱导公式六与诱导公式体系.md",
       "color": "2",
       "x": 888,
-      "y": 8448,
+      "y": 8532,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K0e6daf8d1094af"
@@ -2408,7 +2408,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦曲线的形成与特征.md",
       "color": "2",
       "x": 1264,
-      "y": 8629,
+      "y": 8713,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kb13a6052e04fc5"
@@ -2420,7 +2420,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用单位圆画正弦函数在[0,2π]上的图象.md",
       "color": "2",
       "x": 1264,
-      "y": 8721,
+      "y": 8805,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K6d60e790f1cac6"
@@ -2432,7 +2432,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用单位圆的性质研究正弦函数、余弦函数的性质.md",
       "color": "5",
       "x": 1264,
-      "y": 8813,
+      "y": 8897,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K266573919f1f1d"
@@ -2444,7 +2444,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义.md",
       "color": "2",
       "x": 1660,
-      "y": 8587,
+      "y": 8671,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K43713c67f6b8df"
@@ -2456,7 +2456,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数的五点画图法.md",
       "color": "2",
       "x": 1660,
-      "y": 8679,
+      "y": 8763,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K8e64e1fde6c669"
@@ -2468,7 +2468,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦函数的图象与余弦曲线.md",
       "color": "2",
       "x": 1660,
-      "y": 8831,
+      "y": 8915,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K114729697ab3d2"
@@ -2480,7 +2480,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用单位圆作正切函数在0至二分之π上的图象.md",
       "color": "2",
       "x": 2056,
-      "y": 8448,
+      "y": 8532,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6a1a8abfa5a765"
@@ -2492,7 +2492,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切函数的周期性与奇偶性.md",
       "color": "2",
       "x": 2056,
-      "y": 8572,
+      "y": 8656,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K8bbaacbaba883a"
@@ -2504,7 +2504,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数的单调性与单调区间.md",
       "color": "2",
       "x": 2056,
-      "y": 8664,
+      "y": 8748,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K1601fff7cf4fc6"
@@ -2516,7 +2516,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的最大值与最小值.md",
       "color": "2",
       "x": 2056,
-      "y": 8756,
+      "y": 8840,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ke947befcf3abd0"
@@ -2528,7 +2528,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦函数、余弦函数的奇偶性.md",
       "color": "2",
       "x": 2056,
-      "y": 8862,
+      "y": 8946,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kda4f58b6857b76"
@@ -2540,7 +2540,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切曲线及其图象特征.md",
       "color": "2",
       "x": 2452,
-      "y": 8470,
+      "y": 8554,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kf5f6beb9c4d21b"
@@ -2552,7 +2552,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正切函数的单调性与值域.md",
       "color": "2",
       "x": 2824,
-      "y": 8470,
+      "y": 8554,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka69454566700e5"
@@ -2564,7 +2564,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角和的余弦公式.md",
       "color": "2",
       "x": 208,
-      "y": 9419,
+      "y": 9503,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K0fc4b734742ba8"
@@ -2576,7 +2576,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角差的余弦公式.md",
       "color": "2",
       "x": 208,
-      "y": 9511,
+      "y": 9595,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K520663986f1dca"
@@ -2588,7 +2588,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角和与差的正弦公式.md",
       "color": "2",
       "x": 548,
-      "y": 9381,
+      "y": 9465,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kb57c2917e78301"
@@ -2600,7 +2600,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用和角公式与信息技术制作三角函数表.md",
       "color": "5",
       "x": 548,
-      "y": 9473,
+      "y": 9557,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K33c9e5d7433ada"
@@ -2612,7 +2612,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两角和与差的正切公式与和差角公式体系.md",
       "color": "2",
       "x": 944,
-      "y": 9296,
+      "y": 9380,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K5a3cd172caccae"
@@ -2624,7 +2624,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-积化和差、和差化积中的换元与化归思想.md",
       "color": "2",
       "x": 944,
-      "y": 9388,
+      "y": 9472,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K39bc466751c8f9"
@@ -2636,7 +2636,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-辅助角变换与三角恒等变换的化归应用.md",
       "color": "2",
       "x": 944,
-      "y": 9494,
+      "y": 9578,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K7e34994c93c770"
@@ -2648,7 +2648,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二倍角的正弦、余弦和正切公式.md",
       "color": "2",
       "x": 1340,
-      "y": 9330,
+      "y": 9414,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2c827233ff324a"
@@ -2660,7 +2660,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-半角公式与三角恒等变换的角分析特点.md",
       "color": "2",
       "x": 1616,
-      "y": 9323,
+      "y": 9407,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kcbd11a6c544ae3"
@@ -2672,7 +2672,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-匀速圆周运动的三角函数模型.md",
       "color": "2",
       "x": 208,
-      "y": 9783,
+      "y": 9867,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kd070253b7032d2"
@@ -2684,7 +2684,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角学与天文学的发展历史.md",
       "color": "5",
       "x": 208,
-      "y": 9875,
+      "y": 9959,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3ed6f2e67d1a99"
@@ -2696,7 +2696,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
       "color": "2",
       "x": 208,
-      "y": 9967,
+      "y": 10051,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K5e2e696d35ba10"
@@ -2708,7 +2708,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
       "color": "2",
       "x": 604,
-      "y": 9780,
+      "y": 9864,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K3820a3c96c90da"
@@ -2720,7 +2720,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
       "color": "2",
       "x": 604,
-      "y": 9967,
+      "y": 10051,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kda078bd5cb3329"
@@ -2732,7 +2732,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
       "color": "2",
       "x": 1000,
-      "y": 9787,
+      "y": 9871,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kcbc992d5d4cd24"
@@ -2744,7 +2744,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md",
       "color": "5",
       "x": 1000,
-      "y": 9879,
+      "y": 9963,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb0ca5822d42fec"
@@ -2756,7 +2756,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-弹簧振子简谐运动模型的建立.md",
       "color": "2",
       "x": 1000,
-      "y": 9985,
+      "y": 10069,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K5c7a8b389d52f1"
@@ -2768,7 +2768,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用三角函数模型解决实际周期问题的一般步骤.md",
       "color": "2",
       "x": 1396,
-      "y": 9784,
+      "y": 9868,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K908c28eeb89b0e"
@@ -2780,7 +2780,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交变电流的三角函数模型.md",
       "color": "2",
       "x": 1396,
-      "y": 9969,
+      "y": 10053,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kbcb54d5fe55a02"
@@ -2792,7 +2792,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-人体周期运动与声音中的正弦函数模型.md",
       "color": "5",
       "x": 1396,
-      "y": 10061,
+      "y": 10145,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K35ae54360857a3"
@@ -2804,7 +2804,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角函数全章知识结构与核心思想回顾.md",
       "color": "4",
       "x": 1792,
-      "y": 9777,
+      "y": 9861,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K4681722ec15af9"
@@ -2816,7 +2816,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有向线段与向量的几何表示.md",
       "color": "2",
       "x": 4300,
-      "y": 3766,
+      "y": 4186,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K9954330b9793ce"
@@ -2828,7 +2828,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量与数量的概念.md",
       "color": "2",
       "x": 4300,
-      "y": 3858,
+      "y": 4278,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K5578aa31dcaf95"
@@ -2840,7 +2840,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量及向量符号的发展历程.md",
       "color": "5",
       "x": 4300,
-      "y": 3950,
+      "y": 4370,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K210ca4a201027e"
@@ -2852,7 +2852,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量的模、零向量与单位向量.md",
       "color": "2",
       "x": 4696,
-      "y": 3766,
+      "y": 4186,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K1b0ab06399a67c"
@@ -2864,7 +2864,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平行向量及其规定.md",
       "color": "2",
       "x": 5036,
-      "y": 3766,
+      "y": 4186,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Ka065cc37f8da03"
@@ -2876,7 +2876,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-相等向量.md",
       "color": "2",
       "x": 5376,
-      "y": 3766,
+      "y": 4186,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K93d610095d6a46"
@@ -2888,7 +2888,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-共线向量.md",
       "color": "2",
       "x": 5652,
-      "y": 3766,
+      "y": 4186,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kae5312bf0e9511"
@@ -2900,7 +2900,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量的加法与三角形法则.md",
       "color": "2",
       "x": 4300,
-      "y": 4329,
+      "y": 4749,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K3b47a84b72de76"
@@ -2912,7 +2912,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量加法的平行四边形法则.md",
       "color": "2",
       "x": 4584,
-      "y": 4272,
+      "y": 4692,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kccd197ad58716a"
@@ -2924,7 +2924,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量加法的三角不等式.md",
       "color": "2",
       "x": 4584,
-      "y": 4364,
+      "y": 4784,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Keac40755d4e2c7"
@@ -2936,7 +2936,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-零向量加法的规定.md",
       "color": "2",
       "x": 4860,
-      "y": 4231,
+      "y": 4651,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kba1fcc698b4f46"
@@ -2948,7 +2948,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量加法的交换律与结合律.md",
       "color": "2",
       "x": 4860,
-      "y": 4369,
+      "y": 4789,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K31cc22b8dfa20f"
@@ -2960,7 +2960,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-相反向量与向量减法的定义.md",
       "color": "2",
       "x": 5256,
-      "y": 4231,
+      "y": 4651,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3f35ea683dd33d"
@@ -2972,7 +2972,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量数乘的定义.md",
       "color": "2",
       "x": 5256,
-      "y": 4369,
+      "y": 4789,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Ka7c4f40ea3d35c"
@@ -2984,7 +2984,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量减法的几何意义与作图法.md",
       "color": "2",
       "x": 5652,
-      "y": 4216,
+      "y": 4636,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K30e08a94bc9bb7"
@@ -2996,7 +2996,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量共线定理.md",
       "color": "2",
       "x": 5652,
-      "y": 4354,
+      "y": 4774,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "Kc4a592144ede49"
@@ -3008,7 +3008,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量数乘的运算律与线性运算.md",
       "color": "2",
       "x": 5652,
-      "y": 4446,
+      "y": 4866,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kfa968cd4074b44"
@@ -3020,7 +3020,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量的夹角与数量积的定义.md",
       "color": "2",
       "x": 4300,
-      "y": 4712,
+      "y": 5132,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K0a2b4c0706205c"
@@ -3032,7 +3032,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-投影与投影向量的概念.md",
       "color": "2",
       "x": 4696,
-      "y": 4712,
+      "y": 5132,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K86544cf8477e6f"
@@ -3044,7 +3044,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-投影向量的表达式推导.md",
       "color": "2",
       "x": 5068,
-      "y": 4712,
+      "y": 5132,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K8ca5d8551b86f5"
@@ -3056,7 +3056,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量数量积的重要性质.md",
       "color": "2",
       "x": 5440,
-      "y": 4712,
+      "y": 5132,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kf966b72deedfcc"
@@ -3068,7 +3068,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量数量积的运算律及其证明.md",
       "color": "2",
       "x": 5812,
-      "y": 4712,
+      "y": 5132,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3aeabce714447b"
@@ -3080,7 +3080,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量的正交分解.md",
       "color": "2",
       "x": 4300,
-      "y": 5123,
+      "y": 5543,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K98efd73b28c1d2"
@@ -3092,7 +3092,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量基本定理与基底.md",
       "color": "2",
       "x": 4300,
-      "y": 5215,
+      "y": 5635,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kdcabb9fd45cf00"
@@ -3104,7 +3104,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量数量积判断线段或直线垂直.md",
       "color": "2",
       "x": 4300,
-      "y": 5307,
+      "y": 5727,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kad73c2376cae77"
@@ -3116,7 +3116,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量的坐标表示.md",
       "color": "2",
       "x": 4640,
-      "y": 5179,
+      "y": 5599,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka0a3dbfe8f94c9"
@@ -3128,7 +3128,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量数量积的坐标表示.md",
       "color": "2",
       "x": 4916,
-      "y": 4978,
+      "y": 5398,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb876ae28066f0b"
@@ -3140,7 +3140,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有向线段表示的向量的坐标公式.md",
       "color": "2",
       "x": 4916,
-      "y": 5070,
+      "y": 5490,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K73fdc5d6c7fd4f"
@@ -3152,7 +3152,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量加、减运算的坐标表示.md",
       "color": "2",
       "x": 4916,
-      "y": 5176,
+      "y": 5596,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf9dbebb47a0a3c"
@@ -3164,7 +3164,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量共线的坐标表示.md",
       "color": "2",
       "x": 4916,
-      "y": 5282,
+      "y": 5702,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ka52c374616f401"
@@ -3176,7 +3176,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量数乘运算的坐标表示.md",
       "color": "2",
       "x": 4916,
-      "y": 5374,
+      "y": 5794,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K76655e1b47e6b3"
@@ -3184,11 +3184,11 @@
     {
       "id": "3945cda178633400",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-向量模、两点间距离及向量垂直的坐标表示|向量模、两点间距离及向量垂直的坐标表示]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量模、两点间距离及向量垂直的坐标表示.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-平面向量模与两点间距离的坐标公式|向量模、两点间距离及向量垂直的坐标表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量模与两点间距离的坐标公式.md",
       "color": "2",
       "x": 5312,
-      "y": 5005,
+      "y": 5425,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K21ca3596a77739"
@@ -3200,7 +3200,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-线段的中点坐标公式.md",
       "color": "2",
       "x": 5312,
-      "y": 5225,
+      "y": 5645,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K4b3ef870938b3a"
@@ -3212,7 +3212,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量夹角的坐标表示.md",
       "color": "2",
       "x": 5708,
-      "y": 5012,
+      "y": 5432,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3ddc9fccdc9dbb"
@@ -3224,7 +3224,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量方法解决平面几何问题的三步曲.md",
       "color": "2",
       "x": 4300,
-      "y": 5894,
+      "y": 6398,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K227ff068643ac9"
@@ -3236,7 +3236,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量法证明勾股定理.md",
       "color": "5",
       "x": 4640,
-      "y": 5848,
+      "y": 6352,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kaf1ae52f2f37fd"
@@ -3248,7 +3248,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量法研究三角形重心的性质.md",
       "color": "5",
       "x": 4640,
-      "y": 5940,
+      "y": 6444,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K6bd8e7c02c2e7e"
@@ -3260,7 +3260,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-共提重物中拉力大小随夹角变化的规律.md",
       "color": "2",
       "x": 4640,
-      "y": 6032,
+      "y": 6536,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kd1784557f14bab"
@@ -3272,7 +3272,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦定理的向量推导.md",
       "color": "2",
       "x": 5072,
-      "y": 6021,
+      "y": 6525,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K700247059a2da2"
@@ -3284,7 +3284,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦定理的向量法证明.md",
       "color": "2",
       "x": 5072,
-      "y": 6113,
+      "y": 6617,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kdca0352d0cdee8"
@@ -3296,7 +3296,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦定理.md",
       "color": "2",
       "x": 5444,
-      "y": 6021,
+      "y": 6525,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kefadcd30f7f02f"
@@ -3308,7 +3308,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正弦定理.md",
       "color": "2",
       "x": 5444,
-      "y": 6113,
+      "y": 6617,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka1af46d234e741"
@@ -3320,7 +3320,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦定理的推论.md",
       "color": "2",
       "x": 5720,
-      "y": 5855,
+      "y": 6359,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K6cca704effc7c9"
@@ -3332,7 +3332,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-余弦定理与勾股定理的关系.md",
       "color": "2",
       "x": 5720,
-      "y": 5988,
+      "y": 6492,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K7c7f3e51f7bafe"
@@ -3344,7 +3344,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用余弦定理与正弦定理求角时的解的个数规律.md",
       "color": "2",
       "x": 5720,
-      "y": 6080,
+      "y": 6584,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ka6ea276c396297"
@@ -3356,7 +3356,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-海伦公式与秦九韶三斜求积公式.md",
       "color": "5",
       "x": 5720,
-      "y": 6186,
+      "y": 6690,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kcbd458f3f5af26"
@@ -3368,7 +3368,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-三角形的元素与解三角形的概念.md",
       "color": "2",
       "x": 6116,
-      "y": 5848,
+      "y": 6352,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K17da220cd9d6ff"
@@ -3380,7 +3380,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-实际测量问题的工具与方案设计原则.md",
       "color": "2",
       "x": 4300,
-      "y": 6466,
+      "y": 6970,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K3b07567e298dbf"
@@ -3392,7 +3392,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-基线的概念与测量精确度选取原则.md",
       "color": "2",
       "x": 4696,
-      "y": 6466,
+      "y": 6970,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kc6a9221d46bcf5"
@@ -3404,7 +3404,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量及其应用知识结构与回顾.md",
       "color": "4",
       "x": 5092,
-      "y": 6466,
+      "y": 6970,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K4f97c19b405bb4"
@@ -3416,7 +3416,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直角三角形中的边角正弦关系推导.md",
       "color": "2",
       "x": 5580,
-      "y": 6466,
+      "y": 6970,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kcee24e672f7ba8"
@@ -3428,7 +3428,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量数量积探究正弦关系的思路.md",
       "color": "2",
       "x": 5976,
-      "y": 6466,
+      "y": 6970,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kace7cac3b76339"
@@ -3440,7 +3440,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆柱的结构特征与表示.md",
       "color": "2",
       "x": 4300,
-      "y": 6954,
+      "y": 7458,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K9d115e3f9d1c5a"
@@ -3452,7 +3452,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-多面体与旋转体.md",
       "color": "2",
       "x": 4300,
-      "y": 7069,
+      "y": 7573,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kec86dad3faf8c6"
@@ -3464,7 +3464,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱柱的结构特征与分类.md",
       "color": "2",
       "x": 4300,
-      "y": 7161,
+      "y": 7665,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K5d592346f2f7f1"
@@ -3476,7 +3476,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆锥的结构特征与表示.md",
       "color": "2",
       "x": 4624,
-      "y": 6973,
+      "y": 7477,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K8fd1d729f6bd12"
@@ -3488,7 +3488,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱锥的结构特征与正棱锥.md",
       "color": "2",
       "x": 4624,
-      "y": 7065,
+      "y": 7569,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K9a5184b8c030c2"
@@ -3500,7 +3500,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆台的结构特征与表示.md",
       "color": "2",
       "x": 4996,
-      "y": 6973,
+      "y": 7477,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K858d142035b30b"
@@ -3512,7 +3512,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱台的结构特征与表示.md",
       "color": "2",
       "x": 4996,
-      "y": 7065,
+      "y": 7569,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K6a31a0d422e17b"
@@ -3524,7 +3524,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-球与常见简单几何体的分类.md",
       "color": "2",
       "x": 5368,
-      "y": 6996,
+      "y": 7500,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K734a723cc675a4"
@@ -3536,7 +3536,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简单组合体的结构与构成形式.md",
       "color": "2",
       "x": 5764,
-      "y": 6996,
+      "y": 7500,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K549f17c47c4488"
@@ -3548,7 +3548,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-水平放置的平面图形的斜二测画法.md",
       "color": "2",
       "x": 6252,
-      "y": 7000,
+      "y": 7504,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kaedede805d69f4"
@@ -3560,7 +3560,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-水平放置的圆的直观图画法.md",
       "color": "2",
       "x": 6528,
-      "y": 6954,
+      "y": 7458,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K094576cafcc032"
@@ -3572,7 +3572,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间几何体的斜二测画法.md",
       "color": "2",
       "x": 6528,
-      "y": 7046,
+      "y": 7550,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K09ad2027999b8c"
@@ -3584,7 +3584,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆锥与球的直观图画法.md",
       "color": "2",
       "x": 6812,
-      "y": 6988,
+      "y": 7492,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K62429819b1cad7"
@@ -3596,7 +3596,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-画法几何与蒙日.md",
       "color": "5",
       "x": 6812,
-      "y": 7080,
+      "y": 7584,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kb45d52b8dc154b"
@@ -3608,7 +3608,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱柱、棱锥、棱台的表面积.md",
       "color": "2",
       "x": 4300,
-      "y": 7427,
+      "y": 7931,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K77eb5fa0e089bc"
@@ -3620,7 +3620,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆柱、圆锥、圆台的表面积公式.md",
       "color": "2",
       "x": 4300,
-      "y": 7519,
+      "y": 8023,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K26239dc0d9dc1d"
@@ -3632,7 +3632,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-球的表面积公式.md",
       "color": "2",
       "x": 4300,
-      "y": 7611,
+      "y": 8115,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K9fbeea1cdfc3a1"
@@ -3644,7 +3644,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-祖暅原理.md",
       "color": "5",
       "x": 4300,
-      "y": 7710,
+      "y": 8214,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka3d0448ea0d56d"
@@ -3652,11 +3652,11 @@
     {
       "id": "1545f05a52059d2f",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱柱、棱锥、棱台的体积公式与高|棱柱、棱锥、棱台]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱柱、棱锥、棱台的体积公式与高.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱柱的体积公式与高|棱柱、棱锥、棱台]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱柱的体积公式与高.md",
       "color": "2",
       "x": 4640,
-      "y": 7427,
+      "y": 7931,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K0737e4e7e599ff"
@@ -3668,7 +3668,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆柱、圆锥、圆台的体积公式.md",
       "color": "2",
       "x": 4640,
-      "y": 7519,
+      "y": 8023,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K156aa13b1181f8"
@@ -3680,7 +3680,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-球的体积公式及其推导.md",
       "color": "2",
       "x": 4640,
-      "y": 7611,
+      "y": 8115,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kdc327803064ab8"
@@ -3692,7 +3692,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用祖暅原理推导柱体与锥体的体积公式.md",
       "color": "5",
       "x": 4640,
-      "y": 7703,
+      "y": 8207,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K3ec380a82e0667"
@@ -3704,7 +3704,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-柱体、锥体、台体的统一体积公式.md",
       "color": "2",
       "x": 5036,
-      "y": 7490,
+      "y": 7994,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8b476eb3204035"
@@ -3716,7 +3716,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简单组合体的表面积与体积计算思路.md",
       "color": "2",
       "x": 5432,
-      "y": 7547,
+      "y": 8051,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K987904123a08f3"
@@ -3728,7 +3728,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面的基本事实1与点线面集合表示.md",
       "color": "2",
       "x": 4300,
-      "y": 8265,
+      "y": 8937,
       "width": 184,
       "height": 54,
       "mathmap_atom_id": "Kc9fd9e54391198"
@@ -3740,7 +3740,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面的概念、画法与表示方法.md",
       "color": "2",
       "x": 4300,
-      "y": 8357,
+      "y": 9029,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K00df279c9c05df"
@@ -3752,7 +3752,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面的基本事实2与直线在平面内的判定.md",
       "color": "2",
       "x": 4640,
-      "y": 8206,
+      "y": 8878,
       "width": 184,
       "height": 54,
       "mathmap_atom_id": "Kf3d9465d4eb58d"
@@ -3764,7 +3764,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-确定平面的三个推论.md",
       "color": "2",
       "x": 4640,
-      "y": 8298,
+      "y": 8970,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ke0eebf63a5b9c8"
@@ -3776,7 +3776,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-几何学的发展文献阅读与数学写作指导.md",
       "color": "5",
       "x": 4640,
-      "y": 8390,
+      "y": 9062,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K0892b835e74fbe"
@@ -3788,7 +3788,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-欧几里得《原本》与公理化方法.md",
       "color": "5",
       "x": 4640,
-      "y": 8496,
+      "y": 9168,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kec5e5762839662"
@@ -3800,7 +3800,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面的基本事实3与相交平面的画法.md",
       "color": "2",
       "x": 4640,
-      "y": 8602,
+      "y": 9274,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K59f1dec965f842"
@@ -3812,7 +3812,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间中直线与直线的位置关系.md",
       "color": "2",
       "x": 5036,
-      "y": 8191,
+      "y": 8863,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K546a3f5ceb384a"
@@ -3824,7 +3824,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间中点与直线、平面的位置关系.md",
       "color": "2",
       "x": 5036,
-      "y": 8602,
+      "y": 9274,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ka17a20c76a15df"
@@ -3836,7 +3836,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间中直线与平面的位置关系.md",
       "color": "2",
       "x": 5432,
-      "y": 8191,
+      "y": 8863,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K8aa5f02bc23874"
@@ -3848,7 +3848,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间中平面与平面的位置关系.md",
       "color": "2",
       "x": 5828,
-      "y": 8191,
+      "y": 8863,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ka1be1fee5ee093"
@@ -3860,7 +3860,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-基本事实4与平行线的传递性.md",
       "color": "2",
       "x": 4300,
-      "y": 8968,
+      "y": 9640,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K4d526bfe572469"
@@ -3872,7 +3872,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面平行的判定定理.md",
       "color": "2",
       "x": 4576,
-      "y": 8911,
+      "y": 9583,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K27b156d72697fa"
@@ -3884,7 +3884,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间等角定理及其证明.md",
       "color": "2",
       "x": 4576,
-      "y": 9003,
+      "y": 9675,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "Ka16604fab55ed7"
@@ -3896,7 +3896,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面平行的性质定理.md",
       "color": "2",
       "x": 4876,
-      "y": 8882,
+      "y": 9554,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K9da18919c184a6"
@@ -3908,7 +3908,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面与平面平行的判定定理.md",
       "color": "2",
       "x": 4876,
-      "y": 8974,
+      "y": 9646,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kfa3414bd51a889"
@@ -3920,7 +3920,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面与平面平行的性质定理.md",
       "color": "2",
       "x": 5272,
-      "y": 8905,
+      "y": 9577,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K46f01cf2faca20"
@@ -3932,7 +3932,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间平行关系的相互转化.md",
       "color": "2",
       "x": 5668,
-      "y": 8894,
+      "y": 9566,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K2003f86fd1e4ab"
@@ -3944,7 +3944,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二面角的平面角及其度量范围.md",
       "color": "2",
       "x": 4300,
-      "y": 9442,
+      "y": 10114,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ke87c25c7e49e53"
@@ -3956,7 +3956,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面垂直的定义与画法.md",
       "color": "2",
       "x": 4300,
-      "y": 9534,
+      "y": 10206,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kf1086015d66031"
@@ -3968,7 +3968,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二面角的概念与表示方法.md",
       "color": "2",
       "x": 4300,
-      "y": 9626,
+      "y": 10298,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "Kab5bed428f23bf"
@@ -3980,7 +3980,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-异面直线所成的角与空间直线垂直.md",
       "color": "2",
       "x": 4300,
-      "y": 9718,
+      "y": 10390,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K412530f1393d2b"
@@ -3992,7 +3992,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-求异面直线所成角的取点方法.md",
       "color": "2",
       "x": 4300,
-      "y": 9810,
+      "y": 10482,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K9d680e2ca3481d"
@@ -4004,7 +4004,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面垂直的判定定理.md",
       "color": "2",
       "x": 4696,
-      "y": 9427,
+      "y": 10099,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kce73f0c4649058"
@@ -4016,7 +4016,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面与平面垂直的定义与画法.md",
       "color": "2",
       "x": 4696,
-      "y": 9519,
+      "y": 10191,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kf448170898077b"
@@ -4028,7 +4028,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-过一点作平面垂线的唯一性与点到平面的距离.md",
       "color": "2",
       "x": 4696,
-      "y": 9642,
+      "y": 10314,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ked36cd03aecad9"
@@ -4040,7 +4040,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面垂直的性质定理.md",
       "color": "2",
       "x": 5092,
-      "y": 9269,
+      "y": 9941,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kfb11e390896de3"
@@ -4052,7 +4052,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面与平面垂直的性质定理.md",
       "color": "2",
       "x": 5092,
-      "y": 9361,
+      "y": 10033,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K6c7fdc6dad9ade"
@@ -4064,7 +4064,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面与平面垂直的判定定理.md",
       "color": "2",
       "x": 5092,
-      "y": 9458,
+      "y": 10130,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3923cd4b1dcc90"
@@ -4076,7 +4076,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面所成的角.md",
       "color": "2",
       "x": 5092,
-      "y": 9550,
+      "y": 10222,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K56fbd1f53f20f7"
@@ -4088,7 +4088,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线到平面的距离与平行平面间的距离.md",
       "color": "2",
       "x": 5092,
-      "y": 9642,
+      "y": 10314,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6c5fd03e9007af"
@@ -4100,7 +4100,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间垂直关系的相互转化.md",
       "color": "2",
       "x": 5488,
-      "y": 9283,
+      "y": 9955,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K8cbc0cf2bce3dd"
@@ -4112,7 +4112,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两平面垂直时过一点作另一平面垂线的包含关系.md",
       "color": "2",
       "x": 5488,
-      "y": 9375,
+      "y": 10047,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K0925a4c7a83f1d"
@@ -4124,7 +4124,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-立体几何初步知识结构与思想方法回顾.md",
       "color": "4",
       "x": 5884,
-      "y": 9276,
+      "y": 9948,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K47a2222688ab3b"
@@ -4192,8 +4192,8 @@
     {
       "id": "caf5210117d14575",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-互斥事件、对立事件与多事件运算|互斥事件、对立事件与多事件运算]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-互斥事件、对立事件与多事件运算.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-互斥事件（互不相容）|互斥事件、对立事件与多事件运算]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-互斥事件（互不相容）.md",
       "color": "2",
       "x": 5676,
       "y": 236,
@@ -4300,8 +4300,8 @@
     {
       "id": "8f16cea8939a825a",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对立事件的概率与概率的单调性|对立事件的概率与概率的单调性]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对立事件的概率与概率的单调性.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对立事件的概率公式（性质4）|对立事件的概率与概率的单调性]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对立事件的概率公式（性质4）.md",
       "color": "2",
       "x": 7280,
       "y": 540,
@@ -4328,7 +4328,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-事件的相互独立性.md",
       "color": "2",
       "x": 4300,
-      "y": 1013,
+      "y": 1097,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K20ba74f9978644"
@@ -4340,7 +4340,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-频率的稳定性与大数定律.md",
       "color": "2",
       "x": 4300,
-      "y": 1105,
+      "y": 1189,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "Kf046f75e4d8db4"
@@ -4352,7 +4352,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机模拟与蒙特卡洛方法.md",
       "color": "2",
       "x": 4640,
-      "y": 937,
+      "y": 1021,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kb198db5be640fc"
@@ -4364,7 +4364,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-相互独立事件的对立事件性质.md",
       "color": "2",
       "x": 4640,
-      "y": 1029,
+      "y": 1113,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K6417b151cea835"
@@ -4376,7 +4376,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-概率的统计解释与长期检验.md",
       "color": "2",
       "x": 4640,
-      "y": 1121,
+      "y": 1205,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K704fd811f4a9cc"
@@ -4388,7 +4388,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机数与伪随机数.md",
       "color": "2",
       "x": 4964,
-      "y": 912,
+      "y": 996,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K6fe33d5fd38560"
@@ -4400,7 +4400,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-概率全章知识结构与研究方法总结.md",
       "color": "4",
       "x": 4964,
-      "y": 1004,
+      "y": 1088,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K1b02e7169f4268"
@@ -4412,7 +4412,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简单随机抽样.md",
       "color": "2",
       "x": 4300,
-      "y": 1667,
+      "y": 1835,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K9dab55be0593cc"
@@ -4424,7 +4424,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-全面调查与抽样调查.md",
       "color": "2",
       "x": 4300,
-      "y": 1759,
+      "y": 1927,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K59107a98f84447"
@@ -4436,7 +4436,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-总体均值与样本均值.md",
       "color": "2",
       "x": 4600,
-      "y": 1606,
+      "y": 1774,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K0ce52f3c8461ec"
@@ -4448,7 +4448,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抽签法.md",
       "color": "2",
       "x": 4600,
-      "y": 1698,
+      "y": 1866,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K0a9e1cb883a1fa"
@@ -4460,7 +4460,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-随机数法.md",
       "color": "2",
       "x": 4600,
-      "y": 1790,
+      "y": 1958,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Ka07f6f33a91472"
@@ -4472,7 +4472,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简单随机抽样中样本量的选择.md",
       "color": "2",
       "x": 4600,
-      "y": 1882,
+      "y": 2050,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K5046731cb24738"
@@ -4484,7 +4484,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二战德国坦克总量的统计估计模型.md",
       "color": "5",
       "x": 4600,
-      "y": 1974,
+      "y": 2142,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kabe2cf8700cf00"
@@ -4496,7 +4496,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-样本均值的随机性与简单随机抽样的估计效果.md",
       "color": "2",
       "x": 4600,
-      "y": 2080,
+      "y": 2248,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6037deceb340a6"
@@ -4508,7 +4508,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-敏感性问题的随机化调查方法.md",
       "color": "5",
       "x": 4996,
-      "y": 1667,
+      "y": 1835,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K2fe9a3e3690adf"
@@ -4520,7 +4520,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-按差异特征分层抽样的基本思想.md",
       "color": "2",
       "x": 5392,
-      "y": 1673,
+      "y": 1841,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K7edb8ed6d44607"
@@ -4532,7 +4532,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用样本比例估计总体比例及简单随机抽样的局限性.md",
       "color": "2",
       "x": 5392,
-      "y": 2080,
+      "y": 2248,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K08d81fe2bba4f1"
@@ -4544,7 +4544,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分层随机抽样的总体均值与样本均值公式.md",
       "color": "2",
       "x": 5788,
-      "y": 1595,
+      "y": 1763,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kc89437ee6a3e8a"
@@ -4556,7 +4556,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分层随机抽样与比例分配.md",
       "color": "2",
       "x": 5788,
-      "y": 1701,
+      "y": 1869,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K2da1e7bf2af86a"
@@ -4568,7 +4568,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-获取数据的四种基本途径.md",
       "color": "2",
       "x": 5788,
-      "y": 1793,
+      "y": 1961,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K33a55bebaa8c58"
@@ -4580,7 +4580,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分层随机抽样的估计效果与优势.md",
       "color": "2",
       "x": 6184,
-      "y": 1595,
+      "y": 1763,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K81ca884237b11a"
@@ -4588,11 +4588,11 @@
     {
       "id": "09136b02609624c0",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-频率分布表的制作步骤|频率分布表]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-频率分布表的制作步骤.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-极差、组距组数与频率分布表的制作步骤|频率分布表]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-极差、组距组数与频率分布表的制作步骤.md",
       "color": "2",
       "x": 4300,
-      "y": 2460,
+      "y": 2628,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K9dbe3748a73d92"
@@ -4604,7 +4604,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-单峰频率分布直方图对称性与平均数、中位数的大小关系.md",
       "color": "2",
       "x": 4300,
-      "y": 2552,
+      "y": 2720,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K1ed03814ffb9ee"
@@ -4616,7 +4616,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-频率分布直方图的绘制与面积含义.md",
       "color": "2",
       "x": 4640,
-      "y": 2481,
+      "y": 2649,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8241474bdfb798"
@@ -4628,7 +4628,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用样本频率分布估计总体取值规律.md",
       "color": "2",
       "x": 5036,
-      "y": 2360,
+      "y": 2528,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb53f5cfaa8fecd"
@@ -4636,11 +4636,11 @@
     {
       "id": "0b118b3616039ec1",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数|用频率分布直方图估计样本平均数、中位数与众数]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数|用频率分布直方图估计样本平均数、中位数与众数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数.md",
       "color": "2",
       "x": 5036,
-      "y": 2466,
+      "y": 2634,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ka98ef3043936c8"
@@ -4652,7 +4652,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组数与组距对频率分布直方图的影响.md",
       "color": "2",
       "x": 5036,
-      "y": 2572,
+      "y": 2740,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K976fe55b0d2b02"
@@ -4664,7 +4664,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常见统计图表的特点与适用数据类型.md",
       "color": "2",
       "x": 5432,
-      "y": 2360,
+      "y": 2528,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K86f5d98fb758a3"
@@ -4676,7 +4676,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-极差与数据离散程度的度量引入.md",
       "color": "2",
       "x": 5920,
-      "y": 2360,
+      "y": 2528,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K69245a44ed4e8f"
@@ -4688,7 +4688,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-第80百分位数实例与阶梯水价决策.md",
       "color": "2",
       "x": 5920,
-      "y": 2466,
+      "y": 2634,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6fcb7945a1518c"
@@ -4700,7 +4700,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平均数与中位数的信息反映及对极端值的敏感性.md",
       "color": "2",
       "x": 5920,
-      "y": 2579,
+      "y": 2747,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kb197ca9d7d3b50"
@@ -4708,11 +4708,11 @@
     {
       "id": "70dadea222b05db1",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-方差与标准差的定义及计算变形|方差与标准差的定义及计算变形]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-方差与标准差的定义及计算变形.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-方差的定义与简化计算公式|方差与标准差的定义及计算变形]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-方差的定义与简化计算公式.md",
       "color": "2",
       "x": 6316,
-      "y": 2360,
+      "y": 2528,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K60f0de860e4492"
@@ -4724,7 +4724,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-第p百分位数的定义、计算步骤与四分位数.md",
       "color": "2",
       "x": 6316,
-      "y": 2466,
+      "y": 2634,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8eaeb4bd669973"
@@ -4736,7 +4736,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-众数的特点与数值型、分类型数据集中趋势指标选择.md",
       "color": "2",
       "x": 6316,
-      "y": 2572,
+      "y": 2740,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kc7fd8ff376ac8d"
@@ -4744,11 +4744,11 @@
     {
       "id": "064149e054e840d1",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差的应用|总体方差、样本方差与标准差的应用]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差的应用.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差及其统计意义|总体方差、样本方差与标准差的应用]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差及其统计意义.md",
       "color": "2",
       "x": 6712,
-      "y": 2379,
+      "y": 2547,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ka616b3bf4b5ed2"
@@ -4760,7 +4760,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-防止被集中趋势特征量误导.md",
       "color": "2",
       "x": 6712,
-      "y": 2579,
+      "y": 2747,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K10e51f994f5719"
@@ -4772,7 +4772,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平均数与标准差共同反映数据分布范围.md",
       "color": "2",
       "x": 7108,
-      "y": 2379,
+      "y": 2547,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K3079a0e0691b78"
@@ -4784,7 +4784,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-BMI指标与公司员工肥胖数据.md",
       "color": "5",
       "x": 4300,
-      "y": 2852,
+      "y": 3188,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2283dd6952070f"
@@ -4796,7 +4796,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-电子表格软件的简单统计功能.md",
       "color": "5",
       "x": 4300,
-      "y": 2944,
+      "y": 3280,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K8b047af6d9a114"
@@ -4808,7 +4808,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-统计分析报告的主要组成部分.md",
       "color": "5",
       "x": 4696,
-      "y": 2852,
+      "y": 3188,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K1327c98ead1fcc"
@@ -4820,7 +4820,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-R软件的简单统计功能.md",
       "color": "5",
       "x": 4696,
-      "y": 2944,
+      "y": 3280,
       "width": 216,
       "height": 54,
       "mathmap_atom_id": "K7fd6a266ca442e"
@@ -4832,7 +4832,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-统计知识结构与本章方法回顾.md",
       "color": "4",
       "x": 5060,
-      "y": 2852,
+      "y": 3188,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K548d1a3f8785d8"
@@ -4844,7 +4844,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-大数据的应用与时代特征.md",
       "color": "5",
       "x": 5060,
-      "y": 2944,
+      "y": 3280,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K947cd52d168bd5"
@@ -15076,7 +15076,7 @@
       "mathmap_atom_id": "K74122b41b2a38e",
       "color": "2",
       "x": 1660,
-      "y": 8972,
+      "y": 9056,
       "width": 248,
       "height": 54
     },
@@ -15088,7 +15088,7 @@
       "mathmap_atom_id": "K6ce35f9dba2f45",
       "color": "2",
       "x": 2056,
-      "y": 9056,
+      "y": 9140,
       "width": 248,
       "height": 54
     },
@@ -15100,7 +15100,115 @@
       "mathmap_atom_id": "K8dcfa2fa771ecf",
       "color": "2",
       "x": 1000,
-      "y": 10185,
+      "y": 10269,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "f1a993b58dabc94f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-平面向量垂直的坐标表示|平面向量垂直的坐标表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面向量垂直的坐标表示.md",
+      "mathmap_atom_id": "Ka4dc14c73fe9c1",
+      "color": "2",
+      "x": 5312,
+      "y": 5904,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "10d7a063dfca00e8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数为实数、虚数与纯虚数的条件|复数为实数、虚数与纯虚数的条件]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数为实数、虚数与纯虚数的条件.md",
+      "mathmap_atom_id": "Kb94b3b29531bdb",
+      "color": "2",
+      "x": 492,
+      "y": 6958,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "812ac9bb4dd8a690",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱锥的体积公式与高|棱锥的体积公式与高]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱锥的体积公式与高.md",
+      "mathmap_atom_id": "K89fa3fae45d362",
+      "color": "2",
+      "x": 4640,
+      "y": 8331,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "961701b634b23388",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱台的体积公式与高|棱台的体积公式与高]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱台的体积公式与高.md",
+      "mathmap_atom_id": "K2302cbeb29d065",
+      "color": "2",
+      "x": 4640,
+      "y": 8415,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "5fea137584d11f79",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本中位数|用频率分布直方图估计样本中位数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本中位数.md",
+      "mathmap_atom_id": "Kf41e67812e9cca",
+      "color": "2",
+      "x": 5036,
+      "y": 2850,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "421065bd7a316af0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本众数|用频率分布直方图估计样本众数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本众数.md",
+      "mathmap_atom_id": "K201b21e37836fc",
+      "color": "2",
+      "x": 5036,
+      "y": 2934,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "7e102c5781b189a4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-标准差的定义与计算公式|标准差的定义与计算公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-标准差的定义与计算公式.md",
+      "mathmap_atom_id": "K341102ef5cf814",
+      "color": "2",
+      "x": 6316,
+      "y": 2864,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "19bdbda3ac3b5d03",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-对立事件与多事件的和与积|对立事件与多事件的和与积]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对立事件与多事件的和与积.md",
+      "mathmap_atom_id": "K897dda855b58dc",
+      "color": "2",
+      "x": 5676,
+      "y": 443,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "f95f45258437b714",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-概率的单调性（性质5）与取值范围|概率的单调性（性质5）与取值范围]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-概率的单调性（性质5）与取值范围.md",
+      "mathmap_atom_id": "K1aec36d19eeae2",
+      "color": "2",
+      "x": 7280,
+      "y": 756,
       "width": 248,
       "height": 54
     }
@@ -22398,6 +22506,69 @@
       "id": "59d3febfdd9bb4e3",
       "fromNode": "a0e0dd6342b15f80",
       "toNode": "ba7d69986c5fe719",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "03d7d421d7b13f49",
+      "fromNode": "39391c5a62257361",
+      "toNode": "f1a993b58dabc94f",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "3a5ede46f7bcc6e5",
+      "fromNode": "5cf2b92aa567b541",
+      "toNode": "10d7a063dfca00e8",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "d1bbc2a9d0120869",
+      "fromNode": "75c3fb79b15df61c",
+      "toNode": "812ac9bb4dd8a690",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "dd8e06d8923a03ae",
+      "fromNode": "215be8f5be95dcc8",
+      "toNode": "961701b634b23388",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "2eeebf7f90bf2d70",
+      "fromNode": "c933c58e51ff7348",
+      "toNode": "5fea137584d11f79",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "a5c55f224c0cee51",
+      "fromNode": "c933c58e51ff7348",
+      "toNode": "421065bd7a316af0",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "6c9bd8ba592984a2",
+      "fromNode": "3981f78514adafbe",
+      "toNode": "7e102c5781b189a4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "5b9c94a294f17255",
+      "fromNode": "4faec11abd850102",
+      "toNode": "19bdbda3ac3b5d03",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e9a15d4be4d893f0",
+      "fromNode": "5f965742ec73d8a5",
+      "toNode": "f95f45258437b714",
       "fromSide": "bottom",
       "toSide": "top"
     }

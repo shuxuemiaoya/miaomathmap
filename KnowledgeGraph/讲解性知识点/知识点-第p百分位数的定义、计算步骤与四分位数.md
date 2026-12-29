@@ -10,10 +10,9 @@ learning_objective: "掌握第p百分位数的严格定义、三步计算方法�
 被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第二册/第九章 统计/9.2 用样本估计总体/总体百分位数的估计.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-第p百分位数的定义、计算步骤与四分位数.md]]", "[[KnowledgeGraph/问题袋/情境引入-由居民月均用水量数据确定阶梯水价标准.md]]", "[[KnowledgeGraph/约定与规定/约定-频率分布直方图组内均匀分布假设.md]]", "[[KnowledgeGraph/小提示/小提示-小样本估计总体的误差风险.md]]", "[[KnowledgeGraph/小提示/小提示-第p百分位数的不唯一性与计算方法选择.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第二册/canvas-用样本估计总体.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第二册/canvas-总体百分位数的估计.canvas]]"]
 ---
-
 一般地，一组数据的第 $p$ 百分位数是这样一个值，它使得这组数据中至少有 $p\%$ 的数据小于或等于这个值，且至少有 $(100 - p)\%$ 的数据大于或等于这个值.
 
-可以通过下面的步骤[计算一组](../%E6%A6%82%E5%BF%B5%E6%88%96%E5%85%AC%E5%BC%8F/%E5%85%AC%E5%BC%8F/%E5%85%AC%E5%BC%8F-%E7%AC%ACp%E7%99%BE%E5%88%86%E4%BD%8D%E6%95%B0%E8%AE%A1%E7%AE%97%E5%85%AC%E5%BC%8F%E4%B8%8E%E6%AD%A5%E9%AA%A4.md) $n$ 个数据的第 $p$ 百分位数：
+可以通过下面的步骤计算一组 $n$ 个数据的第 $p$ 百分位数：
 
 第 1 步，按从小到大排列原始数据.
 

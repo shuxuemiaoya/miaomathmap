@@ -61,8 +61,8 @@
     {
       "id": "21be0e2089ba0a98",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数相等与复数的分类条件|知识点-复数相等与复数的分类条件]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数相等与复数的分类条件|重点-复数相等与复数的分类条件]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数相等与复数的分类条件.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数相等的充要条件|知识点-复数相等的充要条件]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数相等的充要条件|重点-复数相等的充要条件]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数相等的充要条件.md",
       "x": 1510,
       "y": 80,
       "width": 330,
@@ -75,7 +75,7 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-共轭复数|知识点-共轭复数]]\n![[KnowledgeGraph/概念或公式/重点/重点-共轭复数|重点-共轭复数]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-共轭复数.md",
       "x": 1510,
-      "y": 340,
+      "y": 683,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ka0121765be6c9b"
@@ -123,6 +123,15 @@
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ka98a143c1173d7"
+    },
+    {
+      "id": "3b2014f8cef2becc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数为实数、虚数与纯虚数的条件|知识点-复数为实数、虚数与纯虚数的条件]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数为实数、虚数与纯虚数的条件|重点-复数为实数、虚数与纯虚数的条件]]\n![[KnowledgeGraph/概念或公式/概念/概念-虚数与纯虚数|概念-虚数与纯虚数]]",
+      "x": 1510,
+      "y": 390,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -180,6 +189,13 @@
       "fromNode": "5cc6f570c04c6885",
       "fromSide": "right",
       "toNode": "6e619c3a4133ffa6",
+      "toSide": "left"
+    },
+    {
+      "id": "b7a79aae4c5a9576",
+      "fromNode": "5cc6f570c04c6885",
+      "toNode": "3b2014f8cef2becc",
+      "fromSide": "right",
       "toSide": "left"
     }
   ],

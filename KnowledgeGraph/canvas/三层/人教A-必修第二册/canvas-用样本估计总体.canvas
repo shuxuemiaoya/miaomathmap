@@ -39,8 +39,8 @@
     {
       "id": "d93df0c8d21f63af",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-频率分布表的制作步骤|知识点-频率分布表的制作步骤]]\n![[KnowledgeGraph/概念或公式/重点/重点-频率分布表的制作步骤|重点-频率分布表的制作步骤]]\n![[KnowledgeGraph/概念或公式/公式/公式-极差计算公式|公式-极差计算公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-频率分布表的制作步骤.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-极差、组距组数与频率分布表的制作步骤|知识点-极差、组距组数与频率分布表的制作步骤]]\n![[KnowledgeGraph/概念或公式/重点/重点-极差、组距组数与频率分布表的制作步骤|重点-极差、组距组数与频率分布表的制作步骤]]\n![[KnowledgeGraph/概念或公式/公式/公式-极差计算公式|公式-极差计算公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-极差、组距组数与频率分布表的制作步骤.md",
       "x": 350,
       "y": 80,
       "width": 330,
@@ -127,8 +127,8 @@
     {
       "id": "e85949311480f54d",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-方差与标准差的定义及计算变形|知识点-方差与标准差的定义及计算变形]]\n![[KnowledgeGraph/概念或公式/重点/重点-方差与标准差的定义及计算变形|重点-方差与标准差的定义及计算变形]]\n![[KnowledgeGraph/概念或公式/公式/公式-标准差计算公式|公式-标准差计算公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-方差与标准差的定义及计算变形.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-方差的定义与简化计算公式|知识点-方差的定义与简化计算公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-方差的定义与简化计算公式|重点-方差的定义与简化计算公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-标准差计算公式|公式-标准差计算公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-方差的定义与简化计算公式.md",
       "x": 930,
       "y": 990,
       "width": 330,
@@ -160,8 +160,8 @@
     {
       "id": "ab22c1dbc1ee19cc",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数|知识点-用频率分布直方图估计样本平均数、中位数与众数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用频率分布直方图估计样本平均数、中位数与众数|重点-用频率分布直方图估计样本平均数、中位数与众数]]\n![[KnowledgeGraph/概念或公式/公式/公式-频率分布直方图估计平均数公式|公式-频率分布直方图估计平均数公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数、中位数与众数.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数|知识点-用频率分布直方图估计样本平均数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用频率分布直方图估计样本平均数|重点-用频率分布直方图估计样本平均数]]\n![[KnowledgeGraph/概念或公式/公式/公式-频率分布直方图估计平均数公式|公式-频率分布直方图估计平均数公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本平均数.md",
       "x": 1510,
       "y": 860,
       "width": 330,
@@ -171,10 +171,10 @@
     {
       "id": "8bc997c0fcb98192",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差的应用|知识点-总体方差、样本方差与标准差的应用]]\n![[KnowledgeGraph/概念或公式/重点/重点-总体方差、样本方差与标准差的应用|重点-总体方差、样本方差与标准差的应用]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差的应用.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差及其统计意义|知识点-总体方差、样本方差与标准差及其统计意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-总体方差、样本方差与标准差及其统计意义|重点-总体方差、样本方差与标准差及其统计意义]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-总体方差、样本方差与标准差及其统计意义.md",
       "x": 1510,
-      "y": 1185,
+      "y": 1805,
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "Ka616b3bf4b5ed2"
@@ -211,6 +211,33 @@
       "width": 330,
       "height": 200,
       "mathmap_atom_id": "K8eaeb4bd669973"
+    },
+    {
+      "id": "21b630d747900a96",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本中位数|知识点-用频率分布直方图估计样本中位数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用频率分布直方图估计样本中位数|重点-用频率分布直方图估计样本中位数]]\n![[KnowledgeGraph/概念或公式/公式/公式-频率分布直方图估计中位数方法与方程|公式-频率分布直方图估计中位数方法与方程]]",
+      "x": 1510,
+      "y": 1170,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "5a25b34eda28465b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用频率分布直方图估计样本众数|知识点-用频率分布直方图估计样本众数]]\n![[KnowledgeGraph/概念或公式/重点/重点-用频率分布直方图估计样本众数|重点-用频率分布直方图估计样本众数]]\n![[KnowledgeGraph/概念或公式/概念/概念-频率分布直方图估计众数方法|概念-频率分布直方图估计众数方法]]",
+      "x": 1510,
+      "y": 1480,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "e3513bc45ed78f67",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-标准差的定义与计算公式|知识点-标准差的定义与计算公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-标准差的定义与计算公式|重点-标准差的定义与计算公式]]\n![[KnowledgeGraph/概念或公式/概念/概念-标准差|概念-标准差]]\n![[KnowledgeGraph/概念或公式/公式/公式-标准差计算公式|公式-标准差计算公式]]",
+      "x": 930,
+      "y": 1300,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -324,6 +351,41 @@
       "fromNode": "8bc997c0fcb98192",
       "fromSide": "right",
       "toNode": "b6416ec1085b98bc",
+      "toSide": "left"
+    },
+    {
+      "id": "28b8ad70098f36a0",
+      "fromNode": "9036ff53aa99af54",
+      "toNode": "21b630d747900a96",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "084069c527d82911",
+      "fromNode": "627edc6277cb1c20",
+      "toNode": "21b630d747900a96",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "199d54ecc3a0d2a3",
+      "fromNode": "9036ff53aa99af54",
+      "toNode": "5a25b34eda28465b",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "208e371530919332",
+      "fromNode": "2125ffd1287c29b6",
+      "toNode": "5a25b34eda28465b",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "3703bfcbd16889e2",
+      "fromNode": "b73fe18c89a7ebbf",
+      "toNode": "e3513bc45ed78f67",
+      "fromSide": "right",
       "toSide": "left"
     }
   ],
