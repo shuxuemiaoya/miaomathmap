@@ -50,8 +50,8 @@
     {
       "id": "2be32748a8790cad",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆标准方程的建立|知识点-椭圆标准方程的建立]]\n![[KnowledgeGraph/概念或公式/重点/重点-椭圆标准方程的建立|重点-椭圆标准方程的建立]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的椭圆标准方程|公式-焦点在x轴上的椭圆标准方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆标准方程的建立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的椭圆标准方程推导|知识点-焦点在 x 轴上的椭圆标准方程推导]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 x 轴上的椭圆标准方程推导|重点-焦点在 x 轴上的椭圆标准方程推导]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的椭圆标准方程|公式-焦点在x轴上的椭圆标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的椭圆标准方程推导.md",
       "x": 930,
       "y": 568,
       "width": 330,
@@ -61,8 +61,8 @@
     {
       "id": "331f4b55670651b7",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆的范围|知识点-椭圆的范围]]\n![[KnowledgeGraph/概念或公式/重点/重点-椭圆的范围|重点-椭圆的范围]]\n![[KnowledgeGraph/概念或公式/公式/公式-椭圆的坐标范围|公式-椭圆的坐标范围]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆的范围.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆的范围（焦点在 x 轴标准方程）|知识点-椭圆的范围（焦点在 x 轴标准方程）]]\n![[KnowledgeGraph/概念或公式/重点/重点-椭圆的范围（焦点在 x 轴标准方程）|重点-椭圆的范围（焦点在 x 轴标准方程）]]\n![[KnowledgeGraph/概念或公式/公式/公式-椭圆的坐标范围|公式-椭圆的坐标范围]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆的范围（焦点在 x 轴标准方程）.md",
       "x": 1510,
       "y": 80,
       "width": 330,
@@ -101,6 +101,15 @@
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK3_ellipse_eccentricity"
+    },
+    {
+      "id": "a42cf5ab12cf5bdc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的椭圆标准方程|知识点-焦点在 y 轴上的椭圆标准方程]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 y 轴上的椭圆标准方程|重点-焦点在 y 轴上的椭圆标准方程]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在y轴上的椭圆标准方程|公式-焦点在y轴上的椭圆标准方程]]",
+      "x": 930,
+      "y": 878,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -150,6 +159,13 @@
       "toNode": "a7018791765759fc",
       "toSide": "left",
       "label": "参数关系"
+    },
+    {
+      "id": "979d89925e6cb638",
+      "fromNode": "32daa066e09d7f3c",
+      "toNode": "a42cf5ab12cf5bdc",
+      "fromSide": "right",
+      "toSide": "left"
     }
   ],
   "mathmap": {

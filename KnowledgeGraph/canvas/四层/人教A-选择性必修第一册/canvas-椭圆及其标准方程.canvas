@@ -57,7 +57,7 @@
     {
       "id": "e767127e6e875c77",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆标准方程的建立|知识点-椭圆标准方程的建立]]\n![[KnowledgeGraph/概念或公式/重点/重点-椭圆标准方程的建立|重点-椭圆标准方程的建立]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的椭圆标准方程|公式-焦点在x轴上的椭圆标准方程]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的椭圆标准方程推导|知识点-焦点在 x 轴上的椭圆标准方程推导]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 x 轴上的椭圆标准方程推导|重点-焦点在 x 轴上的椭圆标准方程推导]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的椭圆标准方程|公式-焦点在x轴上的椭圆标准方程]]",
       "x": 450,
       "y": 465,
       "width": 330,
@@ -93,7 +93,7 @@
     {
       "id": "680409b92b066177",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001479|LQ070000000286]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001479|例 1]]",
       "x": 1030,
       "y": 448,
       "width": 250,
@@ -111,7 +111,7 @@
     {
       "id": "066e5797fff0c4a3",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001480|LQ070000000287]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001480|例 2]]",
       "x": 1030,
       "y": 688,
       "width": 250,
@@ -131,7 +131,7 @@
       "type": "text",
       "text": "[[KnowledgeGraph/小提示/小提示-借助信息技术观察轨迹|小提示-借助信息技术观察轨迹]]",
       "x": 1530,
-      "y": 748,
+      "y": 1058,
       "width": 250,
       "height": 60
     },
@@ -140,16 +140,16 @@
       "type": "text",
       "text": "[[KnowledgeGraph/问题袋/思考-圆的压缩、拉伸与椭圆之间的关系|思考-圆的压缩、拉伸与椭圆之间的关系]]",
       "x": 1030,
-      "y": 808,
+      "y": 1118,
       "width": 250,
       "height": 60
     },
     {
       "id": "990b5b8554839f8b",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001481|LQ070000000288]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001481|例 3]]",
       "x": 1030,
-      "y": 928,
+      "y": 1238,
       "width": 250,
       "height": 60
     },
@@ -158,9 +158,18 @@
       "type": "text",
       "text": "[[KnowledgeGraph/小提示/小提示-用信息技术观察斜率积条件下的轨迹|小提示-用信息技术观察斜率积条件下的轨迹]]",
       "x": 1530,
-      "y": 928,
+      "y": 1238,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "6c098d8229ce124f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的椭圆标准方程|知识点-焦点在 y 轴上的椭圆标准方程]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 y 轴上的椭圆标准方程|重点-焦点在 y 轴上的椭圆标准方程]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在y轴上的椭圆标准方程|公式-焦点在y轴上的椭圆标准方程]]",
+      "x": 450,
+      "y": 775,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -260,6 +269,13 @@
       "fromNode": "5de58546ca2ee582",
       "fromSide": "bottom",
       "toNode": "e767127e6e875c77",
+      "toSide": "top"
+    },
+    {
+      "id": "8d3af0c84c26b098",
+      "fromNode": "5de58546ca2ee582",
+      "toNode": "6c098d8229ce124f",
+      "fromSide": "bottom",
       "toSide": "top"
     }
   ],

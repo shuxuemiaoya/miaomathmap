@@ -30,7 +30,7 @@
     {
       "id": "da57c4ae29fb9102",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆的范围|知识点-椭圆的范围]]\n![[KnowledgeGraph/概念或公式/重点/重点-椭圆的范围|重点-椭圆的范围]]\n![[KnowledgeGraph/概念或公式/公式/公式-椭圆的坐标范围|公式-椭圆的坐标范围]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆的范围（焦点在 x 轴标准方程）|知识点-椭圆的范围（焦点在 x 轴标准方程）]]\n![[KnowledgeGraph/概念或公式/重点/重点-椭圆的范围（焦点在 x 轴标准方程）|重点-椭圆的范围（焦点在 x 轴标准方程）]]\n![[KnowledgeGraph/概念或公式/公式/公式-椭圆的坐标范围|公式-椭圆的坐标范围]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -138,7 +138,7 @@
     {
       "id": "5141dab4e1a66142",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001486|LQ070000000293]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001486|例 4]]",
       "x": 1030,
       "y": 1114,
       "width": 250,
@@ -147,7 +147,7 @@
     {
       "id": "a2ec0a3f12e3e9ca",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001492|LQ070000000299]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001492|例 5]]",
       "x": 1030,
       "y": 1234,
       "width": 250,
@@ -156,7 +156,7 @@
     {
       "id": "6fee85568957678d",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001493|LQ070000000300]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001493|例 6]]",
       "x": 1030,
       "y": 1354,
       "width": 250,
@@ -165,7 +165,7 @@
     {
       "id": "f804c385ab0ed21a",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001494|LQ070000000301]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001494|例 7]]",
       "x": 1030,
       "y": 1474,
       "width": 250,

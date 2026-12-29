@@ -50,8 +50,8 @@
     {
       "id": "464833a9065c7c39",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线标准方程的建立|知识点-双曲线标准方程的建立]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线标准方程的建立|重点-双曲线标准方程的建立]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线标准方程的建立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的双曲线标准方程推导|知识点-焦点在 x 轴上的双曲线标准方程推导]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 x 轴上的双曲线标准方程推导|重点-焦点在 x 轴上的双曲线标准方程推导]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的双曲线标准方程推导.md",
       "x": 930,
       "y": 568,
       "width": 330,
@@ -61,8 +61,8 @@
     {
       "id": "b0165f80d9b042af",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的范围|知识点-双曲线的范围]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的范围|重点-双曲线的范围]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的范围.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的范围（焦点在 x 轴标准方程）|知识点-双曲线的范围（焦点在 x 轴标准方程）]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的范围（焦点在 x 轴标准方程）|重点-双曲线的范围（焦点在 x 轴标准方程）]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的范围（焦点在 x 轴标准方程）.md",
       "x": 1510,
       "y": 80,
       "width": 330,
@@ -72,8 +72,8 @@
     {
       "id": "49c085c7355df752",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性、顶点与轴|知识点-双曲线的对称性、顶点与轴]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的对称性、顶点与轴|重点-双曲线的对称性、顶点与轴]]\n![[KnowledgeGraph/概念或公式/公式/公式-横轴型双曲线顶点坐标与轴长|公式-横轴型双曲线顶点坐标与轴长]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性、顶点与轴.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性与中心|知识点-双曲线的对称性与中心]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的对称性与中心|重点-双曲线的对称性与中心]]\n![[KnowledgeGraph/概念或公式/公式/公式-横轴型双曲线顶点坐标与轴长|公式-横轴型双曲线顶点坐标与轴长]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性与中心.md",
       "x": 1510,
       "y": 405,
       "width": 330,
@@ -83,10 +83,10 @@
     {
       "id": "e3744fc027c63756",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线与等轴双曲线|知识点-双曲线的渐近线与等轴双曲线]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的渐近线与等轴双曲线|重点-双曲线的渐近线与等轴双曲线]]\n![[KnowledgeGraph/概念或公式/公式/公式-横轴型双曲线渐近线方程|公式-横轴型双曲线渐近线方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线与等轴双曲线.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线|知识点-双曲线的渐近线]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的渐近线|重点-双曲线的渐近线]]\n![[KnowledgeGraph/概念或公式/公式/公式-横轴型双曲线渐近线方程|公式-横轴型双曲线渐近线方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线.md",
       "x": 1510,
-      "y": 730,
+      "y": 1040,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK3_hyperbola_asymptote"
@@ -97,10 +97,37 @@
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的离心率与张口大小|知识点-双曲线的离心率与张口大小]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的离心率与张口大小|重点-双曲线的离心率与张口大小]]\n![[KnowledgeGraph/概念或公式/公式/公式-双曲线离心率的公式与范围|公式-双曲线离心率的公式与范围]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的离心率与张口大小.md",
       "x": 1510,
-      "y": 1055,
+      "y": 1675,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK3_hyperbola_eccentricity"
+    },
+    {
+      "id": "a4eaf9407a3f6e97",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的双曲线标准方程|知识点-焦点在 y 轴上的双曲线标准方程]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 y 轴上的双曲线标准方程|重点-焦点在 y 轴上的双曲线标准方程]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在y轴上的双曲线标准方程|公式-焦点在y轴上的双曲线标准方程]]\n![[KnowledgeGraph/概念或公式/公式/公式-双曲线参数a、b、c的关系|公式-双曲线参数a、b、c的关系]]",
+      "x": 930,
+      "y": 878,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "e69b922faabdab40",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的顶点、实轴与虚轴|知识点-双曲线的顶点、实轴与虚轴]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线的顶点、实轴与虚轴|重点-双曲线的顶点、实轴与虚轴]]\n![[KnowledgeGraph/概念或公式/概念/概念-双曲线的顶点|概念-双曲线的顶点]]\n![[KnowledgeGraph/概念或公式/概念/概念-双曲线的实轴、虚轴与半轴|概念-双曲线的实轴、虚轴与半轴]]",
+      "x": 1510,
+      "y": 715,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "62182bd8434d932b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等轴双曲线|知识点-等轴双曲线]]\n![[KnowledgeGraph/概念或公式/重点/重点-等轴双曲线|重点-等轴双曲线]]\n![[KnowledgeGraph/概念或公式/公式/公式-横轴型双曲线渐近线方程|公式-横轴型双曲线渐近线方程]]\n![[KnowledgeGraph/概念或公式/概念/概念-等轴双曲线|概念-等轴双曲线]]\n![[KnowledgeGraph/概念或公式/公式/公式-横轴型等轴双曲线的方程与渐近线|公式-横轴型等轴双曲线的方程与渐近线]]",
+      "x": 1510,
+      "y": 1350,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -150,6 +177,27 @@
       "toNode": "1cd466ba53f7fbd7",
       "toSide": "left",
       "label": "参数关系"
+    },
+    {
+      "id": "9607d96c8a58b189",
+      "fromNode": "c2bd22ce544eedaf",
+      "toNode": "a4eaf9407a3f6e97",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "124be1dfb100fc7e",
+      "fromNode": "464833a9065c7c39",
+      "toNode": "e69b922faabdab40",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "7af05bdae2edb108",
+      "fromNode": "464833a9065c7c39",
+      "toNode": "62182bd8434d932b",
+      "fromSide": "right",
+      "toSide": "left"
     }
   ],
   "mathmap": {

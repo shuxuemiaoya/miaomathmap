@@ -4894,7 +4894,7 @@
       "x": 8256,
       "y": 1088,
       "width": 2128,
-      "height": 15550
+      "height": 16138
     },
     {
       "id": "33756fe04254c81b",
@@ -4921,7 +4921,7 @@
       "x": 8344,
       "y": 1658,
       "width": 1952,
-      "height": 6596
+      "height": 6932
     },
     {
       "id": "cdf6223580debbc8",
@@ -4975,23 +4975,23 @@
       "x": 8412,
       "y": 3570,
       "width": 904,
-      "height": 544
+      "height": 628
     },
     {
       "id": "8a7568559e92b807",
       "type": "group",
       "label": "双曲线",
       "x": 8412,
-      "y": 4218,
+      "y": 4302,
       "width": 1204,
-      "height": 484
+      "height": 736
     },
     {
       "id": "933dd0e48724fdf7",
       "type": "group",
       "label": "抛物线",
       "x": 8412,
-      "y": 4806,
+      "y": 5142,
       "width": 1024,
       "height": 438
     },
@@ -5000,7 +5000,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展 · 解析几何形成的历史作用",
       "x": 8412,
-      "y": 5348,
+      "y": 5684,
       "width": 352,
       "height": 162
     },
@@ -5009,7 +5009,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展 · 用方程研究圆锥曲线的共同方法",
       "x": 8412,
-      "y": 5614,
+      "y": 5950,
       "width": 352,
       "height": 176
     },
@@ -5018,7 +5018,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展 · 椭圆与双曲线的光学性质",
       "x": 8412,
-      "y": 5894,
+      "y": 6230,
       "width": 352,
       "height": 162
     },
@@ -5027,7 +5027,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展（6）",
       "x": 8412,
-      "y": 6160,
+      "y": 6496,
       "width": 748,
       "height": 176
     },
@@ -5036,7 +5036,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展 · 点的轨迹与轨迹方程",
       "x": 8412,
-      "y": 6440,
+      "y": 6776,
       "width": 312,
       "height": 162
     },
@@ -5045,7 +5045,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展（8）",
       "x": 8412,
-      "y": 6706,
+      "y": 7042,
       "width": 708,
       "height": 162
     },
@@ -5054,7 +5054,7 @@
       "type": "group",
       "label": "轨迹、方法与解析几何拓展 · 笛卡儿与解析几何的创立",
       "x": 8412,
-      "y": 6972,
+      "y": 7308,
       "width": 352,
       "height": 162
     },
@@ -5063,7 +5063,7 @@
       "type": "group",
       "label": "直线与圆、圆与圆的位置关系 · 两个圆的三类位置关系",
       "x": 8412,
-      "y": 7238,
+      "y": 7574,
       "width": 232,
       "height": 162
     },
@@ -5072,7 +5072,7 @@
       "type": "group",
       "label": "直线与圆、圆与圆的位置关系（2）",
       "x": 8412,
-      "y": 7504,
+      "y": 7840,
       "width": 628,
       "height": 162
     },
@@ -5081,7 +5081,7 @@
       "type": "group",
       "label": "圆锥曲线与曲线方程 · 曲线与方程的对应关系",
       "x": 8412,
-      "y": 7770,
+      "y": 8106,
       "width": 328,
       "height": 162
     },
@@ -5090,7 +5090,7 @@
       "type": "group",
       "label": "圆锥曲线与曲线方程 · 圆锥曲线的分类",
       "x": 8412,
-      "y": 8036,
+      "y": 8372,
       "width": 280,
       "height": 162
     },
@@ -5099,16 +5099,16 @@
       "type": "group",
       "label": "平面与空间向量",
       "x": 8344,
-      "y": 8434,
+      "y": 8770,
       "width": 1556,
-      "height": 8132
+      "height": 8384
     },
     {
       "id": "42454b947ae0eee0",
       "type": "group",
       "label": "空间向量基本定理",
       "x": 8412,
-      "y": 8510,
+      "y": 8846,
       "width": 232,
       "height": 162
     },
@@ -5117,7 +5117,7 @@
       "type": "group",
       "label": "空间向量数量积的定义及基本性质",
       "x": 8412,
-      "y": 8776,
+      "y": 9112,
       "width": 232,
       "height": 162
     },
@@ -5126,7 +5126,7 @@
       "type": "group",
       "label": "空间向量的含义与有向线段表示",
       "x": 8412,
-      "y": 9042,
+      "y": 9378,
       "width": 232,
       "height": 162
     },
@@ -5135,7 +5135,7 @@
       "type": "group",
       "label": "空间向量线性运算与数量积的坐标表示",
       "x": 8412,
-      "y": 9308,
+      "y": 9644,
       "width": 232,
       "height": 162
     },
@@ -5144,7 +5144,7 @@
       "type": "group",
       "label": "空间直角坐标系的构建",
       "x": 8412,
-      "y": 9574,
+      "y": 9910,
       "width": 232,
       "height": 162
     },
@@ -5153,7 +5153,7 @@
       "type": "group",
       "label": "空间位置与度量的向量法",
       "x": 8412,
-      "y": 9840,
+      "y": 10176,
       "width": 232,
       "height": 162
     },
@@ -5162,16 +5162,16 @@
       "type": "group",
       "label": "空间向量的概念与线性运算 · 空间零向量、单位向量与平行向量",
       "x": 8412,
-      "y": 10106,
+      "y": 10442,
       "width": 352,
-      "height": 176
+      "height": 260
     },
     {
       "id": "15d798fa16152740",
       "type": "group",
       "label": "空间向量的概念与线性运算（2）",
       "x": 8412,
-      "y": 10386,
+      "y": 10806,
       "width": 1420,
       "height": 362
     },
@@ -5180,7 +5180,7 @@
       "type": "group",
       "label": "空间基底与向量表示 · 直线的方向向量与向量表示",
       "x": 8412,
-      "y": 10852,
+      "y": 11272,
       "width": 352,
       "height": 162
     },
@@ -5189,7 +5189,7 @@
       "type": "group",
       "label": "空间基底与向量表示（2）",
       "x": 8412,
-      "y": 11118,
+      "y": 11538,
       "width": 1024,
       "height": 254
     },
@@ -5198,7 +5198,7 @@
       "type": "group",
       "label": "空间基底与向量表示（3）",
       "x": 8412,
-      "y": 11476,
+      "y": 11896,
       "width": 628,
       "height": 176
     },
@@ -5207,7 +5207,7 @@
       "type": "group",
       "label": "空间距离与夹角的向量法 · 异面直线所成角的向量公式",
       "x": 8412,
-      "y": 11756,
+      "y": 12176,
       "width": 352,
       "height": 162
     },
@@ -5216,7 +5216,7 @@
       "type": "group",
       "label": "空间距离与夹角的向量法 · 直线与平面所成角的向量公式",
       "x": 8412,
-      "y": 12022,
+      "y": 12442,
       "width": 352,
       "height": 162
     },
@@ -5225,7 +5225,7 @@
       "type": "group",
       "label": "空间距离与夹角的向量法 · 两个平面的夹角及向量公式",
       "x": 8412,
-      "y": 12288,
+      "y": 12708,
       "width": 352,
       "height": 162
     },
@@ -5234,7 +5234,7 @@
       "type": "group",
       "label": "空间距离与夹角的向量法 · 点到平面距离的向量方法",
       "x": 8412,
-      "y": 12554,
+      "y": 12974,
       "width": 352,
       "height": 162
     },
@@ -5243,7 +5243,7 @@
       "type": "group",
       "label": "空间距离与夹角的向量法 · 点到空间直线距离的向量方法",
       "x": 8412,
-      "y": 12820,
+      "y": 13240,
       "width": 352,
       "height": 162
     },
@@ -5252,7 +5252,7 @@
       "type": "group",
       "label": "向量法的方法与结构",
       "x": 8412,
-      "y": 13086,
+      "y": 13506,
       "width": 1032,
       "height": 176
     },
@@ -5261,7 +5261,7 @@
       "type": "group",
       "label": "空间数量积、投影与坐标 · 空间向量的夹角与垂直",
       "x": 8412,
-      "y": 13366,
+      "y": 13786,
       "width": 328,
       "height": 162
     },
@@ -5270,7 +5270,7 @@
       "type": "group",
       "label": "空间数量积、投影与坐标 · 空间向量在向量和直线上的投影",
       "x": 8412,
-      "y": 13632,
+      "y": 14052,
       "width": 352,
       "height": 176
     },
@@ -5279,7 +5279,7 @@
       "type": "group",
       "label": "空间数量积、投影与坐标 · 空间向量在平面上的投影",
       "x": 8412,
-      "y": 13912,
+      "y": 14332,
       "width": 352,
       "height": 162
     },
@@ -5288,7 +5288,7 @@
       "type": "group",
       "label": "空间数量积、投影与坐标 · 空间向量数量积的运算律",
       "x": 8412,
-      "y": 14178,
+      "y": 14598,
       "width": 352,
       "height": 162
     },
@@ -5297,16 +5297,16 @@
       "type": "group",
       "label": "空间数量积、投影与坐标（5）",
       "x": 8412,
-      "y": 14444,
+      "y": 14864,
       "width": 1000,
-      "height": 176
+      "height": 344
     },
     {
       "id": "cbf8862fc515f025",
       "type": "group",
       "label": "空间数量积、投影与坐标（6）",
       "x": 8412,
-      "y": 14724,
+      "y": 15312,
       "width": 652,
       "height": 162
     },
@@ -5315,7 +5315,7 @@
       "type": "group",
       "label": "空间位置关系的向量判定 · 空间直线垂直的向量判定",
       "x": 8412,
-      "y": 14990,
+      "y": 15578,
       "width": 352,
       "height": 162
     },
@@ -5324,7 +5324,7 @@
       "type": "group",
       "label": "空间位置关系的向量判定 · 空间直线与平面垂直的向量判定",
       "x": 8412,
-      "y": 15256,
+      "y": 15844,
       "width": 352,
       "height": 176
     },
@@ -5333,7 +5333,7 @@
       "type": "group",
       "label": "空间位置关系的向量判定 · 空间平面垂直的向量判定",
       "x": 8412,
-      "y": 15536,
+      "y": 16124,
       "width": 352,
       "height": 162
     },
@@ -5342,7 +5342,7 @@
       "type": "group",
       "label": "空间位置关系的向量判定 · 空间直线平行的向量判定",
       "x": 8412,
-      "y": 15802,
+      "y": 16390,
       "width": 352,
       "height": 162
     },
@@ -5351,7 +5351,7 @@
       "type": "group",
       "label": "空间位置关系的向量判定 · 空间直线与平面平行的向量判定",
       "x": 8412,
-      "y": 16068,
+      "y": 16656,
       "width": 352,
       "height": 176
     },
@@ -5360,7 +5360,7 @@
       "type": "group",
       "label": "空间位置关系的向量判定 · 空间平面平行的向量判定",
       "x": 8412,
-      "y": 16348,
+      "y": 16936,
       "width": 352,
       "height": 162
     },
@@ -5370,7 +5370,7 @@
       "label": "【学科四】概率与数理统计 · 延续",
       "mathmap_extension_of": "1ea1d45bd3cb2ea7",
       "x": 8256,
-      "y": 16998,
+      "y": 17586,
       "width": 664,
       "height": 462
     },
@@ -5379,7 +5379,7 @@
       "type": "group",
       "label": "多指标数据与向量分析",
       "x": 8344,
-      "y": 17094,
+      "y": 17682,
       "width": 488,
       "height": 294
     },
@@ -5388,7 +5388,7 @@
       "type": "group",
       "label": "多指标数据与向量分析",
       "x": 8412,
-      "y": 17170,
+      "y": 17758,
       "width": 352,
       "height": 162
     },
@@ -5767,8 +5767,8 @@
     {
       "id": "2cb940a53681154c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆标准方程的建立|标准方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆标准方程的建立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的椭圆标准方程推导|标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的椭圆标准方程推导.md",
       "color": "2",
       "x": 8740,
       "y": 3727,
@@ -5803,8 +5803,8 @@
     {
       "id": "e7ae6c29301309a6",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆的范围|椭圆的范围]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆的范围.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-椭圆的范围（焦点在 x 轴标准方程）|椭圆的范围（焦点在 x 轴标准方程）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆的范围（焦点在 x 轴标准方程）.md",
       "color": "2",
       "x": 9016,
       "y": 3818,
@@ -5843,7 +5843,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线、焦点与焦距.md",
       "color": "2",
       "x": 8464,
-      "y": 4454,
+      "y": 4538,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kae9d3f461a93da"
@@ -5851,11 +5851,11 @@
     {
       "id": "df7c88d813ff86de",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线标准方程的建立|标准方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线标准方程的建立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的双曲线标准方程推导|标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的双曲线标准方程推导.md",
       "color": "2",
       "x": 8740,
-      "y": 4454,
+      "y": 4538,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K3b2ded6b991cee"
@@ -5863,11 +5863,11 @@
     {
       "id": "deee11671374919e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线与等轴双曲线|渐近线]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线与等轴双曲线.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线|渐近线]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线.md",
       "color": "2",
       "x": 9016,
-      "y": 4282,
+      "y": 4366,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kb79ca403c154a3"
@@ -5875,11 +5875,11 @@
     {
       "id": "9d594414fa607017",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性、顶点与轴|顶点与轴]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性、顶点与轴.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性与中心|顶点与轴]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性与中心.md",
       "color": "2",
       "x": 9016,
-      "y": 4420,
+      "y": 4504,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K60f2e01cd82d64"
@@ -5891,7 +5891,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的离心率与张口大小.md",
       "color": "2",
       "x": 9016,
-      "y": 4512,
+      "y": 4596,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K589f465de8737c"
@@ -5899,11 +5899,11 @@
     {
       "id": "05438742efa7ac79",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的范围|双曲线的范围]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的范围.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的范围（焦点在 x 轴标准方程）|双曲线的范围（焦点在 x 轴标准方程）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的范围（焦点在 x 轴标准方程）.md",
       "color": "2",
       "x": 9016,
-      "y": 4604,
+      "y": 4688,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K2a39e1b1819245"
@@ -5915,7 +5915,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线渐近线的代数证明.md",
       "color": "5",
       "x": 9316,
-      "y": 4282,
+      "y": 4366,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kd80631f2b8cd8a"
@@ -5927,7 +5927,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线、焦点与准线.md",
       "color": "2",
       "x": 8464,
-      "y": 4996,
+      "y": 5332,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K9b7b8364881e19"
@@ -5935,11 +5935,11 @@
     {
       "id": "061bb426998fa909",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物线标准方程的建立|标准方程]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线标准方程的建立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物线标准方程的推导（以开口向右为例）|标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线标准方程的推导（以开口向右为例）.md",
       "color": "2",
       "x": 8740,
-      "y": 4939,
+      "y": 5275,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kb8204f9950a0b4"
@@ -5951,7 +5951,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线的光学性质与应用.md",
       "color": "5",
       "x": 8740,
-      "y": 5031,
+      "y": 5367,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K4cff6e2cf32594"
@@ -5963,7 +5963,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线的离心率.md",
       "color": "2",
       "x": 9136,
-      "y": 4870,
+      "y": 5206,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kc7d51bb8f4fe02"
@@ -5971,11 +5971,11 @@
     {
       "id": "8fb5ef3551752395",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物拱轨迹方程的建立|抛物拱轨迹方程的建立]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物拱轨迹方程的建立.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数消元建立抛物线轨迹方程（例 6 示范）|参数消元建立抛物线轨迹方程（例 6 示范）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数消元建立抛物线轨迹方程（例 6 示范）.md",
       "color": "2",
       "x": 9136,
-      "y": 4962,
+      "y": 5298,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K08983f46672a96"
@@ -5983,11 +5983,11 @@
     {
       "id": "4fb04c94537d5fc5",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物线的范围、对称轴与顶点|几何性质]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线的范围、对称轴与顶点.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抛物线的范围、对称轴与顶点（以开口向右为例）|几何性质]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线的范围、对称轴与顶点（以开口向右为例）.md",
       "color": "2",
       "x": 9136,
-      "y": 5054,
+      "y": 5390,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K372abde25f05d1"
@@ -5999,7 +5999,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二次函数图象是抛物线的证明.md",
       "color": "5",
       "x": 9136,
-      "y": 5146,
+      "y": 5482,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb3b4719db112a6"
@@ -6011,7 +6011,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-解析几何形成的历史作用.md",
       "color": "5",
       "x": 8464,
-      "y": 5412,
+      "y": 5748,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kd905b838d71516"
@@ -6023,7 +6023,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用方程研究圆锥曲线的共同方法.md",
       "color": "4",
       "x": 8464,
-      "y": 5678,
+      "y": 6014,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8cb3b79a934b4a"
@@ -6035,7 +6035,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-椭圆与双曲线的光学性质.md",
       "color": "5",
       "x": 8464,
-      "y": 5958,
+      "y": 6294,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kab9208a1d77d23"
@@ -6043,11 +6043,11 @@
     {
       "id": "c45b5581c7e2ac45",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-坐标法解决平面几何问题的步骤|坐标法解决平面几何问题的步骤]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-坐标法解决平面几何问题的步骤.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-坐标法解决平面几何问题的基本步骤（2.3 节）|坐标法解决平面几何问题的基本步骤（2.3 节）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-坐标法解决平面几何问题的基本步骤（2.3 节）.md",
       "color": "2",
       "x": 8464,
-      "y": 6224,
+      "y": 6560,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K9d93912cad60b7"
@@ -6059,7 +6059,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与圆的知识结构与坐标思想.md",
       "color": "4",
       "x": 8860,
-      "y": 6224,
+      "y": 6560,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K50d71196d4d485"
@@ -6071,7 +6071,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-点的轨迹与轨迹方程.md",
       "color": "2",
       "x": 8464,
-      "y": 6504,
+      "y": 6840,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Ka5c35e34488b65"
@@ -6079,11 +6079,11 @@
     {
       "id": "2194161646f82bc1",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-坐标法解决几何问题的三步曲|坐标法解决几何问题的三步曲]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-坐标法解决几何问题的三步曲.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用坐标法解决直线与圆实际问题的三步曲（2.5 节）|用坐标法解决直线与圆实际问题的三步曲（2.5 节）]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用坐标法解决直线与圆实际问题的三步曲（2.5 节）.md",
       "color": "2",
       "x": 8464,
-      "y": 6770,
+      "y": 7106,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K80e75994d7b262"
@@ -6095,7 +6095,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-坐标法与数学机械化.md",
       "color": "5",
       "x": 8860,
-      "y": 6770,
+      "y": 7106,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K47e2fe9fd01f2f"
@@ -6107,7 +6107,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-笛卡儿与解析几何的创立.md",
       "color": "5",
       "x": 8464,
-      "y": 7036,
+      "y": 7372,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K0760bda1a2bdb3"
@@ -6119,7 +6119,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两个圆的三类位置关系.md",
       "color": "2",
       "x": 8464,
-      "y": 7302,
+      "y": 7638,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kf4c762e40bf94d"
@@ -6131,7 +6131,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与圆的三种位置关系.md",
       "color": "2",
       "x": 8464,
-      "y": 7568,
+      "y": 7904,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K3bc99c79af79c6"
@@ -6143,7 +6143,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-方程法与距离法判断直线和圆的位置关系.md",
       "color": "2",
       "x": 8860,
-      "y": 7568,
+      "y": 7904,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K591b310b7cb16d"
@@ -6155,7 +6155,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-曲线与方程的对应关系.md",
       "color": "4",
       "x": 8464,
-      "y": 7834,
+      "y": 8170,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K09de1c40ac4ddc"
@@ -6167,7 +6167,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆锥曲线的分类.md",
       "color": "2",
       "x": 8464,
-      "y": 8100,
+      "y": 8436,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kedee8081a58e16"
@@ -6179,7 +6179,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量基本定理.md",
       "color": "2",
       "x": 8464,
-      "y": 8574,
+      "y": 8910,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kb8895fa7d7bb95"
@@ -6191,7 +6191,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量数量积的定义及基本性质.md",
       "color": "2",
       "x": 8464,
-      "y": 8840,
+      "y": 9176,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kaf365a9cd5ba75"
@@ -6203,7 +6203,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的含义与有向线段表示.md",
       "color": "2",
       "x": 8464,
-      "y": 9106,
+      "y": 9442,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K0d9ee117e6a390"
@@ -6215,7 +6215,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量线性运算与数量积的坐标表示.md",
       "color": "2",
       "x": 8464,
-      "y": 9372,
+      "y": 9708,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kae2562da32de77"
@@ -6227,7 +6227,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直角坐标系的构建.md",
       "color": "2",
       "x": 8464,
-      "y": 9638,
+      "y": 9974,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kad0193d719033c"
@@ -6239,7 +6239,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直线的向量表示式.md",
       "color": "2",
       "x": 8464,
-      "y": 9904,
+      "y": 10240,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K07e10effc55a7b"
@@ -6247,11 +6247,11 @@
     {
       "id": "5eb487a7d956d373",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间零向量、单位向量与平行向量|空间零向量、单位向量与平行向量]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间零向量、单位向量与平行向量.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间零向量、单位向量与相反向量|空间零向量、单位向量与相反向量]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间零向量、单位向量与相反向量.md",
       "color": "2",
       "x": 8464,
-      "y": 10170,
+      "y": 10506,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K506f0607523fd3"
@@ -6263,7 +6263,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-相等空间向量与自由平移.md",
       "color": "2",
       "x": 8464,
-      "y": 10561,
+      "y": 10981,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K95f78b5d537bf3"
@@ -6275,7 +6275,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的线性运算.md",
       "color": "2",
       "x": 8860,
-      "y": 10561,
+      "y": 10981,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K3c77e4b2bc5d6f"
@@ -6287,7 +6287,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量线性运算的运算律.md",
       "color": "2",
       "x": 9136,
-      "y": 10450,
+      "y": 10870,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kfe31e7601890c6"
@@ -6299,7 +6299,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量共线的充要条件.md",
       "color": "2",
       "x": 9136,
-      "y": 10544,
+      "y": 10964,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb7600b56a35faf"
@@ -6311,7 +6311,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量平行于直线、平面与共面向量.md",
       "color": "2",
       "x": 9136,
-      "y": 10636,
+      "y": 11056,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kdca556b9f778e3"
@@ -6323,7 +6323,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-向量求和的平行六面体法则.md",
       "color": "2",
       "x": 9532,
-      "y": 10450,
+      "y": 10870,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K6f68c6b44ea21a"
@@ -6331,11 +6331,11 @@
     {
       "id": "8da1118b1eaee3a6",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-直线的方向向量与向量表示|直线的方向向量与向量表示]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线的方向向量与向量表示.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间直线的方向向量与过原点直线的向量表示|空间直线的方向向量与过原点直线的向量表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直线的方向向量与过原点直线的向量表示.md",
       "color": "2",
       "x": 8464,
-      "y": 10916,
+      "y": 11336,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K0c0745328ef989"
@@ -6347,7 +6347,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量共面的充要条件.md",
       "color": "2",
       "x": 8464,
-      "y": 11182,
+      "y": 11602,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K2ccc68880a2a89"
@@ -6359,7 +6359,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间点的位置向量.md",
       "color": "2",
       "x": 8464,
-      "y": 11274,
+      "y": 11694,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K657717bdf225ba"
@@ -6371,7 +6371,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间平面的向量表示式.md",
       "color": "2",
       "x": 8860,
-      "y": 11205,
+      "y": 11625,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K58875e6be1a902"
@@ -6383,7 +6383,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平面的法向量及法向量表示.md",
       "color": "2",
       "x": 9136,
-      "y": 11205,
+      "y": 11625,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K9e4f0537c1df4a"
@@ -6395,7 +6395,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两两垂直基向量下的空间向量分解.md",
       "color": "2",
       "x": 8464,
-      "y": 11540,
+      "y": 11960,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K16f1dcb6f29b81"
@@ -6407,7 +6407,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间基底与单位正交基底.md",
       "color": "2",
       "x": 8860,
-      "y": 11547,
+      "y": 11967,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K1eb5408be4c32d"
@@ -6419,7 +6419,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-异面直线所成角的向量公式.md",
       "color": "2",
       "x": 8464,
-      "y": 11820,
+      "y": 12240,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kc10d285f57cfa8"
@@ -6431,7 +6431,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-直线与平面所成角的向量公式.md",
       "color": "2",
       "x": 8464,
-      "y": 12086,
+      "y": 12506,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K51fed541f8bc40"
@@ -6443,7 +6443,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两个平面的夹角及向量公式.md",
       "color": "2",
       "x": 8464,
-      "y": 12352,
+      "y": 12772,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K42f1a179df72c5"
@@ -6455,7 +6455,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-点到平面距离的向量方法.md",
       "color": "2",
       "x": 8464,
-      "y": 12618,
+      "y": 13038,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb5c5eea804b345"
@@ -6467,7 +6467,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-点到空间直线距离的向量方法.md",
       "color": "2",
       "x": 8464,
-      "y": 12884,
+      "y": 13304,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kc38af9edc490bf"
@@ -6479,7 +6479,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-综合法、向量法与坐标法的选择.md",
       "color": "2",
       "x": 8464,
-      "y": 13150,
+      "y": 13570,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K350be19d92745b"
@@ -6491,7 +6491,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用空间向量解决立体几何的三步曲.md",
       "color": "2",
       "x": 8860,
-      "y": 13157,
+      "y": 13577,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kd36e75a3906909"
@@ -6503,7 +6503,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量研究立体几何的知识结构.md",
       "color": "4",
       "x": 9144,
-      "y": 13150,
+      "y": 13570,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kbaf0515991a5cb"
@@ -6515,7 +6515,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的夹角与垂直.md",
       "color": "2",
       "x": 8464,
-      "y": 13430,
+      "y": 13850,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K9ae39bbbda92ec"
@@ -6527,7 +6527,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量在向量和直线上的投影.md",
       "color": "2",
       "x": 8464,
-      "y": 13696,
+      "y": 14116,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kc36c46d8858e30"
@@ -6539,7 +6539,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量在平面上的投影.md",
       "color": "2",
       "x": 8464,
-      "y": 13976,
+      "y": 14396,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K482068d6d89d04"
@@ -6551,7 +6551,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量数量积的运算律.md",
       "color": "2",
       "x": 8464,
-      "y": 14242,
+      "y": 14662,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K2e1766dea52ed3"
@@ -6559,11 +6559,11 @@
     {
       "id": "69bb55d2208eee50",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标|向量坐标]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量在单位正交基底下的坐标表示|向量坐标]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量在单位正交基底下的坐标表示.md",
       "color": "2",
       "x": 8464,
-      "y": 14515,
+      "y": 14935,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K403e39695777b9"
@@ -6571,11 +6571,11 @@
     {
       "id": "6087285583da190c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标与平行、垂直、模和夹角|空间向量的坐标与平行、垂直、模和夹角]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标与平行、垂直、模和夹角.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由起点和终点坐标求空间向量的坐标|由起点和终点坐标求空间向量的坐标]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由起点和终点坐标求空间向量的坐标.md",
       "color": "2",
       "x": 8740,
-      "y": 14508,
+      "y": 14928,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ke17cc6bdcfd25e"
@@ -6587,7 +6587,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间两点间的距离公式.md",
       "color": "2",
       "x": 9136,
-      "y": 14515,
+      "y": 14935,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K2e6936f20d22b9"
@@ -6599,7 +6599,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间点的坐标.md",
       "color": "2",
       "x": 8464,
-      "y": 14788,
+      "y": 15376,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K16ae175b4ee035"
@@ -6611,7 +6611,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-通过坐标轴投影确定空间坐标.md",
       "color": "2",
       "x": 8764,
-      "y": 14788,
+      "y": 15376,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K584b14e65725b3"
@@ -6623,7 +6623,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直线垂直的向量判定.md",
       "color": "2",
       "x": 8464,
-      "y": 15054,
+      "y": 15642,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K393ee02a6f3cb1"
@@ -6635,7 +6635,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直线与平面垂直的向量判定.md",
       "color": "2",
       "x": 8464,
-      "y": 15320,
+      "y": 15908,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K2aaf3875ac8ce4"
@@ -6647,7 +6647,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间平面垂直的向量判定.md",
       "color": "2",
       "x": 8464,
-      "y": 15600,
+      "y": 16188,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K5bd60e32a88c88"
@@ -6659,7 +6659,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直线平行的向量判定.md",
       "color": "2",
       "x": 8464,
-      "y": 15866,
+      "y": 16454,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K355a17b77255b1"
@@ -6671,7 +6671,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间直线与平面平行的向量判定.md",
       "color": "2",
       "x": 8464,
-      "y": 16132,
+      "y": 16720,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K2627ede5fd6154"
@@ -6683,7 +6683,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间平面平行的向量判定.md",
       "color": "2",
       "x": 8464,
-      "y": 16412,
+      "y": 17000,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kacdaa67af35eab"
@@ -15211,6 +15211,90 @@
       "y": 756,
       "width": 248,
       "height": 54
+    },
+    {
+      "id": "69387cf0e72b8649",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定|空间向量平行与垂直的坐标判定]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定.md",
+      "mathmap_atom_id": "K86ed68df6b0722",
+      "color": "2",
+      "x": 8740,
+      "y": 15052,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "7886034def44f5b5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算|空间向量模与夹角余弦的坐标计算]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算.md",
+      "mathmap_atom_id": "K1e3817320a1c24",
+      "color": "2",
+      "x": 8740,
+      "y": 15136,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "084efb08e3305da5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间共线向量（平行向量）与零向量平行约定|空间共线向量（平行向量）与零向量平行约定]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间共线向量（平行向量）与零向量平行约定.md",
+      "mathmap_atom_id": "K78d54e86cc0b3c",
+      "color": "2",
+      "x": 8464,
+      "y": 10630,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "1322dcc1a5d7e9a3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的椭圆标准方程|焦点在 y 轴上的椭圆标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的椭圆标准方程.md",
+      "mathmap_atom_id": "K90b92d1da68077",
+      "color": "2",
+      "x": 8740,
+      "y": 4126,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "3278b0d46b9e8255",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的双曲线标准方程|焦点在 y 轴上的双曲线标准方程]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的双曲线标准方程.md",
+      "mathmap_atom_id": "K90b9ca041344b8",
+      "color": "2",
+      "x": 8740,
+      "y": 4798,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "f64e610b6c647616",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的顶点、实轴与虚轴|双曲线的顶点、实轴与虚轴]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-双曲线的顶点、实轴与虚轴.md",
+      "mathmap_atom_id": "Kacbc8f3ed14393",
+      "color": "2",
+      "x": 9016,
+      "y": 4882,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "b11cbcd90c074be7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等轴双曲线|等轴双曲线]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等轴双曲线.md",
+      "mathmap_atom_id": "K41fe40b7a1c856",
+      "color": "2",
+      "x": 9016,
+      "y": 4966,
+      "width": 248,
+      "height": 54
     }
   ],
   "edges": [
@@ -22569,6 +22653,55 @@
       "id": "e9a15d4be4d893f0",
       "fromNode": "5f965742ec73d8a5",
       "toNode": "f95f45258437b714",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "a47c92fd441de41f",
+      "fromNode": "25b2b8b1bb094d59",
+      "toNode": "69387cf0e72b8649",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "2837393c4f5128d3",
+      "fromNode": "25b2b8b1bb094d59",
+      "toNode": "7886034def44f5b5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "a3146b50c226e681",
+      "fromNode": "66835c9b0e7542f5",
+      "toNode": "084efb08e3305da5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "db6d995c0f935b6e",
+      "fromNode": "21d879060de81c75",
+      "toNode": "1322dcc1a5d7e9a3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "b7db383123753d40",
+      "fromNode": "2c935bdaa1985914",
+      "toNode": "3278b0d46b9e8255",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "2280625a42aec316",
+      "fromNode": "df7c88d813ff86de",
+      "toNode": "f64e610b6c647616",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "09676dee92da0590",
+      "fromNode": "df7c88d813ff86de",
+      "toNode": "b11cbcd90c074be7",
       "fromSide": "bottom",
       "toSide": "top"
     }

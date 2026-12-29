@@ -61,8 +61,8 @@
     {
       "id": "0944c1ea8bda3375",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标|知识点-空间向量的坐标]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量的坐标|重点-空间向量的坐标]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量在单位正交基底下的坐标表示|知识点-空间向量在单位正交基底下的坐标表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量在单位正交基底下的坐标表示|重点-空间向量在单位正交基底下的坐标表示]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量在单位正交基底下的坐标表示.md",
       "x": 930,
       "y": 405,
       "width": 330,
@@ -94,8 +94,8 @@
     {
       "id": "77dcca17cf522aa9",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标与平行、垂直、模和夹角|知识点-空间向量的坐标与平行、垂直、模和夹角]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量的坐标与平行、垂直、模和夹角|重点-空间向量的坐标与平行、垂直、模和夹角]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量的起终点坐标公式|公式-空间向量的起终点坐标公式]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标与平行、垂直、模和夹角.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由起点和终点坐标求空间向量的坐标|知识点-由起点和终点坐标求空间向量的坐标]]\n![[KnowledgeGraph/概念或公式/重点/重点-由起点和终点坐标求空间向量的坐标|重点-由起点和终点坐标求空间向量的坐标]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量的起终点坐标公式|公式-空间向量的起终点坐标公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由起点和终点坐标求空间向量的坐标.md",
       "x": 2090,
       "y": 80,
       "width": 330,
@@ -107,11 +107,29 @@
       "type": "text",
       "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间两点间的距离公式|知识点-空间两点间的距离公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间两点间的距离公式|重点-空间两点间的距离公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间两点间距离公式|公式-空间两点间距离公式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间两点间的距离公式.md",
-      "x": 2090,
-      "y": 405,
+      "x": 2670,
+      "y": 390,
       "width": 330,
       "height": 265,
       "mathmap_atom_id": "LK1_distance"
+    },
+    {
+      "id": "ee309f425b13d9a4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量平行与垂直的坐标判定|知识点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量平行与垂直的坐标判定|重点-空间向量平行与垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量平行的坐标判定|公式-空间向量平行的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量垂直的坐标判定|公式-空间向量垂直的坐标判定]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量模的坐标公式|公式-空间向量模的坐标公式]]",
+      "x": 2090,
+      "y": 390,
+      "width": 330,
+      "height": 265
+    },
+    {
+      "id": "c5187010450515f9",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量模与夹角余弦的坐标计算|知识点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/重点/重点-空间向量模与夹角余弦的坐标计算|重点-空间向量模与夹角余弦的坐标计算]]\n![[KnowledgeGraph/概念或公式/公式/公式-空间向量夹角的坐标公式|公式-空间向量夹角的坐标公式]]",
+      "x": 2090,
+      "y": 700,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -169,6 +187,20 @@
       "toNode": "553e13b17840beb1",
       "toSide": "left",
       "label": "计算模长"
+    },
+    {
+      "id": "3c8143f60bcfd576",
+      "fromNode": "e0787602664100a3",
+      "toNode": "ee309f425b13d9a4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "85e5b05c922d1c05",
+      "fromNode": "e0787602664100a3",
+      "toNode": "c5187010450515f9",
+      "fromSide": "right",
+      "toSide": "left"
     }
   ],
   "mathmap": {

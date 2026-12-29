@@ -48,7 +48,7 @@
     {
       "id": "15fd38b6787cc47d",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001511|LQ070000000318]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001511|探究（双曲线轨迹）]]",
       "x": 1030,
       "y": 140,
       "width": 250,
@@ -66,7 +66,7 @@
     {
       "id": "665d5952c071cef0",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-双曲线标准方程的建立|知识点-双曲线标准方程的建立]]\n![[KnowledgeGraph/概念或公式/重点/重点-双曲线标准方程的建立|重点-双曲线标准方程的建立]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的双曲线标准方程推导|知识点-焦点在 x 轴上的双曲线标准方程推导]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 x 轴上的双曲线标准方程推导|重点-焦点在 x 轴上的双曲线标准方程推导]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在x轴上的双曲线标准方程|公式-焦点在x轴上的双曲线标准方程]]",
       "x": 450,
       "y": 645,
       "width": 330,
@@ -102,7 +102,7 @@
     {
       "id": "f5b87cef481f3935",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001512|LQ070000000319]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001512|例 1]]",
       "x": 1030,
       "y": 748,
       "width": 250,
@@ -111,7 +111,7 @@
     {
       "id": "a9fb9230e7520b48",
       "type": "text",
-      "text": "[[KnowledgeGraph/习题/Q070000001513|LQ070000000320]]",
+      "text": "[[KnowledgeGraph/习题/Q070000001513|例 2]]",
       "x": 1030,
       "y": 868,
       "width": 250,
@@ -122,9 +122,18 @@
       "type": "text",
       "text": "[[KnowledgeGraph/问题袋/探究-正斜率积与椭圆例题的对比|探究-正斜率积与椭圆例题的对比]]",
       "x": 1030,
-      "y": 988,
+      "y": 1298,
       "width": 250,
       "height": 60
+    },
+    {
+      "id": "09032a4b487454cf",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 y 轴上的双曲线标准方程|知识点-焦点在 y 轴上的双曲线标准方程]]\n![[KnowledgeGraph/概念或公式/重点/重点-焦点在 y 轴上的双曲线标准方程|重点-焦点在 y 轴上的双曲线标准方程]]\n![[KnowledgeGraph/概念或公式/公式/公式-焦点在y轴上的双曲线标准方程|公式-焦点在y轴上的双曲线标准方程]]\n![[KnowledgeGraph/概念或公式/公式/公式-双曲线参数a、b、c的关系|公式-双曲线参数a、b、c的关系]]",
+      "x": 450,
+      "y": 955,
+      "width": 330,
+      "height": 265
     }
   ],
   "edges": [
@@ -175,6 +184,13 @@
       "fromNode": "dbdf9f151494507a",
       "fromSide": "bottom",
       "toNode": "665d5952c071cef0",
+      "toSide": "top"
+    },
+    {
+      "id": "26e8234d9b8dfa7e",
+      "fromNode": "dbdf9f151494507a",
+      "toNode": "09032a4b487454cf",
+      "fromSide": "bottom",
       "toSide": "top"
     }
   ],

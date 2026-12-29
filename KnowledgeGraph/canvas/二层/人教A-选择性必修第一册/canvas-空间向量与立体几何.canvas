@@ -134,8 +134,8 @@
     {
       "id": "df64302c0229937d",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标|向量坐标]]",
-      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量的坐标.md",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-空间向量在单位正交基底下的坐标表示|向量坐标]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-空间向量在单位正交基底下的坐标表示.md",
       "x": 1180,
       "y": 454,
       "width": 120,
