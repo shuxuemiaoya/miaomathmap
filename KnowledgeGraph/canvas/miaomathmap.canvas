@@ -13167,7 +13167,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-辨认二项模型在重复试验中的适用情景.md",
       "color": "2",
       "x": 22924,
-      "y": 3260,
+      "y": 3352,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K5ccab76a3d6914"
@@ -13179,7 +13179,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-超几何分布的参数、取值范围和概率公式.md",
       "color": "2",
       "x": 22924,
-      "y": 3366,
+      "y": 3458,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K5efc963eff9c46"
@@ -13191,7 +13191,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用组合恒等式推出超几何分布的均值.md",
       "color": "2",
       "x": 22924,
-      "y": 3472,
+      "y": 3564,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K1a25c8084ee163"
@@ -13203,7 +13203,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-比较二项和超几何模型以及近似条件.md",
       "color": "2",
       "x": 22924,
-      "y": 3578,
+      "y": 3670,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kcc33c09fc9b5b8"
@@ -13215,7 +13215,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-连续型随机变量的取值特征.md",
       "color": "2",
       "x": 22924,
-      "y": 3684,
+      "y": 3776,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kcf9d0eba9b07cd"
@@ -13227,7 +13227,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从频率直方图过渡到概率密度曲线.md",
       "color": "2",
       "x": 22924,
-      "y": 3776,
+      "y": 3868,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kd58aa30eb99453"
@@ -13239,7 +13239,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正态密度的式子、曲线与区间概率.md",
       "color": "2",
       "x": 22924,
-      "y": 3868,
+      "y": 3960,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kad115166b46958"
@@ -13251,7 +13251,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正态分布的历史与常见名称.md",
       "color": "2",
       "x": 22924,
-      "y": 3960,
+      "y": 4052,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kf955e9875a5c05"
@@ -13263,7 +13263,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-使用软件或积分求正态概率.md",
       "color": "2",
       "x": 22924,
-      "y": 4052,
+      "y": 4144,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb02b77f5e05707"
@@ -13275,7 +13275,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正态曲线的对称性、峰值与渐近线特点.md",
       "color": "2",
       "x": 22924,
-      "y": 4144,
+      "y": 4236,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kacaee06d2daab7"
@@ -13287,7 +13287,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正态模型两参数的图形意义、均值和方差.md",
       "color": "2",
       "x": 22924,
-      "y": 4250,
+      "y": 4342,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K868ea772f57257"
@@ -13299,7 +13299,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-标准差区间的概率与三倍标准差原则.md",
       "color": "2",
       "x": 22924,
-      "y": 4356,
+      "y": 4448,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K4498a291c4dafd"
@@ -13311,7 +13311,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用软件选择概率分布绘图和计算功能.md",
       "color": "5",
       "x": 22924,
-      "y": 4462,
+      "y": 4554,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8d72ba502d2818"
@@ -13323,7 +13323,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-借助软件绘二项分布并计算区间概率.md",
       "color": "5",
       "x": 22924,
-      "y": 4568,
+      "y": 4660,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kbb1280f71c7e82"
@@ -13335,7 +13335,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-借助软件绘超几何概率分布.md",
       "color": "5",
       "x": 22924,
-      "y": 4674,
+      "y": 4766,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kbf3e5bba7c6b08"
@@ -13347,7 +13347,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-借助软件绘正态曲线并求单边或双边概率.md",
       "color": "5",
       "x": 22924,
-      "y": 4766,
+      "y": 4858,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K959d39a2c0fb9c"
@@ -13359,7 +13359,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-比较二项分布概率图的形状.md",
       "color": "5",
       "x": 22924,
-      "y": 4872,
+      "y": 4964,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K5aba0819dc246e"
@@ -13371,7 +13371,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用比值确定二项分布的峰值位置.md",
       "color": "5",
       "x": 22924,
-      "y": 4964,
+      "y": 5056,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kc34fdd6817121f"
@@ -13383,7 +13383,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-条件概率及随机变量分布的全章知识结构.md",
       "color": "4",
       "x": 22924,
-      "y": 5070,
+      "y": 5162,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K62dbc3f59ced92"
@@ -13395,7 +13395,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用平均速度描述跳水运动.md",
       "color": "2",
       "x": 22924,
-      "y": 5176,
+      "y": 5268,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kdcd9e33ff053d3"
@@ -13407,7 +13407,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平均速度的局限与瞬时速度.md",
       "color": "2",
       "x": 22924,
-      "y": 5268,
+      "y": 5360,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kfc8083af4efc4f"
@@ -13419,7 +13419,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用缩小时间间隔逼近瞬时速度.md",
       "color": "2",
       "x": 22924,
-      "y": 5360,
+      "y": 5452,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K7c4ff399eb3f99"
@@ -13431,7 +13431,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平均速度的极限给出瞬时速度.md",
       "color": "2",
       "x": 22924,
-      "y": 5452,
+      "y": 5544,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kad65c22c17b4a0"
@@ -13443,7 +13443,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用邻点构造抛物线的割线.md",
       "color": "2",
       "x": 22924,
-      "y": 5544,
+      "y": 5636,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kc9e2eae46adbf8"
@@ -13455,7 +13455,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抛物线在一点处的切线.md",
       "color": "2",
       "x": 22924,
-      "y": 5636,
+      "y": 5728,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Ka493fe0da945c2"
@@ -13467,7 +13467,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用割线斜率近似切线斜率.md",
       "color": "2",
       "x": 22924,
-      "y": 5728,
+      "y": 5820,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb27127fb724fb2"
@@ -13479,7 +13479,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-割线斜率的极限给出切线斜率.md",
       "color": "2",
       "x": 22924,
-      "y": 5820,
+      "y": 5912,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kf32bd24dae4701"
@@ -13491,7 +13491,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的平均变化率.md",
       "color": "2",
       "x": 22924,
-      "y": 5912,
+      "y": 6004,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K245332416ae706"
@@ -13503,7 +13503,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数在一点处的导数.md",
       "color": "2",
       "x": 22924,
-      "y": 6004,
+      "y": 6096,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Kad24b6c331b543"
@@ -13515,7 +13515,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-割线斜率与一般曲线的切线定义.md",
       "color": "2",
       "x": 22924,
-      "y": 6096,
+      "y": 6188,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8f1ef0532cabc0"
@@ -13527,7 +13527,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-导数的几何意义与切线斜率.md",
       "color": "2",
       "x": 22924,
-      "y": 6202,
+      "y": 6294,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kf81be70e0f3456"
@@ -13539,7 +13539,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用切线局部近似曲线（以直代曲）.md",
       "color": "2",
       "x": 22924,
-      "y": 6294,
+      "y": 6386,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K7048f7672984a1"
@@ -13551,7 +13551,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数的导函数.md",
       "color": "2",
       "x": 22924,
-      "y": 6386,
+      "y": 6478,
       "width": 152,
       "height": 54,
       "mathmap_atom_id": "K52a39ea1b6cb1f"
@@ -13563,7 +13563,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常数函数和恒等函数的导数.md",
       "color": "2",
       "x": 22924,
-      "y": 6478,
+      "y": 6570,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K095c7ab5c31c0c"
@@ -13575,7 +13575,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平方函数的导数.md",
       "color": "2",
       "x": 22924,
-      "y": 6570,
+      "y": 6662,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kfe754652d6237b"
@@ -13587,7 +13587,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-倒数函数的导数.md",
       "color": "2",
       "x": 22924,
-      "y": 6662,
+      "y": 6846,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K76a57117445547"
@@ -13599,7 +13599,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-平方根函数的导数.md",
       "color": "2",
       "x": 22924,
-      "y": 6754,
+      "y": 6938,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K9d81aa3c72f8d9"
@@ -13611,7 +13611,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-基本初等函数的导数公式表.md",
       "color": "2",
       "x": 22924,
-      "y": 6846,
+      "y": 7030,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kc6b8ef68c054b8"
@@ -13623,7 +13623,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数和与差的求导法则.md",
       "color": "2",
       "x": 22924,
-      "y": 6938,
+      "y": 7122,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K11885faf8dd64c"
@@ -13635,7 +13635,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数乘积的求导法则.md",
       "color": "2",
       "x": 22924,
-      "y": 7030,
+      "y": 7214,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K7c34c1840477c7"
@@ -13647,7 +13647,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常数与函数乘积的求导法则.md",
       "color": "2",
       "x": 22924,
-      "y": 7122,
+      "y": 7398,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kac4e2b2e0a4946"
@@ -13659,7 +13659,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复合函数与中间变量.md",
       "color": "2",
       "x": 22924,
-      "y": 7214,
+      "y": 7490,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Kef35947157666c"
@@ -13671,7 +13671,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复合函数的求导法则.md",
       "color": "2",
       "x": 22924,
-      "y": 7306,
+      "y": 7582,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "Kb6d74310ae67ff"
@@ -13683,7 +13683,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用导数符号判定函数单调性.md",
       "color": "2",
       "x": 22924,
-      "y": 7398,
+      "y": 7674,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K8b5d178ef6320f"
@@ -13695,7 +13695,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用导数求单调区间的步骤.md",
       "color": "2",
       "x": 22924,
-      "y": 7490,
+      "y": 7766,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K998451d9308644"
@@ -13707,7 +13707,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-导数绝对值及图像的陡缓.md",
       "color": "2",
       "x": 22924,
-      "y": 7582,
+      "y": 7858,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K40380c923f1a07"
@@ -13719,7 +13719,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-连续函数在闭区间的最值存在性.md",
       "color": "2",
       "x": 22924,
-      "y": 7674,
+      "y": 7950,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb2d52524dc7abf"
@@ -13731,7 +13731,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-比较极值和端点值求闭区间最值.md",
       "color": "2",
       "x": 22924,
-      "y": 7780,
+      "y": 8056,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kd7a5dc29b767a7"
@@ -13743,7 +13743,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用辅助函数的最小值证明对数不等式.md",
       "color": "2",
       "x": 22924,
-      "y": 7886,
+      "y": 8162,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K29e5be73628275"
@@ -13755,7 +13755,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-最高点附近的导数符号变化.md",
       "color": "2",
       "x": 22924,
-      "y": 7992,
+      "y": 8268,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kcb35aceede8ea8"
@@ -13767,7 +13767,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-极小值、极大值和极值点.md",
       "color": "2",
       "x": 22924,
-      "y": 8084,
+      "y": 8360,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K6d62fbe636c3ae"
@@ -13779,7 +13779,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用导数在零点两侧的符号判断极值.md",
       "color": "2",
       "x": 22924,
-      "y": 8176,
+      "y": 8452,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kdb157c8029493b"
@@ -13791,7 +13791,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-应用导数描绘函数图像的步骤.md",
       "color": "2",
       "x": 22924,
-      "y": 8282,
+      "y": 8558,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K1381039d90949c"
@@ -13803,7 +13803,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-利用利润图像理解盈亏与单调区间.md",
       "color": "2",
       "x": 22924,
-      "y": 8374,
+      "y": 8650,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K7043291d6c6b2c"
@@ -13815,7 +13815,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用图形技术研究函数的性质.md",
       "color": "5",
       "x": 22924,
-      "y": 8480,
+      "y": 8756,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K039c785fb2a287"
@@ -13827,7 +13827,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用切线迭代逼近方程的根.md",
       "color": "5",
       "x": 22924,
-      "y": 8572,
+      "y": 8848,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kc63bf7f0bd2879"
@@ -13839,7 +13839,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-相关关系与函数关系.md",
       "color": "2",
       "x": 22924,
-      "y": 8664,
+      "y": 8940,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K47506400ca5859"
@@ -13851,7 +13851,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-成对数据的散点图.md",
       "color": "2",
       "x": 22924,
-      "y": 8756,
+      "y": 9032,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kb8500f2136e9ee"
@@ -13863,7 +13863,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-正相关与负相关.md",
       "color": "2",
       "x": 22924,
-      "y": 8848,
+      "y": 9124,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kdbc1f7beb23f1a"
@@ -13875,7 +13875,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-线性相关与非线性相关.md",
       "color": "2",
       "x": 22924,
-      "y": 8940,
+      "y": 9216,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K1cafa10016dd41"
@@ -13887,7 +13887,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-成对数据中心化与象限特征.md",
       "color": "2",
       "x": 22924,
-      "y": 9032,
+      "y": 9308,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K52a60f25cba97b"
@@ -13899,7 +13899,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用离差乘积的均值表示相关方向.md",
       "color": "2",
       "x": 22924,
-      "y": 9124,
+      "y": 9400,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kdd26a9171789ed"
@@ -13911,7 +13911,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-成对样本数据的标准化公式与去量纲意义.md",
       "color": "2",
       "x": 22924,
-      "y": 9230,
+      "y": 9506,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Kd66a2b21ac8449"
@@ -13923,7 +13923,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用向量夹角推导样本相关系数的范围.md",
       "color": "2",
       "x": 22924,
-      "y": 9322,
+      "y": 9690,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K678b478b1b27c3"
@@ -13935,7 +13935,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-样本相关系数绝对值与线性相关程度.md",
       "color": "2",
       "x": 22924,
-      "y": 9428,
+      "y": 9796,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K9709e8181b536c"
@@ -13947,7 +13947,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用样本相关系数估计总体相关系数.md",
       "color": "2",
       "x": 22924,
-      "y": 9534,
+      "y": 9902,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K675d3a78fdfed2"
@@ -13959,7 +13959,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由父子身高关系建立一元线性回归模型.md",
       "color": "2",
       "x": 22924,
-      "y": 9640,
+      "y": 10008,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Keb9386389d8a6a"
@@ -13971,7 +13971,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元线性回归模型的变量和参数.md",
       "color": "2",
       "x": 22924,
-      "y": 9732,
+      "y": 10100,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K0c1d4ab5c731a8"
@@ -13983,7 +13983,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-一元线性回归模型的随机误差来源.md",
       "color": "2",
       "x": 22924,
-      "y": 9838,
+      "y": 10206,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K467ed87b871b91"
@@ -13995,7 +13995,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-拟合百米短跑纪录的一元线性模型.md",
       "color": "2",
       "x": 22924,
-      "y": 9930,
+      "y": 10298,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K643ebd15867d19"
@@ -14007,7 +14007,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-对百米纪录的线性回归残差模式.md",
       "color": "2",
       "x": 22924,
-      "y": 10036,
+      "y": 10404,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K43e76b8f7ced1b"
@@ -14019,7 +14019,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用对数变换建立非线性回归方程.md",
       "color": "2",
       "x": 22924,
-      "y": 10142,
+      "y": 10510,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K9932a01db35f14"
@@ -14031,7 +14031,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用残差平方和比较回归模型.md",
       "color": "2",
       "x": 22924,
-      "y": 10248,
+      "y": 10616,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K8d092e766b3678"
@@ -14043,7 +14043,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-决定系数评价回归模型的拟合效果.md",
       "color": "2",
       "x": 22924,
-      "y": 10340,
+      "y": 10708,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kfe79f1bcfec306"
@@ -14055,7 +14055,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用新观测数据检验回归模型.md",
       "color": "2",
       "x": 22924,
-      "y": 10446,
+      "y": 10814,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kfa794a9e8cc820"
@@ -14067,7 +14067,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-经验回归预测的适用范围.md",
       "color": "2",
       "x": 22924,
-      "y": 10538,
+      "y": 10906,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ka787d8f9d39d52"
@@ -14079,7 +14079,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-拟合直线的三种直观思路.md",
       "color": "2",
       "x": 22924,
-      "y": 10630,
+      "y": 10998,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K3af95fae29614e"
@@ -14091,7 +14091,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-以竖直距离的平方和度量拟合误差.md",
       "color": "2",
       "x": 22924,
-      "y": 10722,
+      "y": 11090,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kf2ac2767893fae"
@@ -14103,7 +14103,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-最小二乘目标的中心化分解与参数估计推导.md",
       "color": "2",
       "x": 22924,
-      "y": 10814,
+      "y": 11182,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kadf7394afd15a6"
@@ -14115,7 +14115,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-父子身高数据的经验回归直线.md",
       "color": "2",
       "x": 22924,
-      "y": 10920,
+      "y": 11380,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K63b32ecb4a572a"
@@ -14127,7 +14127,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-经验回归方程的平均意义与斜率解释.md",
       "color": "2",
       "x": 22924,
-      "y": 11012,
+      "y": 11472,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K754712ecc24fd0"
@@ -14139,7 +14139,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-观测值、预测值、残差与残差分析的定义.md",
       "color": "2",
       "x": 22924,
-      "y": 11118,
+      "y": 11578,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K5867311e315644"
@@ -14151,7 +14151,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从残差结构识别模型改进方向.md",
       "color": "2",
       "x": 22924,
-      "y": 11224,
+      "y": 11776,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K74954cdcd3bd72"
@@ -14163,7 +14163,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分类变量的含义.md",
       "color": "2",
       "x": 22924,
-      "y": 11316,
+      "y": 11868,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Kf0ebeb15fcc98e"
@@ -14175,7 +14175,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用组内频率比较两个类别的比率差异.md",
       "color": "2",
       "x": 22924,
-      "y": 11408,
+      "y": 11960,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K7057b3865975e7"
@@ -14187,7 +14187,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用条件概率表达分类变量的关联.md",
       "color": "2",
       "x": 22924,
-      "y": 11500,
+      "y": 12052,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kc112a685478d93"
@@ -14199,7 +14199,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二乘二列联表的结构.md",
       "color": "2",
       "x": 22924,
-      "y": 11592,
+      "y": 12144,
       "width": 208,
       "height": 54,
       "mathmap_atom_id": "K722e19107208b1"
@@ -14211,7 +14211,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-从普查的精确比率到抽样推断.md",
       "color": "2",
       "x": 22924,
-      "y": 11684,
+      "y": 12236,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kb2b6653dcf6d49"
@@ -14223,7 +14223,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抽样的随机性与两校优秀率的推断风险.md",
       "color": "2",
       "x": 22924,
-      "y": 11776,
+      "y": 12328,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K21e2a7920a97e2"
@@ -14235,7 +14235,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-条件概率相等的零假设与事件独立等价推导.md",
       "color": "2",
       "x": 22924,
-      "y": 11882,
+      "y": 12434,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2271c0cb40f6a0"
@@ -14247,7 +14247,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-抽样列联表中的频数及随机性.md",
       "color": "2",
       "x": 22924,
-      "y": 11974,
+      "y": 12618,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K06f775ebd30648"
@@ -14259,7 +14259,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-零假设下的期望频数与观测偏差.md",
       "color": "2",
       "x": 22924,
-      "y": 12066,
+      "y": 12710,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ka832a141c49a88"
@@ -14271,7 +14271,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-小概率原理下的卡方独立性检验规则.md",
       "color": "2",
       "x": 22924,
-      "y": 12158,
+      "y": 12894,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K76ec3d41a8115a"
@@ -14283,7 +14283,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-卡方检验与直接比较样本频率的区别.md",
       "color": "2",
       "x": 22924,
-      "y": 12264,
+      "y": 13092,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K6c40ce257f5dcc"
@@ -14295,7 +14295,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-独立性检验解决实际问题的步骤.md",
       "color": "2",
       "x": 22924,
-      "y": 12370,
+      "y": 13198,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf9235a520bde86"
@@ -14307,7 +14307,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-独立性检验的推断性质.md",
       "color": "2",
       "x": 22924,
-      "y": 12476,
+      "y": 13304,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "Ke11f597ea23354"
@@ -14319,7 +14319,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-根据城市监测数据建立统计模型的流程.md",
       "color": "5",
       "x": 22924,
-      "y": 12568,
+      "y": 13396,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K2247faa07a1ee6"
@@ -14331,7 +14331,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用散点图辨别流量和浓度的变化趋势.md",
       "color": "5",
       "x": 22924,
-      "y": 12674,
+      "y": 13502,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K20cec47b99de86"
@@ -14343,7 +14343,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-拟合并绘制流量和浓度的经验回归直线.md",
       "color": "5",
       "x": 22924,
-      "y": 12780,
+      "y": 13608,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kaec62dcb3a80c3"
@@ -14355,7 +14355,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-读取回归系数估计和显著性检验输出.md",
       "color": "5",
       "x": 22924,
-      "y": 12886,
+      "y": 13714,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K42b7efa1c81c79"
@@ -14367,7 +14367,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-读取线性关系的整体显著性检验输出.md",
       "color": "5",
       "x": 22924,
-      "y": 12992,
+      "y": 13820,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb6f87ce19abf5c"
@@ -14379,7 +14379,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-解释决定系数和调整决定系数.md",
       "color": "5",
       "x": 22924,
-      "y": 13098,
+      "y": 13926,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ke3e3cb812525b5"
@@ -14391,7 +14391,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用回归方程预测颗粒物水平和反推流量区间.md",
       "color": "5",
       "x": 22924,
-      "y": 13190,
+      "y": 14018,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kd7760908c2aa65"
@@ -14403,7 +14403,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-开展建模活动的分工、研究和交流.md",
       "color": "5",
       "x": 22924,
-      "y": 13296,
+      "y": 14124,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Ka7a26e465c1530"
@@ -14415,7 +14415,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数学建模研究报告模板.md",
       "color": "5",
       "x": 22924,
-      "y": 13402,
+      "y": 14230,
       "width": 224,
       "height": 54,
       "mathmap_atom_id": "K99993135ffc177"
@@ -14427,7 +14427,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-成对数据统计分析的知识结构.md",
       "color": "4",
       "x": 22924,
-      "y": 13494,
+      "y": 14322,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K529d83acea5144"
@@ -14439,7 +14439,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-成对数据统计推断的共同思想.md",
       "color": "4",
       "x": 22924,
-      "y": 13586,
+      "y": 14414,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kaa71861c4e9ce4"
@@ -14451,7 +14451,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-先明确计数任务再选分类或分步.md",
       "color": "2",
       "x": 22924,
-      "y": 13678,
+      "y": 14506,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K71cc5d7a9c55c4"
@@ -14463,7 +14463,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分步乘法计数原理及其使用条件.md",
       "color": "2",
       "x": 22924,
-      "y": 13784,
+      "y": 14612,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kb3c64f4610aebe"
@@ -14475,7 +14475,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分类加法与分步乘法计数原理的辨析.md",
       "color": "2",
       "x": 22924,
-      "y": 13876,
+      "y": 14704,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K887a7e7ea038fc"
@@ -14487,7 +14487,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分类加法计数实例（座位编号）.md",
       "color": "2",
       "x": 22924,
-      "y": 13982,
+      "y": 14810,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K5fec47321d153f"
@@ -14499,7 +14499,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列的定义与两排列相同的充要条件.md",
       "color": "2",
       "x": 22924,
-      "y": 14074,
+      "y": 14902,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K817b7fb4a46404"
@@ -14511,7 +14511,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列数的定义、记号和实例.md",
       "color": "2",
       "x": 22924,
-      "y": 14166,
+      "y": 14994,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kef9c6aa4a37329"
@@ -14523,7 +14523,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-全排列的阶乘公式与零阶乘约定.md",
       "color": "2",
       "x": 22924,
-      "y": 14258,
+      "y": 15086,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb8212a61b97019"
@@ -14535,7 +14535,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列数的阶乘商式公式.md",
       "color": "2",
       "x": 22924,
-      "y": 14364,
+      "y": 15192,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K2c9597541e0f47"
@@ -14547,7 +14547,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列与排列数公式的适用特征.md",
       "color": "2",
       "x": 22924,
-      "y": 14470,
+      "y": 15298,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ked61c7f1f18bb2"
@@ -14559,7 +14559,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-排列与组合的异同及对应关系.md",
       "color": "2",
       "x": 22924,
-      "y": 14562,
+      "y": 15390,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K82629e5a762b54"
@@ -14571,7 +14571,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合数的定义与符号记法.md",
       "color": "2",
       "x": 22924,
-      "y": 14668,
+      "y": 15496,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K37a9dd3610cbe1"
@@ -14583,7 +14583,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合数连乘公式的推导（先组合再排列）.md",
       "color": "2",
       "x": 22924,
-      "y": 14760,
+      "y": 15588,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K07a72f0cb1120f"
@@ -14595,7 +14595,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-借助运算工具计算排列数和组合数.md",
       "color": "2",
       "x": 22924,
-      "y": 14852,
+      "y": 15772,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K3527343879eedb"
@@ -14607,7 +14607,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用乘法法则与同类项计数解释平方展开.md",
       "color": "2",
       "x": 22924,
-      "y": 14958,
+      "y": 15878,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K06309f500edfe0"
@@ -14619,7 +14619,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式定理的猜想与组合证明.md",
       "color": "2",
       "x": 22924,
-      "y": 15050,
+      "y": 15970,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K30a49132da90ae"
@@ -14631,7 +14631,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用杨辉三角排列二项式系数.md",
       "color": "2",
       "x": 22924,
-      "y": 15142,
+      "y": 16246,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K31a847af2e7d19"
@@ -14643,7 +14643,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-固定幂次后把系数视为离散函数.md",
       "color": "2",
       "x": 22924,
-      "y": 15234,
+      "y": 16338,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K016101d17ed3bc"
@@ -14655,7 +14655,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式系数的对称性（互补组合数）.md",
       "color": "2",
       "x": 22924,
-      "y": 15326,
+      "y": 16430,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K2a241e163ab0a7"
@@ -14667,7 +14667,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式系数的增减性与最大值.md",
       "color": "2",
       "x": 22924,
-      "y": 15432,
+      "y": 16536,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8395a9fc7eb114"
@@ -14679,7 +14679,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-各二项式系数的和（赋值法）.md",
       "color": "2",
       "x": 22924,
-      "y": 15538,
+      "y": 16642,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K4bfd01db1230b5"
@@ -14691,7 +14691,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用小规模枚举检验子集计数.md",
       "color": "5",
       "x": 22924,
-      "y": 15630,
+      "y": 16734,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K4630454c54efe9"
@@ -14703,7 +14703,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用三个二选一代替逐项列举.md",
       "color": "5",
       "x": 22924,
-      "y": 15722,
+      "y": 16826,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K42c49019c730a5"
@@ -14715,7 +14715,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用分步乘法推出有限集合的子集总数.md",
       "color": "5",
       "x": 22924,
-      "y": 15814,
+      "y": 16918,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K8027346ebf4d45"
@@ -14727,7 +14727,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用补集证明组合数对称性质.md",
       "color": "5",
       "x": 22924,
-      "y": 15920,
+      "y": 17024,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K4c06f5dc8b600f"
@@ -14739,7 +14739,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-杨辉三角的历史记录与图示.md",
       "color": "5",
       "x": 22924,
-      "y": 16012,
+      "y": 17116,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K135614cd196646"
@@ -14751,7 +14751,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用图示观察杨辉三角的两个规律.md",
       "color": "5",
       "x": 22924,
-      "y": 16104,
+      "y": 17208,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K93dc9796ab64f2"
@@ -14763,7 +14763,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用组合数的递推关系说明杨辉三角的构造.md",
       "color": "5",
       "x": 22924,
-      "y": 16210,
+      "y": 17314,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kb6ec457948720d"
@@ -14775,7 +14775,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-计数原理、排列组合与二项式定理的全章结构.md",
       "color": "4",
       "x": 22924,
-      "y": 16316,
+      "y": 17420,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K24379847ccac8d"
@@ -14787,7 +14787,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类.md",
       "color": "2",
       "x": 22924,
-      "y": 16422,
+      "y": 17526,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K8d3729a36d961c"
@@ -14799,7 +14799,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的表格与图象表示.md",
       "color": "2",
       "x": 22924,
-      "y": 16514,
+      "y": 17802,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kdfac8639ef3049"
@@ -14811,7 +14811,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-递增、递减与常数数列.md",
       "color": "2",
       "x": 22924,
-      "y": 16606,
+      "y": 17894,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "K3ce59663835658"
@@ -14823,7 +14823,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-通项公式的含义.md",
       "color": "2",
       "x": 22924,
-      "y": 16698,
+      "y": 17986,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "Ka59534ed0c8ca4"
@@ -14835,7 +14835,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-递推公式与初始项.md",
       "color": "2",
       "x": 22924,
-      "y": 16790,
+      "y": 18078,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Kaced4724110ea8"
@@ -14847,7 +14847,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-高斯首尾配对求和法.md",
       "color": "2",
       "x": 22924,
-      "y": 16882,
+      "y": 18170,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "Ke602847117cff4"
@@ -14859,7 +14859,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-前 n 个正整数求和的倒序相加法.md",
       "color": "2",
       "x": 22924,
-      "y": 16974,
+      "y": 18262,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "K747998f63ad8c0"
@@ -14871,7 +14871,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等差数列的前 n 项和公式.md",
       "color": "2",
       "x": 22924,
-      "y": 17080,
+      "y": 18368,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "K1f623639d50a19"
@@ -14883,7 +14883,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两个独立条件确定等差数列.md",
       "color": "2",
       "x": 22924,
-      "y": 17172,
+      "y": 18460,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Ke99b99a4009cb2"
@@ -14895,7 +14895,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等差数列与公差.md",
       "color": "2",
       "x": 22924,
-      "y": 17264,
+      "y": 18552,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K9b06b4137807d9"
@@ -14907,7 +14907,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等差中项.md",
       "color": "2",
       "x": 22924,
-      "y": 17356,
+      "y": 18644,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kaf8691aedbde2a"
@@ -14919,7 +14919,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等差数列的通项公式.md",
       "color": "2",
       "x": 22924,
-      "y": 17448,
+      "y": 18736,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K2f6a2b484fa3be"
@@ -14931,7 +14931,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等差数列与一次函数.md",
       "color": "2",
       "x": 22924,
-      "y": 17540,
+      "y": 18828,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K97596009fe0695"
@@ -14943,7 +14943,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由部分和估算棋盘麦粒总量.md",
       "color": "2",
       "x": 22924,
-      "y": 17632,
+      "y": 18920,
       "width": 248,
       "height": 54,
       "mathmap_atom_id": "Kfff08970e27387"
@@ -14955,7 +14955,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列与公比.md",
       "color": "2",
       "x": 22924,
-      "y": 17724,
+      "y": 19012,
       "width": 176,
       "height": 54,
       "mathmap_atom_id": "K794597b75bec2b"
@@ -14967,7 +14967,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比中项.md",
       "color": "2",
       "x": 22924,
-      "y": 17816,
+      "y": 19104,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "Kab3defcb1377ae"
@@ -14979,7 +14979,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式.md",
       "color": "2",
       "x": 22924,
-      "y": 17908,
+      "y": 19196,
       "width": 128,
       "height": 54,
       "mathmap_atom_id": "K126e04ff0cc5bd"
@@ -14991,7 +14991,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数学归纳法的奠基与递推.md",
       "color": "2",
       "x": 22924,
-      "y": 18000,
+      "y": 19288,
       "width": 192,
       "height": 54,
       "mathmap_atom_id": "K632ead833e55b3"
@@ -15003,7 +15003,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数学归纳法的命题表达.md",
       "color": "2",
       "x": 22924,
-      "y": 18092,
+      "y": 19380,
       "width": 136,
       "height": 54,
       "mathmap_atom_id": "Kacfd5dcca14a5a"
@@ -15015,7 +15015,7 @@
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列的函数观点、求和方法和推理结构.md",
       "color": "4",
       "x": 22924,
-      "y": 18184,
+      "y": 19472,
       "width": 248,
       "height": 68,
       "mathmap_atom_id": "Kf0c379f153c467"
@@ -15293,6 +15293,174 @@
       "color": "2",
       "x": 9016,
       "y": 4966,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "f63b5bca7e4900e8",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-数列作为离散函数的意义|数列作为离散函数的意义]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-数列作为离散函数的意义.md",
+      "mathmap_atom_id": "K537955fb544eeb",
+      "color": "2",
+      "x": 22924,
+      "y": 17710,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "ddcd623e7348b8c6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由前 n 项和求通项公式|由前 n 项和求通项公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由前 n 项和求通项公式.md",
+      "mathmap_atom_id": "K09fad8d6d19776",
+      "color": "2",
+      "x": 22924,
+      "y": 17618,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "75423d0f8cf23205",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-立方函数的导数|立方函数的导数]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-立方函数的导数.md",
+      "mathmap_atom_id": "K273032e0eff56e",
+      "color": "2",
+      "x": 22924,
+      "y": 6754,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "ec9d56ff8fa4574c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-函数商的求导法则|函数商的求导法则]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-函数商的求导法则.md",
+      "mathmap_atom_id": "Kcacbe773006270",
+      "color": "2",
+      "x": 22924,
+      "y": 7306,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "ef3686c8d01a9e01",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-组合数的阶乘公式与零组合数约定|组合数的阶乘公式与零组合数约定]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-组合数的阶乘公式与零组合数约定.md",
+      "mathmap_atom_id": "K7691c88b3f4839",
+      "color": "2",
+      "x": 22924,
+      "y": 15680,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "1c3ce3e53345422b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项展开式、二项式系数与通项公式|二项展开式、二项式系数与通项公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项展开式、二项式系数与通项公式.md",
+      "mathmap_atom_id": "Kccec56b49088a6",
+      "color": "2",
+      "x": 22924,
+      "y": 16062,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "28d246d9c1b7c5bc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的特例(1+x)^n展开式|二项式定理的特例(1+x)^n展开式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项式定理的特例(1+x)^n展开式.md",
+      "mathmap_atom_id": "K538ea976afa938",
+      "color": "2",
+      "x": 22924,
+      "y": 16154,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "9def166d36c88d3d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二项分布均值公式E(X)=np的代数证明|二项分布均值公式E(X)=np的代数证明]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二项分布均值公式E(X)=np的代数证明.md",
+      "mathmap_atom_id": "Kdd9d3164a0c873",
+      "color": "2",
+      "x": 22924,
+      "y": 3246,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "60eb67f6c17ebe41",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-样本相关系数计算公式及其符号含义|样本相关系数计算公式及其符号含义]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-样本相关系数计算公式及其符号含义.md",
+      "mathmap_atom_id": "Ka3fa105be2ed38",
+      "color": "2",
+      "x": 22924,
+      "y": 9598,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "913588a955fd29b7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-经验回归方程、经验回归直线与最小二乘法|经验回归方程、经验回归直线与最小二乘法]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-经验回归方程、经验回归直线与最小二乘法.md",
+      "mathmap_atom_id": "K8215f14f64a30b",
+      "color": "2",
+      "x": 22924,
+      "y": 11274,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "90f208c83f184dc4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-残差表计算与残差图诊断模型假设|残差表计算与残差图诊断模型假设]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-残差表计算与残差图诊断模型假设.md",
+      "mathmap_atom_id": "K529f7442109bef",
+      "color": "2",
+      "x": 22924,
+      "y": 11670,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "64499ceb38cb4b77",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-两个二值分类变量独立的四等式判定|两个二值分类变量独立的四等式判定]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-两个二值分类变量独立的四等式判定.md",
+      "mathmap_atom_id": "K0210856915af1f",
+      "color": "2",
+      "x": 22924,
+      "y": 12526,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "8ac9fd8e8a7c46db",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-二乘二列联表卡方统计量的构造与简化公式|二乘二列联表卡方统计量的构造与简化公式]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-二乘二列联表卡方统计量的构造与简化公式.md",
+      "mathmap_atom_id": "K7c76b20c5f51d5",
+      "color": "2",
+      "x": 22924,
+      "y": 12802,
+      "width": 248,
+      "height": 54
+    },
+    {
+      "id": "a2c07157b9a3acaf",
+      "type": "text",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-常用小概率值与卡方临界值表|常用小概率值与卡方临界值表]]",
+      "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常用小概率值与卡方临界值表.md",
+      "mathmap_atom_id": "K9fda459bf84c6e",
+      "color": "2",
+      "x": 22924,
+      "y": 12986,
       "width": 248,
       "height": 54
     }
@@ -22702,6 +22870,104 @@
       "id": "09676dee92da0590",
       "fromNode": "df7c88d813ff86de",
       "toNode": "b11cbcd90c074be7",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "5d74883f73e75164",
+      "fromNode": "e6f2e31122de2590",
+      "toNode": "f63b5bca7e4900e8",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "06da076503b9b3df",
+      "fromNode": "e6f2e31122de2590",
+      "toNode": "ddcd623e7348b8c6",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "609e00e0c7e8ea20",
+      "fromNode": "df36402f4d372194",
+      "toNode": "75423d0f8cf23205",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "f948300401c74f81",
+      "fromNode": "d33a7ae73d84682b",
+      "toNode": "ec9d56ff8fa4574c",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "231ef0f3716256ad",
+      "fromNode": "2f00cdbb785a527f",
+      "toNode": "ef3686c8d01a9e01",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "bab3077cb9d050b9",
+      "fromNode": "3bdb55d46e824949",
+      "toNode": "1c3ce3e53345422b",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "821b04da91d5cbc5",
+      "fromNode": "3bdb55d46e824949",
+      "toNode": "28d246d9c1b7c5bc",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "7ae2c1102794179e",
+      "fromNode": "af07bdfe837f93fe",
+      "toNode": "9def166d36c88d3d",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "74157feb38d0d90d",
+      "fromNode": "989fb711a12bedcb",
+      "toNode": "60eb67f6c17ebe41",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ea3ffc2954349e97",
+      "fromNode": "d16f3fa7a4bd3cf6",
+      "toNode": "913588a955fd29b7",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "b08eb89223b3abd2",
+      "fromNode": "c2ee06802f81a22b",
+      "toNode": "90f208c83f184dc4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "644376530c49b79e",
+      "fromNode": "017ae8b62c4df499",
+      "toNode": "64499ceb38cb4b77",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "45e9fe060391b95f",
+      "fromNode": "b3de36c86ed4913f",
+      "toNode": "8ac9fd8e8a7c46db",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "58df73e57e1353d6",
+      "fromNode": "dc0bd61da67cd0dc",
+      "toNode": "a2c07157b9a3acaf",
       "fromSide": "bottom",
       "toSide": "top"
     }
