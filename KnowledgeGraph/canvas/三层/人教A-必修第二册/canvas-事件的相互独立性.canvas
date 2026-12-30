@@ -39,7 +39,7 @@
     {
       "id": "bc3b1edcdf193125",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-事件的相互独立性|知识点-事件的相互独立性]]\n![[KnowledgeGraph/概念或公式/重点/重点-事件的相互独立性|重点-事件的相互独立性]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-事件的相互独立性|知识点-事件的相互独立性]]\n![[KnowledgeGraph/总结性知识点/总结-相互独立事件的定义|总结-相互独立事件的定义]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-事件的相互独立性.md",
       "x": 350,
       "y": 200,
@@ -50,7 +50,7 @@
     {
       "id": "b06c3de2f97b74d8",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-相互独立事件的对立事件性质|知识点-相互独立事件的对立事件性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-相互独立事件的对立事件性质|重点-相互独立事件的对立事件性质]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-相互独立事件的对立事件性质|知识点-相互独立事件的对立事件性质]]\n![[KnowledgeGraph/总结性知识点/总结-相互独立事件的性质|总结-相互独立事件的性质]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-相互独立事件的对立事件性质.md",
       "x": 930,
       "y": 200,

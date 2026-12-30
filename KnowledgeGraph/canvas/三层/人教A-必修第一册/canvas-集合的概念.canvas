@@ -30,7 +30,7 @@
     {
       "id": "069f9d188369ca2d",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]\n![[KnowledgeGraph/概念或公式/重点/重点-元素与集合的属于关系|重点-元素与集合的属于关系]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-元素与集合的属于关系|知识点-元素与集合的属于关系]]\n![[KnowledgeGraph/总结性知识点/总结-元素与集合的关系|总结-元素与集合的关系]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-元素与集合的属于关系.md",
       "mathmap_atom_id": "Kf6067c4c65f7e8",
       "x": 930,
@@ -41,7 +41,7 @@
     {
       "id": "34c4c1806fbf2529",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]\n![[KnowledgeGraph/概念或公式/重点/重点-常用数集及其记法|重点-常用数集及其记法]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-常用数集及其记法|知识点-常用数集及其记法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-常用数集及其记法.md",
       "mathmap_atom_id": "K045cea16a58229",
       "x": 930,
@@ -52,7 +52,7 @@
     {
       "id": "6cd209f57549b48d",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-集合的列举法表示|知识点-集合的列举法表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-集合的列举法表示|重点-集合的列举法表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-集合的列举法表示|知识点-集合的列举法表示]]\n![[KnowledgeGraph/总结性知识点/总结-集合的表示方法（列举法与描述法）|总结-集合的表示方法（列举法与描述法）]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-集合的列举法表示.md",
       "mathmap_atom_id": "K0633e7d65cc4ae",
       "x": 930,
@@ -63,7 +63,7 @@
     {
       "id": "1fd41a2f54827928",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-集合的描述法表示|知识点-集合的描述法表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-集合的描述法表示|重点-集合的描述法表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-集合的描述法表示|知识点-集合的描述法表示]]\n![[KnowledgeGraph/总结性知识点/总结-集合的表示方法（列举法与描述法）|总结-集合的表示方法（列举法与描述法）]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-集合的描述法表示.md",
       "mathmap_atom_id": "K901ceac1b7ccf0",
       "x": 930,
@@ -74,7 +74,7 @@
     {
       "id": "1406edac4b9be774",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有理数集的描述法表达式|知识点-有理数集的描述法表达式]]\n![[KnowledgeGraph/概念或公式/重点/重点-有理数集的描述法表达式|重点-有理数集的描述法表达式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有理数集的描述法表达式|知识点-有理数集的描述法表达式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有理数集的描述法表达式.md",
       "mathmap_atom_id": "K42035d42643a66",
       "x": 1510,
@@ -94,7 +94,7 @@
     {
       "id": "1ca3db0ce7a1d2cc",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]\n![[KnowledgeGraph/概念或公式/重点/重点-元素与集合的含义及元素特征|重点-元素与集合的含义及元素特征]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-元素与集合的含义及元素特征|知识点-元素与集合的含义及元素特征]]\n![[KnowledgeGraph/总结性知识点/总结-元素与集合及集合相等|总结-元素与集合及集合相等]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-元素与集合的含义及元素特征.md",
       "mathmap_atom_id": "K95e5805cae7708",
       "x": 350,

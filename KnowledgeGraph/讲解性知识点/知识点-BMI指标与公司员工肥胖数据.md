@@ -5,7 +5,7 @@ title: "BMI指标与公司员工肥胖数据"
 knowledge_number: 330
 learning_objective: "掌握身体质量指数BMI的计算公式及中国成人胖瘦程度分级标准，并理解分层随机抽样获取员工BMI样本的背景。"
 约定与规定: ["[[KnowledgeGraph/约定与规定/约定-中国成人BMI胖瘦分级标准.md]]"]
-被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第二册/第九章 统计/9.3 统计案例 公司员工的肥胖情况调查分析/公司员工的肥胖情况调查分析.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-BMI指标与公司员工肥胖数据.md]]", "[[KnowledgeGraph/约定与规定/约定-中国成人BMI胖瘦分级标准.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第二册/第九章 统计/9.3 统计案例 公司员工的肥胖情况调查分析/公司员工的肥胖情况调查分析.md]]", "[[KnowledgeGraph/约定与规定/约定-中国成人BMI胖瘦分级标准.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/二层/人教A-必修第二册/canvas-统计.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第二册/canvas-统计案例 公司员工的肥胖情况调查分析.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第二册/canvas-公司员工的肥胖情况调查分析.canvas]]"]
 ---
 

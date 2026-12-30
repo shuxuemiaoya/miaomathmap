@@ -39,7 +39,7 @@
     {
       "id": "8c77a5b1c276aef7",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-n次方根与根式的概念|知识点-n次方根与根式的概念]]\n![[KnowledgeGraph/概念或公式/重点/重点-n次方根与根式的概念|重点-n次方根与根式的概念]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-n次方根与根式的概念|知识点-n次方根与根式的概念]]\n![[KnowledgeGraph/总结性知识点/总结-1 根式（n次方根的定义与性质、根式的定义与性质）|总结-1 根式（n次方根的定义与性质、根式的定义与性质）]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-n次方根与根式的概念.md",
       "x": 350,
       "y": 210,
@@ -50,7 +50,7 @@
     {
       "id": "f7f3a7e9b86cb9a2",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-根式的化简性质|知识点-根式的化简性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-根式的化简性质|重点-根式的化简性质]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-根式的化简性质|知识点-根式的化简性质]]\n![[KnowledgeGraph/总结性知识点/总结-1 根式（n次方根的定义与性质、根式的定义与性质）|总结-1 根式（n次方根的定义与性质、根式的定义与性质）]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-根式的化简性质.md",
       "x": 930,
       "y": 80,
@@ -61,7 +61,7 @@
     {
       "id": "f0f1b8dc8544fc11",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分数指数幂的意义|知识点-分数指数幂的意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-分数指数幂的意义|重点-分数指数幂的意义]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-分数指数幂的意义|知识点-分数指数幂的意义]]\n![[KnowledgeGraph/总结性知识点/总结-2 分数指数幂|总结-2 分数指数幂]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-分数指数幂的意义.md",
       "x": 930,
       "y": 340,
@@ -72,7 +72,7 @@
     {
       "id": "67a52939f74ff55e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有理数指数幂的运算性质|知识点-有理数指数幂的运算性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-有理数指数幂的运算性质|重点-有理数指数幂的运算性质]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-有理数指数幂的运算性质|知识点-有理数指数幂的运算性质]]\n![[KnowledgeGraph/总结性知识点/总结-2 分数指数幂|总结-2 分数指数幂]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-有理数指数幂的运算性质.md",
       "x": 1510,
       "y": 80,
@@ -83,7 +83,7 @@
     {
       "id": "f60817a99a97b840",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-无理数指数幂的意义|知识点-无理数指数幂的意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-无理数指数幂的意义|重点-无理数指数幂的意义]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-无理数指数幂的意义|知识点-无理数指数幂的意义]]\n![[KnowledgeGraph/总结性知识点/总结-3 无理数指数幂及实数指数幂|总结-3 无理数指数幂及实数指数幂]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-无理数指数幂的意义.md",
       "x": 1510,
       "y": 340,
@@ -94,7 +94,7 @@
     {
       "id": "70007954ecb7f50e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-实数指数幂的运算性质|知识点-实数指数幂的运算性质]]\n![[KnowledgeGraph/概念或公式/重点/重点-实数指数幂的运算性质|重点-实数指数幂的运算性质]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-实数指数幂的运算性质|知识点-实数指数幂的运算性质]]\n![[KnowledgeGraph/总结性知识点/总结-3 无理数指数幂及实数指数幂|总结-3 无理数指数幂及实数指数幂]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-实数指数幂的运算性质.md",
       "x": 2090,
       "y": 210,

@@ -30,7 +30,7 @@
     {
       "id": "a51fd7db722dddb0",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简单随机抽样|知识点-简单随机抽样]]\n![[KnowledgeGraph/概念或公式/重点/重点-简单随机抽样|重点-简单随机抽样]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简单随机抽样|知识点-简单随机抽样]]\n![[KnowledgeGraph/总结性知识点/总结-简单随机抽样|总结-简单随机抽样]]",
       "x": 450,
       "y": 140,
       "width": 330,
@@ -66,7 +66,7 @@
     {
       "id": "0ef9e0508f7262f9",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抽签法|知识点-抽签法]]\n![[KnowledgeGraph/概念或公式/重点/重点-抽签法|重点-抽签法]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-抽签法|知识点-抽签法]]\n![[KnowledgeGraph/总结性知识点/总结-简单随机抽样|总结-简单随机抽样]]",
       "x": 450,
       "y": 400,
       "width": 330,
@@ -93,7 +93,7 @@
     {
       "id": "dc41a90fcf04da32",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机数法|知识点-随机数法]]\n![[KnowledgeGraph/概念或公式/重点/重点-随机数法|重点-随机数法]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-随机数法|知识点-随机数法]]\n![[KnowledgeGraph/总结性知识点/总结-简单随机抽样|总结-简单随机抽样]]",
       "x": 450,
       "y": 660,
       "width": 330,
@@ -129,7 +129,7 @@
     {
       "id": "ee30708a6b1c8e83",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简单随机抽样中样本量的选择|知识点-简单随机抽样中样本量的选择]]\n![[KnowledgeGraph/概念或公式/重点/重点-简单随机抽样中样本量的选择|重点-简单随机抽样中样本量的选择]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简单随机抽样中样本量的选择|知识点-简单随机抽样中样本量的选择]]",
       "x": 450,
       "y": 970,
       "width": 330,

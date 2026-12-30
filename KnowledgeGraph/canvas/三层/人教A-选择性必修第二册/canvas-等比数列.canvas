@@ -39,7 +39,7 @@
     {
       "id": "f2a20e9e128a044b",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用相邻项的比发现数列规律|知识点-用相邻项的比发现数列规律]]\n![[KnowledgeGraph/概念或公式/重点/重点-用相邻项的比发现数列规律|重点-用相邻项的比发现数列规律]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-用相邻项的比发现数列规律|知识点-用相邻项的比发现数列规律]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-用相邻项的比发现数列规律.md",
       "x": 350,
       "y": 80,
@@ -50,7 +50,7 @@
     {
       "id": "adeb46cf72550dce",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列与公比|知识点-等比数列与公比]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列与公比|重点-等比数列与公比]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列与公比|知识点-等比数列与公比]]\n![[KnowledgeGraph/总结性知识点/总结-等比数列的概念|总结-等比数列的概念]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列与公比.md",
       "x": 350,
       "y": 340,
@@ -61,7 +61,7 @@
     {
       "id": "c252a05d9713d44e",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比中项|知识点-等比中项]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比中项|重点-等比中项]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比中项公式|公式-等比中项公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比中项|知识点-等比中项]]\n![[KnowledgeGraph/总结性知识点/总结-等比中项|总结-等比中项]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比中项.md",
       "x": 350,
       "y": 600,
@@ -72,7 +72,7 @@
     {
       "id": "be9b797c87f98e1f",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式|知识点-等比数列的通项公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的通项公式|重点-等比数列的通项公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的递推公式|公式-等比数列的递推公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式|知识点-等比数列的通项公式]]\n![[KnowledgeGraph/总结性知识点/总结-等比数列的通项公式|总结-等比数列的通项公式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式.md",
       "x": 350,
       "y": 925,
@@ -83,7 +83,7 @@
     {
       "id": "76ca9e16c5aea3cb",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-公比为正的等比数列与指数型函数|知识点-公比为正的等比数列与指数型函数]]\n![[KnowledgeGraph/概念或公式/重点/重点-公比为正的等比数列与指数型函数|重点-公比为正的等比数列与指数型函数]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的指数函数表示|公式-等比数列的指数函数表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-公比为正的等比数列与指数型函数|知识点-公比为正的等比数列与指数型函数]]\n![[KnowledgeGraph/总结性知识点/总结-等比数列的通项公式与指数函数的关系|总结-等比数列的通项公式与指数函数的关系]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-公比为正的等比数列与指数型函数.md",
       "x": 350,
       "y": 1250,
@@ -94,7 +94,7 @@
     {
       "id": "1c5b2cf72ae68f7c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式|知识点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-等比数列的前 n 项和公式|重点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/概念或公式/公式/公式-等比数列的前若干项和公式|公式-等比数列的前若干项和公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式|知识点-等比数列的前 n 项和公式]]\n![[KnowledgeGraph/总结性知识点/总结-等比数列的前 n 项和公式|总结-等比数列的前 n 项和公式]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式.md",
       "x": 350,
       "y": 1575,
@@ -105,7 +105,7 @@
     {
       "id": "aa960581df1aa97f",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由部分和估算棋盘麦粒总量|知识点-由部分和估算棋盘麦粒总量]]\n![[KnowledgeGraph/概念或公式/重点/重点-由部分和估算棋盘麦粒总量|重点-由部分和估算棋盘麦粒总量]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由部分和估算棋盘麦粒总量|知识点-由部分和估算棋盘麦粒总量]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由部分和估算棋盘麦粒总量.md",
       "x": 350,
       "y": 1900,

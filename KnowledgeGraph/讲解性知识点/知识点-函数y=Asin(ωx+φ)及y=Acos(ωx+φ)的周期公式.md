@@ -5,8 +5,7 @@ title: "函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式"
 knowledge_number: 128
 learning_objective: "掌握利用换元法推导函数 y=Asin(ωx+φ) 及 y=Acos(ωx+φ)（A≠0,ω>0）的最小正周期公式 T=2π/ω。"
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-周期函数、周期与最小正周期的定义.md]]"]
-来源总结（拓展）: ["[[KnowledgeGraph/总结性知识点/总结-5 函数y=Asin(ωx+φ)和y=Acos(ωx+φ)(A≠0,ω≠0)的性质（2026高中知识清单·数学）.md]]"]
-被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期（学习单元）.md]]", "[[KnowledgeGraph/总结性知识点/总结-5 函数y=Asin(ωx+φ)和y=Acos(ωx+φ)(A≠0,ω≠0)的性质（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-函数y=Asin(ωx+φ)及y=Acos(ωx+φ)的周期公式.md]]", "[[KnowledgeGraph/问题袋/思考-探究正弦余弦型函数周期与解析式系数的关系.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期（学习单元）.md]]", "[[KnowledgeGraph/问题袋/思考-探究正弦余弦型函数周期与解析式系数的关系.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]"]
 ---
 

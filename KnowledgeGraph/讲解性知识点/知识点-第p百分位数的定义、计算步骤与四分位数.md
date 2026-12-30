@@ -5,10 +5,10 @@ title: "第p百分位数的定义、计算步骤与四分位数"
 knowledge_number: 318
 learning_objective: "掌握第p百分位数的严格定义、三步计算方法以及中位数与上下四分位数等常用分位数概念。"
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-第80百分位数实例与阶梯水价决策.md]]"]
-来源总结: ["[[KnowledgeGraph/总结性知识点/总结-百分位数、四分位数及第 p 百分位数的求法（2026高中知识清单·数学）.md]]"]
+来源总结: ["[[KnowledgeGraph/总结性知识点/总结-百分位数、四分位数及第 p 百分位数的求法.md]]"]
 约定与规定: ["[[KnowledgeGraph/约定与规定/约定-频率分布直方图组内均匀分布假设.md]]"]
 小提示: ["[[KnowledgeGraph/小提示/小提示-第p百分位数的不唯一性与计算方法选择.md]]", "[[KnowledgeGraph/小提示/小提示-小样本估计总体的误差风险.md]]"]
-被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第二册/第九章 统计/9.2 用样本估计总体/总体百分位数的估计.md]]", "[[KnowledgeGraph/总结性知识点/总结-百分位数、四分位数及第 p 百分位数的求法（2026高中知识清单·数学）.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-第p百分位数的定义、计算步骤与四分位数.md]]", "[[KnowledgeGraph/问题袋/情境引入-由居民月均用水量数据确定阶梯水价标准.md]]", "[[KnowledgeGraph/约定与规定/约定-频率分布直方图组内均匀分布假设.md]]", "[[KnowledgeGraph/小提示/小提示-小样本估计总体的误差风险.md]]", "[[KnowledgeGraph/小提示/小提示-第p百分位数的不唯一性与计算方法选择.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第二册/第九章 统计/9.2 用样本估计总体/总体百分位数的估计.md]]", "[[KnowledgeGraph/总结性知识点/总结-百分位数、四分位数及第 p 百分位数的求法.md]]", "[[KnowledgeGraph/问题袋/情境引入-由居民月均用水量数据确定阶梯水价标准.md]]", "[[KnowledgeGraph/约定与规定/约定-频率分布直方图组内均匀分布假设.md]]", "[[KnowledgeGraph/小提示/小提示-小样本估计总体的误差风险.md]]", "[[KnowledgeGraph/小提示/小提示-第p百分位数的不唯一性与计算方法选择.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第二册/canvas-用样本估计总体.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第二册/canvas-总体百分位数的估计.canvas]]"]
 ---
 一般地，一组数据的第 $p$ 百分位数是这样一个值，它使得这组数据中至少有 $p\%$ 的数据小于或等于这个值，且至少有 $(100 - p)\%$ 的数据大于或等于这个值.

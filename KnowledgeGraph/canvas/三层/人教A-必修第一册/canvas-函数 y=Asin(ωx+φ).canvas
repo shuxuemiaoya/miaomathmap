@@ -39,7 +39,7 @@
     {
       "id": "80a1fe56f60c1238",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-匀速圆周运动的三角函数模型|知识点-匀速圆周运动的三角函数模型]]\n![[KnowledgeGraph/概念或公式/重点/重点-匀速圆周运动的三角函数模型|重点-匀速圆周运动的三角函数模型]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-匀速圆周运动的三角函数模型|知识点-匀速圆周运动的三角函数模型]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-匀速圆周运动的三角函数模型.md",
       "x": 350,
       "y": 200,
@@ -50,7 +50,7 @@
     {
       "id": "81adc01d43752aea",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]\n![[KnowledgeGraph/概念或公式/重点/重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|重点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换|知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换]]\n![[KnowledgeGraph/总结性知识点/总结-φ 对函数 y = sin(x + φ) 图象的影响（左右平移变换）|总结-φ 对函数 y = sin(x + φ) 图象的影响（左右平移变换）]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 φ 对函数 y=sin(x+φ) 图象的平移变换.md",
       "x": 930,
       "y": 200,
@@ -61,7 +61,7 @@
     {
       "id": "3469438244759240",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]\n![[KnowledgeGraph/概念或公式/重点/重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|重点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换|知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换]]\n![[KnowledgeGraph/总结性知识点/总结-ω(ω 0) 对函数 y = sin(ωx + φ) 图象的影响（横向伸缩变换）|总结-ω(ω 0) 对函数 y = sin(ωx + φ) 图象的影响（横向伸缩变换）]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md",
       "x": 1510,
       "y": 200,
@@ -72,7 +72,7 @@
     {
       "id": "5097fdccd3b438da",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]\n![[KnowledgeGraph/概念或公式/重点/重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|重点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换|知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换]]\n![[KnowledgeGraph/总结性知识点/总结-3 探索A(A 0)对函数y=Asin(ωx+φ)的图象的影响|总结-3 探索A(A 0)对函数y=Asin(ωx+φ)的图象的影响]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md",
       "x": 2090,
       "y": 200,
@@ -83,7 +83,7 @@
     {
       "id": "08ce09ec540ab17f",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]\n![[KnowledgeGraph/概念或公式/重点/重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|重点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象|知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象]]\n![[KnowledgeGraph/总结性知识点/总结-4 由y=sin x的图象得到y=Asin(ωx+φ)(A 0,ω 0,φ≠0)的图象的过程|总结-4 由y=sin x的图象得到y=Asin(ωx+φ)(A 0,ω 0,φ≠0)的图象的过程]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md",
       "x": 2670,
       "y": 200,

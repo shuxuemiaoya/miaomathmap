@@ -30,7 +30,7 @@
     {
       "id": "7a79c95434607565",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]\n![[KnowledgeGraph/概念或公式/重点/重点-全称量词命题的否定|重点-全称量词命题的否定]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-全称量词命题的否定|知识点-全称量词命题的否定]]\n![[KnowledgeGraph/总结性知识点/总结-全称量词命题和存在量词命题的否定|总结-全称量词命题和存在量词命题的否定]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-全称量词命题的否定.md",
       "mathmap_atom_id": "K65521e7db5780d",
       "x": 1280,
@@ -41,7 +41,7 @@
     {
       "id": "13584190fa44dcc8",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]\n![[KnowledgeGraph/概念或公式/重点/重点-存在量词命题的否定|重点-存在量词命题的否定]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-存在量词命题的否定|知识点-存在量词命题的否定]]\n![[KnowledgeGraph/总结性知识点/总结-全称量词命题和存在量词命题的否定|总结-全称量词命题和存在量词命题的否定]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-存在量词命题的否定.md",
       "mathmap_atom_id": "Ka81b0b84638046",
       "x": 1280,
@@ -61,7 +61,7 @@
     {
       "id": "3b86932eb19e1971",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-存在量词与存在量词命题|知识点-存在量词与存在量词命题]]\n![[KnowledgeGraph/概念或公式/重点/重点-存在量词与存在量词命题|重点-存在量词与存在量词命题]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-存在量词与存在量词命题|知识点-存在量词与存在量词命题]]\n![[KnowledgeGraph/总结性知识点/总结-存在量词与存在量词命题|总结-存在量词与存在量词命题]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-存在量词与存在量词命题.md",
       "mathmap_atom_id": "K1b83ed03e7bec5",
       "x": 700,
@@ -72,7 +72,7 @@
     {
       "id": "fe0c09ee2143b769",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-全称量词与全称量词命题|知识点-全称量词与全称量词命题]]\n![[KnowledgeGraph/概念或公式/重点/重点-全称量词与全称量词命题|重点-全称量词与全称量词命题]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-全称量词与全称量词命题|知识点-全称量词与全称量词命题]]\n![[KnowledgeGraph/总结性知识点/总结-全称量词与全称量词命题|总结-全称量词与全称量词命题]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-全称量词与全称量词命题.md",
       "mathmap_atom_id": "Kaae1a6acf89946",
       "x": 700,

@@ -39,7 +39,7 @@
     {
       "id": "1bdda0e5a78b9d71",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多面体与旋转体|知识点-多面体与旋转体]]\n![[KnowledgeGraph/概念或公式/重点/重点-多面体与旋转体|重点-多面体与旋转体]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-多面体与旋转体|知识点-多面体与旋转体]]\n![[KnowledgeGraph/总结性知识点/总结-空间几何体|总结-空间几何体]]\n![[KnowledgeGraph/总结性知识点/总结-多面体|总结-多面体]]\n![[KnowledgeGraph/总结性知识点/总结-旋转体|总结-旋转体]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-多面体与旋转体.md",
       "x": 350,
       "y": 340,
@@ -50,7 +50,7 @@
     {
       "id": "8aa6c6d5b0b0e155",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱柱的结构特征与分类|知识点-棱柱的结构特征与分类]]\n![[KnowledgeGraph/概念或公式/重点/重点-棱柱的结构特征与分类|重点-棱柱的结构特征与分类]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱柱的结构特征与分类|知识点-棱柱的结构特征与分类]]\n![[KnowledgeGraph/总结性知识点/总结-棱柱|总结-棱柱]]\n![[KnowledgeGraph/总结性知识点/总结-正棱柱的结构特征|总结-正棱柱的结构特征]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱柱的结构特征与分类.md",
       "x": 930,
       "y": 80,
@@ -61,7 +61,7 @@
     {
       "id": "094ab81ebc5ae6fe",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱锥的结构特征与正棱锥|知识点-棱锥的结构特征与正棱锥]]\n![[KnowledgeGraph/概念或公式/重点/重点-棱锥的结构特征与正棱锥|重点-棱锥的结构特征与正棱锥]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱锥的结构特征与正棱锥|知识点-棱锥的结构特征与正棱锥]]\n![[KnowledgeGraph/总结性知识点/总结-棱锥|总结-棱锥]]\n![[KnowledgeGraph/总结性知识点/总结-正棱锥的相关概念及性质|总结-正棱锥的相关概念及性质]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱锥的结构特征与正棱锥.md",
       "x": 930,
       "y": 340,
@@ -72,7 +72,7 @@
     {
       "id": "304e66849784d114",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-圆柱的结构特征与表示|知识点-圆柱的结构特征与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-圆柱的结构特征与表示|重点-圆柱的结构特征与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-圆柱的结构特征与表示|知识点-圆柱的结构特征与表示]]\n![[KnowledgeGraph/总结性知识点/总结-圆柱、圆锥、圆台和球|总结-圆柱、圆锥、圆台和球]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆柱的结构特征与表示.md",
       "x": 930,
       "y": 600,
@@ -83,7 +83,7 @@
     {
       "id": "56fa87126be19ab8",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱台的结构特征与表示|知识点-棱台的结构特征与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-棱台的结构特征与表示|重点-棱台的结构特征与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-棱台的结构特征与表示|知识点-棱台的结构特征与表示]]\n![[KnowledgeGraph/总结性知识点/总结-棱台|总结-棱台]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-棱台的结构特征与表示.md",
       "x": 1510,
       "y": 210,
@@ -94,7 +94,7 @@
     {
       "id": "39264f7645d7f3d2",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-圆锥的结构特征与表示|知识点-圆锥的结构特征与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-圆锥的结构特征与表示|重点-圆锥的结构特征与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-圆锥的结构特征与表示|知识点-圆锥的结构特征与表示]]\n![[KnowledgeGraph/总结性知识点/总结-圆柱、圆锥、圆台和球|总结-圆柱、圆锥、圆台和球]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆锥的结构特征与表示.md",
       "x": 1510,
       "y": 470,
@@ -105,7 +105,7 @@
     {
       "id": "2f779084f09705f3",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-圆台的结构特征与表示|知识点-圆台的结构特征与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-圆台的结构特征与表示|重点-圆台的结构特征与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-圆台的结构特征与表示|知识点-圆台的结构特征与表示]]\n![[KnowledgeGraph/总结性知识点/总结-圆柱、圆锥、圆台和球|总结-圆柱、圆锥、圆台和球]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-圆台的结构特征与表示.md",
       "x": 2090,
       "y": 340,
@@ -116,7 +116,7 @@
     {
       "id": "e763740c4796a28c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-球与常见简单几何体的分类|知识点-球与常见简单几何体的分类]]\n![[KnowledgeGraph/概念或公式/重点/重点-球与常见简单几何体的分类|重点-球与常见简单几何体的分类]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-球与常见简单几何体的分类|知识点-球与常见简单几何体的分类]]\n![[KnowledgeGraph/总结性知识点/总结-空间几何体|总结-空间几何体]]\n![[KnowledgeGraph/总结性知识点/总结-圆柱、圆锥、圆台和球|总结-圆柱、圆锥、圆台和球]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-球与常见简单几何体的分类.md",
       "x": 2670,
       "y": 340,
@@ -127,7 +127,7 @@
     {
       "id": "c00e1937e0b2e83d",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简单组合体的结构与构成形式|知识点-简单组合体的结构与构成形式]]\n![[KnowledgeGraph/概念或公式/重点/重点-简单组合体的结构与构成形式|重点-简单组合体的结构与构成形式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-简单组合体的结构与构成形式|知识点-简单组合体的结构与构成形式]]\n![[KnowledgeGraph/总结性知识点/总结-简单组合体|总结-简单组合体]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-简单组合体的结构与构成形式.md",
       "x": 3250,
       "y": 340,

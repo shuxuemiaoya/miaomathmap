@@ -5,7 +5,7 @@ title: "二项分布均值公式E(X)=np的代数证明"
 knowledge_number: 1194
 learning_objective: "能利用吸收恒等式 $kC_n^k = nC_{n-1}^{k-1}$ 与二项式定理严格证明 $E(X)=np$。"
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-二项分布均值与方差公式（含n=1,2特例验证）.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-二项式定理的猜想与组合证明.md]]"]
-被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.4 二项分布与超几何分布/二项分布.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-二项分布均值公式E(X)=np的代数证明.md]]"]
+被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.4 二项分布与超几何分布/二项分布.md]]"]
 被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第三册/canvas-二项分布与超几何分布.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第三册/canvas-二项分布.canvas]]"]
 ---
 

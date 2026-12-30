@@ -39,7 +39,7 @@
     {
       "id": "b52d1e0a55d683d6",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示|知识点-交集的概念与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-交集的概念与表示|重点-交集的概念与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示|知识点-交集的概念与表示]]\n![[KnowledgeGraph/总结性知识点/总结-交集的定义、表示与性质|总结-交集的定义、表示与性质]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-交集的概念与表示.md",
       "mathmap_atom_id": "K48fb147bce6c81",
       "x": 830,
@@ -50,7 +50,7 @@
     {
       "id": "f2d627da1a47f388",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-补集的概念与表示|重点-补集的概念与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-补集的概念与表示|知识点-补集的概念与表示]]\n![[KnowledgeGraph/总结性知识点/总结-全集与补集的定义、表示与性质|总结-全集与补集的定义、表示与性质]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-补集的概念与表示.md",
       "mathmap_atom_id": "K6fb60c5c28ffb5",
       "x": 830,
@@ -61,7 +61,7 @@
     {
       "id": "b3b92bd590945b3c",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示|知识点-并集的概念与表示]]\n![[KnowledgeGraph/概念或公式/重点/重点-并集的概念与表示|重点-并集的概念与表示]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示|知识点-并集的概念与表示]]\n![[KnowledgeGraph/总结性知识点/总结-并集的定义、表示与性质|总结-并集的定义、表示与性质]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-并集的概念与表示.md",
       "mathmap_atom_id": "K121b61a6d8689b",
       "x": 830,
@@ -72,7 +72,7 @@
     {
       "id": "619dca04012c01dc",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]\n![[KnowledgeGraph/概念或公式/重点/重点-全集的概念与研究范围|重点-全集的概念与研究范围]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-全集的概念与研究范围|知识点-全集的概念与研究范围]]\n![[KnowledgeGraph/总结性知识点/总结-全集与补集的定义、表示与性质|总结-全集与补集的定义、表示与性质]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-全集的概念与研究范围.md",
       "mathmap_atom_id": "K0b57ac2cea9d3e",
       "x": 256,

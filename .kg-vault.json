@@ -2,5 +2,6 @@
   "subject": "math",
   "content_directory": "KnowledgeGraph",
   "explanatory_knowledge_dir": "讲解性知识点",
-  "summary_knowledge_dir": "总结性知识点"
+  "summary_knowledge_dir": "总结性知识点",
+  "direct_summaries_only": true
 }

@@ -39,7 +39,7 @@
     {
       "id": "38b4c94011dcf2a5",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的加法法则|知识点-复数的加法法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数的加法法则|重点-复数的加法法则]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的加法法则|知识点-复数的加法法则]]\n![[KnowledgeGraph/总结性知识点/总结-复数的加法|总结-复数的加法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的加法法则.md",
       "x": 350,
       "y": 340,
@@ -50,7 +50,7 @@
     {
       "id": "4322e148d16d0d2d",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数加法的几何意义|知识点-复数加法的几何意义]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数加法的几何意义|重点-复数加法的几何意义]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数加法的几何意义|知识点-复数加法的几何意义]]\n![[KnowledgeGraph/总结性知识点/总结-复数的加法|总结-复数的加法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数加法的几何意义.md",
       "x": 350,
       "y": 600,
@@ -61,7 +61,7 @@
     {
       "id": "fa8e4036342590b1",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的乘法法则|知识点-复数的乘法法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数的乘法法则|重点-复数的乘法法则]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的乘法法则|知识点-复数的乘法法则]]\n![[KnowledgeGraph/总结性知识点/总结-复数的乘法|总结-复数的乘法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的乘法法则.md",
       "x": 350,
       "y": 860,
@@ -72,7 +72,7 @@
     {
       "id": "02333ca8f2e24782",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数加法的运算律|知识点-复数加法的运算律]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数加法的运算律|重点-复数加法的运算律]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数加法的运算律|知识点-复数加法的运算律]]\n![[KnowledgeGraph/总结性知识点/总结-复数的加法|总结-复数的加法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数加法的运算律.md",
       "x": 930,
       "y": 80,
@@ -83,7 +83,7 @@
     {
       "id": "76dfaf8d6583e724",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的减法法则|知识点-复数的减法法则]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数的减法法则|重点-复数的减法法则]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的减法法则|知识点-复数的减法法则]]\n![[KnowledgeGraph/总结性知识点/总结-复数的减法|总结-复数的减法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的减法法则.md",
       "x": 930,
       "y": 340,
@@ -94,7 +94,7 @@
     {
       "id": "46127b3944b15b82",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数乘法的运算律|知识点-复数乘法的运算律]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数乘法的运算律|重点-复数乘法的运算律]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数乘法的运算律|知识点-复数乘法的运算律]]\n![[KnowledgeGraph/总结性知识点/总结-复数的乘法|总结-复数的乘法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数乘法的运算律.md",
       "x": 930,
       "y": 600,
@@ -105,7 +105,7 @@
     {
       "id": "9ba4dc3e74b983c1",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的除法法则与分母实数化|知识点-复数的除法法则与分母实数化]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数的除法法则与分母实数化|重点-复数的除法法则与分母实数化]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数的除法法则与分母实数化|知识点-复数的除法法则与分母实数化]]\n![[KnowledgeGraph/总结性知识点/总结-复数的除法|总结-复数的除法]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数的除法法则与分母实数化.md",
       "x": 930,
       "y": 860,
@@ -116,7 +116,7 @@
     {
       "id": "94a74a5503afe479",
       "type": "text",
-      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数范围内实系数一元二次方程的求根公式|知识点-复数范围内实系数一元二次方程的求根公式]]\n![[KnowledgeGraph/概念或公式/重点/重点-复数范围内实系数一元二次方程的求根公式|重点-复数范围内实系数一元二次方程的求根公式]]",
+      "text": "[[KnowledgeGraph/讲解性知识点/知识点-复数范围内实系数一元二次方程的求根公式|知识点-复数范围内实系数一元二次方程的求根公式]]\n![[KnowledgeGraph/总结性知识点/总结-在复数范围内实系数一元二次方程的根|总结-在复数范围内实系数一元二次方程的根]]",
       "mathmap_file": "KnowledgeGraph/讲解性知识点/知识点-复数范围内实系数一元二次方程的求根公式.md",
       "x": 930,
       "y": 1120,
