@@ -7,7 +7,6 @@ learning_objective: "能由坐标轴对称类比写出焦点在 y 轴上的椭�
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-椭圆、焦点与焦距.md]]"]
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-2 椭圆的方程与简单几何性质.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.1 椭圆/讲解片段/讲解-椭圆标准方程的建立-03.md]]", "[[KnowledgeGraph/总结性知识点/总结-2 椭圆的方程与简单几何性质.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第一册/canvas-椭圆.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第一册/canvas-椭圆及其标准方程.canvas]]"]
 ---
 
 容易知道，此时椭圆的方程是

@@ -13,7 +13,7 @@ member_atom_ids: ["Q070000003560", "Q070000003561", "Q070000003562", "Q070000003
 所属组织: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md#4.2 等差数列]]"]
 相关知识组织: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.2 等差数列/等差数列的前 n 项和公式.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.2 等差数列/等差数列的前 n 项和公式.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
 ---
 
 ## 练习

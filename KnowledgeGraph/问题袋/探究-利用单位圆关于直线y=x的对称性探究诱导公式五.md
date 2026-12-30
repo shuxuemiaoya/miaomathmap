@@ -5,7 +5,7 @@ title: "探究-利用单位圆关于直线y=x的对称性探究诱导公式五"
 引出知识点: ["[[KnowledgeGraph/讲解性知识点/知识点-诱导公式五.md]]"]
 来源: ["人教A版高中数学·必修第一册"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/5.3 诱导公式/诱导公式五至六.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-诱导公式五至六.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-诱导公式五至六.canvas]]"]
 ---
 
 下面在探究 1 的基础上继续探究.

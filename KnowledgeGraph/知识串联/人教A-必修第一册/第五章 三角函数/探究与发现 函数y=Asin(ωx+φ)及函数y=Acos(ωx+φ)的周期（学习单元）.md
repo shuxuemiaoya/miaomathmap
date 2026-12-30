@@ -13,6 +13,7 @@ title: "探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期"
 learning_objective: "掌握利用换元法推导函数 y=Asin(ωx+φ) 及 y=Acos(ωx+φ)（A≠0, ω≠0）的最小正周期公式 T=2π/|ω|，并探究一般周期函数 f(ωx) 的周期规律。"
 所属组织: ["[[KnowledgeGraph/组织层/人教A-必修第一册.md#第五章 三角函数]]"]
 被引用: ["[[KnowledgeGraph/组织层/人教A-必修第一册.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/二层/人教A-必修第一册/canvas-三角函数.canvas]]"]
 ---
 
 # 探究与发现 函数y=Asin(ωx+φ)及函数y=Acos(ωx+φ)的周期

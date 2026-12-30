@@ -14,9 +14,10 @@ learning_objective: "解释前 n 项和，并由相邻部分和还原通项。"
 所属组织: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md#4.1 数列的概念]]"]
 相关练习组织: ["[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/数列的前 n 项和与通项的关系练习.md]]"]
 相关练习组织（范围关联）: ["[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/习题4.1.md]]"]
-canvas: ["[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
+canvas: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
 被引用: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md]]"]
 被题型引用: ["[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/数列的前 n 项和与通项的关系练习.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-选择性必修第二册/canvas-数列的概念.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
 ---
 
 # 数列的前 n 项和与通项的关系

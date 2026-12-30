@@ -7,7 +7,6 @@ learning_objective: "能识别并写出焦点在 y 轴上的双曲线标准方�
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-双曲线、焦点与焦距.md]]"]
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-双曲线的标准方程与几何性质.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.2 双曲线/讲解片段/讲解-双曲线标准方程的建立-03.md]]", "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.2 双曲线/讲解片段/讲解-双曲线标准方程的建立-04.md]]", "[[KnowledgeGraph/总结性知识点/总结-双曲线的标准方程与几何性质.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第一册/canvas-双曲线.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第一册/canvas-双曲线及其标准方程.canvas]]"]
 ---
 
 如图3.2-4，双曲线的焦距为 $2c$ ，焦点分别是 $F_{1}(0, - c)$ $F_{2}(0,c),a,b$ 的意义同上，这时双曲线的方程是

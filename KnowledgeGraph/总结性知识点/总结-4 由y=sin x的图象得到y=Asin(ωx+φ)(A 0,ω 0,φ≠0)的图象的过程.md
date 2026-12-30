@@ -14,7 +14,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变�
 星级: 3
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/二次理解/二次理解-两种图象变换途径的区别.md]]", "[[KnowledgeGraph/使用方法/使用方法-1 “五点法”作三角函数的图象.md]]", "[[KnowledgeGraph/使用方法/使用方法-2 三角函数图象的变换.md]]", "[[KnowledgeGraph/小提示/小提示-三角函数图象变换口诀与自变量原则.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-5.6 函数 y=A sin(ωx+φ) 知识图谱.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-第五章 三角函数知识结构图.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 **途径 1 先平移后伸缩**

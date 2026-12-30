@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "75d5f7d4140a4aef",
+      "type": "text",
+      "text": "# [[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算|空间向量的数量积运算]]",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "8152e8aa126c5a0e",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E5%8F%8A%E5%85%B6%E8%BF%90%E7%AE%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "df0b995d209253db",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/空间向量的数量积运算练习|空间向量的数量积运算练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "cf7f0c1901782f4d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算#夹角与数量积|1 · 夹角与数量积]]\n![[KnowledgeGraph/总结性知识点/总结-空间向量的数量积|总结-空间向量的数量积]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算.md",
+      "mathmap_lesson_id": "rja-selective-1:l1.1.2:unit"
+    },
+    {
+      "id": "f19e71e897e767fd",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算|2 · 空间向量数量积的定义及基本性质]]\n![[KnowledgeGraph/总结性知识点/总结-空间向量的数量积|总结-空间向量的数量积]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算.md",
+      "mathmap_lesson_id": "rja-selective-1:l1.1.2:unit"
+    },
+    {
+      "id": "735c9f5512f50113",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算#投影向量|3 · 空间向量在向量和直线上的投影]]",
+      "x": 450,
+      "y": 790,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算.md",
+      "mathmap_lesson_id": "rja-selective-1:l1.1.2:unit"
+    },
+    {
+      "id": "035d6c45215b4989",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-空间向量投影的意义|思考-空间向量投影的意义]]",
+      "x": -50,
+      "y": 892,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "f0e0572270299ace",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算#投影向量|4 · 空间向量在平面上的投影]]",
+      "x": 450,
+      "y": 1115,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算.md",
+      "mathmap_lesson_id": "rja-selective-1:l1.1.2:unit"
+    },
+    {
+      "id": "032d1e25e30073a3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算#数量积的运算律|5 · 数量积的运算律]]\n![[KnowledgeGraph/总结性知识点/总结-空间向量的数量积|总结-空间向量的数量积]]",
+      "x": 450,
+      "y": 1375,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.1 空间向量及其运算/空间向量的数量积运算.md",
+      "mathmap_lesson_id": "rja-selective-1:l1.1.2:unit"
+    },
+    {
+      "id": "4ee32be5bb8b5280",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-数量积与实数乘法的差异|思考-数量积与实数乘法的差异]]",
+      "x": 1030,
+      "y": 1298,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "0be34e85e245b152",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000001200|例 2]]",
+      "x": 1030,
+      "y": 1418,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a40ab18c0f3dce55",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000001201|例 3]]",
+      "x": 1030,
+      "y": 1538,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "5165c71b8770face",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-向量法与综合法证明线面垂直|思考-向量法与综合法证明线面垂直]]",
+      "x": 1030,
+      "y": 1658,
+      "width": 250,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "fea77c55ae6114cb",
+      "fromNode": "035d6c45215b4989",
+      "fromSide": "right",
+      "toNode": "735c9f5512f50113",
+      "toSide": "left"
+    },
+    {
+      "id": "db95db021c15cc58",
+      "fromNode": "032d1e25e30073a3",
+      "fromSide": "right",
+      "toNode": "4ee32be5bb8b5280",
+      "toSide": "left"
+    },
+    {
+      "id": "57d3e53df2769881",
+      "fromNode": "032d1e25e30073a3",
+      "fromSide": "right",
+      "toNode": "0be34e85e245b152",
+      "toSide": "left"
+    },
+    {
+      "id": "77088e4c3dec70bf",
+      "fromNode": "032d1e25e30073a3",
+      "fromSide": "right",
+      "toNode": "a40ab18c0f3dce55",
+      "toSide": "left"
+    },
+    {
+      "id": "6c86d752c465742b",
+      "fromNode": "032d1e25e30073a3",
+      "fromSide": "right",
+      "toNode": "5165c71b8770face",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "l1.1.2",
+    "source_id": "rja-selective-1",
+    "lesson_ids": [
+      "rja-selective-1:l1.1.2:unit"
+    ]
+  }
+}

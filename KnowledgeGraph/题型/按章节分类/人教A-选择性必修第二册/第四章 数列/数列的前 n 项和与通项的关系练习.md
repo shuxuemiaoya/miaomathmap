@@ -13,7 +13,7 @@ member_atom_ids: ["Q070000003532", "Q070000003533", "Q070000003534", "Q070000003
 所属组织: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md#4.1 数列的概念]]"]
 相关知识组织: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.1 数列的概念/数列的前 n 项和与通项的关系.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.1 数列的概念/数列的前 n 项和与通项的关系.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
 ---
 
 ## 练习

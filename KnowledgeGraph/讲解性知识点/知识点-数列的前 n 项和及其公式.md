@@ -7,7 +7,6 @@ learning_objective: "理解数列前 n 项和 S_n 的定义与前 n 项和公式
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-通项公式的含义.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的概念、项与分类.md]]"]
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-数列的前n项和及a_n与S_n的关系.md]]"]
 被引用: ["[[KnowledgeGraph/讲解性知识点/知识点-由前 n 项和求通项公式.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-等比数列的前 n 项和公式.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-高斯首尾配对求和法.md]]", "[[KnowledgeGraph/总结性知识点/总结-数列的前n项和及a_n与S_n的关系.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-数列的概念.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
 ---
 已知数列 $\{a_{n}\}$ 的前 $n$ 项和公式为 $S_{n} = n^{2} + n$ 
 

@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "6131bed1deec186a",
+      "type": "text",
+      "text": "# [[KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用|正态曲线的性质与参数应用]]",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "5563ade1341a7b31",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%89%E5%86%8C/canvas-%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "681dbb6d52cbe25e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第三册/第七章 随机变量及其分布/正态曲线的性质与参数应用练习|正态曲线的性质与参数应用练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "87513e299cf5e4df",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用#正态曲线的峰值、对称性及尾部行为|1 · 正态曲线的峰值、对称性及尾部行为]]\n![[KnowledgeGraph/总结性知识点/总结-正态曲线的特点|总结-正态曲线的特点]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用.md",
+      "mathmap_lesson_id": "rja-selective-3:l7.5.2:unit"
+    },
+    {
+      "id": "8314fd9c97f8f1cf",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/观察-观察正态曲线的形状|观察-观察正态曲线的形状]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "6f5f4aa1b6289f14",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用#正态模型两参数的图形意义、均值和方差|2 · 正态模型两参数的图形意义、均值和方差]]\n![[KnowledgeGraph/总结性知识点/总结-正态分布|总结-正态分布]]\n![[KnowledgeGraph/总结性知识点/总结-正态曲线的特点|总结-正态曲线的特点]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用.md",
+      "mathmap_lesson_id": "rja-selective-3:l7.5.2:unit"
+    },
+    {
+      "id": "b844dcce44936f74",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-均值参数和尺度参数如何改变正态曲线|思考-均值参数和尺度参数如何改变正态曲线]]",
+      "x": -50,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "dae3f02cba096b53",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003955|例题]]",
+      "x": 1030,
+      "y": 502,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "323ea5a7bc6cc7be",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用#标准差区间的概率与三倍标准差原则|3 · 标准差区间的概率与三倍标准差原则]]\n![[KnowledgeGraph/总结性知识点/总结-3σ原则|总结-3σ原则]]",
+      "x": 450,
+      "y": 725,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第三册/第七章 随机变量及其分布/7.5 正态分布/正态曲线的性质与参数应用.md",
+      "mathmap_lesson_id": "rja-selective-3:l7.5.2:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "c725e0d8b694ac5c",
+      "fromNode": "8314fd9c97f8f1cf",
+      "fromSide": "right",
+      "toNode": "87513e299cf5e4df",
+      "toSide": "left"
+    },
+    {
+      "id": "6faae4218e9ae8ab",
+      "fromNode": "b844dcce44936f74",
+      "fromSide": "right",
+      "toNode": "6f5f4aa1b6289f14",
+      "toSide": "left"
+    },
+    {
+      "id": "d4cb6be15b871a96",
+      "fromNode": "6f5f4aa1b6289f14",
+      "fromSide": "right",
+      "toNode": "dae3f02cba096b53",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-3",
+    "lesson_ids": [
+      "rja-selective-3:l7.5.2:unit"
+    ]
+  }
+}

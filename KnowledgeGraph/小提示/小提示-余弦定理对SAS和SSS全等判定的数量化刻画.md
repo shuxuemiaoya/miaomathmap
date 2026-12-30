@@ -7,7 +7,7 @@ tags: ["余弦定理", "全等判定"]
 来源: ["人教A版高中数学·必修第二册"]
 来源知识点: ["[[KnowledgeGraph/讲解性知识点/知识点-余弦定理的推论.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第二册/第六章 平面向量及其应用/6.4 平面向量的应用/6.4.3.1 余弦定理.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-余弦定理的推论.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/四层/人教A-必修第二册/canvas-余弦定理.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第二册/canvas-余弦定理.canvas]]"]
 ---
 
 余弦定理及其推论把用“SAS”（两边及其夹角）和“SSS”（三边）判定三角形全等的定性几何结论，从数量化的角度转化为了可直接定量计算的公式。

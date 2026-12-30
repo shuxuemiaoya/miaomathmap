@@ -7,7 +7,6 @@ learning_objective: "掌握 a_1=S_1 与 a_n=S_n-S_{n-1}（n≥2）的关系，�
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式.md]]"]
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-数列的前n项和及a_n与S_n的关系.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第四章 数列/4.1 数列的概念/讲解片段/讲解-由 n²+n 求原数列的通项-02.md]]", "[[KnowledgeGraph/总结性知识点/总结-数列的前n项和及a_n与S_n的关系.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-数列的概念.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-数列的前 n 项和与通项的关系.canvas]]"]
 ---
 
 显然 $S_{1}=a_{1}$ ，而 $S_{n-1}=a_{1}+a_{2}+\cdots+a_{n-1}\quad(n\geqslant2)$ ，于是我们有

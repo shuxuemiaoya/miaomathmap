@@ -12,7 +12,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y
 星级: 2
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-参数 A 对函数 y=Asin(ωx+φ) 图象的纵坐标伸缩变换.md]]", "[[KnowledgeGraph/二次理解/二次理解-参数A的几何意义及纵向伸缩变换推广.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-5.6 函数 y=A sin(ωx+φ) 知识图谱.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-第五章 三角函数知识结构图.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 在同一平面直角坐标系中作出函数 $y=\sin\left(2x+\frac{\pi}{3}\right)$ 和 $y=3\sin\left(2x+\frac{\pi}{3}\right)$ 的图象，如图。

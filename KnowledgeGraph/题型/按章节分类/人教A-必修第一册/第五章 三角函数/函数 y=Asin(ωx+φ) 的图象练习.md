@@ -13,7 +13,7 @@ member_atom_ids: ["Q070000000564", "Q070000000565", "Q070000000566", "Q070000000
 所属组织: ["[[KnowledgeGraph/组织层/人教A-必修第一册.md#5.6 函数 y=Asin(ωx+φ)]]"]
 相关知识组织: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 ![](../../../../%E4%B9%A0%E9%A2%98/Q070000000564.md)

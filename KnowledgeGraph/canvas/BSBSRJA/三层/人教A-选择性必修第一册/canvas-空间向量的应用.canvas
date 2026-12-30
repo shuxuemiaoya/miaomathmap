@@ -1,0 +1,361 @@
+{
+  "nodes": [
+    {
+      "id": "291a6a333dcd2993",
+      "type": "text",
+      "text": "# 1.4 空间向量的应用\n[课时详图：用向量表示空间中的点、直线和平面](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E5%90%91%E9%87%8F%E8%A1%A8%E7%A4%BA%E7%A9%BA%E9%97%B4%E4%B8%AD%E7%9A%84%E7%82%B9%E3%80%81%E7%9B%B4%E7%BA%BF%E5%92%8C%E5%B9%B3%E9%9D%A2.canvas)\n[课时详图：用向量研究直线、平面的平行](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E5%90%91%E9%87%8F%E7%A0%94%E7%A9%B6%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%B9%B3%E8%A1%8C.canvas)\n[课时详图：用向量研究直线、平面的垂直](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E5%90%91%E9%87%8F%E7%A0%94%E7%A9%B6%E7%9B%B4%E7%BA%BF%E3%80%81%E5%B9%B3%E9%9D%A2%E7%9A%84%E5%9E%82%E7%9B%B4.canvas)\n[课时详图：用空间向量研究距离问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E7%A0%94%E7%A9%B6%E8%B7%9D%E7%A6%BB%E9%97%AE%E9%A2%98.canvas)\n[课时详图：用空间向量研究夹角问题](../../%E5%9B%9B%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%94%A8%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E7%A0%94%E7%A9%B6%E5%A4%B9%E8%A7%92%E9%97%AE%E9%A2%98.canvas)",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 204
+    },
+    {
+      "id": "5ace45b1319b4291",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%BA%8C%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "58711028fdb53ccb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第一册/第一章 空间向量与立体几何/习题1.4|习题1.4]]",
+      "x": 1220,
+      "y": -235,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "4217bca906889a76",
+      "type": "text",
+      "text": "![](../../../../%E9%97%AE%E9%A2%98%E8%A2%8B/%E6%83%85%E5%A2%83%E5%BC%95%E5%85%A5-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E5%87%A0%E4%BD%95%E8%A6%81%E7%B4%A0%E7%9A%84%E5%AF%B9%E5%BA%94.md)",
+      "x": -220,
+      "y": 965,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "87d704a11cab0f3a",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面|用向量表示空间中的点、直线和平面]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面#空间点的位置向量|1 · 空间点的位置向量]]\n![[KnowledgeGraph/总结性知识点/总结-空间中点、直线和平面的向量表示|总结-空间中点、直线和平面的向量表示]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面.md",
+      "x": 350,
+      "y": 925,
+      "width": 330,
+      "height": 200,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1a:unit"
+    },
+    {
+      "id": "d0b1584830073692",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面|用向量表示空间中的点、直线和平面]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面#空间直线的向量表示|2 · 空间直线的向量表示]]\n![[KnowledgeGraph/总结性知识点/总结-空间中点、直线和平面的向量表示|总结-空间中点、直线和平面的向量表示]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面.md",
+      "x": 930,
+      "y": 795,
+      "width": 330,
+      "height": 200,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1a:unit"
+    },
+    {
+      "id": "a254bcff2c36755b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面|用向量表示空间中的点、直线和平面]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面|3 · 空间平面的向量表示式]]\n![[KnowledgeGraph/总结性知识点/总结-空间中点、直线和平面的向量表示|总结-空间中点、直线和平面的向量表示]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面.md",
+      "x": 930,
+      "y": 1055,
+      "width": 330,
+      "height": 200,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1a:unit"
+    },
+    {
+      "id": "2d9193765752740c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面|用向量表示空间中的点、直线和平面]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面#平面的法向量|4 · 平面的法向量]]\n![[KnowledgeGraph/总结性知识点/总结-平面的法向量|总结-平面的法向量]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量表示空间中的点、直线和平面.md",
+      "x": 1510,
+      "y": 892,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1a:unit"
+    },
+    {
+      "id": "27b78c60bb3de850",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行|用向量研究直线、平面的平行]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行#空间平行关系的向量判定|1 · 空间平行关系的向量判定]]\n![[KnowledgeGraph/总结性知识点/总结-空间线、面位置关系的判定|总结-空间线、面位置关系的判定]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行.md",
+      "x": 2090,
+      "y": 80,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1b:unit"
+    },
+    {
+      "id": "510e0d9a37ab82e5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行|用向量研究直线、平面的平行]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行#空间平行关系的向量判定|2 · 空间平行关系的向量判定]]\n![[KnowledgeGraph/总结性知识点/总结-空间线、面位置关系的判定|总结-空间线、面位置关系的判定]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行.md",
+      "x": 2090,
+      "y": 405,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1b:unit"
+    },
+    {
+      "id": "84ed670201c35777",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行|用向量研究直线、平面的平行]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行#空间平行关系的向量判定|3 · 空间平行关系的向量判定]]\n![[KnowledgeGraph/总结性知识点/总结-空间线、面位置关系的判定|总结-空间线、面位置关系的判定]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的平行.md",
+      "x": 2090,
+      "y": 730,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1b:unit"
+    },
+    {
+      "id": "de6024e0c20cb2f1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直|用向量研究直线、平面的垂直]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直#空间垂直关系的向量判定|1 · 空间垂直关系的向量判定]]\n![[KnowledgeGraph/总结性知识点/总结-空间线、面位置关系的判定|总结-空间线、面位置关系的判定]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直.md",
+      "x": 2090,
+      "y": 1055,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1c:unit"
+    },
+    {
+      "id": "1e1ce296513b2b38",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直|用向量研究直线、平面的垂直]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直#空间垂直关系的向量判定|2 · 空间垂直关系的向量判定]]\n![[KnowledgeGraph/总结性知识点/总结-空间线、面位置关系的判定|总结-空间线、面位置关系的判定]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直.md",
+      "x": 2090,
+      "y": 1380,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1c:unit"
+    },
+    {
+      "id": "5f7a5b480940c272",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直|用向量研究直线、平面的垂直]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直#空间垂直关系的向量判定|3 · 空间垂直关系的向量判定]]\n![[KnowledgeGraph/总结性知识点/总结-空间线、面位置关系的判定|总结-空间线、面位置关系的判定]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用向量研究直线、平面的垂直.md",
+      "x": 2090,
+      "y": 1705,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.1c:unit"
+    },
+    {
+      "id": "9bcdf755947d84d6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题|用空间向量研究距离问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题|1 · 点到空间直线距离的向量方法]]\n![[KnowledgeGraph/总结性知识点/总结-利用空间向量研究空间距离|总结-利用空间向量研究空间距离]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题.md",
+      "x": 2670,
+      "y": 242,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2a:unit"
+    },
+    {
+      "id": "67c32d2c9fe3de21",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题|用空间向量研究距离问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题|2 · 点到平面距离的向量方法]]\n![[KnowledgeGraph/总结性知识点/总结-利用空间向量研究空间距离|总结-利用空间向量研究空间距离]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题.md",
+      "x": 2670,
+      "y": 567,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2a:unit"
+    },
+    {
+      "id": "001cba93a4023146",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题|用空间向量研究夹角问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题#从直线夹角到线面角|1 · 从直线夹角到线面角]]\n![[KnowledgeGraph/总结性知识点/总结-利用空间向量研究空间角|总结-利用空间向量研究空间角]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题.md",
+      "x": 2670,
+      "y": 892,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2b:unit"
+    },
+    {
+      "id": "943816bfce3b4c96",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题|用空间向量研究夹角问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题#从直线夹角到线面角|2 · 从直线夹角到线面角]]\n![[KnowledgeGraph/总结性知识点/总结-利用空间向量研究空间角|总结-利用空间向量研究空间角]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题.md",
+      "x": 2670,
+      "y": 1217,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2b:unit"
+    },
+    {
+      "id": "58ade75df4b6a974",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题|用空间向量研究夹角问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题|3 · 两个平面的夹角及向量公式]]\n![[KnowledgeGraph/总结性知识点/总结-利用空间向量研究空间角|总结-利用空间向量研究空间角]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题.md",
+      "x": 2670,
+      "y": 1542,
+      "width": 330,
+      "height": 265,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2b:unit"
+    },
+    {
+      "id": "e620d3aa32875f58",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题|用空间向量研究距离问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题#向量方法的三步曲|3 · 向量方法的三步曲]]\n![[KnowledgeGraph/总结性知识点/总结-空间向量的坐标运算在立体几何中的应用|总结-空间向量的坐标运算在立体几何中的应用]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究距离问题.md",
+      "x": 3250,
+      "y": 795,
+      "width": 330,
+      "height": 200,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2a:unit"
+    },
+    {
+      "id": "b10ec115c145303c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题|用空间向量研究夹角问题]]\n[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题#反思与方法选择|4 · 反思与方法选择]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第一册/第一章 空间向量与立体几何/1.4 空间向量的应用/用空间向量研究夹角问题.md",
+      "x": 3250,
+      "y": 1055,
+      "width": 330,
+      "height": 200,
+      "mathmap_lesson_id": "rja-selective-1:l1.4.2b:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e3c5ec5ba81313c3",
+      "fromNode": "4217bca906889a76",
+      "fromSide": "right",
+      "toNode": "87d704a11cab0f3a",
+      "toSide": "left"
+    },
+    {
+      "id": "5c732b443a81beea",
+      "fromNode": "87d704a11cab0f3a",
+      "fromSide": "right",
+      "toNode": "d0b1584830073692",
+      "toSide": "left",
+      "label": "表示几何元素"
+    },
+    {
+      "id": "5b417475e2ac0cab",
+      "fromNode": "87d704a11cab0f3a",
+      "fromSide": "right",
+      "toNode": "a254bcff2c36755b",
+      "toSide": "left",
+      "label": "表示几何元素"
+    },
+    {
+      "id": "9475ff6f09c20e4e",
+      "fromNode": "a254bcff2c36755b",
+      "fromSide": "right",
+      "toNode": "2d9193765752740c",
+      "toSide": "left",
+      "label": "垂直刻画"
+    },
+    {
+      "id": "0b879f51e6c41227",
+      "fromNode": "d0b1584830073692",
+      "fromSide": "right",
+      "toNode": "27b78c60bb3de850",
+      "toSide": "left",
+      "label": "方向向量共线"
+    },
+    {
+      "id": "219c2cd73dd38f6c",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "510e0d9a37ab82e5",
+      "toSide": "left",
+      "label": "数量积为零"
+    },
+    {
+      "id": "e5e5a1c93d5789f7",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "84ed670201c35777",
+      "toSide": "left",
+      "label": "法向量共线"
+    },
+    {
+      "id": "ed958ae46f61dea4",
+      "fromNode": "d0b1584830073692",
+      "fromSide": "right",
+      "toNode": "de6024e0c20cb2f1",
+      "toSide": "left",
+      "label": "数量积为零"
+    },
+    {
+      "id": "ae0f094b99152343",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "1e1ce296513b2b38",
+      "toSide": "left",
+      "label": "方向与法向量共线"
+    },
+    {
+      "id": "41727dcf6b94a139",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "5f7a5b480940c272",
+      "toSide": "left",
+      "label": "法向量垂直"
+    },
+    {
+      "id": "3d761b020ac4764a",
+      "fromNode": "d0b1584830073692",
+      "fromSide": "right",
+      "toNode": "9bcdf755947d84d6",
+      "toSide": "left",
+      "label": "向量分解"
+    },
+    {
+      "id": "58bde4c90eb96512",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "67c32d2c9fe3de21",
+      "toSide": "left",
+      "label": "法向投影"
+    },
+    {
+      "id": "289f0e356bb61dde",
+      "fromNode": "d0b1584830073692",
+      "fromSide": "right",
+      "toNode": "001cba93a4023146",
+      "toSide": "left",
+      "label": "向量夹角"
+    },
+    {
+      "id": "fead8f88e8112dea",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "943816bfce3b4c96",
+      "toSide": "left",
+      "label": "余角关系"
+    },
+    {
+      "id": "7791d148d15118db",
+      "fromNode": "2d9193765752740c",
+      "fromSide": "right",
+      "toNode": "58ade75df4b6a974",
+      "toSide": "left",
+      "label": "法向量夹角"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "三层",
+    "scope_key": "1.4 空间向量的应用",
+    "source_id": "rja-selective-1",
+    "lesson_ids": [
+      "rja-selective-1:l1.4.1a:unit",
+      "rja-selective-1:l1.4.1b:unit",
+      "rja-selective-1:l1.4.1c:unit",
+      "rja-selective-1:l1.4.2a:unit",
+      "rja-selective-1:l1.4.2b:unit"
+    ]
+  }
+}

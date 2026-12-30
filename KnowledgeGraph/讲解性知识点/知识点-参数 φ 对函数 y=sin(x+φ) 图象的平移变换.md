@@ -8,7 +8,6 @@ learning_objective: "理解单位圆起点旋转角 φ 与函数图象左右平�
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-φ 对函数 y = sin(x + φ) 图象的影响（左右平移变换）.md]]"]
 小提示: ["[[KnowledgeGraph/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第五章 三角函数/5.6 函数 y=Asin(ωx+φ)/函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-由正弦曲线变换得到函数 y=Asin(ωx+φ) 的图象.md]]", "[[KnowledgeGraph/总结性知识点/总结-φ 对函数 y = sin(x + φ) 图象的影响（左右平移变换）.md]]", "[[KnowledgeGraph/问题袋/思考-参数 A、ω、φ 对函数 y=Asin(ωx+φ) 图象影响的研究思路.md]]", "[[KnowledgeGraph/问题袋/探究-参数 φ 对函数 y=sin(x+φ) 图象影响的实验探究.md]]", "[[KnowledgeGraph/小提示/小提示-正弦曲线先平移后伸缩与先伸缩后平移的易错辨析.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 当起点位于 $Q_{1}$ 时， $\varphi = \frac{\pi}{6}$ ，可得函数 $y = \sin \left(x + \frac{\pi}{6}\right)$ 的图象.
 

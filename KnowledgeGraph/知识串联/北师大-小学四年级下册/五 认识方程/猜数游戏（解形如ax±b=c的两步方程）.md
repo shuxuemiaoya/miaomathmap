@@ -13,9 +13,10 @@ title: "猜数游戏（解形如ax±b=c的两步方程）"
 learning_objective: "能结合猜数游戏情境列出ax±b=c的方程，并综合运用等式性质分步求解与检验。"
 所属组织: ["[[KnowledgeGraph/组织层/北师大-小学四年级下册.md#猜数游戏]]"]
 相关练习组织: ["[[KnowledgeGraph/题型/按章节分类/北师大-小学四年级下册/五 认识方程/猜数游戏练习.md]]"]
-canvas: ["[[KnowledgeGraph/canvas/四层/北师大-小学四年级下册/canvas-猜数游戏（解形如ax±b=c的两步方程）.canvas]]"]
+canvas: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/北师大-小学四年级下册/canvas-猜数游戏（解形如ax±b=c的两步方程）.canvas]]"]
 被引用: ["[[KnowledgeGraph/组织层/北师大-小学四年级下册.md]]"]
 被题型引用: ["[[KnowledgeGraph/题型/按章节分类/北师大-小学四年级下册/五 认识方程/猜数游戏练习.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/二层/北师大-小学四年级下册/canvas-五 认识方程.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/三层/北师大-小学四年级下册/canvas-猜数游戏.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/北师大-小学四年级下册/canvas-猜数游戏（解形如ax±b=c的两步方程）.canvas]]"]
 ---
 
 # 猜数游戏（解形如ax±b=c的两步方程）

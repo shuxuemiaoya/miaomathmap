@@ -14,9 +14,10 @@ learning_objective: "掌握借助公比移位消项的推导，并区分 q=1 和
 所属组织: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md#4.3 等比数列]]"]
 相关练习组织: ["[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/等比数列的前 n 项和公式练习.md]]"]
 相关练习组织（范围关联）: ["[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/习题4.3.md]]"]
-canvas: ["[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等比数列的前 n 项和公式.canvas]]"]
+canvas: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-等比数列的前 n 项和公式.canvas]]"]
 被引用: ["[[KnowledgeGraph/组织层/人教A-选择性必修第二册.md]]"]
 被题型引用: ["[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第四章 数列/等比数列的前 n 项和公式练习.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-选择性必修第二册/canvas-等比数列.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-等比数列的前 n 项和公式.canvas]]"]
 ---
 
 # 等比数列的前 n 项和公式

@@ -15,9 +15,10 @@ learning_objective: "借助数学实验依次探究参数 φ、ω、A 对函数 
 相关练习组织: ["[[KnowledgeGraph/题型/按章节分类/人教A-必修第一册/第五章 三角函数/函数 y=Asin(ωx+φ) 的图象练习.md]]"]
 相关练习组织（范围关联）: ["[[KnowledgeGraph/题型/按章节分类/人教A-必修第一册/第五章 三角函数/习题5.6.md]]"]
 canvas:
-  - "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"
+  - "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"
 被引用: ["[[KnowledgeGraph/组织层/人教A-必修第一册.md]]"]
 被题型引用: ["[[KnowledgeGraph/题型/按章节分类/人教A-必修第一册/第五章 三角函数/函数 y=Asin(ωx+φ) 的图象练习.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/二层/人教A-必修第一册/canvas-三角函数.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 # 函数 y=Asin(ωx+φ) 的图象

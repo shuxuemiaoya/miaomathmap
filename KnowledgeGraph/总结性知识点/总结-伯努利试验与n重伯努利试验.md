@@ -11,7 +11,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-伯努利试验及�
 星级: 2
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-伯努利试验及独立重复试验.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-7.4 二项分布与超几何分布知识图谱.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-第七章 随机变量及其分布知识图谱.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-选择性必修第三册/canvas-二项分布与超几何分布.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第三册/canvas-二项分布.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-选择性必修第三册/canvas-二项分布与超几何分布.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第三册/canvas-二项分布.canvas]]"]
 ---
 
 1. 伯努利试验：只包含两个可能结果的试验叫做伯努利试验。

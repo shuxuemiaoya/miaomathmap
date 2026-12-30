@@ -7,7 +7,6 @@ learning_objective: "理解n次方根与根式的定义、奇偶次方根的符�
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-1 根式（n次方根的定义与性质、根式的定义与性质）.md]]"]
 约定与规定: ["[[KnowledgeGraph/约定与规定/约定-负数无偶次方根与0的n次方根规定.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-必修第一册/第四章 指数函数与对数函数/4.1 指数/4.1.1 n次方根与分数指数幂.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-分数指数幂的意义.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-根式的化简性质.md]]", "[[KnowledgeGraph/总结性知识点/总结-1 根式（n次方根的定义与性质、根式的定义与性质）.md]]", "[[KnowledgeGraph/问题袋/情境引入-分数指数幂意义的引出.md]]", "[[KnowledgeGraph/约定与规定/约定-负数无偶次方根与0的n次方根规定.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/二层/人教A-必修第一册/canvas-指数函数与对数函数.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-指数.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-n次方根与分数指数幂.canvas]]"]
 ---
 
 我们知道：

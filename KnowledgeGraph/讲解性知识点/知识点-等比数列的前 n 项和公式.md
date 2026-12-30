@@ -7,7 +7,6 @@ learning_objective: "掌握用错位相减法推导等比数列前 n 项和公�
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-等比数列的通项公式.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的前 n 项和及其公式.md]]"]
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-等比数列的前 n 项和公式.md]]"]
 被引用: ["[[KnowledgeGraph/讲解性知识点/知识点-中国古代数列求和与垛积方法.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-数列的函数观点、求和方法和推理结构.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-由部分和估算棋盘麦粒总量.md]]", "[[KnowledgeGraph/总结性知识点/总结-等比数列的前 n 项和公式.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等比数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等比数列的前 n 项和公式.canvas]]"]
 ---
 
 设等比数列 $\{a_{n}\}$ 的首项为 $a_1$ ，公比为 $q$ ，则 $\{a_{n}\}$ 的前 $n$ 项和是

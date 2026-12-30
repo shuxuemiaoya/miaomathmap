@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "3fd37fe52ccb6022",
+      "type": "text",
+      "text": "# [[KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质|等式性质与不等式性质]]",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "0387845c489a9749",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%80%A7%E8%B4%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "3487a7496e09ddb4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-必修第一册/第二章 一元二次函数、方程和不等式/等式性质与不等式性质练习|等式性质与不等式性质练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "d42984fb9482b8e7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-运算中的不变性就是性质|小提示-运算中的不变性就是性质]]",
+      "x": 1235,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a20c67b403cc3f9e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-用文字语言表述不等式的性质|思考-用文字语言表述不等式的性质]]",
+      "x": 1235,
+      "y": 230,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c5ea54256e924c9c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000000088|Q070000000088]]",
+      "x": 1235,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "259d05f6cce8ac48",
+      "type": "text",
+      "text": "[[KnowledgeGraph/小提示/小提示-不等式两边同乘或同除时必须关注乘数符号|小提示-不等式两边同乘或同除时必须关注乘数符号]]",
+      "x": 1235,
+      "y": 780,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "3c09c3b58b3743ac",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-梳理等式的基本性质及其研究方法|思考-梳理等式的基本性质及其研究方法]]",
+      "x": 155,
+      "y": 90,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "ef5d70c13c829628",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-类比等式性质猜想并证明不等式的基本性质|探究-类比等式性质猜想并证明不等式的基本性质]]",
+      "x": 155,
+      "y": 350,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c3bde31b8371297b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质#等式的基本性质|1 · 等式的基本性质]]\n![[KnowledgeGraph/总结性知识点/总结-等式的基本性质|总结-等式的基本性质]]",
+      "x": 655,
+      "y": 20,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质.md",
+      "mathmap_lesson_id": "rja-required-1:lesson-2.1.2:unit"
+    },
+    {
+      "id": "3dffc396fd543c8e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质#不等式的对称性、传递性与加乘法则|2 · 不等式的对称性、传递性与加乘法则]]\n![[KnowledgeGraph/总结性知识点/总结-不等式的基本性质|总结-不等式的基本性质]]",
+      "x": 655,
+      "y": 280,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质.md",
+      "mathmap_lesson_id": "rja-required-1:lesson-2.1.2:unit"
+    },
+    {
+      "id": "4936a81dacf54ae4",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质#同向不等式相加、正数同向不等式相乘与正数乘方|3 · 同向不等式相加、正数同向不等式相乘与正数乘方]]\n![[KnowledgeGraph/总结性知识点/总结-不等式的基本性质|总结-不等式的基本性质]]",
+      "x": 655,
+      "y": 590,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-必修第一册/第二章 一元二次函数、方程和不等式/2.1 等式性质与不等式性质/等式性质与不等式性质.md",
+      "mathmap_lesson_id": "rja-required-1:lesson-2.1.2:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "937c25c2f60ecec3",
+      "fromNode": "3c09c3b58b3743ac",
+      "fromSide": "right",
+      "toNode": "c3bde31b8371297b",
+      "toSide": "left"
+    },
+    {
+      "id": "70e71c7ee0ae0edb",
+      "fromNode": "c3bde31b8371297b",
+      "fromSide": "right",
+      "toNode": "d42984fb9482b8e7",
+      "toSide": "left"
+    },
+    {
+      "id": "9e15dc2d2c193d0f",
+      "fromNode": "ef5d70c13c829628",
+      "fromSide": "right",
+      "toNode": "3dffc396fd543c8e",
+      "toSide": "left"
+    },
+    {
+      "id": "9fa4dd2f83439144",
+      "fromNode": "3dffc396fd543c8e",
+      "fromSide": "right",
+      "toNode": "a20c67b403cc3f9e",
+      "toSide": "left"
+    },
+    {
+      "id": "6167b3d2c89c4395",
+      "fromNode": "3dffc396fd543c8e",
+      "fromSide": "right",
+      "toNode": "c5ea54256e924c9c",
+      "toSide": "left"
+    },
+    {
+      "id": "02b6b7afd3360f6d",
+      "fromNode": "3dffc396fd543c8e",
+      "fromSide": "right",
+      "toNode": "259d05f6cce8ac48",
+      "toSide": "left"
+    },
+    {
+      "id": "76e4cc95ad001d22",
+      "fromNode": "c3bde31b8371297b",
+      "fromSide": "bottom",
+      "toNode": "3dffc396fd543c8e",
+      "toSide": "top"
+    },
+    {
+      "id": "98cba4a126f21bc6",
+      "fromNode": "3dffc396fd543c8e",
+      "toNode": "4936a81dacf54ae4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-2.1.2",
+    "source_id": "rja-required-1",
+    "lesson_ids": [
+      "rja-required-1:lesson-2.1.2:unit"
+    ]
+  }
+}

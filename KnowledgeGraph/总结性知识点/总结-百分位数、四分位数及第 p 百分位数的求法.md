@@ -12,7 +12,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-第p百分位数的�
 星级: 2
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-第p百分位数的定义、计算步骤与四分位数.md]]", "[[KnowledgeGraph/二次理解/二次理解-对百分位数的理解.md]]", "[[KnowledgeGraph/使用方法/使用方法-频率分布直方图中众数、中位数、平均数、方差及百分位数的求法.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-9.2 用样本估计总体 知识图谱.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-第九章 统计 知识结构图.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-必修第二册/canvas-用样本估计总体.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第二册/canvas-总体百分位数的估计.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-必修第二册/canvas-用样本估计总体.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第二册/canvas-总体百分位数的估计.canvas]]"]
 ---
 
 1. **百分位数**：一般地，一组数据的第 $p$ 百分位数是这样一个值，它使得这组数据中至少有 $p\%$ 的数据小于或等于这个值，且至少有 $(100-p)\%$ 的数据大于或等于这个值。

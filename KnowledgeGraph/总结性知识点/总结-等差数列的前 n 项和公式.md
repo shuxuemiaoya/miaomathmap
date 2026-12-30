@@ -13,7 +13,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-等差数列的前 n
 重要程度: "★★★"
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-等差数列的前 n 项和公式.md]]", "[[KnowledgeGraph/二次理解/二次理解-对等差数列前 n 项和公式的解读.md]]", "[[KnowledgeGraph/使用方法/使用方法-求数列{ a_n }的前 n 项和的方法.md]]", "[[KnowledgeGraph/使用方法/使用方法-等差数列前 n 项和公式及其应用（方程思想）.md]]", "[[KnowledgeGraph/使用方法/使用方法-错位相减法求差比数列前n项和.md]]", "[[KnowledgeGraph/小提示/小提示-小题速解-利用 Sn n 成等差数列的性质.md]]", "[[KnowledgeGraph/小提示/小提示-错位相减法求等差与等比乘积数列前 n 项和的解题模板.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-4.2 等差数列知识图谱.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-第四章 数列全章知识图谱.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-选择性必修第二册/canvas-等差数列.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-选择性必修第二册/canvas-等差数列.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-选择性必修第二册/canvas-等差数列的前 n 项和公式.canvas]]"]
 ---
 
 设等差数列 $\{a_n\}$ 的公差为 $d$，前 $n$ 项和为 $S_n$，则

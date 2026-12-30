@@ -1,0 +1,195 @@
+{
+  "nodes": [
+    {
+      "id": "9e899067d51a8d88",
+      "type": "text",
+      "text": "# [[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数|基本初等函数的导数]]",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "e27341ae26414678",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "f6ec4b2933ca8fd0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/基本初等函数的导数练习|基本初等函数的导数练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "bc7d42dda94b17f7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#常数函数和恒等函数的导数|1 · 常数函数和恒等函数的导数]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "696a678ab802eb75",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-以导数定义求常用函数的导数|情境引入-以导数定义求常用函数的导数]]",
+      "x": -50,
+      "y": 242,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "72ae2ace51f31737",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#平方函数的导数|2 · 平方函数的导数]]",
+      "x": 450,
+      "y": 465,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "ac93647c27c6cf94",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#倒数函数的导数|4 · 倒数函数的导数]]",
+      "x": 450,
+      "y": 1100,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "6f5610a09e1fce6f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-作倒数函数图像并求切线|探究-作倒数函数图像并求切线]]",
+      "x": 1030,
+      "y": 1202,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "438ee2e300c8b838",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#平方根函数的导数|5 · 平方根函数的导数]]",
+      "x": 450,
+      "y": 1425,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "271c45e714a08db5",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#基本初等函数的导数公式表|6 · 基本初等函数的导数公式表]]\n![[KnowledgeGraph/总结性知识点/总结-基本初等函数的导数公式|总结-基本初等函数的导数公式]]",
+      "x": 450,
+      "y": 1750,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "bd6b715acdbfe7d1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003693|例1]]",
+      "x": 1030,
+      "y": 1700,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "49b4fcb270439918",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003694|例2]]",
+      "x": 1030,
+      "y": 1820,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "a764a85df42edce1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-初始物价变化后重新估计上涨速度|思考-初始物价变化后重新估计上涨速度]]",
+      "x": 1030,
+      "y": 1940,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "518bcdb375502d69",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#立方函数的导数|3 · 立方函数的导数]]",
+      "x": 450,
+      "y": 775,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "109d20329b9b5517",
+      "fromNode": "696a678ab802eb75",
+      "fromSide": "right",
+      "toNode": "bc7d42dda94b17f7",
+      "toSide": "left"
+    },
+    {
+      "id": "798ef88602d3cec7",
+      "fromNode": "ac93647c27c6cf94",
+      "fromSide": "right",
+      "toNode": "6f5610a09e1fce6f",
+      "toSide": "left"
+    },
+    {
+      "id": "04de125011a44ab0",
+      "fromNode": "271c45e714a08db5",
+      "fromSide": "right",
+      "toNode": "bd6b715acdbfe7d1",
+      "toSide": "left"
+    },
+    {
+      "id": "06d7d6a9af2f4ba7",
+      "fromNode": "271c45e714a08db5",
+      "fromSide": "right",
+      "toNode": "49b4fcb270439918",
+      "toSide": "left"
+    },
+    {
+      "id": "3c00ef815d7ba42c",
+      "fromNode": "271c45e714a08db5",
+      "fromSide": "right",
+      "toNode": "a764a85df42edce1",
+      "toSide": "left"
+    },
+    {
+      "id": "fb660c14dbf4e5fe",
+      "fromNode": "bc7d42dda94b17f7",
+      "toNode": "518bcdb375502d69",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2",
+    "lesson_ids": [
+      "rja-selective-2:lesson-5.2.1:unit"
+    ]
+  }
+}

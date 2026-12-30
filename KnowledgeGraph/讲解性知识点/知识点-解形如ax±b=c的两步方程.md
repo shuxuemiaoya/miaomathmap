@@ -6,7 +6,6 @@ knowledge_number: 753
 learning_objective: "能结合猜数游戏情境列出ax±b=c的方程，并综合运用等式性质分步求解与检验。"
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-利用等式性质二解乘除方程.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/北师大-小学四年级下册/五 认识方程/猜数游戏（解形如ax±b=c的两步方程）.md]]", "[[KnowledgeGraph/概念或公式/重点/重点-解形如ax±b=c的两步方程.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/二层/北师大-小学四年级下册/canvas-五 认识方程.canvas]]", "[[KnowledgeGraph/canvas/三层/北师大-小学四年级下册/canvas-猜数游戏.canvas]]", "[[KnowledgeGraph/canvas/四层/北师大-小学四年级下册/canvas-猜数游戏（解形如ax±b=c的两步方程）.canvas]]"]
 ---
 
 心里想一个数，把它乘2，再加上20，等于多少？

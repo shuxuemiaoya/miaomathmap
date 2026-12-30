@@ -1,0 +1,321 @@
+{
+  "nodes": [
+    {
+      "id": "d4562cb87b8f0376",
+      "type": "text",
+      "text": "# 第五章 一元函数的导数及其应用\n[5.1 导数的概念及其意义](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E6%84%8F%E4%B9%89.canvas)\n[5.2 导数的运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E8%BF%90%E7%AE%97.canvas)\n[5.3 导数在研究函数中的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E5%9C%A8%E7%A0%94%E7%A9%B6%E5%87%BD%E6%95%B0%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8.canvas)\n[探究与发现 牛顿法——用导数方法求方程的近似解](../../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8/%E6%8E%A2%E7%A9%B6%E4%B8%8E%E5%8F%91%E7%8E%B0%20%E7%89%9B%E9%A1%BF%E6%B3%95%E2%80%94%E2%80%94%E7%94%A8%E5%AF%BC%E6%95%B0%E6%96%B9%E6%B3%95%E6%B1%82%E6%96%B9%E7%A8%8B%E7%9A%84%E8%BF%91%E4%BC%BC%E8%A7%A3%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[信息技术应用 图形技术与函数性质](../../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8/%E4%BF%A1%E6%81%AF%E6%8A%80%E6%9C%AF%E5%BA%94%E7%94%A8%20%E5%9B%BE%E5%BD%A2%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%87%BD%E6%95%B0%E6%80%A7%E8%B4%A8%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[文献阅读与数学写作- 微积分的创立与发展](../../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%86%99%E4%BD%9C-%20%E5%BE%AE%E7%A7%AF%E5%88%86%E7%9A%84%E5%88%9B%E7%AB%8B%E4%B8%8E%E5%8F%91%E5%B1%95%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[一元函数的导数及其应用 小结](../../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E4%B8%80%E5%85%83%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E5%B0%8F%E7%BB%93%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 256
+    },
+    {
+      "id": "27de8aedb75c014b",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "44320bb06f4fa0cf",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/复习参考题5|复习参考题5]]",
+      "x": 1220,
+      "y": -220,
+      "width": 330,
+      "height": 60
+    },
+    {
+      "id": "f4f93e594ebdaf3a",
+      "type": "text",
+      "text": "[5.1 导数的概念及其意义](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E5%8F%8A%E5%85%B6%E6%84%8F%E4%B9%89.canvas)",
+      "x": 235,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "64a6e13ddbef6844",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题#利用平均速度描述跳水运动|1 · 利用平…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题.md",
+      "x": 0,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.1.1:unit"
+    },
+    {
+      "id": "6b6fee801f8dd3d2",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题#平均速度的局限与瞬时速度|2 · 平均速…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题.md",
+      "x": 210,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.1.1:unit"
+    },
+    {
+      "id": "9662b17bb27da586",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题#用缩小时间间隔逼近瞬时速度|3 · 用缩小…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题.md",
+      "x": 420,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.1.1:unit"
+    },
+    {
+      "id": "ca66b4656ae2cac6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题#平均速度的极限给出瞬时速度|4 · …]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.1 导数的概念及其意义/变化率问题.md",
+      "x": 630,
+      "y": 284,
+      "width": 120,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.1.1:unit"
+    },
+    {
+      "id": "43a005e8767c60b1",
+      "type": "text",
+      "text": "[5.2 导数的运算](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E7%9A%84%E8%BF%90%E7%AE%97.canvas)",
+      "x": 1025,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "ac99307bd6b60e81",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#常数函数和恒等函数的导数|1 · 常数函…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "x": 750,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "52e7f2f3b22ee099",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#平方函数的导数|2 · 平方函…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "x": 960,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "0772d93893faf788",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#倒数函数的导数|4 · 倒数函…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "x": 1170,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "0b47b7bdf48ed6d1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数#平方根函数的导数|5 · 平方根…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.2 导数的运算/基本初等函数的导数.md",
+      "x": 1380,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.2.1:unit"
+    },
+    {
+      "id": "19f1b4c3f70c786b",
+      "type": "text",
+      "text": "[5.3 导数在研究函数中的应用](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E5%9C%A8%E7%A0%94%E7%A9%B6%E5%87%BD%E6%95%B0%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 1795,
+      "y": 130,
+      "width": 280,
+      "height": 64
+    },
+    {
+      "id": "3556ab970741a5d1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性|1 · 跳水高…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性.md",
+      "x": 1540,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.1:unit"
+    },
+    {
+      "id": "3fa1b66971354e7c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性#用导数符号判定函数单调性|2 · 用导数…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性.md",
+      "x": 1750,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.1:unit"
+    },
+    {
+      "id": "fc7c7e67244575f3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性#利用导数求单调区间的步骤|3 · 利用导…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性.md",
+      "x": 1960,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.1:unit"
+    },
+    {
+      "id": "9f6dfbaebc36016e",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性#导数绝对值及图像的陡缓|4 · 导数绝…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的单调性.md",
+      "x": 2170,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.1:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e09494a97cbaf2ac",
+      "fromNode": "f4f93e594ebdaf3a",
+      "fromSide": "bottom",
+      "toNode": "64a6e13ddbef6844",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "20893c3acd16c991",
+      "fromNode": "f4f93e594ebdaf3a",
+      "fromSide": "bottom",
+      "toNode": "6b6fee801f8dd3d2",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "156f1695900c51b7",
+      "fromNode": "f4f93e594ebdaf3a",
+      "fromSide": "bottom",
+      "toNode": "9662b17bb27da586",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4f06d61f87053f76",
+      "fromNode": "f4f93e594ebdaf3a",
+      "fromSide": "bottom",
+      "toNode": "ca66b4656ae2cac6",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "59bd9c0e9426bcfe",
+      "fromNode": "43a005e8767c60b1",
+      "fromSide": "bottom",
+      "toNode": "ac99307bd6b60e81",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "3004867a19b7e7d2",
+      "fromNode": "43a005e8767c60b1",
+      "fromSide": "bottom",
+      "toNode": "52e7f2f3b22ee099",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a859d67a58ff671e",
+      "fromNode": "43a005e8767c60b1",
+      "fromSide": "bottom",
+      "toNode": "0772d93893faf788",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "6b55da923e537b6f",
+      "fromNode": "43a005e8767c60b1",
+      "fromSide": "bottom",
+      "toNode": "0b47b7bdf48ed6d1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e6d3af6fb6762e4d",
+      "fromNode": "19f1b4c3f70c786b",
+      "fromSide": "bottom",
+      "toNode": "3556ab970741a5d1",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "0aa5e23c6fe9fed4",
+      "fromNode": "19f1b4c3f70c786b",
+      "fromSide": "bottom",
+      "toNode": "3fa1b66971354e7c",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "4ef85983483524b9",
+      "fromNode": "19f1b4c3f70c786b",
+      "fromSide": "bottom",
+      "toNode": "fc7c7e67244575f3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "f185c85616e87403",
+      "fromNode": "19f1b4c3f70c786b",
+      "fromSide": "bottom",
+      "toNode": "9f6dfbaebc36016e",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第五章 一元函数的导数及其应用",
+    "source_id": "rja-selective-2",
+    "lesson_ids": [
+      "rja-selective-2:lesson-5.1.1:unit",
+      "rja-selective-2:lesson-5.1.2:unit",
+      "rja-selective-2:lesson-5.2.1:unit",
+      "rja-selective-2:lesson-5.2.2:unit",
+      "rja-selective-2:lesson-5.2.3:unit",
+      "rja-selective-2:ext-newton:unit",
+      "rja-selective-2:lesson-5.3.1:unit",
+      "rja-selective-2:lesson-5.3.2a:unit",
+      "rja-selective-2:lesson-5.3.2b:unit",
+      "rja-selective-2:lesson-5.3.2c:unit",
+      "rja-selective-2:ext-graph-tech:unit",
+      "rja-selective-2:ext-calculus-history:unit",
+      "rja-selective-2:summary-5:unit"
+    ]
+  }
+}

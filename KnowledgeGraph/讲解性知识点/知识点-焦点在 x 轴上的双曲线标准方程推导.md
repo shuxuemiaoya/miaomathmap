@@ -7,7 +7,6 @@ learning_objective: "能类比椭圆推导焦点在 x 轴上的双曲线标准�
 先修知识: ["[[KnowledgeGraph/讲解性知识点/知识点-双曲线、焦点与焦距.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-焦点在 x 轴上的椭圆标准方程推导.md]]"]
 来源总结: ["[[KnowledgeGraph/总结性知识点/总结-双曲线的标准方程与几何性质.md]]"]
 被引用: ["[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.2 双曲线/讲解片段/讲解-双曲线标准方程的建立-01.md]]", "[[KnowledgeGraph/知识串联/人教A-选择性必修第一册/第三章 圆锥曲线的方程/3.2 双曲线/讲解片段/讲解-双曲线标准方程的建立-02.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的对称性与中心.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的渐近线.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的离心率与张口大小.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的范围（焦点在 x 轴标准方程）.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-双曲线的顶点、实轴与虚轴.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-曲线与方程的对应关系.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-椭圆与双曲线的光学性质.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-用方程研究圆锥曲线的共同方法.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-等轴双曲线.md]]", "[[KnowledgeGraph/总结性知识点/总结-双曲线的标准方程与几何性质.md]]", "[[KnowledgeGraph/问题袋/思考-焦点在y轴的双曲线标准方程.md]]", "[[KnowledgeGraph/问题袋/思考-由距离和转向距离差的轨迹.md]]", "[[KnowledgeGraph/问题袋/探究-如何建立双曲线标准方程.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/二层/人教A-选择性必修第一册/canvas-圆锥曲线的方程.canvas]]", "[[KnowledgeGraph/canvas/三层/人教A-选择性必修第一册/canvas-双曲线.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-选择性必修第一册/canvas-双曲线及其标准方程.canvas]]"]
 ---
 观察我们画出的双曲线，发现它也具有对称性，而且直线 $F_{1}F_{2}$ 是它的一条对称轴，所以我们取经过两焦点 $F_{1}$ 和 $F_{2}$ 的直线为x轴，线段 $F_{1}F_{2}$ 的垂直平分线为y轴，建立如图3.2-3所示的平面直角坐标系Oxy．设 $M(x,y)$ 是双曲线上任意一点，双曲线的焦距为 $2c(c>0)$ ，那么，焦点 $F_{1}$ ， $F_{2}$ 的坐标分别是 $(-c,0)$ ， $(c,0)$ ，又设 $||MF_{1}|-|MF_{2}||=2a$ （a为大于0的常数，a<c）.
 

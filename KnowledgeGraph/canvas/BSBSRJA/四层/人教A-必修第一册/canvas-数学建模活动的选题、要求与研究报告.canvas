@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "85047c421cf89905",
+      "type": "text",
+      "text": "# [[KnowledgeGraph/知识串联/人教A-必修第一册/数学建模 建立函数模型解决实际问题/数学建模 建立函数模型解决实际问题/数学建模活动的选题、要求与研究报告|数学建模活动的选题、要求与研究报告]]",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "6310a636161b6fed",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%B8%80%E5%86%8C/canvas-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%20%E5%BB%BA%E7%AB%8B%E5%87%BD%E6%95%B0%E6%A8%A1%E5%9E%8B%E8%A7%A3%E5%86%B3%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2f72c79398852c0c",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-必修第一册/数学建模 建立函数模型解决实际问题/数学建模 建立函数模型解决实际问题/数学建模活动的选题、要求与研究报告|数学建模活动的选题、要求与研究报告]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-必修第一册/数学建模 建立函数模型解决实际问题/数学建模 建立函数模型解决实际问题/数学建模活动的选题、要求与研究报告.md",
+      "mathmap_lesson_id": "rja-required-1:lesson-modeling-2:unit"
+    }
+  ],
+  "edges": [],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "lesson-modeling-2",
+    "source_id": "rja-required-1",
+    "lesson_ids": [
+      "rja-required-1:lesson-modeling-2:unit"
+    ]
+  }
+}

@@ -13,9 +13,10 @@ title: "邮票的张数（形如ax±bx=c的方程及和倍差倍问题）"
 learning_objective: "掌握设一个未知数为x、用含x的式子表示另一个未知数，并解形如 ax±bx=c 的方程。"
 所属组织: ["[[KnowledgeGraph/组织层/北师大-小学五年级下册.md#七 用方程解决问题]]"]
 相关练习组织: ["[[KnowledgeGraph/题型/按章节分类/北师大-小学五年级下册/七 用方程解决问题/邮票的张数练习.md]]"]
-canvas: ["[[KnowledgeGraph/canvas/四层/北师大-小学五年级下册/canvas-邮票的张数（形如ax±bx=c的方程及和倍差倍问题）.canvas]]"]
+canvas: ["[[KnowledgeGraph/canvas/BSBSRJA/四层/北师大-小学五年级下册/canvas-邮票的张数（形如ax±bx=c的方程及和倍差倍问题）.canvas]]"]
 被引用: ["[[KnowledgeGraph/组织层/北师大-小学五年级下册.md]]"]
 被题型引用: ["[[KnowledgeGraph/题型/按章节分类/北师大-小学五年级下册/七 用方程解决问题/邮票的张数练习.md]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/miaomathmap.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/二层/北师大-小学五年级下册/canvas-七 用方程解决问题.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/三层/北师大-小学五年级下册/canvas-七 用方程解决问题.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/北师大-小学五年级下册/canvas-邮票的张数（形如ax±bx=c的方程及和倍差倍问题）.canvas]]"]
 ---
 
 # 邮票的张数（形如ax±bx=c的方程及和倍差倍问题）

@@ -1,0 +1,232 @@
+{
+  "nodes": [
+    {
+      "id": "00db7eedf67533e6",
+      "type": "text",
+      "text": "# 三 小数乘法\n[买文具](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)\n[包装](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8C%85%E8%A3%85.canvas)\n[小数点搬家](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E6%95%B0%E7%82%B9%E6%90%AC%E5%AE%B6.canvas)\n[手拉手](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%89%8B%E6%8B%89%E6%89%8B.canvas)\n[蚕丝](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%9A%95%E4%B8%9D.canvas)\n[街心广场](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 232
+    },
+    {
+      "id": "98a6f01bdf17a588",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "e4fd999c2316448f",
+      "type": "text",
+      "text": "[买文具](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E4%B9%B0%E6%96%87%E5%85%B7.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6c440ff225f64d7b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/买文具（小数乘整数的意义与口算）|买文具]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/买文具（小数乘整数的意义与口算）.md",
+      "x": 40,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.1.1:unit"
+    },
+    {
+      "id": "bd85d9ce3d5de90f",
+      "type": "text",
+      "text": "[包装](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%8C%85%E8%A3%85.canvas)",
+      "x": 240,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "74aeaecd2a76d1b3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/包装（小数乘小数的竖式计算）|包装]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/包装（小数乘小数的竖式计算）.md",
+      "x": 291,
+      "y": 358,
+      "width": 138,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.4.1:unit"
+    },
+    {
+      "id": "6add98df3897e3ef",
+      "type": "text",
+      "text": "[小数点搬家](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E5%B0%8F%E6%95%B0%E7%82%B9%E6%90%AC%E5%AE%B6.canvas)",
+      "x": 545,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "33c709dbec513721",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/小数点搬家（小数点移动引起小数大小变化规律）#小数点移动引起小数大小变化的规律|1 · 小数点…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/小数点搬家（小数点移动引起小数大小变化规律）.md",
+      "x": 480,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.2.1:unit"
+    },
+    {
+      "id": "cfe760c07160be03",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/小数点搬家（小数点移动引起小数大小变化规律）#利用小数点移动规律计算乘除10与100|2 · 利用小…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/小数点搬家（小数点移动引起小数大小变化规律）.md",
+      "x": 690,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.2.1:unit"
+    },
+    {
+      "id": "9d5cc5c4f608981e",
+      "type": "text",
+      "text": "[手拉手](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E6%89%8B%E6%8B%89%E6%89%8B.canvas)",
+      "x": 850,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "510ebe65960c958d",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/手拉手（小数混合运算顺序与运算律推广）|手拉手]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/手拉手（小数混合运算顺序与运算律推广）.md",
+      "x": 890,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.6.1:unit"
+    },
+    {
+      "id": "2d61733d1dbdda39",
+      "type": "text",
+      "text": "[蚕丝](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%9A%95%E4%B8%9D.canvas)",
+      "x": 1090,
+      "y": 278,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "5a2464c250a7e2b6",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/蚕丝（小数乘法末尾有0与积与乘数大小关系）|蚕丝]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/蚕丝（小数乘法末尾有0与积与乘数大小关系）.md",
+      "x": 1130,
+      "y": 358,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.5.1:unit"
+    },
+    {
+      "id": "06cfd85b166de34f",
+      "type": "text",
+      "text": "[街心广场](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C/canvas-%E8%A1%97%E5%BF%83%E5%B9%BF%E5%9C%BA.canvas)",
+      "x": 1330,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "50f86c819419454f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/街心广场（积的小数位数与乘数小数位数关系）|街心广场]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级下册/三 小数乘法/街心广场（积的小数位数与乘数小数位数关系）.md",
+      "x": 1372,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4b:lesson-3.3.1:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1488450e030dc0f",
+      "fromNode": "e4fd999c2316448f",
+      "fromSide": "bottom",
+      "toNode": "6c440ff225f64d7b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ce6f9bd0ffdbc829",
+      "fromNode": "bd85d9ce3d5de90f",
+      "fromSide": "bottom",
+      "toNode": "74aeaecd2a76d1b3",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "ce356f73c157f42c",
+      "fromNode": "6add98df3897e3ef",
+      "fromSide": "bottom",
+      "toNode": "33c709dbec513721",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "a39291cc60deed70",
+      "fromNode": "6add98df3897e3ef",
+      "fromSide": "bottom",
+      "toNode": "cfe760c07160be03",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "95788d8d5f657a4e",
+      "fromNode": "9d5cc5c4f608981e",
+      "fromSide": "bottom",
+      "toNode": "510ebe65960c958d",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "52c142a9cdc912a5",
+      "fromNode": "2d61733d1dbdda39",
+      "fromSide": "bottom",
+      "toNode": "5a2464c250a7e2b6",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e4305817f8135412",
+      "fromNode": "06cfd85b166de34f",
+      "fromSide": "bottom",
+      "toNode": "50f86c819419454f",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:三 小数乘法",
+    "source_id": "bsd-primary-4b",
+    "lesson_ids": [
+      "bsd-primary-4b:lesson-3.1.1:unit",
+      "bsd-primary-4b:lesson-3.2.1:unit",
+      "bsd-primary-4b:lesson-3.3.1:unit",
+      "bsd-primary-4b:lesson-3.4.1:unit",
+      "bsd-primary-4b:lesson-3.5.1:unit",
+      "bsd-primary-4b:lesson-3.6.1:unit"
+    ]
+  }
+}

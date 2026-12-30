@@ -12,7 +12,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-Venn图.md]]"]
 来源: ["2026版《高中知识清单·数学》"]
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-Venn图.md]]", "[[KnowledgeGraph/使用方法/使用方法-集合间关系的三种判断方法.md]]", "[[KnowledgeGraph/小提示/小提示-用Venn图表示集合之间关系的示例（平行四边形、菱形、矩形、正方形）.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-集合与常用逻辑用语全章知识导图.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-集合间的基本关系知识图谱.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-集合间的基本关系.canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-集合间的基本关系.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-必修第一册/canvas-集合间的基本关系.canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-集合间的基本关系.canvas]]"]
 ---
 
 在数学中，我们经常用平面上封闭曲线的内部代表集合，这种图称为 **Venn 图**。

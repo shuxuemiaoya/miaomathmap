@@ -1,0 +1,177 @@
+{
+  "nodes": [
+    {
+      "id": "fa50e0856c16efac",
+      "type": "text",
+      "text": "# [[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值|函数的最大值与最小值]]",
+      "x": 0,
+      "y": -240,
+      "width": 700,
+      "height": 130
+    },
+    {
+      "id": "502be30b32222340",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%89%E5%B1%82/%E4%BA%BA%E6%95%99A-%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE%E7%AC%AC%E4%BA%8C%E5%86%8C/canvas-%E5%AF%BC%E6%95%B0%E5%9C%A8%E7%A0%94%E7%A9%B6%E5%87%BD%E6%95%B0%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8.canvas)",
+      "x": 780,
+      "y": -240,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "36fe45dc40772a28",
+      "type": "text",
+      "text": "[[KnowledgeGraph/题型/按章节分类/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/函数的最大值与最小值练习|函数的最大值与最小值练习]]",
+      "x": 1360,
+      "y": -235,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "9d26623224143fde",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值|1 · 在闭区间图像上识别多个局部极值]]",
+      "x": 450,
+      "y": 140,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.2b:unit"
+    },
+    {
+      "id": "34b2e81550866425",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/情境引入-从局部极值过渡到区间最值|情境引入-从局部极值过渡到区间最值]]",
+      "x": -50,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "c9b97ddaf1ac58ad",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/探究-在闭区间图像上观察函数最大值与最小值|探究-在闭区间图像上观察函数最大值与最小值]]",
+      "x": 1030,
+      "y": 210,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "268b87c3c84ccca1",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值|2 · 在闭区间图像中区别最值与极值]]\n![[KnowledgeGraph/总结性知识点/总结-函数的最大值与最小值|总结-函数的最大值与最小值]]",
+      "x": 450,
+      "y": 400,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.2b:unit"
+    },
+    {
+      "id": "9f6b92ef7beb550b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/观察-观察闭区间上的连续曲线是否有最值|观察-观察闭区间上的连续曲线是否有最值]]",
+      "x": 1030,
+      "y": 470,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "fdc4758f8ee4b539",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值#连续函数在闭区间的最值存在性|3 · 连续函数在闭区间的最值存在性]]\n![[KnowledgeGraph/总结性知识点/总结-函数的最大值与最小值|总结-函数的最大值与最小值]]",
+      "x": 450,
+      "y": 660,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.2b:unit"
+    },
+    {
+      "id": "a36f5bb947b2ddb9",
+      "type": "text",
+      "text": "[[KnowledgeGraph/习题/Q070000003736|例6]]",
+      "x": 1030,
+      "y": 730,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "e203d4378a0562d3",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值#比较极值和端点值求闭区间最值|4 · 比较极值和端点值求闭区间最值]]\n![[KnowledgeGraph/总结性知识点/总结-函数的最大值与最小值|总结-函数的最大值与最小值]]",
+      "x": 450,
+      "y": 920,
+      "width": 330,
+      "height": 200,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.2b:unit"
+    },
+    {
+      "id": "871db4cef1b0747f",
+      "type": "text",
+      "text": "[[KnowledgeGraph/问题袋/思考-如何利用导数证明一个对数不等式|思考-如何利用导数证明一个对数不等式]]",
+      "x": 1030,
+      "y": 990,
+      "width": 250,
+      "height": 60
+    },
+    {
+      "id": "8f7fe0022361eabb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值#用辅助函数的最小值证明对数不等式|5 · 用辅助函数的最小值证明对数不等式]]",
+      "x": 450,
+      "y": 1180,
+      "width": 330,
+      "height": 265,
+      "mathmap_file": "KnowledgeGraph/知识串联/人教A-选择性必修第二册/第五章 一元函数的导数及其应用/5.3 导数在研究函数中的应用/函数的最大值与最小值.md",
+      "mathmap_lesson_id": "rja-selective-2:lesson-5.3.2b:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "68587c324d7a3c77",
+      "fromNode": "34b2e81550866425",
+      "fromSide": "right",
+      "toNode": "9d26623224143fde",
+      "toSide": "left"
+    },
+    {
+      "id": "fd4e49d87c447605",
+      "fromNode": "9d26623224143fde",
+      "fromSide": "right",
+      "toNode": "c9b97ddaf1ac58ad",
+      "toSide": "left"
+    },
+    {
+      "id": "95e02dfcfdab7c3d",
+      "fromNode": "268b87c3c84ccca1",
+      "fromSide": "right",
+      "toNode": "9f6b92ef7beb550b",
+      "toSide": "left"
+    },
+    {
+      "id": "5f13e0ef434d48b7",
+      "fromNode": "fdc4758f8ee4b539",
+      "fromSide": "right",
+      "toNode": "a36f5bb947b2ddb9",
+      "toSide": "left"
+    },
+    {
+      "id": "de75136b24dfad2b",
+      "fromNode": "e203d4378a0562d3",
+      "fromSide": "right",
+      "toNode": "871db4cef1b0747f",
+      "toSide": "left"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "四层",
+    "scope_key": "",
+    "source_id": "rja-selective-2",
+    "lesson_ids": [
+      "rja-selective-2:lesson-5.3.2b:unit"
+    ]
+  }
+}

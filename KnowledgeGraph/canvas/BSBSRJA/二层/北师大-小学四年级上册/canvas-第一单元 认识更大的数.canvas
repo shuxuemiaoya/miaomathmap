@@ -1,0 +1,294 @@
+{
+  "nodes": [
+    {
+      "id": "58b3d4d78765531f",
+      "type": "text",
+      "text": "# 第一单元 认识更大的数\n[人口普查](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%BA%E5%8F%A3%E6%99%AE%E6%9F%A5.canvas)\n[从结绳计数说起](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BB%8E%E7%BB%93%E7%BB%B3%E8%AE%A1%E6%95%B0%E8%AF%B4%E8%B5%B7.canvas)\n[十万有多大](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8D%81%E4%B8%87%E6%9C%89%E5%A4%9A%E5%A4%A7.canvas)\n[国庆庆典](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BD%E5%BA%86%E5%BA%86%E5%85%B8.canvas)\n[大豆产量](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A4%A7%E8%B1%86%E4%BA%A7%E9%87%8F.canvas)\n[认识更大的数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)\n[你知道吗（不同的进制）](../../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0/%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97%EF%BC%88%E4%B8%8D%E5%90%8C%E7%9A%84%E8%BF%9B%E5%88%B6%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n[整理与复习（第一单元）](../../../../%E7%9F%A5%E8%AF%86%E4%B8%B2%E8%81%94/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%20%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0/%E6%95%B4%E7%90%86%E4%B8%8E%E5%A4%8D%E4%B9%A0%EF%BC%88%E7%AC%AC%E4%B8%80%E5%8D%95%E5%85%83%EF%BC%89%EF%BC%88%E5%AD%A6%E4%B9%A0%E5%8D%95%E5%85%83%EF%BC%89.md)\n",
+      "x": 0,
+      "y": -220,
+      "width": 700,
+      "height": 280
+    },
+    {
+      "id": "42e976d98d1a976c",
+      "type": "text",
+      "text": "[返回上层知识图谱](../../%E4%B8%80%E5%B1%82/canvas-%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.canvas)",
+      "x": 780,
+      "y": -220,
+      "width": 380,
+      "height": 100
+    },
+    {
+      "id": "2b5613f65fcf32a7",
+      "type": "text",
+      "text": "[人口普查](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BA%BA%E5%8F%A3%E6%99%AE%E6%9F%A5.canvas)",
+      "x": 0,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "6f3a1b2e616dcbeb",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/人口普查（大数的读写）|人口普查]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/人口普查（大数的读写）.md",
+      "x": 65,
+      "y": 284,
+      "width": 110,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.4.1:unit"
+    },
+    {
+      "id": "31d4222c55c8d677",
+      "type": "text",
+      "text": "[从结绳计数说起](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E4%BB%8E%E7%BB%93%E7%BB%B3%E8%AE%A1%E6%95%B0%E8%AF%B4%E8%B5%B7.canvas)",
+      "x": 303,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "2c70453967299c59",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/从结绳计数说起（自然数与十进制）#计数方法的发展与算筹数码|1 · 计数符…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/从结绳计数说起（自然数与十进制）.md",
+      "x": 240,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.7.1:unit"
+    },
+    {
+      "id": "f37569acd518e279",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/从结绳计数说起（自然数与十进制）#自然数与十进制计数法|2 · 自然…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/从结绳计数说起（自然数与十进制）.md",
+      "x": 450,
+      "y": 284,
+      "width": 156,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.7.1:unit"
+    },
+    {
+      "id": "60032b695591b1e5",
+      "type": "text",
+      "text": "[十万有多大](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%8D%81%E4%B8%87%E6%9C%89%E5%A4%9A%E5%A4%A7.canvas)",
+      "x": 651,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "af5032493e702a66",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/十万有多大（计数单位十万与进率）#认识计数单位“十万”与一万的进率关系|2 · …]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/十万有多大（计数单位十万与进率）.md",
+      "x": 606,
+      "y": 358,
+      "width": 120,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.2.1:unit"
+    },
+    {
+      "id": "fff7be80b9f64316",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/十万有多大（计数单位十万与进率）#认识大数的必要性与多形式表示|1 · 认识大…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/十万有多大（计数单位十万与进率）.md",
+      "x": 776,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.2.1:unit"
+    },
+    {
+      "id": "0e9c351cfdc8daf4",
+      "type": "text",
+      "text": "[国庆庆典](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%9B%BD%E5%BA%86%E5%BA%86%E5%85%B8.canvas)",
+      "x": 976,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "47b00ebaed177a83",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/国庆庆典（近似数）#精确数与近似数|1 · …]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/国庆庆典（近似数）.md",
+      "x": 936,
+      "y": 358,
+      "width": 110,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.6.1:unit"
+    },
+    {
+      "id": "2d3a92996efbd28b",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/国庆庆典（近似数）#用四舍五入法求近似数|2 · 用四舍…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/国庆庆典（近似数）.md",
+      "x": 1096,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.6.1:unit"
+    },
+    {
+      "id": "440831076d407f16",
+      "type": "text",
+      "text": "[大豆产量](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E5%A4%A7%E8%B1%86%E4%BA%A7%E9%87%8F.canvas)",
+      "x": 1296,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "81b9cdf82207c8d7",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/大豆产量（大数的比较与改写）#大数的大小比较|1 · …]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/大豆产量（大数的比较与改写）.md",
+      "x": 1256,
+      "y": 358,
+      "width": 110,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.5.1:unit"
+    },
+    {
+      "id": "2a14395c02a803cc",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/大豆产量（大数的比较与改写）#大数的改写|2 · 整万整…]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/大豆产量（大数的比较与改写）.md",
+      "x": 1416,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.5.1:unit"
+    },
+    {
+      "id": "c66eb7e2f5b40cab",
+      "type": "text",
+      "text": "[认识更大的数](../../%E4%B8%89%E5%B1%82/%E5%8C%97%E5%B8%88%E5%A4%A7-%E5%B0%8F%E5%AD%A6%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C/canvas-%E8%AE%A4%E8%AF%86%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%95%B0.canvas)",
+      "x": 1576,
+      "y": 130,
+      "width": 240,
+      "height": 64
+    },
+    {
+      "id": "eeb1c95888abfaf0",
+      "type": "text",
+      "text": "[[KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/认识更大的数（亿级数位顺序表与十进制关系）|认识更大的数]]",
+      "mathmap_file": "KnowledgeGraph/知识串联/北师大-小学四年级上册/第一单元 认识更大的数/认识更大的数（亿级数位顺序表与十进制关系）.md",
+      "x": 1616,
+      "y": 284,
+      "width": 160,
+      "height": 56,
+      "mathmap_lesson_id": "bsd-primary-4a:lesson-1.3.1:unit"
+    }
+  ],
+  "edges": [
+    {
+      "id": "f93917d678575ccb",
+      "fromNode": "2b5613f65fcf32a7",
+      "fromSide": "bottom",
+      "toNode": "6f3a1b2e616dcbeb",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "50b274da17b3775b",
+      "fromNode": "31d4222c55c8d677",
+      "fromSide": "bottom",
+      "toNode": "2c70453967299c59",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "aa186314e0968ccf",
+      "fromNode": "31d4222c55c8d677",
+      "fromSide": "bottom",
+      "toNode": "f37569acd518e279",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "05434e372db05c73",
+      "fromNode": "60032b695591b1e5",
+      "fromSide": "bottom",
+      "toNode": "af5032493e702a66",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b3ce5e7264122f2d",
+      "fromNode": "60032b695591b1e5",
+      "fromSide": "bottom",
+      "toNode": "fff7be80b9f64316",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "b1ac9528cd29f828",
+      "fromNode": "0e9c351cfdc8daf4",
+      "fromSide": "bottom",
+      "toNode": "47b00ebaed177a83",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "93678da17b445ed3",
+      "fromNode": "0e9c351cfdc8daf4",
+      "fromSide": "bottom",
+      "toNode": "2d3a92996efbd28b",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "7a7e5cb3b2cca4c7",
+      "fromNode": "440831076d407f16",
+      "fromSide": "bottom",
+      "toNode": "81b9cdf82207c8d7",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "23616dbf8ca2d260",
+      "fromNode": "440831076d407f16",
+      "fromSide": "bottom",
+      "toNode": "2a14395c02a803cc",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    },
+    {
+      "id": "e7a8c2ac782fe4c6",
+      "fromNode": "c66eb7e2f5b40cab",
+      "fromSide": "bottom",
+      "toNode": "eeb1c95888abfaf0",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none"
+    }
+  ],
+  "mathmap": {
+    "contract": "knowledge-canvas/v1",
+    "level": "二层",
+    "scope_key": "二层:第一单元 认识更大的数",
+    "source_id": "bsd-primary-4a",
+    "lesson_ids": [
+      "bsd-primary-4a:lesson-1.2.1:unit",
+      "bsd-primary-4a:lesson-1.3.1:unit",
+      "bsd-primary-4a:lesson-1.4.1:unit",
+      "bsd-primary-4a:lesson-1.5.1:unit",
+      "bsd-primary-4a:lesson-1.6.1:unit",
+      "bsd-primary-4a:lesson-1.7.1:unit",
+      "bsd-primary-4a:ext-1.know:unit",
+      "bsd-primary-4a:ext-1.review:unit"
+    ]
+  }
+}

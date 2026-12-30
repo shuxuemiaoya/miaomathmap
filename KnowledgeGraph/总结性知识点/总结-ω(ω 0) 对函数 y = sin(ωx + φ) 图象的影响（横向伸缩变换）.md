@@ -12,7 +12,7 @@ summarizes: ["[[KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 
 重要程度: "★★"
 knowledge_role: "summary"
 被引用: ["[[KnowledgeGraph/组织层/2026版 高中知识清单 数学.md]]", "[[KnowledgeGraph/讲解性知识点/知识点-参数 ω 对函数 y=sin(ωx+φ) 图象的横坐标伸缩变换.md]]", "[[KnowledgeGraph/二次理解/二次理解-参数 ω 与横向伸缩变换的本质理解.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-5.6 函数 y=A sin(ωx+φ) 知识图谱.md]]", "[[KnowledgeGraph/知识图谱/知识图谱-第五章 三角函数知识结构图.md]]"]
-被画布引用: ["[[KnowledgeGraph/canvas/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
+被画布引用: ["[[KnowledgeGraph/canvas/BSBSRJA/三层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ).canvas]]", "[[KnowledgeGraph/canvas/BSBSRJA/四层/人教A-必修第一册/canvas-函数 y=Asin(ωx+φ) 的图象.canvas]]"]
 ---
 
 在同一平面直角坐标系中作出函数 $y=\sin\left(x+\frac{\pi}{3}\right)$ 和 $y=\sin\left(2x+\frac{\pi}{3}\right)$ 的图象，如图。在两个函数图象上各恰当地任取一个纵坐标相同的点 $A, B$，观察它们的横坐标，发现 $x_A=\frac{1}{2}x_B$，而当 $\omega$ 取其他的值时也有类似的情况。
